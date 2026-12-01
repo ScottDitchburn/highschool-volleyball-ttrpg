@@ -11,7 +11,7 @@ export const ABILITIES = {
   'jump-serve': {
     maxTier: 5,
     summary: 'Jump spin serve: biggest pressure, biggest fault band. Tiers add power and trim the fault band.',
-    serve: { powerByTier: [0, 3.5, 3.5, 3.75, 3.75, 4], faultLineByTier: [0, 12.25, 12, 11.75, 11.5, 11], powerStat: 0.5, valueWeight: 0.3 },
+    serve: { powerByTier: [0, 3.5, 3.5, 3.75, 4.25, 4.25], faultLineByTier: [0, 12.25, 12, 11.75, 11.25, 10.75], powerStat: 0.5, valueWeight: 0.3 },
   },
   'jump-float-serve': {
     maxTier: 5,
@@ -20,18 +20,23 @@ export const ABILITIES = {
   },
 
   // --- blocking ------------------------------------------------------------
-  'read-block': { maxTier: 5, summary: 'Bonus to the Block Read check.', readByTier: [0, 0.5, 1, 1.5, 2, 2.5] },
+  'read-block': { maxTier: 5, summary: 'Bonus to the Block Read check.', readByTier: [0, 0.5, 1.25, 2, 3.5, 5] },
   'guess-blocking': {
     maxTier: 1,
-    summary: 'Gamble on the read against well-disguised sets; right more often than not.',
-    hit: 5, miss: -5, rightChance: 0.6, useAtDeception: 5,
+    summary: 'Gambles on where the set goes against any disguised set: a right guess is a big read bonus, a wrong one a smaller penalty; right more often than not.',
+    hit: 6.5, miss: -3, rightChance: 0.6, useAtDeception: 2,
   },
   'double-jump': {
     maxTier: 3,
     summary: 'A middle who jumped with the quick can still reach the other ball: high balls (I), 2nd tempo (II), bic (III).',
     coversByTier: [[], ['high'], ['high', '2nd'], ['high', '2nd', 'bic']], maxBlockers: 3, arrivesLate: true,
   },
-  'swing-block': { maxTier: 1, summary: 'Blocking reach uses 0.9 of the vertical jump instead of 0.85.', verticalShare: 0.9, baseVerticalShare: 0.85 },
+  // travelJump replaces height.helpJump for this blocker when he travels to join a block.
+  'swing-block': {
+    maxTier: 1,
+    summary: 'Converts the run to the pin into height: blocking reach uses 0.9 of the vertical, and most of the jump survives the travel. Slower to read quicks.',
+    verticalShare: 0.9, baseVerticalShare: 0.85, travelJump: 0.85, quickRead: -1,
+  },
 
   // --- attacking routes ----------------------------------------------------
   'route-running-mb': {
@@ -42,9 +47,10 @@ export const ABILITIES = {
   },
   'route-running-ws': {
     maxTier: 4,
-    summary: 'Unlocks wing fast routes: go / fast right (1), cut-in (3). Small attack bonus on 2nd-tempo routes.',
+    // chooseByTier is a setter choice weight on this hitter's 2nd-tempo routes, not a modifier on a check.
+    summary: 'Unlocks wing fast routes: go / fast right (1), cut-in (3). Early tiers are live as decoys but rarely called; attack bonus on 2nd-tempo routes grows by tier.',
     routes: { go: 1, 'fast-right': 1, 'cut-in': 3 },
-    attackByTier: [0, 0, 0.25, 0.75, 1],
+    attackByTier: [0, 0, 0.25, 0.25, 1], chooseByTier: [0, -4, -2.5, -1, 0],
   },
   'backrow-attack': {
     maxTier: 2,
@@ -62,8 +68,8 @@ export const ABILITIES = {
   },
   'emergency-setting': {
     maxTier: 4,
-    summary: 'Preferred emergency setter; bonus to the emergency set check.',
-    setByTier: [0, 0.75, 1.5, 2.25, 3],
+    summary: 'Preferred emergency setter; bonus to the emergency set check. At IV the emergency set runs the medium-pass (!) options instead of one high ball.',
+    setByTier: [0, 0.75, 1.5, 2.25, 4], gradeByTier: [1, 1, 1, 1, 2],
   },
   playcalling: {
     maxTier: 3,
@@ -72,7 +78,7 @@ export const ABILITIES = {
     goodPassFactor: 0.5,
   },
   // chooseByTier is a setter choice weight (how readily the dump is called), not a modifier on a check.
-  'setter-dumps': { maxTier: 5, summary: 'Unlocks the setter dump on a perfect/good pass when front row.', attackByTier: [0, 0.5, 1, 1.5, 2, 2.5], chooseByTier: [0, 2, 2.5, 3, 3, 3] },
+  'setter-dumps': { maxTier: 5, summary: 'Unlocks the setter dump on a perfect/good pass when front row.', attackByTier: [0, 0.5, 1, 2, 3, 4], chooseByTier: [0, 2, 2.5, 3, 3.25, 3.5] },
 
   // --- hitting -------------------------------------------------------------
   'tooling-the-block': {
@@ -81,7 +87,7 @@ export const ABILITIES = {
     attackByTier: [0, 0.25, 0.25, 0.5, 0.5, 0.75], bandByTier: [0, 0.25, 0.75, 1, 1.5, 1.75],
   },
   'hitting-angles': { maxTier: 4, summary: 'Angle/cut shot: removes the extra error risk and adds to the attack.', attackByTier: [0, 0.25, 0.75, 1, 1.5] },
-  'block-breaker': { maxTier: 5, summary: 'Power shot bonus against an incomplete block (late or not well formed).', attackByTier: [0, 0.5, 1, 1.5, 2, 2.5] },
+  'block-breaker': { maxTier: 5, summary: 'Power shot bonus against an incomplete block (late or not well formed).', attackByTier: [0, 0.5, 1, 2, 3, 4] },
   'out-of-system-hitting': { maxTier: 4, summary: 'Bonus on poor sets and poor (-) passes.', attackByTier: [0, 0.5, 0.75, 1.25, 1.5] },
 
   // --- defence -------------------------------------------------------------
@@ -102,8 +108,8 @@ export const ABILITIES = {
   // --- physical ------------------------------------------------------------
   'left-handed': {
     maxTier: 1,
-    summary: 'Bonus hitting from the right side and on dumps, small penalty from the left; the spin costs the receiver on serve.',
-    rightSide: 0.5, leftSide: -0.25, dump: 0.5, serveSpin: 0.25,
+    summary: 'Bonus hitting from the right side and on dumps, small penalty from the left; the spin costs the receiver on float and jump-float serves.',
+    rightSide: 0.25, leftSide: -0.25, dump: 0.5, serveSpin: 0.25, serveSpinOn: ['float', 'jump-float'],
   },
 };
 

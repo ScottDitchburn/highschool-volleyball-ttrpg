@@ -30,7 +30,7 @@ export const PARAMS = {
   },
 
   // margin = serve total - pass total
-  receive: { ace: 13.5, shank: 11.25, overTight: 11, over: 9.5, poorFar: 7.5, poor: 5.25, medium: 1.5, good: -3.25 },
+  receive: { ace: 13.5, shank: 11.25, overTight: 11, over: 9.5, poorFar: 7.5, poor: 5.5, medium: 1.75, good: -3 },
 
   set: {
     baseDC: 7,
@@ -49,7 +49,7 @@ export const PARAMS = {
 
   setAI: {
     spikeWeight: 1.8,
-    tempoValue: { 0: 1.2, 1: 1.4, 2: 1, 3: 0 },
+    tempoValue: { 0: 1.2, 1: 1.6, 2: 1, 3: 0 },
     backRow: -0.8,
     dump: -3.0,
     temp: 1.6,
@@ -71,7 +71,7 @@ export const PARAMS = {
 
   read: {
     // blockers = number of thresholds the read margin (read - disguise) reaches
-    bands: { 0: [-17.5, -1, 99], 1: [-18.5, -4, 99], 2: [-20, -9.5, 6.5], 3: [-99, -11.5, 6.5] },
+    bands: { 0: [-17.5, -1, 99], 1: [-18.5, -4.5, 99], 2: [-20, -9, 6], 3: [-99, -10, 6] },
     lateBand: 5, // margin within this of the last threshold reached -> the last blocker is late
     wellFormedAt: 6.5, // margin this far past the last threshold reached -> well-formed block
     scheme: {
@@ -84,7 +84,7 @@ export const PARAMS = {
   attack: {
     setQuality: { poor: -3.5, ok: 0, perfect: 1.5 },
     // hitting error when kept d20 + Spike is at or under the line for the set quality
-    errorLine: { poor: 10.5, ok: 10.5, perfect: 8 },
+    errorLine: { poor: 10, ok: 10.5, perfect: 8 },
     overpassErrorLine: 6.5,
     poorPass: -0.5,
     reachPer10cm: 0.4,
@@ -141,14 +141,14 @@ export const PARAMS = {
 
   block: {
     base: -1,
-    blockers: { 1: 0, 2: 0.5, 3: 3.5 }, // bonus by number of blockers (lead blocker = best Block among them)
-    tempo: { 0: -5.5, 1: -5.5, 2: -2, 3: 0 },
+    blockers: { 1: -0.5, 2: 0.5, 3: 4 }, // bonus by number of blockers (lead blocker = best Block among them)
+    tempo: { 0: -5.5, 1: -4, 2: -2, 3: 0 },
     late: -2.5,
     wellFormed: 1.5,
     // margin = attack total - block total
-    stuffAt: -5.5, // <= stuff
-    softAt: -2, // <= soft touch
-    cleanAt: 3, // >= clean past; between softAt and cleanAt = deflection / tool zone
+    stuffAt: -6, // <= stuff
+    softAt: -3, // <= soft touch
+    cleanAt: 2.5, // >= clean past; between softAt and cleanAt = deflection / tool zone
     softHeat: -6,
     deflectHeat: -1.5,
   },
@@ -157,13 +157,13 @@ export const PARAMS = {
 
   dig: {
     base: 0.5,
-    openNet: 2.5,
-    tempoHeat: { 0: 3, 1: 2, 2: 2, 3: 0 }, // faster sets give the defence less time
+    openNet: 3,
+    tempoHeat: { 0: 3, 1: 2, 2: 2.5, 3: 0 }, // faster sets give the defence less time
     channel: { 1: 0, 2: 1.75, 3: 3 }, // dig bonus by number of blockers: the block funnels the hit
     powerWeight: 0.5, // heat gets powerWeight * (Power - 2.5),
     speedWeight: 0.25, // dig gets speedWeight * (Speed - 2.5),
     rallyHeatFrom: 10,
-    rallyHeatPer: 1.5,
+    rallyHeatPer: 1.75,
     // margin = heat - dig total
     bands: { kill: -0.75, over: -1.25, poorFar: -3.5, poor: -7, medium: -11.5, good: -13.5 },
     weights: { Li: 1.6, WS: 1.0, OP: 0.9, MB: 0.8, S: 0.5, frontOff: 0.35, frontOffTip: 1.2 },

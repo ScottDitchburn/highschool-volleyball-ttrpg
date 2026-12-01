@@ -527,7 +527,7 @@ class Sim {
     const rmods = [];
     if (type !== 'jump' && rc.ab['overhand-pass']) M(rmods, 'overhand-pass', AB['overhand-pass'].receiveVsFloat);
     if (seam) M(rmods, 'seam', P.serve.seamPenalty);
-    if (sv.ab['left-handed']) M(rmods, 'left-handed spin', -AB['left-handed'].serveSpin);
+    if (sv.ab['left-handed'] && (AB['left-handed'].serveSpinOn || [type]).includes(type)) M(rmods, 'left-handed spin', -AB['left-handed'].serveSpin);
     if (sPlan) {
       M(rmods, `facing ${sPlan} serving`, -(P.plans.serveBase[sPlan] || 0));
       if (rPlan) M(rmods, `${rPlan} formation`, RECV_BEATS[rPlan] === sPlan ? (rPlan === 'shield' ? P.plans.shield.targetHit : P.plans.receive.hit) : RECV_LOSES[rPlan] === sPlan ? P.plans.receive.miss : 0);
@@ -624,6 +624,7 @@ class Sim {
     const temp = Math.max(0.6, A.temp - 0.25 * (setter.s.IQ - 2.5));
     const w = opts.map(o => {
       let s = o.route === 'dump' ? o.pr.s.Set * A.spikeWeight + A.dump + (this.AB['setter-dumps'].chooseByTier[o.pr.ab['setter-dumps'] | 0] || 0) : o.pr.s.Spike * A.spikeWeight;
+      if (o.tempo === 2 && !o.back) s += this.AB['route-running-ws'].chooseByTier[o.pr.ab['route-running-ws'] | 0] || 0;
       s += A.tempoValue[o.tempo] + (o.back ? A.backRow : 0) + (o.tempo <= 2 ? tac.fast : tac.high) + A.fatigueWeight * this.fatigue(o.pr);
       if (o.tempo <= 1 && eg === 3) s -= 0.6;
       if (T.tactics.offencePlan && attackClass(o) === T.tactics.offencePlan) s += this.P.plans.offenceBias;
@@ -656,10 +657,10 @@ class Sim {
         if (s > bs) { bs = s; best = pr; }
       }
       setter = best;
-      eg = 1;
+      eg = AB['emergency-setting'].gradeByTier?.[setter.ab['emergency-setting'] | 0] || 1;
       T.box.emergencySets++;
     }
-    const opts = this.buildOptions(T, setter, eg, pass, emergency);
+    const opts = this.buildOptions(T, setter, eg, pass, emergency && eg < 2);
     const sym = GRADE[pass.grade].sym;
     if (!opts.length) return this.freeball(T, D, setter, rs, 'no attacker available');
     // threats
@@ -781,6 +782,7 @@ class Sim {
       guess = this.rng() < AB['guess-blocking'].rightChance;
       M(rmods, guess ? 'guess: right' : 'guess: wrong', guess ? AB['guess-blocking'].hit : AB['guess-blocking'].miss);
     }
+    if (reader.ab['swing-block'] && opt.tempo <= 1) M(rmods, 'swing-block: slow to the quick', AB['swing-block'].quickRead || 0);
     const rd = this.check(reader, 'IQ/Speed', (reader.s.IQ + reader.s.Speed) / 2, rmods);
     const r = r2(rd.total - dis.total);
     const bands = P.read.bands[opt.tempo];
@@ -866,7 +868,7 @@ class Sim {
         if (!lead || b.s.Block > lead.s.Block) lead = b;
         const sw = AB['swing-block'];
         const full = b.ab['swing-block'] && b.p.heightCm && b.p.spikeReachCm ? b.p.blockReachCm + (sw.verticalShare - sw.baseVerticalShare) * (b.p.spikeReachCm - 1.3 * b.p.heightCm) : b.p.blockReachCm;
-        const br = partial(b.p, full, fB * (b === blockers[0] ? 1 : H.helpJump));
+        const br = partial(b.p, full, fB * (b === blockers[0] ? 1 : b.ab['swing-block'] ? sw.travelJump ?? H.helpJump : H.helpJump));
         if (br > reach) reach = br;
       }
       if (!dump && att.p.spikeReachCm && reach) {
