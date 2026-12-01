@@ -1,15 +1,36 @@
 {
- "n": 1000,
- "loss": 0.7795075555555546,
+ "n": 2000,
+ "loss": 0.8422322681405889,
  "hits": 44,
  "overrides": {
+  "block": {
+   "base": -1,
+   "blockers": {
+    "1": 0,
+    "2": 0.5,
+    "3": 4
+   },
+   "tempo": {
+    "0": -5.5,
+    "1": -4,
+    "2": -2,
+    "3": 0
+   },
+   "late": -2.5,
+   "wellFormed": 1.5,
+   "stuffAt": -6,
+   "softAt": -3,
+   "cleanAt": 2.5,
+   "softHeat": -6,
+   "deflectHeat": -1.5
+  },
   "dig": {
    "base": 0.5,
-   "openNet": 2.5,
+   "openNet": 3,
    "tempoHeat": {
     "0": 3,
     "1": 2,
-    "2": 2,
+    "2": 2.5,
     "3": 0
    },
    "channel": {
@@ -20,7 +41,7 @@
    "powerWeight": 0.5,
    "speedWeight": 0.25,
    "rallyHeatFrom": 10,
-   "rallyHeatPer": 1.5,
+   "rallyHeatPer": 1.75,
    "bands": {
     "kill": -0.75,
     "over": -1.25,
@@ -39,27 +60,6 @@
     "frontOffTip": 1.2
    }
   },
-  "block": {
-   "base": -1,
-   "blockers": {
-    "1": 0,
-    "2": 0.5,
-    "3": 3.5
-   },
-   "tempo": {
-    "0": -5.5,
-    "1": -5.5,
-    "2": -2,
-    "3": 0
-   },
-   "late": -2.5,
-   "wellFormed": 1.5,
-   "stuffAt": -5.5,
-   "softAt": -2,
-   "cleanAt": 3,
-   "softHeat": -6,
-   "deflectHeat": -1.5
-  },
   "read": {
    "bands": {
     "0": [
@@ -69,18 +69,18 @@
     ],
     "1": [
      -18.5,
-     -4,
+     -4.5,
      99
     ],
     "2": [
      -20,
-     -9.5,
-     6.5
+     -9,
+     6
     ],
     "3": [
      -99,
-     -11.5,
-     6.5
+     -10,
+     6
     ]
    },
    "lateBand": 5,
@@ -97,6 +97,33 @@
     }
    }
   },
+  "setAI": {
+   "spikeWeight": 1.8,
+   "tempoValue": {
+    "0": 1.2,
+    "1": 1.6,
+    "2": 1,
+    "3": 0
+   },
+   "backRow": -0.8,
+   "dump": -3,
+   "temp": 1.6,
+   "tactic": {
+    "fast": {
+     "fast": 0.8,
+     "high": 0
+    },
+    "balanced": {
+     "fast": 0,
+     "high": 0
+    },
+    "high": {
+     "fast": 0,
+     "high": 0.8
+    }
+   },
+   "fatigueWeight": 0.6
+  },
   "attack": {
    "setQuality": {
     "poor": -3.5,
@@ -104,7 +131,7 @@
     "perfect": 1.5
    },
    "errorLine": {
-    "poor": 10.5,
+    "poor": 10,
     "ok": 10.5,
     "perfect": 8
    },
@@ -115,13 +142,9 @@
    "reachMax": 1.75,
    "overpass": 3.5,
    "firstContact": -0.5
-  },
-  "cover": {
-   "dc": 23.5,
-   "perfectAt": 6.5
   }
  },
  "misses": [
-  "rallies with 4+ attacks % 4.3"
+  "rallies with 4+ attacks % 4.4"
  ]
 }

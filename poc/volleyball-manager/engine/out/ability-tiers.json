@@ -5,8 +5,8 @@
   {
    "order": 0,
    "label": "control",
-   "winDelta": -0.19,
-   "pointShareDelta": 0.001
+   "winDelta": -0.13,
+   "pointShareDelta": 0.01
   },
   {
    "order": 1,
@@ -14,8 +14,8 @@
    "pos": "WS",
    "tier": 1,
    "label": "jump-serve 1 on WS",
-   "winDelta": 0.63,
-   "pointShareDelta": 0.133
+   "winDelta": 1.52,
+   "pointShareDelta": 0.154
   },
   {
    "order": 2,
@@ -23,8 +23,8 @@
    "pos": "WS",
    "tier": 2,
    "label": "jump-serve 2 on WS",
-   "winDelta": 1.17,
-   "pointShareDelta": 0.175
+   "winDelta": 1.76,
+   "pointShareDelta": 0.186
   },
   {
    "order": 3,
@@ -32,8 +32,8 @@
    "pos": "WS",
    "tier": 3,
    "label": "jump-serve 3 on WS",
-   "winDelta": 2.56,
-   "pointShareDelta": 0.299
+   "winDelta": 2.54,
+   "pointShareDelta": 0.268
   },
   {
    "order": 4,
@@ -41,8 +41,8 @@
    "pos": "WS",
    "tier": 4,
    "label": "jump-serve 4 on WS",
-   "winDelta": 3.08,
-   "pointShareDelta": 0.339
+   "winDelta": 4.75,
+   "pointShareDelta": 0.49
   },
   {
    "order": 5,
@@ -50,8 +50,8 @@
    "pos": "WS",
    "tier": 5,
    "label": "jump-serve 5 on WS",
-   "winDelta": 4.69,
-   "pointShareDelta": 0.482
+   "winDelta": 6.14,
+   "pointShareDelta": 0.616
   },
   {
    "order": 6,
@@ -59,8 +59,8 @@
    "pos": "S",
    "tier": 1,
    "label": "jump-float-serve 1 on S",
-   "winDelta": 0.87,
-   "pointShareDelta": 0.087
+   "winDelta": 0.73,
+   "pointShareDelta": 0.077
   },
   {
    "order": 7,
@@ -68,8 +68,8 @@
    "pos": "S",
    "tier": 2,
    "label": "jump-float-serve 2 on S",
-   "winDelta": 2.1,
-   "pointShareDelta": 0.195
+   "winDelta": 1.39,
+   "pointShareDelta": 0.157
   },
   {
    "order": 8,
@@ -77,8 +77,8 @@
    "pos": "S",
    "tier": 3,
    "label": "jump-float-serve 3 on S",
-   "winDelta": 3.08,
-   "pointShareDelta": 0.285
+   "winDelta": 2.59,
+   "pointShareDelta": 0.248
   },
   {
    "order": 9,
@@ -86,8 +86,8 @@
    "pos": "S",
    "tier": 4,
    "label": "jump-float-serve 4 on S",
-   "winDelta": 4.08,
-   "pointShareDelta": 0.368
+   "winDelta": 3.11,
+   "pointShareDelta": 0.334
   },
   {
    "order": 10,
@@ -95,8 +95,8 @@
    "pos": "S",
    "tier": 5,
    "label": "jump-float-serve 5 on S",
-   "winDelta": 4.58,
-   "pointShareDelta": 0.432
+   "winDelta": 3.47,
+   "pointShareDelta": 0.379
   },
   {
    "order": 11,
@@ -104,8 +104,8 @@
    "pos": "MB",
    "tier": 1,
    "label": "read-block 1 on MB",
-   "winDelta": 0.65,
-   "pointShareDelta": 0.104
+   "winDelta": 0.98,
+   "pointShareDelta": 0.085
   },
   {
    "order": 12,
@@ -113,8 +113,8 @@
    "pos": "MB",
    "tier": 2,
    "label": "read-block 2 on MB",
-   "winDelta": 1.42,
-   "pointShareDelta": 0.176
+   "winDelta": 2.09,
+   "pointShareDelta": 0.196
   },
   {
    "order": 13,
@@ -122,8 +122,8 @@
    "pos": "MB",
    "tier": 3,
    "label": "read-block 3 on MB",
-   "winDelta": 1.34,
-   "pointShareDelta": 0.212
+   "winDelta": 2.73,
+   "pointShareDelta": 0.252
   },
   {
    "order": 14,
@@ -131,8 +131,8 @@
    "pos": "MB",
    "tier": 4,
    "label": "read-block 4 on MB",
-   "winDelta": 2.73,
-   "pointShareDelta": 0.291
+   "winDelta": 5.4,
+   "pointShareDelta": 0.529
   },
   {
    "order": 15,
@@ -140,8 +140,8 @@
    "pos": "MB",
    "tier": 5,
    "label": "read-block 5 on MB",
-   "winDelta": 3.09,
-   "pointShareDelta": 0.337
+   "winDelta": 7.74,
+   "pointShareDelta": 0.766
   },
   {
    "order": 16,
@@ -149,8 +149,8 @@
    "pos": "MB",
    "tier": 1,
    "label": "guess-blocking 1 on MB",
-   "winDelta": 0.02,
-   "pointShareDelta": 0.03
+   "winDelta": 2.27,
+   "pointShareDelta": 0.221
   },
   {
    "order": 17,
@@ -158,8 +158,8 @@
    "pos": "MB",
    "tier": 1,
    "label": "double-jump 1 on MB",
-   "winDelta": 1.9,
-   "pointShareDelta": 0.222
+   "winDelta": 3.76,
+   "pointShareDelta": 0.393
   },
   {
    "order": 18,
@@ -167,8 +167,8 @@
    "pos": "MB",
    "tier": 2,
    "label": "double-jump 2 on MB",
-   "winDelta": 3.67,
-   "pointShareDelta": 0.375
+   "winDelta": 4.88,
+   "pointShareDelta": 0.492
   },
   {
    "order": 19,
@@ -176,8 +176,8 @@
    "pos": "MB",
    "tier": 3,
    "label": "double-jump 3 on MB",
-   "winDelta": 3.67,
-   "pointShareDelta": 0.375
+   "winDelta": 4.88,
+   "pointShareDelta": 0.492
   },
   {
    "order": 20,
@@ -185,8 +185,8 @@
    "pos": "MB",
    "tier": 1,
    "label": "swing-block 1 on MB",
-   "winDelta": -0.21,
-   "pointShareDelta": 0.007
+   "winDelta": 1.34,
+   "pointShareDelta": 0.187
   },
   {
    "order": 21,
@@ -195,7 +195,7 @@
    "tier": 1,
    "label": "route-running-mb 1 on MB",
    "winDelta": 1.67,
-   "pointShareDelta": 0.142
+   "pointShareDelta": 0.217
   },
   {
    "order": 22,
@@ -203,8 +203,8 @@
    "pos": "MB",
    "tier": 2,
    "label": "route-running-mb 2 on MB",
-   "winDelta": 2.6,
-   "pointShareDelta": 0.243
+   "winDelta": 2.88,
+   "pointShareDelta": 0.284
   },
   {
    "order": 23,
@@ -212,8 +212,8 @@
    "pos": "MB",
    "tier": 3,
    "label": "route-running-mb 3 on MB",
-   "winDelta": 3.53,
-   "pointShareDelta": 0.35
+   "winDelta": 4.58,
+   "pointShareDelta": 0.482
   },
   {
    "order": 24,
@@ -221,8 +221,8 @@
    "pos": "MB",
    "tier": 4,
    "label": "route-running-mb 4 on MB",
-   "winDelta": 3.79,
-   "pointShareDelta": 0.374
+   "winDelta": 4.24,
+   "pointShareDelta": 0.459
   },
   {
    "order": 25,
@@ -230,8 +230,8 @@
    "pos": "WS",
    "tier": 1,
    "label": "route-running-ws 1 on WS",
-   "winDelta": 3.98,
-   "pointShareDelta": 0.408
+   "winDelta": 1.58,
+   "pointShareDelta": 0.165
   },
   {
    "order": 26,
@@ -239,8 +239,8 @@
    "pos": "WS",
    "tier": 2,
    "label": "route-running-ws 2 on WS",
-   "winDelta": 4.74,
-   "pointShareDelta": 0.48
+   "winDelta": 3.39,
+   "pointShareDelta": 0.325
   },
   {
    "order": 27,
@@ -248,8 +248,8 @@
    "pos": "WS",
    "tier": 3,
    "label": "route-running-ws 3 on WS",
-   "winDelta": 6.25,
-   "pointShareDelta": 0.601
+   "winDelta": 5.58,
+   "pointShareDelta": 0.515
   },
   {
    "order": 28,
@@ -257,8 +257,8 @@
    "pos": "WS",
    "tier": 4,
    "label": "route-running-ws 4 on WS",
-   "winDelta": 6.89,
-   "pointShareDelta": 0.66
+   "winDelta": 7.11,
+   "pointShareDelta": 0.724
   },
   {
    "order": 29,
@@ -266,8 +266,8 @@
    "pos": "WS",
    "tier": 1,
    "label": "backrow-attack 1 on WS",
-   "winDelta": 1.45,
-   "pointShareDelta": 0.194
+   "winDelta": 2.2,
+   "pointShareDelta": 0.231
   },
   {
    "order": 30,
@@ -275,8 +275,8 @@
    "pos": "WS",
    "tier": 2,
    "label": "backrow-attack 2 on WS",
-   "winDelta": 2.64,
-   "pointShareDelta": 0.286
+   "winDelta": 3.44,
+   "pointShareDelta": 0.304
   },
   {
    "order": 31,
@@ -284,8 +284,8 @@
    "pos": "S",
    "tier": 1,
    "label": "setting-form 1 on S",
-   "winDelta": 0.44,
-   "pointShareDelta": 0.067
+   "winDelta": 1.41,
+   "pointShareDelta": 0.134
   },
   {
    "order": 32,
@@ -293,8 +293,8 @@
    "pos": "S",
    "tier": 2,
    "label": "setting-form 2 on S",
-   "winDelta": 2.37,
-   "pointShareDelta": 0.258
+   "winDelta": 2.55,
+   "pointShareDelta": 0.288
   },
   {
    "order": 33,
@@ -302,8 +302,8 @@
    "pos": "S",
    "tier": 3,
    "label": "setting-form 3 on S",
-   "winDelta": 3.5,
-   "pointShareDelta": 0.341
+   "winDelta": 4.27,
+   "pointShareDelta": 0.415
   },
   {
    "order": 34,
@@ -311,8 +311,8 @@
    "pos": "S",
    "tier": 1,
    "label": "athletic-setting 1 on S",
-   "winDelta": 1.09,
-   "pointShareDelta": 0.174
+   "winDelta": 1.94,
+   "pointShareDelta": 0.196
   },
   {
    "order": 35,
@@ -320,8 +320,8 @@
    "pos": "S",
    "tier": 2,
    "label": "athletic-setting 2 on S",
-   "winDelta": 2.89,
-   "pointShareDelta": 0.328
+   "winDelta": 2.85,
+   "pointShareDelta": 0.276
   },
   {
    "order": 36,
@@ -329,8 +329,8 @@
    "pos": "S",
    "tier": 3,
    "label": "athletic-setting 3 on S",
-   "winDelta": 4.34,
-   "pointShareDelta": 0.427
+   "winDelta": 3.54,
+   "pointShareDelta": 0.359
   },
   {
    "order": 37,
@@ -338,8 +338,8 @@
    "pos": "S",
    "tier": 4,
    "label": "athletic-setting 4 on S",
-   "winDelta": 5.27,
-   "pointShareDelta": 0.533
+   "winDelta": 5.2,
+   "pointShareDelta": 0.5
   },
   {
    "order": 38,
@@ -347,8 +347,8 @@
    "pos": "S",
    "tier": 5,
    "label": "athletic-setting 5 on S",
-   "winDelta": 6.58,
-   "pointShareDelta": 0.653
+   "winDelta": 6.02,
+   "pointShareDelta": 0.597
   },
   {
    "order": 39,
@@ -356,8 +356,8 @@
    "pos": "Li",
    "tier": 1,
    "label": "emergency-setting 1 on Li",
-   "winDelta": 0.43,
-   "pointShareDelta": 0.041
+   "winDelta": 0.98,
+   "pointShareDelta": 0.108
   },
   {
    "order": 40,
@@ -365,8 +365,8 @@
    "pos": "Li",
    "tier": 2,
    "label": "emergency-setting 2 on Li",
-   "winDelta": 1.04,
-   "pointShareDelta": 0.114
+   "winDelta": 1.83,
+   "pointShareDelta": 0.165
   },
   {
    "order": 41,
@@ -374,8 +374,8 @@
    "pos": "Li",
    "tier": 3,
    "label": "emergency-setting 3 on Li",
-   "winDelta": 1.98,
-   "pointShareDelta": 0.179
+   "winDelta": 2.55,
+   "pointShareDelta": 0.233
   },
   {
    "order": 42,
@@ -383,8 +383,8 @@
    "pos": "Li",
    "tier": 4,
    "label": "emergency-setting 4 on Li",
-   "winDelta": 2.16,
-   "pointShareDelta": 0.22
+   "winDelta": 4.57,
+   "pointShareDelta": 0.43
   },
   {
    "order": 43,
@@ -392,8 +392,8 @@
    "pos": "S",
    "tier": 1,
    "label": "playcalling 1 on S",
-   "winDelta": 1.01,
-   "pointShareDelta": 0.13
+   "winDelta": 1.7,
+   "pointShareDelta": 0.176
   },
   {
    "order": 44,
@@ -401,8 +401,8 @@
    "pos": "S",
    "tier": 2,
    "label": "playcalling 2 on S",
-   "winDelta": 2.27,
-   "pointShareDelta": 0.229
+   "winDelta": 2.73,
+   "pointShareDelta": 0.269
   },
   {
    "order": 45,
@@ -410,8 +410,8 @@
    "pos": "S",
    "tier": 3,
    "label": "playcalling 3 on S",
-   "winDelta": 2.77,
-   "pointShareDelta": 0.332
+   "winDelta": 3.81,
+   "pointShareDelta": 0.391
   },
   {
    "order": 46,
@@ -419,8 +419,8 @@
    "pos": "S",
    "tier": 1,
    "label": "setter-dumps 1 on S",
-   "winDelta": 1.69,
-   "pointShareDelta": 0.161
+   "winDelta": 0.61,
+   "pointShareDelta": 0.101
   },
   {
    "order": 47,
@@ -428,8 +428,8 @@
    "pos": "S",
    "tier": 2,
    "label": "setter-dumps 2 on S",
-   "winDelta": 2.26,
-   "pointShareDelta": 0.219
+   "winDelta": 1.54,
+   "pointShareDelta": 0.19
   },
   {
    "order": 48,
@@ -437,8 +437,8 @@
    "pos": "S",
    "tier": 3,
    "label": "setter-dumps 3 on S",
-   "winDelta": 2.23,
-   "pointShareDelta": 0.229
+   "winDelta": 2.54,
+   "pointShareDelta": 0.283
   },
   {
    "order": 49,
@@ -446,8 +446,8 @@
    "pos": "S",
    "tier": 4,
    "label": "setter-dumps 4 on S",
-   "winDelta": 3,
-   "pointShareDelta": 0.286
+   "winDelta": 4.28,
+   "pointShareDelta": 0.446
   },
   {
    "order": 50,
@@ -455,8 +455,8 @@
    "pos": "S",
    "tier": 5,
    "label": "setter-dumps 5 on S",
-   "winDelta": 4.06,
-   "pointShareDelta": 0.356
+   "winDelta": 6.23,
+   "pointShareDelta": 0.612
   },
   {
    "order": 51,
@@ -464,8 +464,8 @@
    "pos": "WS",
    "tier": 1,
    "label": "tooling-the-block 1 on WS",
-   "winDelta": 1.8,
-   "pointShareDelta": 0.212
+   "winDelta": 1.67,
+   "pointShareDelta": 0.204
   },
   {
    "order": 52,
@@ -473,8 +473,8 @@
    "pos": "WS",
    "tier": 2,
    "label": "tooling-the-block 2 on WS",
-   "winDelta": 3.23,
-   "pointShareDelta": 0.338
+   "winDelta": 3.79,
+   "pointShareDelta": 0.347
   },
   {
    "order": 53,
@@ -482,8 +482,8 @@
    "pos": "WS",
    "tier": 3,
    "label": "tooling-the-block 3 on WS",
-   "winDelta": 4.23,
-   "pointShareDelta": 0.47
+   "winDelta": 5.4,
+   "pointShareDelta": 0.515
   },
   {
    "order": 54,
@@ -491,8 +491,8 @@
    "pos": "WS",
    "tier": 4,
    "label": "tooling-the-block 4 on WS",
-   "winDelta": 6.3,
-   "pointShareDelta": 0.639
+   "winDelta": 6.89,
+   "pointShareDelta": 0.622
   },
   {
    "order": 55,
@@ -500,8 +500,8 @@
    "pos": "WS",
    "tier": 5,
    "label": "tooling-the-block 5 on WS",
-   "winDelta": 8.29,
-   "pointShareDelta": 0.854
+   "winDelta": 7.42,
+   "pointShareDelta": 0.752
   },
   {
    "order": 56,
@@ -509,8 +509,8 @@
    "pos": "WS",
    "tier": 1,
    "label": "hitting-angles 1 on WS",
-   "winDelta": 0.72,
-   "pointShareDelta": 0.087
+   "winDelta": 1.33,
+   "pointShareDelta": 0.141
   },
   {
    "order": 57,
@@ -518,8 +518,8 @@
    "pos": "WS",
    "tier": 2,
    "label": "hitting-angles 2 on WS",
-   "winDelta": 2.47,
-   "pointShareDelta": 0.266
+   "winDelta": 2.67,
+   "pointShareDelta": 0.254
   },
   {
    "order": 58,
@@ -527,8 +527,8 @@
    "pos": "WS",
    "tier": 3,
    "label": "hitting-angles 3 on WS",
-   "winDelta": 3.89,
-   "pointShareDelta": 0.399
+   "winDelta": 3.84,
+   "pointShareDelta": 0.374
   },
   {
    "order": 59,
@@ -536,8 +536,8 @@
    "pos": "WS",
    "tier": 4,
    "label": "hitting-angles 4 on WS",
-   "winDelta": 5.92,
-   "pointShareDelta": 0.645
+   "winDelta": 6.52,
+   "pointShareDelta": 0.618
   },
   {
    "order": 60,
@@ -545,8 +545,8 @@
    "pos": "OP",
    "tier": 1,
    "label": "block-breaker 1 on OP",
-   "winDelta": 1.45,
-   "pointShareDelta": 0.129
+   "winDelta": 1.03,
+   "pointShareDelta": 0.075
   },
   {
    "order": 61,
@@ -554,8 +554,8 @@
    "pos": "OP",
    "tier": 2,
    "label": "block-breaker 2 on OP",
-   "winDelta": 1.88,
-   "pointShareDelta": 0.156
+   "winDelta": 2.02,
+   "pointShareDelta": 0.19
   },
   {
    "order": 62,
@@ -563,8 +563,8 @@
    "pos": "OP",
    "tier": 3,
    "label": "block-breaker 3 on OP",
-   "winDelta": 2.19,
-   "pointShareDelta": 0.202
+   "winDelta": 4.08,
+   "pointShareDelta": 0.364
   },
   {
    "order": 63,
@@ -572,8 +572,8 @@
    "pos": "OP",
    "tier": 4,
    "label": "block-breaker 4 on OP",
-   "winDelta": 2.51,
-   "pointShareDelta": 0.271
+   "winDelta": 5.77,
+   "pointShareDelta": 0.538
   },
   {
    "order": 64,
@@ -581,8 +581,8 @@
    "pos": "OP",
    "tier": 5,
    "label": "block-breaker 5 on OP",
-   "winDelta": 3.37,
-   "pointShareDelta": 0.361
+   "winDelta": 6.8,
+   "pointShareDelta": 0.68
   },
   {
    "order": 65,
@@ -590,8 +590,8 @@
    "pos": "WS",
    "tier": 1,
    "label": "out-of-system-hitting 1 on WS",
-   "winDelta": 0.85,
-   "pointShareDelta": 0.13
+   "winDelta": 2.17,
+   "pointShareDelta": 0.203
   },
   {
    "order": 66,
@@ -599,8 +599,8 @@
    "pos": "WS",
    "tier": 2,
    "label": "out-of-system-hitting 2 on WS",
-   "winDelta": 2.14,
-   "pointShareDelta": 0.232
+   "winDelta": 2.75,
+   "pointShareDelta": 0.251
   },
   {
    "order": 67,
@@ -608,8 +608,8 @@
    "pos": "WS",
    "tier": 3,
    "label": "out-of-system-hitting 3 on WS",
-   "winDelta": 4.11,
-   "pointShareDelta": 0.408
+   "winDelta": 3.98,
+   "pointShareDelta": 0.384
   },
   {
    "order": 68,
@@ -617,8 +617,8 @@
    "pos": "WS",
    "tier": 4,
    "label": "out-of-system-hitting 4 on WS",
-   "winDelta": 4.61,
-   "pointShareDelta": 0.476
+   "winDelta": 4.63,
+   "pointShareDelta": 0.459
   },
   {
    "order": 69,
@@ -626,8 +626,8 @@
    "pos": "Li",
    "tier": 1,
    "label": "hustle 1 on Li",
-   "winDelta": 1.66,
-   "pointShareDelta": 0.18
+   "winDelta": 1.74,
+   "pointShareDelta": 0.184
   },
   {
    "order": 70,
@@ -635,8 +635,8 @@
    "pos": "Li",
    "tier": 2,
    "label": "hustle 2 on Li",
-   "winDelta": 3.33,
-   "pointShareDelta": 0.329
+   "winDelta": 3.34,
+   "pointShareDelta": 0.314
   },
   {
    "order": 71,
@@ -644,8 +644,8 @@
    "pos": "Li",
    "tier": 3,
    "label": "hustle 3 on Li",
-   "winDelta": 4.74,
-   "pointShareDelta": 0.451
+   "winDelta": 4.17,
+   "pointShareDelta": 0.431
   },
   {
    "order": 72,
@@ -653,8 +653,8 @@
    "pos": "Li",
    "tier": 4,
    "label": "hustle 4 on Li",
-   "winDelta": 5.81,
-   "pointShareDelta": 0.568
+   "winDelta": 5.66,
+   "pointShareDelta": 0.539
   },
   {
    "order": 73,
@@ -662,8 +662,8 @@
    "pos": "Li",
    "tier": 1,
    "label": "block-follow 1 on Li",
-   "winDelta": 0.56,
-   "pointShareDelta": 0.083
+   "winDelta": 0.72,
+   "pointShareDelta": 0.086
   },
   {
    "order": 74,
@@ -671,8 +671,8 @@
    "pos": "Li",
    "tier": 2,
    "label": "block-follow 2 on Li",
-   "winDelta": 1.32,
-   "pointShareDelta": 0.165
+   "winDelta": 1.63,
+   "pointShareDelta": 0.186
   },
   {
    "order": 75,
@@ -680,8 +680,8 @@
    "pos": "Li",
    "tier": 3,
    "label": "block-follow 3 on Li",
-   "winDelta": 2.62,
-   "pointShareDelta": 0.288
+   "winDelta": 3.07,
+   "pointShareDelta": 0.318
   },
   {
    "order": 76,
@@ -689,8 +689,8 @@
    "pos": "Li",
    "tier": 4,
    "label": "block-follow 4 on Li",
-   "winDelta": 4.16,
-   "pointShareDelta": 0.438
+   "winDelta": 3.88,
+   "pointShareDelta": 0.426
   },
   {
    "order": 77,
@@ -698,8 +698,8 @@
    "pos": "Li",
    "tier": 1,
    "label": "form-reading 1 on Li",
-   "winDelta": 2.65,
-   "pointShareDelta": 0.279
+   "winDelta": 3.01,
+   "pointShareDelta": 0.317
   },
   {
    "order": 78,
@@ -707,8 +707,8 @@
    "pos": "Li",
    "tier": 1,
    "label": "overhand-pass 1 on Li",
-   "winDelta": 0.67,
-   "pointShareDelta": 0.053
+   "winDelta": 0.77,
+   "pointShareDelta": 0.07
   },
   {
    "order": 79,
@@ -716,8 +716,8 @@
    "pos": "WS",
    "tier": 1,
    "label": "mental-fortitude 1 on WS",
-   "winDelta": 0.63,
-   "pointShareDelta": 0.047
+   "winDelta": 1.18,
+   "pointShareDelta": 0.08
   },
   {
    "order": 80,
@@ -725,8 +725,8 @@
    "pos": "WS",
    "tier": 2,
    "label": "mental-fortitude 2 on WS",
-   "winDelta": 1.88,
-   "pointShareDelta": 0.118
+   "winDelta": 2.53,
+   "pointShareDelta": 0.159
   },
   {
    "order": 81,
@@ -734,8 +734,8 @@
    "pos": "WS",
    "tier": 3,
    "label": "mental-fortitude 3 on WS",
-   "winDelta": 2.84,
-   "pointShareDelta": 0.187
+   "winDelta": 2.75,
+   "pointShareDelta": 0.157
   },
   {
    "order": 82,
@@ -743,8 +743,8 @@
    "pos": "WS",
    "tier": 4,
    "label": "mental-fortitude 4 on WS",
-   "winDelta": 3.62,
-   "pointShareDelta": 0.218
+   "winDelta": 3.51,
+   "pointShareDelta": 0.194
   },
   {
    "order": 83,
@@ -752,8 +752,8 @@
    "pos": "WS",
    "tier": 5,
    "label": "mental-fortitude 5 on WS",
-   "winDelta": 4.5,
-   "pointShareDelta": 0.283
+   "winDelta": 3.96,
+   "pointShareDelta": 0.245
   },
   {
    "order": 84,
@@ -761,8 +761,8 @@
    "pos": "S",
    "tier": 1,
    "label": "captain-reliability 1 on S",
-   "winDelta": 0.77,
-   "pointShareDelta": 0.09
+   "winDelta": 0.08,
+   "pointShareDelta": 0.061
   },
   {
    "order": 85,
@@ -770,8 +770,8 @@
    "pos": "S",
    "tier": 2,
    "label": "captain-reliability 2 on S",
-   "winDelta": 0.9,
-   "pointShareDelta": 0.11
+   "winDelta": 1.1,
+   "pointShareDelta": 0.145
   },
   {
    "order": 86,
@@ -779,8 +779,8 @@
    "pos": "S",
    "tier": 3,
    "label": "captain-reliability 3 on S",
-   "winDelta": 5.79,
-   "pointShareDelta": 0.335
+   "winDelta": 5.1,
+   "pointShareDelta": 0.337
   },
   {
    "order": 87,
@@ -788,8 +788,8 @@
    "pos": "S",
    "tier": 4,
    "label": "captain-reliability 4 on S",
-   "winDelta": 5.76,
-   "pointShareDelta": 0.362
+   "winDelta": 5.77,
+   "pointShareDelta": 0.393
   },
   {
    "order": 88,
@@ -797,8 +797,8 @@
    "pos": "S",
    "tier": 5,
    "label": "captain-reliability 5 on S",
-   "winDelta": 10.27,
-   "pointShareDelta": 0.598
+   "winDelta": 10.42,
+   "pointShareDelta": 0.65
   },
   {
    "order": 89,
@@ -806,80 +806,80 @@
    "pos": "OP",
    "tier": 1,
    "label": "left-handed 1 on OP",
-   "winDelta": 4.08,
-   "pointShareDelta": 0.403
+   "winDelta": 1.8,
+   "pointShareDelta": 0.195
   },
   {
    "order": 90,
    "stat": "Spike",
    "pos": "WS",
    "label": "+0.25 Spike on WS",
-   "winDelta": 1.85,
-   "pointShareDelta": 0.193
+   "winDelta": 1.66,
+   "pointShareDelta": 0.174
   },
   {
    "order": 91,
    "stat": "Spike",
    "pos": "OP",
    "label": "+0.25 Spike on OP",
-   "winDelta": 1.16,
-   "pointShareDelta": 0.166
+   "winDelta": 1.76,
+   "pointShareDelta": 0.176
   },
   {
    "order": 92,
    "stat": "Spike",
    "pos": "MB",
    "label": "+0.25 Spike on MB",
-   "winDelta": 0.97,
-   "pointShareDelta": 0.092
+   "winDelta": 0.92,
+   "pointShareDelta": 0.151
   },
   {
    "order": 93,
    "stat": "Serve",
    "pos": "WS",
    "label": "+0.25 Serve on WS",
-   "winDelta": 0.5,
-   "pointShareDelta": 0.098
+   "winDelta": 0.53,
+   "pointShareDelta": 0.067
   },
   {
    "order": 94,
    "stat": "Set",
    "pos": "S",
    "label": "+0.25 Set on S",
-   "winDelta": 2,
-   "pointShareDelta": 0.192
+   "winDelta": 2.25,
+   "pointShareDelta": 0.238
   },
   {
    "order": 95,
    "stat": "Pass",
    "pos": "Li",
    "label": "+0.25 Pass on Li",
-   "winDelta": 0.27,
-   "pointShareDelta": 0.052
+   "winDelta": 0.04,
+   "pointShareDelta": 0.035
   },
   {
    "order": 96,
    "stat": "Pass",
    "pos": "WS",
    "label": "+0.25 Pass on WS",
-   "winDelta": 1.4,
-   "pointShareDelta": 0.107
+   "winDelta": 1.18,
+   "pointShareDelta": 0.084
   },
   {
    "order": 97,
    "stat": "Dig",
    "pos": "Li",
    "label": "+0.25 Dig on Li",
-   "winDelta": 1.76,
-   "pointShareDelta": 0.158
+   "winDelta": 1.67,
+   "pointShareDelta": 0.152
   },
   {
    "order": 98,
    "stat": "Block",
    "pos": "MB",
    "label": "+0.25 Block on MB",
-   "winDelta": 1.44,
-   "pointShareDelta": 0.139
+   "winDelta": 1.46,
+   "pointShareDelta": 0.118
   }
  ]
 }

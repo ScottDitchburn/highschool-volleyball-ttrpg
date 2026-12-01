@@ -3,231 +3,231 @@
  "scale": 1,
  "E3": {
   "generated teams, deception ON": {
-   "matchWinPctA": 50.6,
-   "pointSharePctA": 50.05,
+   "matchWinPctA": 48.9,
+   "pointSharePctA": 49.88,
    "A": {
-    "avgThreats": 2.303,
-    "avgRoutes": 3.381,
-    "killPct": 43.7,
-    "killInSystemPct": 50.9,
+    "avgThreats": 2.32,
+    "avgRoutes": 3.406,
+    "killPct": 43.4,
+    "killInSystemPct": 50.2,
     "eff": 0.253,
-    "sideoutPct": 58.1,
-    "firstBallSideoutPct": 41,
+    "sideoutPct": 58,
+    "firstBallSideoutPct": 40.6,
     "blockersFacedSharePct": {
-     "0": 2.1,
-     "1": 19.8,
-     "2": 61.5,
-     "3": 16.6
+     "0": 1.9,
+     "1": 22,
+     "2": 57.5,
+     "3": 18.6
     },
-    "avgBlockersFaced": 1.926,
-    "middleHeldPct": 52.1
+    "avgBlockersFaced": 1.928,
+    "middleHeldPct": 50.8
    },
    "B": {
-    "avgThreats": 2.3,
-    "avgRoutes": 3.376,
-    "killPct": 43.6,
-    "killInSystemPct": 51,
-    "eff": 0.251,
-    "sideoutPct": 58,
+    "avgThreats": 2.318,
+    "avgRoutes": 3.402,
+    "killPct": 43.4,
+    "killInSystemPct": 50.1,
+    "eff": 0.255,
+    "sideoutPct": 58.3,
     "firstBallSideoutPct": 40.7,
     "blockersFacedSharePct": {
-     "0": 2.1,
-     "1": 19.7,
-     "2": 61.3,
-     "3": 16.8
+     "0": 2,
+     "1": 21.9,
+     "2": 57.6,
+     "3": 18.5
     },
-    "avgBlockersFaced": 1.927,
-    "middleHeldPct": 51.9
+    "avgBlockersFaced": 1.926,
+    "middleHeldPct": 50.9
    }
   },
   "generated teams, deception OFF": {
-   "matchWinPctA": 50.1,
-   "pointSharePctA": 49.93,
+   "matchWinPctA": 50.2,
+   "pointSharePctA": 49.96,
    "A": {
-    "avgThreats": 2.304,
-    "avgRoutes": 3.38,
-    "killPct": 42.6,
-    "killInSystemPct": 47.5,
-    "eff": 0.239,
-    "sideoutPct": 57.3,
-    "firstBallSideoutPct": 39.5,
+    "avgThreats": 2.312,
+    "avgRoutes": 3.395,
+    "killPct": 42.9,
+    "killInSystemPct": 47.4,
+    "eff": 0.246,
+    "sideoutPct": 57.5,
+    "firstBallSideoutPct": 39.7,
     "blockersFacedSharePct": {
      "0": 0.6,
-     "1": 13.3,
-     "2": 71.1,
-     "3": 15.1
+     "1": 15.7,
+     "2": 67.1,
+     "3": 16.6
     },
-    "avgBlockersFaced": 2.008,
-    "middleHeldPct": 25.8
+    "avgBlockersFaced": 1.997,
+    "middleHeldPct": 25.9
    },
    "B": {
-    "avgThreats": 2.299,
-    "avgRoutes": 3.373,
-    "killPct": 42.7,
-    "killInSystemPct": 47.8,
-    "eff": 0.24,
-    "sideoutPct": 57.4,
-    "firstBallSideoutPct": 39.6,
+    "avgThreats": 2.318,
+    "avgRoutes": 3.407,
+    "killPct": 42.8,
+    "killInSystemPct": 47.1,
+    "eff": 0.247,
+    "sideoutPct": 57.6,
+    "firstBallSideoutPct": 39.7,
     "blockersFacedSharePct": {
      "0": 0.6,
-     "1": 13.4,
-     "2": 71,
-     "3": 15
+     "1": 15.6,
+     "2": 67.3,
+     "3": 16.5
     },
-    "avgBlockersFaced": 2.004,
-    "middleHeldPct": 25.8
+    "avgBlockersFaced": 1.997,
+    "middleHeldPct": 26
    }
   },
   "full-combo (A) vs two-pin (B), deception ON": {
-   "matchWinPctA": 81.9,
-   "pointSharePctA": 53.64,
+   "matchWinPctA": 78.8,
+   "pointSharePctA": 53.2,
    "A": {
-    "avgThreats": 2.564,
-    "avgRoutes": 5.715,
-    "killPct": 48.7,
-    "killInSystemPct": 58.2,
-    "eff": 0.316,
-    "sideoutPct": 62.2,
-    "firstBallSideoutPct": 46.1,
+    "avgThreats": 2.58,
+    "avgRoutes": 5.763,
+    "killPct": 48.9,
+    "killInSystemPct": 58,
+    "eff": 0.323,
+    "sideoutPct": 62.4,
+    "firstBallSideoutPct": 46.4,
     "blockersFacedSharePct": {
-     "0": 5.5,
-     "1": 29.7,
-     "2": 52.5,
-     "3": 12.3
+     "0": 5.2,
+     "1": 32.3,
+     "2": 49.2,
+     "3": 13.3
     },
-    "avgBlockersFaced": 1.716,
-    "middleHeldPct": 64.7
+    "avgBlockersFaced": 1.706,
+    "middleHeldPct": 63.9
    },
    "B": {
-    "avgThreats": 1.821,
-    "avgRoutes": 1.976,
-    "killPct": 39.6,
-    "killInSystemPct": 44.5,
-    "eff": 0.194,
-    "sideoutPct": 53.9,
-    "firstBallSideoutPct": 36.6,
+    "avgThreats": 1.831,
+    "avgRoutes": 1.984,
+    "killPct": 40.8,
+    "killInSystemPct": 45.8,
+    "eff": 0.216,
+    "sideoutPct": 55,
+    "firstBallSideoutPct": 37.9,
     "blockersFacedSharePct": {
      "0": 0.6,
-     "1": 9.5,
-     "2": 66.8,
-     "3": 23
+     "1": 11.3,
+     "2": 63.3,
+     "3": 24.7
     },
-    "avgBlockersFaced": 2.121,
-    "middleHeldPct": 26.4
+    "avgBlockersFaced": 2.12,
+    "middleHeldPct": 32
    }
   },
   "full-combo (A) vs two-pin (B), deception OFF": {
-   "matchWinPctA": 71.2,
-   "pointSharePctA": 52.29,
+   "matchWinPctA": 65,
+   "pointSharePctA": 51.58,
    "A": {
-    "avgThreats": 2.569,
-    "avgRoutes": 5.728,
-    "killPct": 45.7,
-    "killInSystemPct": 51.9,
-    "eff": 0.28,
-    "sideoutPct": 60.2,
-    "firstBallSideoutPct": 42.9,
+    "avgThreats": 2.584,
+    "avgRoutes": 5.773,
+    "killPct": 45.9,
+    "killInSystemPct": 51.7,
+    "eff": 0.285,
+    "sideoutPct": 59.7,
+    "firstBallSideoutPct": 43,
     "blockersFacedSharePct": {
-     "0": 0.6,
-     "1": 13.8,
-     "2": 71.8,
-     "3": 13.8
+     "0": 0.7,
+     "1": 15.6,
+     "2": 68.2,
+     "3": 15.5
     },
-    "avgBlockersFaced": 1.988,
-    "middleHeldPct": 24.7
+    "avgBlockersFaced": 1.985,
+    "middleHeldPct": 24.5
    },
    "B": {
-    "avgThreats": 1.816,
-    "avgRoutes": 1.975,
-    "killPct": 40.4,
-    "killInSystemPct": 44.3,
-    "eff": 0.205,
-    "sideoutPct": 55,
-    "firstBallSideoutPct": 37.2,
+    "avgThreats": 1.828,
+    "avgRoutes": 1.984,
+    "killPct": 41.8,
+    "killInSystemPct": 45.4,
+    "eff": 0.231,
+    "sideoutPct": 56.1,
+    "firstBallSideoutPct": 38.6,
     "blockersFacedSharePct": {
-     "0": 0.5,
-     "1": 10.9,
-     "2": 71.4,
-     "3": 17.1
+     "0": 0.6,
+     "1": 13.3,
+     "2": 67.9,
+     "3": 18.2
     },
-    "avgBlockersFaced": 2.05,
-    "middleHeldPct": 21.2
+    "avgBlockersFaced": 2.037,
+    "middleHeldPct": 26.7
    }
   },
   "full-combo (A) vs full-combo (B)": {
-   "matchWinPctA": 49.5,
-   "pointSharePctA": 49.97,
+   "matchWinPctA": 50.4,
+   "pointSharePctA": 50.04,
    "A": {
-    "avgThreats": 2.599,
-    "avgRoutes": 5.784,
-    "killPct": 48.8,
+    "avgThreats": 2.622,
+    "avgRoutes": 5.857,
+    "killPct": 49.2,
     "killInSystemPct": 57.9,
-    "eff": 0.316,
-    "sideoutPct": 60.2,
-    "firstBallSideoutPct": 45.8,
+    "eff": 0.326,
+    "sideoutPct": 60.8,
+    "firstBallSideoutPct": 46.3,
     "blockersFacedSharePct": {
-     "0": 5.5,
-     "1": 30.4,
-     "2": 52.2,
-     "3": 11.9
+     "0": 5.3,
+     "1": 32.8,
+     "2": 48.9,
+     "3": 13
     },
-    "avgBlockersFaced": 1.705,
-    "middleHeldPct": 64.8
+    "avgBlockersFaced": 1.696,
+    "middleHeldPct": 63.7
    },
    "B": {
-    "avgThreats": 2.598,
-    "avgRoutes": 5.784,
-    "killPct": 48.7,
-    "killInSystemPct": 57.9,
-    "eff": 0.317,
-    "sideoutPct": 60.3,
-    "firstBallSideoutPct": 45.7,
+    "avgThreats": 2.622,
+    "avgRoutes": 5.853,
+    "killPct": 49.2,
+    "killInSystemPct": 58,
+    "eff": 0.327,
+    "sideoutPct": 60.7,
+    "firstBallSideoutPct": 46.3,
     "blockersFacedSharePct": {
-     "0": 5.5,
-     "1": 30.2,
-     "2": 52.2,
-     "3": 12.1
+     "0": 5.3,
+     "1": 32.8,
+     "2": 48.8,
+     "3": 13
     },
-    "avgBlockersFaced": 1.709,
-    "middleHeldPct": 64.4
+    "avgBlockersFaced": 1.694,
+    "middleHeldPct": 64.1
    }
   },
   "two-pin (A) vs two-pin (B)": {
-   "matchWinPctA": 51.4,
-   "pointSharePctA": 50.07,
+   "matchWinPctA": 49.7,
+   "pointSharePctA": 50.08,
    "A": {
-    "avgThreats": 1.805,
-    "avgRoutes": 1.966,
-    "killPct": 39.5,
-    "killInSystemPct": 44.5,
-    "eff": 0.193,
-    "sideoutPct": 56.1,
-    "firstBallSideoutPct": 36.7,
+    "avgThreats": 1.812,
+    "avgRoutes": 1.97,
+    "killPct": 40.7,
+    "killInSystemPct": 45.7,
+    "eff": 0.216,
+    "sideoutPct": 56.8,
+    "firstBallSideoutPct": 37.8,
     "blockersFacedSharePct": {
      "0": 0.6,
-     "1": 9.5,
-     "2": 66.8,
-     "3": 23.1
+     "1": 11.3,
+     "2": 63.2,
+     "3": 24.9
     },
     "avgBlockersFaced": 2.124,
-    "middleHeldPct": 26.8
+    "middleHeldPct": 32.5
    },
    "B": {
-    "avgThreats": 1.803,
-    "avgRoutes": 1.963,
-    "killPct": 39.4,
-    "killInSystemPct": 44.4,
-    "eff": 0.19,
-    "sideoutPct": 56,
-    "firstBallSideoutPct": 36.6,
+    "avgThreats": 1.811,
+    "avgRoutes": 1.97,
+    "killPct": 40.6,
+    "killInSystemPct": 45.8,
+    "eff": 0.213,
+    "sideoutPct": 56.6,
+    "firstBallSideoutPct": 37.8,
     "blockersFacedSharePct": {
      "0": 0.6,
-     "1": 9.4,
-     "2": 66.7,
-     "3": 23.3
+     "1": 11.1,
+     "2": 63.2,
+     "3": 25
     },
-    "avgBlockersFaced": 2.127,
-    "middleHeldPct": 26.7
+    "avgBlockersFaced": 2.125,
+    "middleHeldPct": 31.9
    }
   }
  },
@@ -236,421 +236,421 @@
   "rows": [
    {
     "ability": "(control: identical teams)",
-    "matchWinPct": 50.4,
-    "winDelta": 0.4,
-    "pointSharePct": 50.03,
-    "pointShareDelta": 0.03
+    "matchWinPct": 49.1,
+    "winDelta": -0.9,
+    "pointSharePct": 49.92,
+    "pointShareDelta": -0.08
    },
    {
     "ability": "jump-serve 5 on OP",
+    "matchWinPct": 54.6,
+    "winDelta": 4.6,
+    "pointSharePct": 50.46,
+    "pointShareDelta": 0.46
+   },
+   {
+    "ability": "jump-serve 5 on WS",
+    "matchWinPct": 55.8,
+    "winDelta": 5.8,
+    "pointSharePct": 50.58,
+    "pointShareDelta": 0.58
+   },
+   {
+    "ability": "jump-float-serve 5 on S",
+    "matchWinPct": 53.5,
+    "winDelta": 3.5,
+    "pointSharePct": 50.32,
+    "pointShareDelta": 0.32
+   },
+   {
+    "ability": "read-block 5 on MB",
+    "matchWinPct": 58,
+    "winDelta": 8,
+    "pointSharePct": 50.83,
+    "pointShareDelta": 0.83
+   },
+   {
+    "ability": "guess-blocking 1 on MB",
+    "matchWinPct": 52.1,
+    "winDelta": 2.1,
+    "pointSharePct": 50.2,
+    "pointShareDelta": 0.2
+   },
+   {
+    "ability": "double-jump 3 on MB",
+    "matchWinPct": 53.8,
+    "winDelta": 3.8,
+    "pointSharePct": 50.4,
+    "pointShareDelta": 0.4
+   },
+   {
+    "ability": "swing-block 1 on MB",
+    "matchWinPct": 50.7,
+    "winDelta": 0.7,
+    "pointSharePct": 50.04,
+    "pointShareDelta": 0.04
+   },
+   {
+    "ability": "route-running-mb 4 on MB",
+    "matchWinPct": 55.7,
+    "winDelta": 5.7,
+    "pointSharePct": 50.47,
+    "pointShareDelta": 0.47
+   },
+   {
+    "ability": "route-running-ws 4 on WS",
+    "matchWinPct": 57.6,
+    "winDelta": 7.6,
+    "pointSharePct": 50.69,
+    "pointShareDelta": 0.69
+   },
+   {
+    "ability": "backrow-attack 2 on WS",
+    "matchWinPct": 53.3,
+    "winDelta": 3.3,
+    "pointSharePct": 50.4,
+    "pointShareDelta": 0.4
+   },
+   {
+    "ability": "backrow-attack 2 on OP",
+    "matchWinPct": 53.7,
+    "winDelta": 3.7,
+    "pointSharePct": 50.37,
+    "pointShareDelta": 0.37
+   },
+   {
+    "ability": "setting-form 3 on S",
+    "matchWinPct": 53.4,
+    "winDelta": 3.4,
+    "pointSharePct": 50.35,
+    "pointShareDelta": 0.35
+   },
+   {
+    "ability": "athletic-setting 5 on S",
+    "matchWinPct": 56.3,
+    "winDelta": 6.3,
+    "pointSharePct": 50.57,
+    "pointShareDelta": 0.57
+   },
+   {
+    "ability": "emergency-setting 4 on Li",
+    "matchWinPct": 54.9,
+    "winDelta": 4.9,
+    "pointSharePct": 50.4,
+    "pointShareDelta": 0.4
+   },
+   {
+    "ability": "playcalling 3 on S",
+    "matchWinPct": 53.8,
+    "winDelta": 3.8,
+    "pointSharePct": 50.34,
+    "pointShareDelta": 0.34
+   },
+   {
+    "ability": "setter-dumps 5 on S",
+    "matchWinPct": 56,
+    "winDelta": 6,
+    "pointSharePct": 50.59,
+    "pointShareDelta": 0.59
+   },
+   {
+    "ability": "tooling-the-block 5 on WS",
+    "matchWinPct": 58.5,
+    "winDelta": 8.5,
+    "pointSharePct": 50.82,
+    "pointShareDelta": 0.82
+   },
+   {
+    "ability": "hitting-angles 4 on WS",
     "matchWinPct": 54.9,
     "winDelta": 4.9,
     "pointSharePct": 50.49,
     "pointShareDelta": 0.49
    },
    {
-    "ability": "jump-serve 5 on WS",
-    "matchWinPct": 55,
-    "winDelta": 5,
-    "pointSharePct": 50.55,
-    "pointShareDelta": 0.55
+    "ability": "block-breaker 5 on OP",
+    "matchWinPct": 56,
+    "winDelta": 6,
+    "pointSharePct": 50.61,
+    "pointShareDelta": 0.61
    },
    {
-    "ability": "jump-float-serve 5 on S",
-    "matchWinPct": 53.2,
-    "winDelta": 3.2,
-    "pointSharePct": 50.34,
-    "pointShareDelta": 0.34
+    "ability": "out-of-system-hitting 4 on WS",
+    "matchWinPct": 52.9,
+    "winDelta": 2.9,
+    "pointSharePct": 50.29,
+    "pointShareDelta": 0.29
    },
    {
-    "ability": "read-block 5 on MB",
-    "matchWinPct": 53.5,
-    "winDelta": 3.5,
-    "pointSharePct": 50.4,
-    "pointShareDelta": 0.4
-   },
-   {
-    "ability": "guess-blocking 1 on MB",
-    "matchWinPct": 50.5,
-    "winDelta": 0.5,
-    "pointSharePct": 50.04,
-    "pointShareDelta": 0.04
-   },
-   {
-    "ability": "double-jump 3 on MB",
-    "matchWinPct": 53.9,
-    "winDelta": 3.9,
+    "ability": "hustle 4 on Li",
+    "matchWinPct": 54.2,
+    "winDelta": 4.2,
     "pointSharePct": 50.42,
     "pointShareDelta": 0.42
    },
    {
-    "ability": "swing-block 1 on MB",
-    "matchWinPct": 50.4,
-    "winDelta": 0.4,
-    "pointSharePct": 50.03,
-    "pointShareDelta": 0.03
-   },
-   {
-    "ability": "route-running-mb 4 on MB",
-    "matchWinPct": 54.6,
-    "winDelta": 4.6,
-    "pointSharePct": 50.43,
-    "pointShareDelta": 0.43
-   },
-   {
-    "ability": "route-running-ws 4 on WS",
-    "matchWinPct": 54.6,
-    "winDelta": 4.6,
-    "pointSharePct": 50.53,
-    "pointShareDelta": 0.53
-   },
-   {
-    "ability": "backrow-attack 2 on WS",
-    "matchWinPct": 52.1,
-    "winDelta": 2.1,
-    "pointSharePct": 50.22,
-    "pointShareDelta": 0.22
-   },
-   {
-    "ability": "backrow-attack 2 on OP",
-    "matchWinPct": 52.6,
-    "winDelta": 2.6,
-    "pointSharePct": 50.23,
-    "pointShareDelta": 0.23
-   },
-   {
-    "ability": "setting-form 3 on S",
-    "matchWinPct": 53.2,
-    "winDelta": 3.2,
-    "pointSharePct": 50.29,
-    "pointShareDelta": 0.29
-   },
-   {
-    "ability": "athletic-setting 5 on S",
-    "matchWinPct": 55.3,
-    "winDelta": 5.3,
-    "pointSharePct": 50.49,
-    "pointShareDelta": 0.49
-   },
-   {
-    "ability": "emergency-setting 4 on Li",
-    "matchWinPct": 51.8,
-    "winDelta": 1.8,
-    "pointSharePct": 50.23,
-    "pointShareDelta": 0.23
-   },
-   {
-    "ability": "playcalling 3 on S",
-    "matchWinPct": 53,
-    "winDelta": 3,
-    "pointSharePct": 50.27,
-    "pointShareDelta": 0.27
-   },
-   {
-    "ability": "setter-dumps 5 on S",
-    "matchWinPct": 54.6,
-    "winDelta": 4.6,
-    "pointSharePct": 50.36,
-    "pointShareDelta": 0.36
-   },
-   {
-    "ability": "tooling-the-block 5 on WS",
-    "matchWinPct": 58.2,
-    "winDelta": 8.2,
-    "pointSharePct": 50.77,
-    "pointShareDelta": 0.77
-   },
-   {
-    "ability": "hitting-angles 4 on WS",
-    "matchWinPct": 57.4,
-    "winDelta": 7.4,
-    "pointSharePct": 50.63,
-    "pointShareDelta": 0.63
-   },
-   {
-    "ability": "block-breaker 5 on OP",
-    "matchWinPct": 53.4,
-    "winDelta": 3.4,
-    "pointSharePct": 50.37,
-    "pointShareDelta": 0.37
-   },
-   {
-    "ability": "out-of-system-hitting 4 on WS",
-    "matchWinPct": 54.3,
-    "winDelta": 4.3,
-    "pointSharePct": 50.52,
-    "pointShareDelta": 0.52
-   },
-   {
-    "ability": "hustle 4 on Li",
-    "matchWinPct": 55.8,
-    "winDelta": 5.8,
-    "pointSharePct": 50.57,
-    "pointShareDelta": 0.57
-   },
-   {
     "ability": "block-follow 4 on Li",
-    "matchWinPct": 54.2,
-    "winDelta": 4.2,
-    "pointSharePct": 50.47,
-    "pointShareDelta": 0.47
+    "matchWinPct": 54.7,
+    "winDelta": 4.7,
+    "pointSharePct": 50.39,
+    "pointShareDelta": 0.39
    },
    {
     "ability": "form-reading 1 on Li",
-    "matchWinPct": 52.7,
-    "winDelta": 2.7,
-    "pointSharePct": 50.28,
-    "pointShareDelta": 0.28
+    "matchWinPct": 52.5,
+    "winDelta": 2.5,
+    "pointSharePct": 50.24,
+    "pointShareDelta": 0.24
    },
    {
     "ability": "overhand-pass 1 on Li",
-    "matchWinPct": 50.9,
-    "winDelta": 0.9,
-    "pointSharePct": 50.06,
-    "pointShareDelta": 0.06
+    "matchWinPct": 49.6,
+    "winDelta": -0.4,
+    "pointSharePct": 49.96,
+    "pointShareDelta": -0.04
    },
    {
     "ability": "mental-fortitude 5 on WS",
-    "matchWinPct": 54.8,
-    "winDelta": 4.8,
-    "pointSharePct": 50.29,
-    "pointShareDelta": 0.29
+    "matchWinPct": 53.3,
+    "winDelta": 3.3,
+    "pointSharePct": 50.15,
+    "pointShareDelta": 0.15
    },
    {
     "ability": "captain-reliability 5 on S",
-    "matchWinPct": 60,
-    "winDelta": 10,
-    "pointSharePct": 50.58,
-    "pointShareDelta": 0.58
+    "matchWinPct": 60.6,
+    "winDelta": 10.6,
+    "pointSharePct": 50.6,
+    "pointShareDelta": 0.6
    },
    {
     "ability": "left-handed 1 on OP",
-    "matchWinPct": 52.3,
-    "winDelta": 2.3,
-    "pointSharePct": 50.3,
-    "pointShareDelta": 0.3
+    "matchWinPct": 50.9,
+    "winDelta": 0.9,
+    "pointSharePct": 50.08,
+    "pointShareDelta": 0.08
    },
    {
     "ability": "yardstick: +0.5 Spike on WS",
-    "matchWinPct": 52.7,
-    "winDelta": 2.7,
-    "pointSharePct": 50.29,
-    "pointShareDelta": 0.29
+    "matchWinPct": 52.9,
+    "winDelta": 2.9,
+    "pointSharePct": 50.31,
+    "pointShareDelta": 0.31
    },
    {
     "ability": "yardstick: +0.5 Set on S",
-    "matchWinPct": 53.4,
-    "winDelta": 3.4,
-    "pointSharePct": 50.36,
-    "pointShareDelta": 0.36
+    "matchWinPct": 54,
+    "winDelta": 4,
+    "pointSharePct": 50.32,
+    "pointShareDelta": 0.32
    },
    {
     "ability": "yardstick: +0.5 Pass on Li",
-    "matchWinPct": 50.6,
-    "winDelta": 0.6,
-    "pointSharePct": 50.07,
-    "pointShareDelta": 0.07
+    "matchWinPct": 49.6,
+    "winDelta": -0.4,
+    "pointSharePct": 50,
+    "pointShareDelta": 0
    },
    {
     "ability": "yardstick: +0.5 Block on MB",
-    "matchWinPct": 52.4,
-    "winDelta": 2.4,
-    "pointSharePct": 50.23,
-    "pointShareDelta": 0.23
+    "matchWinPct": 52.7,
+    "winDelta": 2.7,
+    "pointSharePct": 50.15,
+    "pointShareDelta": 0.15
    },
    {
     "ability": "yardstick: +0.25 all stats, 1 WS",
-    "matchWinPct": 54,
-    "winDelta": 4,
-    "pointSharePct": 50.45,
-    "pointShareDelta": 0.45
+    "matchWinPct": 54.6,
+    "winDelta": 4.6,
+    "pointSharePct": 50.38,
+    "pointShareDelta": 0.38
    }
   ]
  },
  "E5": {
   "serveRisk": {
    "safe vs quick-heavy": {
-    "matchWinPct": 46.8,
-    "pointSharePct": 49.78,
-    "acePct": 9.5,
+    "matchWinPct": 48.4,
+    "pointSharePct": 49.91,
+    "acePct": 9.3,
     "serveErrorPct": 11.1,
     "breakPointPct": 41.8,
-    "oppPerfectOrGoodPassPct": 37.6
+    "oppPerfectOrGoodPassPct": 39
    },
    "normal vs quick-heavy": {
-    "matchWinPct": 46.8,
-    "pointSharePct": 49.78,
-    "acePct": 9.5,
+    "matchWinPct": 48.4,
+    "pointSharePct": 49.91,
+    "acePct": 9.3,
     "serveErrorPct": 11.1,
     "breakPointPct": 41.8,
-    "oppPerfectOrGoodPassPct": 37.6
+    "oppPerfectOrGoodPassPct": 39
    },
    "aggressive vs quick-heavy": {
-    "matchWinPct": 46.8,
-    "pointSharePct": 49.78,
-    "acePct": 9.5,
+    "matchWinPct": 48.4,
+    "pointSharePct": 49.91,
+    "acePct": 9.3,
     "serveErrorPct": 11.1,
     "breakPointPct": 41.8,
-    "oppPerfectOrGoodPassPct": 37.6
+    "oppPerfectOrGoodPassPct": 39
    },
    "safe vs pin-heavy": {
-    "matchWinPct": 60.2,
-    "pointSharePct": 51.05,
-    "acePct": 9.3,
-    "serveErrorPct": 11.1,
-    "breakPointPct": 43.7,
-    "oppPerfectOrGoodPassPct": 35.9
+    "matchWinPct": 52.3,
+    "pointSharePct": 50.3,
+    "acePct": 9.4,
+    "serveErrorPct": 11,
+    "breakPointPct": 42.4,
+    "oppPerfectOrGoodPassPct": 38.4
    },
    "normal vs pin-heavy": {
-    "matchWinPct": 60.2,
-    "pointSharePct": 51.05,
-    "acePct": 9.3,
-    "serveErrorPct": 11.1,
-    "breakPointPct": 43.7,
-    "oppPerfectOrGoodPassPct": 35.9
+    "matchWinPct": 52.3,
+    "pointSharePct": 50.3,
+    "acePct": 9.4,
+    "serveErrorPct": 11,
+    "breakPointPct": 42.4,
+    "oppPerfectOrGoodPassPct": 38.4
    },
    "aggressive vs pin-heavy": {
-    "matchWinPct": 60.2,
-    "pointSharePct": 51.05,
-    "acePct": 9.3,
-    "serveErrorPct": 11.1,
-    "breakPointPct": 43.7,
-    "oppPerfectOrGoodPassPct": 35.9
+    "matchWinPct": 52.3,
+    "pointSharePct": 50.3,
+    "acePct": 9.4,
+    "serveErrorPct": 11,
+    "breakPointPct": 42.4,
+    "oppPerfectOrGoodPassPct": 38.4
    }
   },
   "blockScheme": {
    "read vs quick-heavy": {
-    "matchWinPct": 46.8,
-    "pointSharePct": 49.78,
-    "oppKillPct": 44.3,
-    "oppQuickKillPct": 58.2,
-    "oppPinKillPct": 40.7,
-    "oppBlockedPct": 8.2,
+    "matchWinPct": 48.4,
+    "pointSharePct": 49.91,
+    "oppKillPct": 44.1,
+    "oppQuickKillPct": 57.6,
+    "oppPinKillPct": 38.8,
+    "oppBlockedPct": 8.1,
     "oppBlockersFacedSharePct": {
-     "0": 1.8,
-     "1": 18.9,
-     "2": 61.8,
-     "3": 17.5
+     "0": 1.7,
+     "1": 21.1,
+     "2": 58.2,
+     "3": 18.9
     },
     "oppSideoutPct": 58.2
    },
    "commit vs quick-heavy": {
-    "matchWinPct": 46.8,
-    "pointSharePct": 49.78,
-    "oppKillPct": 44.3,
-    "oppQuickKillPct": 58.2,
-    "oppPinKillPct": 40.7,
-    "oppBlockedPct": 8.2,
+    "matchWinPct": 48.4,
+    "pointSharePct": 49.91,
+    "oppKillPct": 44.1,
+    "oppQuickKillPct": 57.6,
+    "oppPinKillPct": 38.8,
+    "oppBlockedPct": 8.1,
     "oppBlockersFacedSharePct": {
-     "0": 1.8,
-     "1": 18.9,
-     "2": 61.8,
-     "3": 17.5
+     "0": 1.7,
+     "1": 21.1,
+     "2": 58.2,
+     "3": 18.9
     },
     "oppSideoutPct": 58.2
    },
    "stack vs quick-heavy": {
-    "matchWinPct": 46.8,
-    "pointSharePct": 49.78,
-    "oppKillPct": 44.3,
-    "oppQuickKillPct": 58.2,
-    "oppPinKillPct": 40.7,
-    "oppBlockedPct": 8.2,
+    "matchWinPct": 48.4,
+    "pointSharePct": 49.91,
+    "oppKillPct": 44.1,
+    "oppQuickKillPct": 57.6,
+    "oppPinKillPct": 38.8,
+    "oppBlockedPct": 8.1,
     "oppBlockersFacedSharePct": {
-     "0": 1.8,
-     "1": 18.9,
-     "2": 61.8,
-     "3": 17.5
+     "0": 1.7,
+     "1": 21.1,
+     "2": 58.2,
+     "3": 18.9
     },
     "oppSideoutPct": 58.2
    },
    "read vs pin-heavy": {
-    "matchWinPct": 60.2,
-    "pointSharePct": 51.05,
-    "oppKillPct": 40.9,
-    "oppQuickKillPct": 55.8,
-    "oppPinKillPct": 38.1,
-    "oppBlockedPct": 9.7,
+    "matchWinPct": 52.3,
+    "pointSharePct": 50.3,
+    "oppKillPct": 42.5,
+    "oppQuickKillPct": 55.7,
+    "oppPinKillPct": 39.3,
+    "oppBlockedPct": 8.7,
     "oppBlockersFacedSharePct": {
      "0": 1.1,
-     "1": 15.3,
-     "2": 65.1,
-     "3": 18.5
+     "1": 17.7,
+     "2": 61.3,
+     "3": 19.9
     },
-    "oppSideoutPct": 56.3
+    "oppSideoutPct": 57.6
    },
    "commit vs pin-heavy": {
-    "matchWinPct": 60.2,
-    "pointSharePct": 51.05,
-    "oppKillPct": 40.9,
-    "oppQuickKillPct": 55.8,
-    "oppPinKillPct": 38.1,
-    "oppBlockedPct": 9.7,
+    "matchWinPct": 52.3,
+    "pointSharePct": 50.3,
+    "oppKillPct": 42.5,
+    "oppQuickKillPct": 55.7,
+    "oppPinKillPct": 39.3,
+    "oppBlockedPct": 8.7,
     "oppBlockersFacedSharePct": {
      "0": 1.1,
-     "1": 15.3,
-     "2": 65.1,
-     "3": 18.5
+     "1": 17.7,
+     "2": 61.3,
+     "3": 19.9
     },
-    "oppSideoutPct": 56.3
+    "oppSideoutPct": 57.6
    },
    "stack vs pin-heavy": {
-    "matchWinPct": 60.2,
-    "pointSharePct": 51.05,
-    "oppKillPct": 40.9,
-    "oppQuickKillPct": 55.8,
-    "oppPinKillPct": 38.1,
-    "oppBlockedPct": 9.7,
+    "matchWinPct": 52.3,
+    "pointSharePct": 50.3,
+    "oppKillPct": 42.5,
+    "oppQuickKillPct": 55.7,
+    "oppPinKillPct": 39.3,
+    "oppBlockedPct": 8.7,
     "oppBlockersFacedSharePct": {
      "0": 1.1,
-     "1": 15.3,
-     "2": 65.1,
-     "3": 18.5
+     "1": 17.7,
+     "2": 61.3,
+     "3": 19.9
     },
-    "oppSideoutPct": 56.3
+    "oppSideoutPct": 57.6
    }
   },
   "serveTarget": {
    "weakest": {
-    "matchWinPct": 48.8,
-    "pointSharePct": 49.94,
+    "matchWinPct": 51.6,
+    "pointSharePct": 50.12,
     "acePct": 9.4,
     "breakPointPct": 42
    },
    "ace": {
-    "matchWinPct": 48.8,
-    "pointSharePct": 49.94,
+    "matchWinPct": 51.6,
+    "pointSharePct": 50.12,
     "acePct": 9.4,
     "breakPointPct": 42
    },
    "zone": {
-    "matchWinPct": 48.8,
-    "pointSharePct": 49.94,
+    "matchWinPct": 51.6,
+    "pointSharePct": 50.12,
     "acePct": 9.4,
     "breakPointPct": 42
    }
   },
   "tempo": {
    "fast": {
-    "matchWinPct": 48.8,
-    "pointSharePct": 49.94,
-    "killPct": 43.4,
-    "sideoutPct": 57.9,
-    "setPoorPct": 10.9
+    "matchWinPct": 51.6,
+    "pointSharePct": 50.12,
+    "killPct": 43.6,
+    "sideoutPct": 58.3,
+    "setPoorPct": 10.8
    },
    "balanced": {
-    "matchWinPct": 48.8,
-    "pointSharePct": 49.94,
-    "killPct": 43.4,
-    "sideoutPct": 57.9,
-    "setPoorPct": 10.9
+    "matchWinPct": 51.6,
+    "pointSharePct": 50.12,
+    "killPct": 43.6,
+    "sideoutPct": 58.3,
+    "setPoorPct": 10.8
    },
    "high": {
-    "matchWinPct": 48.8,
-    "pointSharePct": 49.94,
-    "killPct": 43.4,
-    "sideoutPct": 57.9,
-    "setPoorPct": 10.9
+    "matchWinPct": 51.6,
+    "pointSharePct": 50.12,
+    "killPct": 43.6,
+    "sideoutPct": 58.3,
+    "setPoorPct": 10.8
    }
   }
  },
@@ -660,90 +660,90 @@
    {
     "type": "float",
     "tier": 0,
-    "acePct": 4.8,
+    "acePct": 4.9,
     "errorPct": 2.8,
-    "breakPointPct": 40.7,
-    "matchWinPct": 46
+    "breakPointPct": 40.4,
+    "matchWinPct": 45.2
    },
    {
     "type": "jump-float",
     "tier": 1,
-    "acePct": 8.9,
+    "acePct": 8.7,
     "errorPct": 11.7,
-    "breakPointPct": 41.6,
-    "matchWinPct": 48.8
+    "breakPointPct": 41.5,
+    "matchWinPct": 48.5
    },
    {
     "type": "jump-float",
     "tier": 2,
-    "acePct": 9.5,
-    "errorPct": 10,
-    "breakPointPct": 42.8,
-    "matchWinPct": 53.8
+    "acePct": 9.2,
+    "errorPct": 9.9,
+    "breakPointPct": 42.4,
+    "matchWinPct": 52.5
    },
    {
     "type": "jump-float",
     "tier": 3,
-    "acePct": 9.9,
+    "acePct": 9.8,
     "errorPct": 8.6,
-    "breakPointPct": 43.6,
-    "matchWinPct": 57.3
+    "breakPointPct": 43.3,
+    "matchWinPct": 55.5
    },
    {
     "type": "jump-float",
     "tier": 4,
-    "acePct": 10.6,
-    "errorPct": 7.1,
-    "breakPointPct": 44.7,
-    "matchWinPct": 61.5
+    "acePct": 10.5,
+    "errorPct": 7,
+    "breakPointPct": 44.5,
+    "matchWinPct": 62.7
    },
    {
     "type": "jump-float",
     "tier": 5,
-    "acePct": 11.3,
+    "acePct": 11.1,
     "errorPct": 5.9,
-    "breakPointPct": 45.9,
-    "matchWinPct": 65.7
+    "breakPointPct": 45.5,
+    "matchWinPct": 64.9
    },
    {
     "type": "jump",
     "tier": 1,
-    "acePct": 13.9,
-    "errorPct": 20.5,
-    "breakPointPct": 42.8,
-    "matchWinPct": 53.3
+    "acePct": 13.7,
+    "errorPct": 20.4,
+    "breakPointPct": 42.2,
+    "matchWinPct": 52.7
    },
    {
     "type": "jump",
     "tier": 2,
-    "acePct": 13.9,
+    "acePct": 13.8,
     "errorPct": 19.5,
-    "breakPointPct": 43.2,
-    "matchWinPct": 54.3
+    "breakPointPct": 42.7,
+    "matchWinPct": 54.4
    },
    {
     "type": "jump",
     "tier": 3,
-    "acePct": 14.4,
-    "errorPct": 18.5,
-    "breakPointPct": 44,
-    "matchWinPct": 58.5
+    "acePct": 14.7,
+    "errorPct": 18.4,
+    "breakPointPct": 43.8,
+    "matchWinPct": 59.5
    },
    {
     "type": "jump",
     "tier": 4,
-    "acePct": 14.4,
-    "errorPct": 17.3,
-    "breakPointPct": 44.4,
-    "matchWinPct": 60.6
+    "acePct": 16.1,
+    "errorPct": 16.4,
+    "breakPointPct": 46,
+    "matchWinPct": 66.4
    },
    {
     "type": "jump",
     "tier": 5,
-    "acePct": 15.2,
-    "errorPct": 15.6,
-    "breakPointPct": 45.7,
-    "matchWinPct": 64.8
+    "acePct": 16,
+    "errorPct": 14.6,
+    "breakPointPct": 46.6,
+    "matchWinPct": 69
    }
   ]
  },
@@ -753,18 +753,18 @@
   "logFalseGivesSameResultAndBox": true,
   "legalityMatches": 1000,
   "bestOf5Matches": 200,
-  "rallies": 126859,
-  "events": 1127707,
-  "checksReconstructed": 1689148,
-  "modifiersOnGrid": 3473822,
+  "rallies": 127273,
+  "events": 1137570,
+  "checksReconstructed": 1703106,
+  "modifiersOnGrid": 3457993,
   "violations": {},
-  "maxNetCrossings": 13,
+  "maxNetCrossings": 15,
   "ralliesHittingTheCap": 0,
   "maxSubsInASet": 5,
   "maxTimeoutsInASet": 2,
-  "msPerBo3WithLog": 2.54,
-  "msPerBo3BoxOnly": 2.16,
-  "avgBo3LogKB": 606
+  "msPerBo3WithLog": 4.14,
+  "msPerBo3BoxOnly": 3.84,
+  "avgBo3LogKB": 612
  },
- "runtimeSeconds": 746
+ "runtimeSeconds": 644.9
 }
