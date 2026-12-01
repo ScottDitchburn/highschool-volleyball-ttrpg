@@ -1,0 +1,12 @@
+
+== offencePlan (user's school) vs blockPlan (all nine other schools, 150 matches each) ==
+             commit   spread    bunch
+quick         51.5%    68.2%    59.1%
+wide          57.7%    51.3%    62.7%
+combo           63%    55.3%      49%
+
+== servePlan (user's school) vs receivePlan (all nine other schools, 150 matches each) ==
+               deep  forward   shield
+power         45.5%    55.4%      64%
+short         57.4%    41.4%    49.3%
+target        52.9%    59.8%    52.4%

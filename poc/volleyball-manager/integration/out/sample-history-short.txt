@@ -1,0 +1,698 @@
+Set 1: YOU 17-25 AOZ
+
+Rally 1 | YOU 0-0 AOZ | AOZ serving, #10 Hoshitani
+  YOU libero #10 Kuwagaki on for #11 Akioka. AOZ libero #9 Ebidera on for #7 Fuyutani.
+AOZ  Serve      #10 Hoshitani      jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Medium
+YOU  Set        #6 Amagawa         high right to #1 Utanuma           Good
+YOU  Attack     #1 Utanuma         angle, vs 2 blockers               Dug
+AOZ  Block      #6 Tomise          double block                       Touch
+AOZ  Dig        #11 Tsujibayashi   off the block                      Poor
+AOZ  Set        #10 Hoshitani      high right to #5 Kazebayashi       Good
+AOZ  Attack     #5 Kazebayashi     tool, vs 2 blockers                Dug
+YOU  Block      #5 Yokozuka        double block                       Soft touch
+YOU  Dig        #1 Utanuma         off the block                      Poor
+YOU  Set        #6 Amagawa         high right to #1 Utanuma           Good
+YOU  Attack     #1 Utanuma         angle, vs 3 blockers               Error
+Point AOZ | Attack error, #1 Utanuma | YOU 0-1 AOZ
+
+Rally 2 | YOU 0-1 AOZ | AOZ serving, #10 Hoshitani
+AOZ  Serve      #10 Hoshitani      jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Overpass, tight
+AOZ  Attack     #1 Kuwazawa        overpass, power, open net          Kill
+Point AOZ | Overpass kill, #1 Kuwazawa | YOU 0-2 AOZ
+
+Rally 3 | YOU 0-2 AOZ | AOZ serving, #10 Hoshitani
+AOZ  Serve      #10 Hoshitani      jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Perfect
+YOU  Set        #6 Amagawa         fast left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       tool, vs 2 blockers                Kill
+Point YOU | Kill, #2 Tsujigawa | YOU 1-2 AOZ
+
+Rally 4 | YOU 1-2 AOZ | YOU serving, #2 Tsujigawa
+  YOU rotate.
+YOU  Serve      #2 Tsujigawa       jump serve at #6 Tomise            In
+AOZ  Pass       #6 Tomise                                             Good
+AOZ  Set        #10 Hoshitani      fast left to #1 Kuwazawa           Good
+AOZ  Attack     #1 Kuwazawa        power, vs 2 blockers               Kill
+Point AOZ | Kill, #1 Kuwazawa | YOU 1-3 AOZ
+
+Rally 5 | YOU 1-3 AOZ | AOZ serving, #1 Kuwazawa
+  AOZ rotate.
+AOZ  Serve      #1 Kuwazawa        jump serve at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Medium
+YOU  Set        #6 Amagawa         fast right to #1 Utanuma           Good
+YOU  Attack     #1 Utanuma         power, vs 2 blockers               Kill
+Point YOU | Kill, #1 Utanuma | YOU 2-3 AOZ
+
+Rally 6 | YOU 2-3 AOZ | YOU serving, #5 Yokozuka
+  YOU rotate. YOU #11 Akioka back on for libero #10 Kuwagaki.
+YOU  Serve      #5 Yokozuka        jump float at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Perfect
+AOZ  Set        #10 Hoshitani      high left to #11 Tsujibayashi      Good
+AOZ  Attack     #11 Tsujibayashi   angle, vs 1 blocker                Dug
+YOU  Dig        #5 Yokozuka                                           Poor, off the net
+YOU  Set        #3 Yokomiya        emergency, high right to #1 Utanuma Good
+YOU  Attack     #1 Utanuma         angle, vs 3 blockers               Kill
+Point YOU | Kill, #1 Utanuma | YOU 3-3 AOZ
+
+Rally 7 | YOU 3-3 AOZ | YOU serving, #5 Yokozuka
+YOU  Serve      #5 Yokozuka        jump float                         Fault
+Point AOZ | Serve fault, #5 Yokozuka | YOU 3-4 AOZ
+
+Rally 8 | YOU 3-4 AOZ | AOZ serving, #6 Tomise
+  AOZ rotate. YOU libero #10 Kuwagaki on for #5 Yokozuka. AOZ #7 Fuyutani back on for libero #9 Ebidera.
+AOZ  Serve      #6 Tomise          jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Perfect
+YOU  Set        #6 Amagawa         high left to #3 Yokomiya           Perfect
+YOU  Attack     #3 Yokomiya        tool, vs 2 blockers                Error
+Point AOZ | Attack error, #3 Yokomiya | YOU 3-5 AOZ
+
+Rally 9 | YOU 3-5 AOZ | AOZ serving, #6 Tomise
+AOZ  Serve      #6 Tomise          jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Perfect
+YOU  Set        #6 Amagawa         fast right to #1 Utanuma           Perfect
+YOU  Attack     #1 Utanuma         tool, vs 2 blockers                Kill
+Point YOU | Kill, #1 Utanuma | YOU 4-5 AOZ
+
+Rally 10 | YOU 4-5 AOZ | YOU serving, #1 Utanuma
+  YOU rotate. AOZ libero #9 Ebidera on for #6 Tomise.
+YOU  Serve      #1 Utanuma         jump serve at #1 Kuwazawa          In
+AOZ  Pass       #1 Kuwazawa                                           Medium
+AOZ  Set        #10 Hoshitani      high right to #5 Kazebayashi       Good
+AOZ  Attack     #5 Kazebayashi     power, vs 2 blockers               Dug, back over
+YOU  Dig        #10 Kuwagaki                                          Overdig
+AOZ  Set        #10 Hoshitani      fast left to #11 Tsujibayashi      Perfect
+AOZ  Attack     #11 Tsujibayashi   angle, vs 1 blocker                Dug
+YOU  Block      #6 Amagawa         solo block                         Touch
+YOU  Dig        #10 Kuwagaki       off the block                      Medium
+YOU  Set        #6 Amagawa         C quick to #11 Akioka              Good
+YOU  Attack     #11 Akioka         power, vs 1 blocker                Dug
+AOZ  Block      #7 Fuyutani        solo block                         Touch
+AOZ  Dig        #10 Hoshitani      off the block                      Poor
+AOZ  Set        #9 Ebidera         emergency, high left to #11 Tsujibayashi Good
+AOZ  Attack     #11 Tsujibayashi   tool, vs 2 blockers                Tool kill
+YOU  Block      #11 Akioka         double block                       Tooled
+Point AOZ | Tool kill, #11 Tsujibayashi | YOU 4-6 AOZ
+
+Rally 11 | YOU 4-6 AOZ | AOZ serving, #5 Kazebayashi
+  AOZ rotate.
+AOZ  Serve      #5 Kazebayashi     jump serve at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Medium
+YOU  Set        #6 Amagawa         fast left to #3 Yokomiya           Good
+YOU  Attack     #3 Yokomiya        angle, vs 2 blockers               Kill
+Point YOU | Kill, #3 Yokomiya | YOU 5-6 AOZ
+
+Rally 12 | YOU 5-6 AOZ | YOU serving, #3 Yokomiya
+  YOU rotate.
+YOU  Serve      #3 Yokomiya        jump serve at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Poor, off the net
+AOZ  Set        #10 Hoshitani      high left to #11 Tsujibayashi      Good
+AOZ  Attack     #11 Tsujibayashi   tool, vs 2 blockers                Tool kill
+YOU  Block      #11 Akioka         double block                       Tooled
+Point AOZ | Tool kill, #11 Tsujibayashi | YOU 5-7 AOZ
+
+Rally 13 | YOU 5-7 AOZ | AOZ serving, #11 Tsujibayashi
+  AOZ rotate.
+AOZ  Serve      #11 Tsujibayashi   jump float                         Fault
+Point YOU | Serve fault, #11 Tsujibayashi | YOU 6-7 AOZ
+
+Rally 14 | YOU 6-7 AOZ | YOU serving, #11 Akioka
+  YOU rotate. YOU #5 Yokozuka back on for libero #10 Kuwagaki.
+YOU  Serve      #11 Akioka         jump float at #11 Tsujibayashi     Ace
+AOZ  Pass       #11 Tsujibayashi                                      Shanked
+Point YOU | Ace, #11 Akioka | YOU 7-7 AOZ
+
+Rally 15 | YOU 7-7 AOZ | YOU serving, #11 Akioka
+YOU  Serve      #11 Akioka         jump float at #7 Fuyutani          In
+AOZ  Pass       #7 Fuyutani                                           Medium
+AOZ  Set        #10 Hoshitani      fast left to #1 Kuwazawa           Perfect
+AOZ  Attack     #1 Kuwazawa        tool, vs 1 blocker                 Kill
+Point AOZ | Kill, #1 Kuwazawa | YOU 7-8 AOZ
+
+Rally 16 | YOU 7-8 AOZ | AOZ serving, #7 Fuyutani
+  AOZ rotate. YOU libero #10 Kuwagaki on for #11 Akioka. AOZ #6 Tomise back on for libero #9 Ebidera.
+AOZ  Serve      #7 Fuyutani        jump float at #5 Yokozuka          Ace
+YOU  Pass       #5 Yokozuka                                           Shanked
+Point AOZ | Ace, #7 Fuyutani | YOU 7-9 AOZ
+
+Rally 17 | YOU 7-9 AOZ | AOZ serving, #7 Fuyutani
+AOZ  Serve      #7 Fuyutani        jump float at #2 Tsujigawa         In
+YOU  Pass       #2 Tsujigawa                                          Good
+YOU  Set        #6 Amagawa         A quick to #5 Yokozuka             Good
+YOU  Attack     #5 Yokozuka        tool, vs 2 blockers                Kill
+Point YOU | Kill, #5 Yokozuka | YOU 8-9 AOZ
+
+Rally 18 | YOU 8-9 AOZ | YOU serving, #6 Amagawa
+  YOU rotate. AOZ libero #9 Ebidera on for #7 Fuyutani.
+YOU  Serve      #6 Amagawa         jump float at #9 Ebidera           In
+AOZ  Pass       #9 Ebidera                                            Medium
+AOZ  Set        #10 Hoshitani      C quick to #6 Tomise               Poor
+AOZ  Attack     #6 Tomise          tip, vs 1 blocker                  Dug
+YOU  Dig        #1 Utanuma                                            Poor, off the net
+YOU  Set        #10 Kuwagaki       emergency, high right to #1 Utanuma Good
+YOU  Attack     #1 Utanuma         angle, vs 2 blockers               Error
+Point AOZ | Attack error, #1 Utanuma | YOU 8-10 AOZ
+
+Rally 19 | YOU 8-10 AOZ | AOZ serving, #10 Hoshitani
+  AOZ rotate.
+AOZ  Serve      #10 Hoshitani      jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Poor
+YOU  Set        #6 Amagawa         high right to #1 Utanuma           Poor
+YOU  Attack     #1 Utanuma         angle, vs 3 blockers               Dug
+AOZ  Dig        #11 Tsujibayashi                                      Poor, off the net
+AOZ  Set        #9 Ebidera         emergency, high left to #1 Kuwazawa Perfect
+AOZ  Attack     #1 Kuwazawa        power, vs 1 blocker                Dug
+YOU  Block      #1 Utanuma         solo block                         Soft touch
+YOU  Dig        #5 Yokozuka        off the block                      Poor
+YOU  Set        #6 Amagawa         fast left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       power, vs 2 blockers               Error
+Point AOZ | Attack error, #2 Tsujigawa | YOU 8-11 AOZ
+
+Rally 20 | YOU 8-11 AOZ | AOZ serving, #10 Hoshitani
+AOZ  Serve      #10 Hoshitani      jump float at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Good
+YOU  Set        #6 Amagawa         cut-in to #2 Tsujigawa             Good
+YOU  Attack     #2 Tsujigawa       power, vs 2 blockers               Error
+Point AOZ | Attack error, #2 Tsujigawa | YOU 8-12 AOZ
+
+Rally 21 | YOU 8-12 AOZ | AOZ serving, #10 Hoshitani
+AOZ  Serve      #10 Hoshitani      jump float                         Fault
+Point YOU | Serve fault, #10 Hoshitani | YOU 9-12 AOZ
+
+Rally 22 | YOU 9-12 AOZ | YOU serving, #2 Tsujigawa
+  YOU rotate.
+YOU  Serve      #2 Tsujigawa       jump serve at #9 Ebidera           In
+AOZ  Pass       #9 Ebidera                                            Good
+AOZ  Set        #10 Hoshitani      C quick to #6 Tomise               Good
+AOZ  Attack     #6 Tomise          power, vs 2 blockers               Kill
+Point AOZ | Kill, #6 Tomise | YOU 9-13 AOZ
+
+Rally 23 | YOU 9-13 AOZ | AOZ serving, #1 Kuwazawa
+  AOZ rotate.
+AOZ  Serve      #1 Kuwazawa        jump serve at #2 Tsujigawa         In
+YOU  Pass       #2 Tsujigawa                                          Poor
+YOU  Set        #6 Amagawa         high left to #3 Yokomiya           Perfect
+YOU  Attack     #3 Yokomiya        power, vs 2 blockers               Stuffed
+AOZ  Block      #6 Tomise          double block                       Stuff
+Point AOZ | Stuff block, #6 Tomise | YOU 9-14 AOZ
+
+Rally 24 | YOU 9-14 AOZ | AOZ serving, #1 Kuwazawa
+AOZ  Serve      #1 Kuwazawa        jump serve at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Overpass
+AOZ  Set        #10 Hoshitani      C quick to #6 Tomise               Good
+AOZ  Attack     #6 Tomise          angle, vs 2 blockers               Kill
+Point AOZ | Kill, #6 Tomise | YOU 9-15 AOZ
+
+Rally 25 | YOU 9-15 AOZ | AOZ serving, #1 Kuwazawa
+AOZ  Serve      #1 Kuwazawa        jump serve                         Fault
+Point YOU | Serve fault, #1 Kuwazawa | YOU 10-15 AOZ
+
+Rally 26 | YOU 10-15 AOZ | YOU serving, #5 Yokozuka
+  YOU rotate. YOU #11 Akioka back on for libero #10 Kuwagaki.
+YOU  Serve      #5 Yokozuka        jump float at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Poor
+AOZ  Set        #10 Hoshitani      fast right to #5 Kazebayashi       Good
+AOZ  Attack     #5 Kazebayashi     tool, vs 2 blockers                Kill
+Point AOZ | Kill, #5 Kazebayashi | YOU 10-16 AOZ
+
+Rally 27 | YOU 10-16 AOZ | AOZ serving, #6 Tomise
+  AOZ rotate. YOU libero #10 Kuwagaki on for #5 Yokozuka. AOZ #7 Fuyutani back on for libero #9 Ebidera.
+AOZ  Serve      #6 Tomise          jump float                         Fault
+Point YOU | Serve fault, #6 Tomise | YOU 11-16 AOZ
+
+Rally 28 | YOU 11-16 AOZ | YOU serving, #1 Utanuma
+  YOU rotate. AOZ libero #9 Ebidera on for #6 Tomise.
+YOU  Serve      #1 Utanuma         jump serve at #1 Kuwazawa          In
+AOZ  Pass       #1 Kuwazawa                                           Medium
+AOZ  Set        #10 Hoshitani      high left to #11 Tsujibayashi      Good
+AOZ  Attack     #11 Tsujibayashi   tool, vs 2 blockers                Dug
+YOU  Dig        #10 Kuwagaki                                          Medium
+YOU  Set        #6 Amagawa         pipe to #2 Tsujigawa               Good
+YOU  Attack     #2 Tsujigawa       power, vs 2 blockers               Dug
+AOZ  Dig        #9 Ebidera                                            Poor
+AOZ  Set        #10 Hoshitani      high left to #11 Tsujibayashi      Perfect
+AOZ  Attack     #11 Tsujibayashi   tool, vs 2 blockers                Tool kill
+YOU  Block      #11 Akioka         double block                       Tooled
+Point AOZ | Tool kill, #11 Tsujibayashi | YOU 11-17 AOZ
+
+Rally 29 | YOU 11-17 AOZ | AOZ serving, #5 Kazebayashi
+  AOZ rotate.
+AOZ  Serve      #5 Kazebayashi     jump serve at #10 Kuwagaki         Ace
+YOU  Pass       #10 Kuwagaki                                          Shanked
+Point AOZ | Ace, #5 Kazebayashi | YOU 11-18 AOZ
+
+Rally 30 | YOU 11-18 AOZ | AOZ serving, #5 Kazebayashi
+AOZ  Serve      #5 Kazebayashi     jump serve                         Fault
+Point YOU | Serve fault, #5 Kazebayashi | YOU 12-18 AOZ
+
+Rally 31 | YOU 12-18 AOZ | YOU serving, #3 Yokomiya
+  YOU rotate.
+YOU  Serve      #3 Yokomiya        jump serve at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Good
+AOZ  Set        #10 Hoshitani      bic to #1 Kuwazawa                 Good
+AOZ  Attack     #1 Kuwazawa        tool, vs 1 blocker                 Tool kill
+YOU  Block      #11 Akioka         solo block                         Tooled
+Point AOZ | Tool kill, #1 Kuwazawa | YOU 12-19 AOZ
+
+Rally 32 | YOU 12-19 AOZ | AOZ serving, #11 Tsujibayashi
+  AOZ rotate.
+AOZ  Serve      #11 Tsujibayashi   jump float at #11 Akioka           In
+YOU  Pass       #11 Akioka                                            Good
+YOU  Set        #6 Amagawa         cut-in to #2 Tsujigawa             Good
+YOU  Attack     #2 Tsujigawa       power, vs 2 blockers               Dug
+AOZ  Block      #7 Fuyutani        double block                       Soft touch
+AOZ  Dig        #9 Ebidera         off the block                      Poor, off the net
+AOZ  Set        #11 Tsujibayashi   emergency, high left to #1 Kuwazawa Good
+AOZ  Attack     #1 Kuwazawa        angle, vs 3 blockers               Dug
+YOU  Dig        #1 Utanuma                                            Poor, off the net
+YOU  Set        #10 Kuwagaki       emergency, high left to #2 Tsujigawa Good
+YOU  Attack     #2 Tsujigawa       angle, vs 2 blockers               Kill
+Point YOU | Kill, #2 Tsujigawa | YOU 13-19 AOZ
+
+Rally 33 | YOU 13-19 AOZ | YOU serving, #11 Akioka
+  YOU rotate. YOU #5 Yokozuka back on for libero #10 Kuwagaki.
+YOU  Serve      #11 Akioka         jump float at #1 Kuwazawa          In
+AOZ  Pass       #1 Kuwazawa                                           Good
+AOZ  Set        #10 Hoshitani      A quick to #7 Fuyutani             Good
+AOZ  Attack     #7 Fuyutani        tool, vs 2 blockers                Kill
+Point AOZ | Kill, #7 Fuyutani | YOU 13-20 AOZ
+
+Rally 34 | YOU 13-20 AOZ | AOZ serving, #7 Fuyutani
+  AOZ rotate. YOU libero #10 Kuwagaki on for #11 Akioka. AOZ #6 Tomise back on for libero #9 Ebidera.
+AOZ  Serve      #7 Fuyutani        jump float at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Good
+YOU  Set        #6 Amagawa         fast left to #2 Tsujigawa          Poor
+YOU  Attack     #2 Tsujigawa       power, vs 2 blockers               Dug
+AOZ  Block      #6 Tomise          double block                       Soft touch
+AOZ  Dig        #5 Kazebayashi     off the block                      Good
+AOZ  Set        #10 Hoshitani      fast left to #1 Kuwazawa           Good
+AOZ  Attack     #1 Kuwazawa        angle, vs 2 blockers               Kill
+Point AOZ | Kill, #1 Kuwazawa | YOU 13-21 AOZ
+
+Rally 35 | YOU 13-21 AOZ | AOZ serving, #7 Fuyutani
+AOZ  Serve      #7 Fuyutani        jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Medium
+YOU  Set        #6 Amagawa         fast left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       tool, vs 2 blockers                Kill
+Point YOU | Kill, #2 Tsujigawa | YOU 14-21 AOZ
+
+Rally 36 | YOU 14-21 AOZ | YOU serving, #6 Amagawa
+  YOU rotate. AOZ libero #9 Ebidera on for #7 Fuyutani.
+YOU  Serve      #6 Amagawa         jump float                         Fault
+Point AOZ | Serve fault, #6 Amagawa | YOU 14-22 AOZ
+
+Rally 37 | YOU 14-22 AOZ | AOZ serving, #10 Hoshitani
+  AOZ rotate.
+AOZ  Serve      #10 Hoshitani      jump float at #2 Tsujigawa         In
+YOU  Pass       #2 Tsujigawa                                          Medium
+YOU  Set        #6 Amagawa         C quick to #5 Yokozuka             Poor
+YOU  Attack     #5 Yokozuka        power, vs 2 blockers               Kill
+Point YOU | Kill, #5 Yokozuka | YOU 15-22 AOZ
+
+Rally 38 | YOU 15-22 AOZ | YOU serving, #2 Tsujigawa
+  YOU rotate.
+YOU  Serve      #2 Tsujigawa       jump serve at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Good
+AOZ  Set        #10 Hoshitani      fast left to #1 Kuwazawa           Good
+AOZ  Attack     #1 Kuwazawa        power, vs 1 blocker                Dug
+YOU  Dig        #2 Tsujigawa                                          Medium
+YOU  Set        #6 Amagawa         high right to #1 Utanuma           Good
+YOU  Attack     #1 Utanuma         power, vs 1 blocker                Dug
+AOZ  Block      #1 Kuwazawa        solo block                         Soft touch
+AOZ  Dig        #9 Ebidera         off the block                      Medium
+AOZ  Set        #10 Hoshitani      cut-in to #1 Kuwazawa              Good
+AOZ  Attack     #1 Kuwazawa        power, vs 1 blocker                Stuffed
+YOU  Block      #5 Yokozuka        solo block                         Stuff
+Point YOU | Stuff block, #5 Yokozuka | YOU 16-22 AOZ
+
+Rally 39 | YOU 16-22 AOZ | YOU serving, #2 Tsujigawa
+YOU  Serve      #2 Tsujigawa       jump serve at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Poor, off the net
+AOZ  Set        #9 Ebidera         emergency, high left to #1 Kuwazawa Good
+AOZ  Attack     #1 Kuwazawa        tool, vs 2 blockers                Tool kill
+YOU  Block      #5 Yokozuka        double block                       Tooled
+Point AOZ | Tool kill, #1 Kuwazawa | YOU 16-23 AOZ
+
+Rally 40 | YOU 16-23 AOZ | AOZ serving, #1 Kuwazawa
+  AOZ rotate.
+AOZ  Serve      #1 Kuwazawa        jump serve at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Poor
+YOU  Set        #6 Amagawa         fast left to #3 Yokomiya           Good
+YOU  Attack     #3 Yokomiya        tool, vs 2 blockers                Kill
+Point YOU | Kill, #3 Yokomiya | YOU 17-23 AOZ
+
+Rally 41 | YOU 17-23 AOZ | YOU serving, #5 Yokozuka
+  YOU rotate. YOU #11 Akioka back on for libero #10 Kuwagaki.
+YOU  Serve      #5 Yokozuka        jump float                         Fault
+Point AOZ | Serve fault, #5 Yokozuka | YOU 17-24 AOZ
+
+Rally 42 | YOU 17-24 AOZ | AOZ serving, #6 Tomise
+  AOZ rotate. YOU libero #10 Kuwagaki on for #5 Yokozuka. AOZ #7 Fuyutani back on for libero #9 Ebidera.
+AOZ  Serve      #6 Tomise          jump float at #2 Tsujigawa         In
+YOU  Pass       #2 Tsujigawa                                          Medium
+YOU  Set        #6 Amagawa         fast left to #3 Yokomiya           Poor
+YOU  Attack     #3 Yokomiya        tool, vs 2 blockers                Dug
+AOZ  Block      #7 Fuyutani        double block                       Soft touch
+AOZ  Dig        #6 Tomise          off the block                      Good
+AOZ  Set        #10 Hoshitani      cut-in to #11 Tsujibayashi         Good
+AOZ  Attack     #11 Tsujibayashi   power, vs 1 blocker                Kill
+YOU  Block      #11 Akioka         solo block                         Soft touch
+Point AOZ | Kill, #11 Tsujibayashi | YOU 17-25 AOZ
+
+Set 2: YOU 13-25 AOZ
+
+Rally 1 | YOU 0-0 AOZ | YOU serving, #6 Amagawa
+  YOU libero #10 Kuwagaki on for #11 Akioka. AOZ libero #9 Ebidera on for #7 Fuyutani.
+YOU  Serve      #6 Amagawa         jump float at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Medium
+AOZ  Set        #10 Hoshitani      fast right to #5 Kazebayashi       Good
+AOZ  Attack     #5 Kazebayashi     power, vs 2 blockers               Dug
+YOU  Dig        #10 Kuwagaki                                          Poor, off the net
+YOU  Set        #3 Yokomiya        emergency, high right to #1 Utanuma Poor
+YOU  Free ball  #1 Utanuma         set drifted, no swing              Free ball
+AOZ  Set        #10 Hoshitani      bic to #11 Tsujibayashi            Poor
+AOZ  Attack     #11 Tsujibayashi   power, vs 1 blocker                Kill
+YOU  Block      #5 Yokozuka        solo block                         Soft touch
+Point AOZ | Kill, #11 Tsujibayashi | YOU 0-1 AOZ
+
+Rally 2 | YOU 0-1 AOZ | AOZ serving, #1 Kuwazawa
+  AOZ rotate.
+AOZ  Serve      #1 Kuwazawa        jump serve at #1 Utanuma           In
+YOU  Pass       #1 Utanuma                                            Overpass
+AOZ  Set        #10 Hoshitani      A quick to #6 Tomise               Perfect
+AOZ  Attack     #6 Tomise          power, vs 1 blocker                Kill
+Point AOZ | Kill, #6 Tomise | YOU 0-2 AOZ
+
+Rally 3 | YOU 0-2 AOZ | AOZ serving, #1 Kuwazawa
+AOZ  Serve      #1 Kuwazawa        jump serve at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Medium
+YOU  Set        #6 Amagawa         fast left to #2 Tsujigawa          Poor
+YOU  Attack     #2 Tsujigawa       power, vs 2 blockers               Dug
+AOZ  Block      #6 Tomise          double block                       Touch
+AOZ  Dig        #9 Ebidera         off the block                      Good
+AOZ  Set        #10 Hoshitani      cut-in to #11 Tsujibayashi         Good
+AOZ  Attack     #11 Tsujibayashi   power, vs 1 blocker                Kill
+Point AOZ | Kill, #11 Tsujibayashi | YOU 0-3 AOZ
+
+Rally 4 | YOU 0-3 AOZ | AOZ serving, #1 Kuwazawa
+AOZ  Serve      #1 Kuwazawa        jump serve at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Poor
+YOU  Set        #6 Amagawa         high right to #1 Utanuma           Good
+YOU  Attack     #1 Utanuma         angle, vs 3 blockers               Kill
+Point YOU | Kill, #1 Utanuma | YOU 1-3 AOZ
+
+Rally 5 | YOU 1-3 AOZ | YOU serving, #2 Tsujigawa
+  YOU rotate.
+YOU  Serve      #2 Tsujigawa       jump serve at #1 Kuwazawa          In
+AOZ  Pass       #1 Kuwazawa                                           Perfect
+AOZ  Set        #10 Hoshitani      slide to #6 Tomise                 Good
+AOZ  Attack     #6 Tomise          tool, vs 2 blockers                Tool kill
+YOU  Block      #5 Yokozuka        double block                       Tooled
+Point AOZ | Tool kill, #6 Tomise | YOU 1-4 AOZ
+
+Rally 6 | YOU 1-4 AOZ | AOZ serving, #6 Tomise
+  AOZ rotate. AOZ #7 Fuyutani back on for libero #9 Ebidera.
+AOZ  Serve      #6 Tomise          jump float at #2 Tsujigawa         In
+YOU  Pass       #2 Tsujigawa                                          Medium
+YOU  Set        #6 Amagawa         fast left to #3 Yokomiya           Good
+YOU  Attack     #3 Yokomiya        tool, vs 2 blockers                Kill
+Point YOU | Kill, #3 Yokomiya | YOU 2-4 AOZ
+
+Rally 7 | YOU 2-4 AOZ | YOU serving, #5 Yokozuka
+  YOU rotate. YOU #11 Akioka back on for libero #10 Kuwagaki. AOZ libero #9 Ebidera on for #6 Tomise.
+YOU  Serve      #5 Yokozuka        jump float                         Fault
+Point AOZ | Serve fault, #5 Yokozuka | YOU 2-5 AOZ
+
+Rally 8 | YOU 2-5 AOZ | AOZ serving, #5 Kazebayashi
+  AOZ rotate. YOU libero #10 Kuwagaki on for #5 Yokozuka.
+AOZ  Serve      #5 Kazebayashi     jump serve at #2 Tsujigawa         Ace
+YOU  Pass       #2 Tsujigawa                                          Shanked
+Point AOZ | Ace, #5 Kazebayashi | YOU 2-6 AOZ
+
+Rally 9 | YOU 2-6 AOZ | AOZ serving, #5 Kazebayashi
+AOZ  Serve      #5 Kazebayashi     jump serve at #2 Tsujigawa         In
+YOU  Pass       #2 Tsujigawa                                          Medium
+YOU  Set        #6 Amagawa         high right to #1 Utanuma           Poor
+YOU  Attack     #1 Utanuma         angle, vs 2 blockers               Dug
+AOZ  Dig        #5 Kazebayashi                                        Poor, off the net
+AOZ  Set        #10 Hoshitani      high left to #11 Tsujibayashi      Perfect
+AOZ  Attack     #11 Tsujibayashi   angle, vs 2 blockers               Kill
+Point AOZ | Kill, #11 Tsujibayashi | YOU 2-7 AOZ
+
+Rally 10 | YOU 2-7 AOZ | AOZ serving, #5 Kazebayashi
+AOZ  Serve      #5 Kazebayashi     jump serve at #3 Yokomiya          Ace
+YOU  Pass       #3 Yokomiya                                           Shanked
+Point AOZ | Ace, #5 Kazebayashi | YOU 2-8 AOZ
+
+Rally 11 | YOU 2-8 AOZ | AOZ serving, #5 Kazebayashi
+YOU  Timeout                       AOZ on a 4-point run
+AOZ  Serve      #5 Kazebayashi     jump serve at #2 Tsujigawa, iced   In
+YOU  Pass       #2 Tsujigawa                                          Good
+YOU  Set        #6 Amagawa         high left to #3 Yokomiya           Perfect
+YOU  Attack     #3 Yokomiya        power, vs 1 blocker                Dug, back over
+AOZ  Dig        #1 Kuwazawa                                           Overdig
+YOU  Set        #6 Amagawa         fast left to #3 Yokomiya           Perfect
+YOU  Attack     #3 Yokomiya        tool, vs 2 blockers                Kill
+Point YOU | Kill, #3 Yokomiya | YOU 3-8 AOZ
+
+Rally 12 | YOU 3-8 AOZ | YOU serving, #1 Utanuma
+  YOU rotate.
+YOU  Serve      #1 Utanuma         jump serve                         Fault
+Point AOZ | Serve fault, #1 Utanuma | YOU 3-9 AOZ
+
+Rally 13 | YOU 3-9 AOZ | AOZ serving, #11 Tsujibayashi
+  AOZ rotate.
+AOZ  Serve      #11 Tsujibayashi   jump float at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Medium
+YOU  Set        #6 Amagawa         pipe to #2 Tsujigawa               Good
+YOU  Attack     #2 Tsujigawa       tool, vs 1 blocker                 Tool kill
+AOZ  Block      #7 Fuyutani        solo block                         Tooled
+Point YOU | Tool kill, #2 Tsujigawa | YOU 4-9 AOZ
+
+Rally 14 | YOU 4-9 AOZ | YOU serving, #3 Yokomiya
+  YOU rotate.
+YOU  Serve      #3 Yokomiya        jump serve at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Overpass
+YOU  Set        #6 Amagawa         fast left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       power, vs 1 blocker                Kill
+Point YOU | Kill, #2 Tsujigawa | YOU 5-9 AOZ
+
+Rally 15 | YOU 5-9 AOZ | YOU serving, #3 Yokomiya
+YOU  Serve      #3 Yokomiya        jump serve at #9 Ebidera           In
+AOZ  Pass       #9 Ebidera                                            Medium
+AOZ  Set        #10 Hoshitani      cut-in to #1 Kuwazawa              Good
+AOZ  Attack     #1 Kuwazawa        angle, vs 1 blocker                Dug
+YOU  Block      #11 Akioka         solo block                         Touch
+YOU  Dig        #10 Kuwagaki       off the block                      Poor, off the net
+YOU  Set        #6 Amagawa         high left to #2 Tsujigawa          Poor
+YOU  Attack     #2 Tsujigawa       tool, vs 3 blockers                Dug
+AOZ  Block      #7 Fuyutani        triple block                       Soft touch
+AOZ  Dig        #5 Kazebayashi     off the block                      Medium
+AOZ  Set        #10 Hoshitani      cut-in to #1 Kuwazawa              Good
+AOZ  Attack     #1 Kuwazawa        power, vs 2 blockers               Kill
+Point AOZ | Kill, #1 Kuwazawa | YOU 5-10 AOZ
+
+Rally 16 | YOU 5-10 AOZ | AOZ serving, #7 Fuyutani
+  AOZ rotate. AOZ #6 Tomise back on for libero #9 Ebidera.
+AOZ  Serve      #7 Fuyutani        jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Poor
+YOU  Set        #6 Amagawa         high left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       power, vs 2 blockers               Dug
+AOZ  Dig        #5 Kazebayashi                                        Poor
+AOZ  Set        #10 Hoshitani      cut-in to #1 Kuwazawa              Good
+AOZ  Attack     #1 Kuwazawa        tool, vs 2 blockers                Dug
+YOU  Dig        #3 Yokomiya                                           Poor, off the net
+YOU  Set        #6 Amagawa         high left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       angle, vs 2 blockers               Error
+Point AOZ | Attack error, #2 Tsujigawa | YOU 5-11 AOZ
+
+Rally 17 | YOU 5-11 AOZ | AOZ serving, #7 Fuyutani
+AOZ  Serve      #7 Fuyutani        jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Perfect
+YOU  Set        #6 Amagawa         C quick to #11 Akioka              Perfect
+YOU  Attack     #11 Akioka         angle, vs 1 blocker                Dug
+AOZ  Dig        #5 Kazebayashi                                        Medium
+AOZ  Set        #10 Hoshitani      high left to #1 Kuwazawa           Good
+AOZ  Attack     #1 Kuwazawa        power, vs 2 blockers               Kill
+Point AOZ | Kill, #1 Kuwazawa | YOU 5-12 AOZ
+
+Rally 18 | YOU 5-12 AOZ | AOZ serving, #7 Fuyutani
+AOZ  Serve      #7 Fuyutani        jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Medium
+YOU  Set        #6 Amagawa         high left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       angle, vs 2 blockers               Kill
+Point YOU | Kill, #2 Tsujigawa | YOU 6-12 AOZ
+
+Rally 19 | YOU 6-12 AOZ | YOU serving, #11 Akioka
+  YOU rotate. YOU #5 Yokozuka back on for libero #10 Kuwagaki. AOZ libero #9 Ebidera on for #7 Fuyutani.
+YOU  Serve      #11 Akioka         jump float at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Good
+AOZ  Set        #10 Hoshitani      B quick to #6 Tomise               Good
+AOZ  Attack     #6 Tomise          tool, vs 2 blockers                Stuffed
+YOU  Block      #5 Yokozuka        double block                       Stuff
+Point YOU | Stuff block, #5 Yokozuka | YOU 7-12 AOZ
+
+Rally 20 | YOU 7-12 AOZ | YOU serving, #11 Akioka
+YOU  Serve      #11 Akioka         jump float at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Poor
+AOZ  Set        #10 Hoshitani      high left to #1 Kuwazawa           Perfect
+AOZ  Attack     #1 Kuwazawa        tool, vs 2 blockers                Dug
+YOU  Block      #5 Yokozuka        double block                       Soft touch
+YOU  Dig        #1 Utanuma         off the block                      Good
+YOU  Set        #6 Amagawa         high left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       angle, vs 2 blockers               Dug
+AOZ  Dig        #5 Kazebayashi                                        Poor
+AOZ  Set        #10 Hoshitani      high left to #1 Kuwazawa           Good
+AOZ  Attack     #1 Kuwazawa        power, vs 3 blockers               Kill
+Point AOZ | Kill, #1 Kuwazawa | YOU 7-13 AOZ
+
+Rally 21 | YOU 7-13 AOZ | AOZ serving, #10 Hoshitani
+  AOZ rotate. YOU libero #10 Kuwagaki on for #11 Akioka.
+AOZ  Serve      #10 Hoshitani      jump float at #2 Tsujigawa         In
+YOU  Pass       #2 Tsujigawa                                          Poor
+YOU  Set        #6 Amagawa         high left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       tool, vs 2 blockers                Dug
+AOZ  Block      #6 Tomise          double block                       Soft touch
+AOZ  Dig        #10 Hoshitani      off the block                      Good
+AOZ  Set        #9 Ebidera         emergency, high right to #5 Kazebayashi Perfect
+AOZ  Attack     #5 Kazebayashi     power, vs 2 blockers               Kill
+Point AOZ | Kill, #5 Kazebayashi | YOU 7-14 AOZ
+
+Rally 22 | YOU 7-14 AOZ | AOZ serving, #10 Hoshitani
+AOZ  Serve      #10 Hoshitani      jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Medium
+YOU  Set        #6 Amagawa         fast left to #2 Tsujigawa          Good
+YOU  Attack     #2 Tsujigawa       angle, vs 1 blocker                Dug
+AOZ  Block      #5 Kazebayashi     solo block                         Soft touch
+AOZ  Dig        #9 Ebidera         off the block                      Poor, off the net
+AOZ  Set        #10 Hoshitani      high right to #5 Kazebayashi       Poor
+AOZ  Attack     #5 Kazebayashi     power, vs 3 blockers               Error
+Point YOU | Attack error, #5 Kazebayashi | YOU 8-14 AOZ
+
+Rally 23 | YOU 8-14 AOZ | YOU serving, #6 Amagawa
+  YOU rotate.
+YOU  Serve      #6 Amagawa         jump float                         Fault
+Point AOZ | Serve fault, #6 Amagawa | YOU 8-15 AOZ
+
+Rally 24 | YOU 8-15 AOZ | AOZ serving, #1 Kuwazawa
+  AOZ rotate.
+AOZ  Serve      #1 Kuwazawa        jump serve at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Poor, off the net
+YOU  Set        #3 Yokomiya        emergency, high left to #2 Tsujigawa Good
+YOU  Attack     #2 Tsujigawa       tip, vs 3 blockers                 Dug
+AOZ  Dig        #10 Hoshitani                                         Perfect
+AOZ  Set        #9 Ebidera         emergency, high left to #11 Tsujibayashi Good
+AOZ  Attack     #11 Tsujibayashi   angle, vs 3 blockers               Dug
+YOU  Dig        #3 Yokomiya                                           Poor
+YOU  Set        #6 Amagawa         cut-in to #2 Tsujigawa             Good
+YOU  Attack     #2 Tsujigawa       power, vs 2 blockers               Dug
+AOZ  Block      #6 Tomise          double block                       Touch
+AOZ  Dig        #1 Kuwazawa        off the block                      Poor, off the net
+AOZ  Set        #10 Hoshitani      high right to #5 Kazebayashi       Good
+AOZ  Attack     #5 Kazebayashi     angle, vs 2 blockers               Kill
+Point AOZ | Kill, #5 Kazebayashi | YOU 8-16 AOZ
+
+Rally 25 | YOU 8-16 AOZ | AOZ serving, #1 Kuwazawa
+AOZ  Serve      #1 Kuwazawa        jump serve at #3 Yokomiya          Ace
+YOU  Pass       #3 Yokomiya                                           Aced
+Point AOZ | Ace, #1 Kuwazawa | YOU 8-17 AOZ
+
+Rally 26 | YOU 8-17 AOZ | AOZ serving, #1 Kuwazawa
+AOZ  Serve      #1 Kuwazawa        jump serve at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Poor, off the net
+YOU  Set        #3 Yokomiya        emergency, high right to #1 Utanuma Perfect
+YOU  Attack     #1 Utanuma         power, vs 2 blockers               Dug
+AOZ  Dig        #9 Ebidera                                            Poor, off the net
+AOZ  Set        #5 Kazebayashi     emergency, high left to #11 Tsujibayashi Good
+AOZ  Attack     #11 Tsujibayashi   power, vs 2 blockers               Dug
+YOU  Block      #5 Yokozuka        double block                       Touch
+YOU  Dig        #10 Kuwagaki       off the block                      Poor, off the net
+YOU  Set        #3 Yokomiya        emergency, high right to #1 Utanuma Good
+YOU  Attack     #1 Utanuma         power, vs 2 blockers               Kill
+AOZ  Block      #6 Tomise          double block                       Touch
+Point YOU | Kill, #1 Utanuma | YOU 9-17 AOZ
+
+Rally 27 | YOU 9-17 AOZ | YOU serving, #2 Tsujigawa
+  YOU rotate.
+YOU  Serve      #2 Tsujigawa       jump serve at #6 Tomise            In
+AOZ  Pass       #6 Tomise                                             Overpass
+YOU  Set        #6 Amagawa         cut-in to #3 Yokomiya              Good
+YOU  Attack     #3 Yokomiya        power, vs 1 blocker                Kill
+Point YOU | Kill, #3 Yokomiya | YOU 10-17 AOZ
+
+Rally 28 | YOU 10-17 AOZ | YOU serving, #2 Tsujigawa
+YOU  Serve      #2 Tsujigawa       jump serve                         Fault
+Point AOZ | Serve fault, #2 Tsujigawa | YOU 10-18 AOZ
+
+Rally 29 | YOU 10-18 AOZ | AOZ serving, #6 Tomise
+  AOZ rotate. AOZ #7 Fuyutani back on for libero #9 Ebidera.
+AOZ  Serve      #6 Tomise          jump float at #2 Tsujigawa         In
+YOU  Pass       #2 Tsujigawa                                          Poor
+YOU  Set        #6 Amagawa         high right to #1 Utanuma           Good
+YOU  Attack     #1 Utanuma         power, vs 2 blockers               Kill
+Point YOU | Kill, #1 Utanuma | YOU 11-18 AOZ
+
+Rally 30 | YOU 11-18 AOZ | YOU serving, #5 Yokozuka
+  YOU rotate. YOU #11 Akioka back on for libero #10 Kuwagaki. AOZ libero #9 Ebidera on for #6 Tomise.
+YOU  Serve      #5 Yokozuka        jump float at #11 Tsujibayashi     In
+AOZ  Pass       #11 Tsujibayashi                                      Poor, off the net
+AOZ  Set        #9 Ebidera         emergency, high left to #11 Tsujibayashi Good
+AOZ  Attack     #11 Tsujibayashi   tool, vs 2 blockers                Tool kill
+YOU  Block      #11 Akioka         double block                       Tooled
+Point AOZ | Tool kill, #11 Tsujibayashi | YOU 11-19 AOZ
+
+Rally 31 | YOU 11-19 AOZ | AOZ serving, #5 Kazebayashi
+  AOZ rotate. YOU libero #10 Kuwagaki on for #5 Yokozuka.
+AOZ  Serve      #5 Kazebayashi     jump serve at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Medium
+YOU  Set        #6 Amagawa         high right to #1 Utanuma           Perfect
+YOU  Attack     #1 Utanuma         angle, vs 1 blocker                Kill
+Point YOU | Kill, #1 Utanuma | YOU 12-19 AOZ
+
+Rally 32 | YOU 12-19 AOZ | YOU serving, #1 Utanuma
+  YOU rotate.
+YOU  Serve      #1 Utanuma         jump serve at #1 Kuwazawa          Ace
+AOZ  Pass       #1 Kuwazawa                                           Aced
+Point YOU | Ace, #1 Utanuma | YOU 13-19 AOZ
+
+Rally 33 | YOU 13-19 AOZ | YOU serving, #1 Utanuma
+YOU  Serve      #1 Utanuma         jump serve                         Fault
+Point AOZ | Serve fault, #1 Utanuma | YOU 13-20 AOZ
+
+Rally 34 | YOU 13-20 AOZ | AOZ serving, #11 Tsujibayashi
+  AOZ rotate.
+AOZ  Serve      #11 Tsujibayashi   jump float at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Medium
+YOU  Set        #6 Amagawa         high left to #3 Yokomiya           Good
+YOU  Attack     #3 Yokomiya        power, vs 2 blockers               Error
+Point AOZ | Attack error, #3 Yokomiya | YOU 13-21 AOZ
+
+Rally 35 | YOU 13-21 AOZ | AOZ serving, #11 Tsujibayashi
+AOZ  Serve      #11 Tsujibayashi   jump float at #3 Yokomiya          In
+YOU  Pass       #3 Yokomiya                                           Poor
+YOU  Set        #6 Amagawa         high left to #3 Yokomiya           Good
+YOU  Attack     #3 Yokomiya        power, vs 3 blockers               Stuffed
+AOZ  Block      #7 Fuyutani        triple block                       Stuff
+Point AOZ | Stuff block, #7 Fuyutani | YOU 13-22 AOZ
+
+Rally 36 | YOU 13-22 AOZ | AOZ serving, #11 Tsujibayashi
+AOZ  Serve      #11 Tsujibayashi   jump float at #2 Tsujigawa         Ace
+YOU  Pass       #2 Tsujigawa                                          Shanked
+Point AOZ | Ace, #11 Tsujibayashi | YOU 13-23 AOZ
+
+Rally 37 | YOU 13-23 AOZ | AOZ serving, #11 Tsujibayashi
+YOU  Timeout                       AOZ on a 4-point run
+AOZ  Serve      #11 Tsujibayashi   jump float at #3 Yokomiya, iced    In
+YOU  Pass       #3 Yokomiya                                           Good
+YOU  Set        #6 Amagawa         B quick to #11 Akioka              Good
+YOU  Attack     #11 Akioka         power, vs 2 blockers               Error
+Point AOZ | Attack error, #11 Akioka | YOU 13-24 AOZ
+
+Rally 38 | YOU 13-24 AOZ | AOZ serving, #11 Tsujibayashi
+AOZ  Serve      #11 Tsujibayashi   jump float at #10 Kuwagaki         In
+YOU  Pass       #10 Kuwagaki                                          Poor, off the net
+YOU  Free ball  #3 Yokomiya        no swing available                 Free ball
+AOZ  Set        #10 Hoshitani      fast left to #1 Kuwazawa           Perfect
+AOZ  Attack     #1 Kuwazawa        tool, vs 1 blocker                 Kill
+Point AOZ | Kill, #1 Kuwazawa | YOU 13-25 AOZ

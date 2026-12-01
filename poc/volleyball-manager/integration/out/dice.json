@@ -1,0 +1,689 @@
+{
+ "matchesPerCell": 2500,
+ "perPairing": 40,
+ "rows": [
+  {
+   "label": "2d12 x0.5 (tuned)",
+   "sides": 12,
+   "dieMean": 8.49,
+   "dieSd": 2.82,
+   "statPointInSd": 0.177,
+   "win25": 68.6,
+   "win50": 82.6,
+   "aceSpikePlus1": 52.6,
+   "targetsHit": 43,
+   "targets": 45,
+   "misses": [
+    "kill % vs 1 52.8",
+    "rallies with 4+ attacks % 4.2"
+   ],
+   "sideout": 59.5,
+   "acePct": 8,
+   "serveErr": 12.1,
+   "killPct": 43.4,
+   "leagueTop": {
+    "name": "Kogarashi Commercial",
+    "winPct": 73.3
+   },
+   "leagueBottom": {
+    "name": "Morino Tech",
+    "winPct": 5.3
+   },
+   "leagueUser": {
+    "name": "Your School",
+    "winPct": 57.5
+   },
+   "league": [
+    {
+     "name": "Kogarashi Commercial",
+     "winPct": 73.3
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "winPct": 62.5
+    },
+    {
+     "name": "Asagiri North",
+     "winPct": 61.7
+    },
+    {
+     "name": "Aozora High",
+     "winPct": 58.1
+    },
+    {
+     "name": "Your School",
+     "winPct": 57.5
+    },
+    {
+     "name": "Unabara High",
+     "winPct": 53.3
+    },
+    {
+     "name": "Tsukikage Academy",
+     "winPct": 52.2
+    },
+    {
+     "name": "Seiran High",
+     "winPct": 42.5
+    },
+    {
+     "name": "Kumori High",
+     "winPct": 33.6
+    },
+    {
+     "name": "Morino Tech",
+     "winPct": 5.3
+    }
+   ],
+   "lowRollChance": [
+    0.7,
+    2.8,
+    6.3,
+    11.1,
+    17.4
+   ]
+  },
+  {
+   "label": "2d6 x1",
+   "sides": 6,
+   "dieMean": 4.47,
+   "dieSd": 1.4,
+   "statPointInSd": 0.712,
+   "win25": 96.1,
+   "win50": 100,
+   "aceSpikePlus1": 62.4,
+   "targetsHit": 26,
+   "targets": 45,
+   "misses": [
+    "ace % 12.9",
+    "overpass / % 5.1",
+    "poor - % 19.1",
+    "medium ! % 17.6",
+    "good + % 21.1",
+    "perfect # % 12",
+    "sideout on - % 49.5",
+    "kill % 44.3",
+    "blocked % 10.1",
+    "kill % off - 32.8",
+    "sideout kill % 1st tempo 50.7",
+    "kill % vs 1 54.5",
+    "stuff % vs 2 12.1",
+    "contacts per rally 5.251",
+    "rallies with a second attack % 24.7",
+    "rallies with 4+ attacks % 3.2",
+    "stuffs per team per set 2.586",
+    "aces per team per set 2.917",
+    "digs per team per set 8.095"
+   ],
+   "sideout": 55.9,
+   "acePct": 12.9,
+   "serveErr": 12.3,
+   "killPct": 44.3,
+   "leagueTop": {
+    "name": "Kogarashi Commercial",
+    "winPct": 84.4
+   },
+   "leagueBottom": {
+    "name": "Morino Tech",
+    "winPct": 5.8
+   },
+   "leagueUser": {
+    "name": "Your School",
+    "winPct": 72.2
+   },
+   "league": [
+    {
+     "name": "Kogarashi Commercial",
+     "winPct": 84.4
+    },
+    {
+     "name": "Asagiri North",
+     "winPct": 72.5
+    },
+    {
+     "name": "Your School",
+     "winPct": 72.2
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "winPct": 66.9
+    },
+    {
+     "name": "Aozora High",
+     "winPct": 62.2
+    },
+    {
+     "name": "Tsukikage Academy",
+     "winPct": 49.4
+    },
+    {
+     "name": "Unabara High",
+     "winPct": 34.4
+    },
+    {
+     "name": "Kumori High",
+     "winPct": 31.7
+    },
+    {
+     "name": "Seiran High",
+     "winPct": 20.3
+    },
+    {
+     "name": "Morino Tech",
+     "winPct": 5.8
+    }
+   ],
+   "lowRollChance": [
+    2.8,
+    11.1,
+    25,
+    44.4,
+    69.4
+   ]
+  },
+  {
+   "label": "2d8 x1",
+   "sides": 8,
+   "dieMean": 5.81,
+   "dieSd": 1.88,
+   "statPointInSd": 0.532,
+   "win25": 90.4,
+   "win50": 99.5,
+   "aceSpikePlus1": 59.5,
+   "targetsHit": 33,
+   "targets": 45,
+   "misses": [
+    "ace % 10.9",
+    "poor - % 19.1",
+    "perfect # % 12.8",
+    "blocked % 9.6",
+    "kill % off - 32.7",
+    "sideout kill % 1st tempo 51.4",
+    "kill % vs 1 54.3",
+    "kill % vs 3 27.9",
+    "contacts per rally 5.385",
+    "rallies with 4+ attacks % 3.5",
+    "stuffs per team per set 2.579",
+    "digs per team per set 8.796"
+   ],
+   "sideout": 57.7,
+   "acePct": 10.9,
+   "serveErr": 12.3,
+   "killPct": 43.8,
+   "leagueTop": {
+    "name": "Kogarashi Commercial",
+    "winPct": 84.7
+   },
+   "leagueBottom": {
+    "name": "Morino Tech",
+    "winPct": 4.7
+   },
+   "leagueUser": {
+    "name": "Your School",
+    "winPct": 66.9
+   },
+   "league": [
+    {
+     "name": "Kogarashi Commercial",
+     "winPct": 84.7
+    },
+    {
+     "name": "Asagiri North",
+     "winPct": 71.1
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "winPct": 68.1
+    },
+    {
+     "name": "Your School",
+     "winPct": 66.9
+    },
+    {
+     "name": "Aozora High",
+     "winPct": 55.8
+    },
+    {
+     "name": "Tsukikage Academy",
+     "winPct": 55
+    },
+    {
+     "name": "Unabara High",
+     "winPct": 39.7
+    },
+    {
+     "name": "Kumori High",
+     "winPct": 28.6
+    },
+    {
+     "name": "Seiran High",
+     "winPct": 25.3
+    },
+    {
+     "name": "Morino Tech",
+     "winPct": 4.7
+    }
+   ],
+   "lowRollChance": [
+    1.6,
+    6.3,
+    14.1,
+    25,
+    39.1
+   ]
+  },
+  {
+   "label": "2d10 x1",
+   "sides": 10,
+   "dieMean": 7.15,
+   "dieSd": 2.35,
+   "statPointInSd": 0.425,
+   "win25": 87.6,
+   "win50": 98.8,
+   "aceSpikePlus1": 60.1,
+   "targetsHit": 38,
+   "targets": 45,
+   "misses": [
+    "perfect # % 13.7",
+    "blocked % 9.2",
+    "sideout kill % 1st tempo 51.8",
+    "kill % vs 1 53.6",
+    "contacts per rally 5.453",
+    "rallies with 4+ attacks % 3.7",
+    "stuffs per team per set 2.518"
+   ],
+   "sideout": 58.3,
+   "acePct": 10,
+   "serveErr": 12.2,
+   "killPct": 43.6,
+   "leagueTop": {
+    "name": "Kogarashi Commercial",
+    "winPct": 82.5
+   },
+   "leagueBottom": {
+    "name": "Morino Tech",
+    "winPct": 4.4
+   },
+   "leagueUser": {
+    "name": "Your School",
+    "winPct": 69.4
+   },
+   "league": [
+    {
+     "name": "Kogarashi Commercial",
+     "winPct": 82.5
+    },
+    {
+     "name": "Your School",
+     "winPct": 69.4
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "winPct": 68.9
+    },
+    {
+     "name": "Asagiri North",
+     "winPct": 64.7
+    },
+    {
+     "name": "Tsukikage Academy",
+     "winPct": 56.1
+    },
+    {
+     "name": "Aozora High",
+     "winPct": 53.3
+    },
+    {
+     "name": "Unabara High",
+     "winPct": 42.5
+    },
+    {
+     "name": "Seiran High",
+     "winPct": 31.1
+    },
+    {
+     "name": "Kumori High",
+     "winPct": 26.9
+    },
+    {
+     "name": "Morino Tech",
+     "winPct": 4.4
+    }
+   ],
+   "lowRollChance": [
+    1,
+    4,
+    9,
+    16,
+    25
+   ]
+  },
+  {
+   "label": "2d12 x1",
+   "sides": 12,
+   "dieMean": 8.49,
+   "dieSd": 2.82,
+   "statPointInSd": 0.354,
+   "win25": 83.9,
+   "win50": 97,
+   "aceSpikePlus1": 57.9,
+   "targetsHit": 40,
+   "targets": 45,
+   "misses": [
+    "perfect # % 14",
+    "sideout kill % 1st tempo 51.9",
+    "kill % vs 1 53.4",
+    "contacts per rally 5.485",
+    "rallies with 4+ attacks % 3.9"
+   ],
+   "sideout": 58.5,
+   "acePct": 9.3,
+   "serveErr": 12.1,
+   "killPct": 43.5,
+   "leagueTop": {
+    "name": "Kogarashi Commercial",
+    "winPct": 81.4
+   },
+   "leagueBottom": {
+    "name": "Morino Tech",
+    "winPct": 10.3
+   },
+   "leagueUser": {
+    "name": "Your School",
+    "winPct": 62.5
+   },
+   "league": [
+    {
+     "name": "Kogarashi Commercial",
+     "winPct": 81.4
+    },
+    {
+     "name": "Asagiri North",
+     "winPct": 64.2
+    },
+    {
+     "name": "Your School",
+     "winPct": 62.5
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "winPct": 60.6
+    },
+    {
+     "name": "Tsukikage Academy",
+     "winPct": 56.7
+    },
+    {
+     "name": "Aozora High",
+     "winPct": 50.6
+    },
+    {
+     "name": "Unabara High",
+     "winPct": 50
+    },
+    {
+     "name": "Seiran High",
+     "winPct": 34.2
+    },
+    {
+     "name": "Kumori High",
+     "winPct": 29.7
+    },
+    {
+     "name": "Morino Tech",
+     "winPct": 10.3
+    }
+   ],
+   "lowRollChance": [
+    0.7,
+    2.8,
+    6.3,
+    11.1,
+    17.4
+   ]
+  },
+  {
+   "label": "2d16 x1",
+   "sides": 16,
+   "dieMean": 11.16,
+   "dieSd": 3.77,
+   "statPointInSd": 0.265,
+   "win25": 76.4,
+   "win50": 92.2,
+   "aceSpikePlus1": 55.4,
+   "targetsHit": 43,
+   "targets": 45,
+   "misses": [
+    "kill % vs 1 53",
+    "rallies with 4+ attacks % 4.1"
+   ],
+   "sideout": 59.1,
+   "acePct": 8.5,
+   "serveErr": 12.1,
+   "killPct": 43.3,
+   "leagueTop": {
+    "name": "Kogarashi Commercial",
+    "winPct": 77.5
+   },
+   "leagueBottom": {
+    "name": "Morino Tech",
+    "winPct": 5.3
+   },
+   "leagueUser": {
+    "name": "Your School",
+    "winPct": 58.6
+   },
+   "league": [
+    {
+     "name": "Kogarashi Commercial",
+     "winPct": 77.5
+    },
+    {
+     "name": "Asagiri North",
+     "winPct": 70.6
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "winPct": 63.3
+    },
+    {
+     "name": "Your School",
+     "winPct": 58.6
+    },
+    {
+     "name": "Tsukikage Academy",
+     "winPct": 56.4
+    },
+    {
+     "name": "Aozora High",
+     "winPct": 55.3
+    },
+    {
+     "name": "Unabara High",
+     "winPct": 48.9
+    },
+    {
+     "name": "Seiran High",
+     "winPct": 34.7
+    },
+    {
+     "name": "Kumori High",
+     "winPct": 29.4
+    },
+    {
+     "name": "Morino Tech",
+     "winPct": 5.3
+    }
+   ],
+   "lowRollChance": [
+    0.4,
+    1.6,
+    3.5,
+    6.3,
+    9.8
+   ]
+  },
+  {
+   "label": "2d20 x1",
+   "sides": 20,
+   "dieMean": 13.82,
+   "dieSd": 4.71,
+   "statPointInSd": 0.212,
+   "win25": 71.6,
+   "win50": 87.3,
+   "aceSpikePlus1": 55.4,
+   "targetsHit": 43,
+   "targets": 45,
+   "misses": [
+    "kill % vs 1 52.9",
+    "rallies with 4+ attacks % 4.2"
+   ],
+   "sideout": 59.4,
+   "acePct": 8.1,
+   "serveErr": 12.2,
+   "killPct": 43.2,
+   "leagueTop": {
+    "name": "Kogarashi Commercial",
+    "winPct": 76.7
+   },
+   "leagueBottom": {
+    "name": "Morino Tech",
+    "winPct": 8.9
+   },
+   "leagueUser": {
+    "name": "Your School",
+    "winPct": 64.4
+   },
+   "league": [
+    {
+     "name": "Kogarashi Commercial",
+     "winPct": 76.7
+    },
+    {
+     "name": "Asagiri North",
+     "winPct": 65.6
+    },
+    {
+     "name": "Your School",
+     "winPct": 64.4
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "winPct": 56.9
+    },
+    {
+     "name": "Unabara High",
+     "winPct": 53.1
+    },
+    {
+     "name": "Tsukikage Academy",
+     "winPct": 52.2
+    },
+    {
+     "name": "Aozora High",
+     "winPct": 51.1
+    },
+    {
+     "name": "Seiran High",
+     "winPct": 36.4
+    },
+    {
+     "name": "Kumori High",
+     "winPct": 34.7
+    },
+    {
+     "name": "Morino Tech",
+     "winPct": 8.9
+    }
+   ],
+   "lowRollChance": [
+    0.3,
+    1,
+    2.3,
+    4,
+    6.3
+   ]
+  },
+  {
+   "label": "2d24 x1",
+   "sides": 24,
+   "dieMean": 16.49,
+   "dieSd": 5.65,
+   "statPointInSd": 0.177,
+   "win25": 69.6,
+   "win50": 83.6,
+   "aceSpikePlus1": 54.6,
+   "targetsHit": 43,
+   "targets": 45,
+   "misses": [
+    "kill % vs 1 53",
+    "rallies with 4+ attacks % 4.2"
+   ],
+   "sideout": 59.6,
+   "acePct": 7.8,
+   "serveErr": 12.2,
+   "killPct": 43.3,
+   "leagueTop": {
+    "name": "Kogarashi Commercial",
+    "winPct": 76.9
+   },
+   "leagueBottom": {
+    "name": "Morino Tech",
+    "winPct": 8.6
+   },
+   "leagueUser": {
+    "name": "Your School",
+    "winPct": 59.2
+   },
+   "league": [
+    {
+     "name": "Kogarashi Commercial",
+     "winPct": 76.9
+    },
+    {
+     "name": "Asagiri North",
+     "winPct": 64.2
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "winPct": 60.8
+    },
+    {
+     "name": "Your School",
+     "winPct": 59.2
+    },
+    {
+     "name": "Tsukikage Academy",
+     "winPct": 53.1
+    },
+    {
+     "name": "Aozora High",
+     "winPct": 52.8
+    },
+    {
+     "name": "Unabara High",
+     "winPct": 49.4
+    },
+    {
+     "name": "Seiran High",
+     "winPct": 43.1
+    },
+    {
+     "name": "Kumori High",
+     "winPct": 31.9
+    },
+    {
+     "name": "Morino Tech",
+     "winPct": 8.6
+    }
+   ],
+   "lowRollChance": [
+    0.2,
+    0.7,
+    1.6,
+    2.8,
+    4.3
+   ]
+  }
+ ]
+}

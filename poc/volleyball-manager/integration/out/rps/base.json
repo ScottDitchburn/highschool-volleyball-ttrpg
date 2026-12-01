@@ -1,0 +1,77 @@
+{
+ "label": "base",
+ "n": 2000,
+ "params": {},
+ "results": {
+  "offenceVsBlock": {
+   "typical squads": {
+    "quick": {
+     "commit": 47.9,
+     "spread": 53.6,
+     "bunch": 49.9
+    },
+    "wide": {
+     "commit": 46.6,
+     "spread": 39.6,
+     "bunch": 55.7
+    },
+    "combo": {
+     "commit": 50.6,
+     "spread": 49.6,
+     "bunch": 46.5
+    }
+   },
+   "both squads run every route": {
+    "quick": {
+     "commit": 47.6,
+     "spread": 55.3,
+     "bunch": 50.9
+    },
+    "wide": {
+     "commit": 48.1,
+     "spread": 41.1,
+     "bunch": 55.9
+    },
+    "combo": {
+     "commit": 54,
+     "spread": 47.3,
+     "bunch": 45.4
+    }
+   },
+   "A has strong middles": {
+    "quick": {
+     "commit": 52.3,
+     "spread": 59.3,
+     "bunch": 55.3
+    },
+    "wide": {
+     "commit": 52.4,
+     "spread": 45,
+     "bunch": 58.1
+    },
+    "combo": {
+     "commit": 57.9,
+     "spread": 53.1,
+     "bunch": 48.8
+    }
+   },
+   "A has strong wings": {
+    "quick": {
+     "commit": 56.6,
+     "spread": 60,
+     "bunch": 57.9
+    },
+    "wide": {
+     "commit": 59.4,
+     "spread": 50.4,
+     "bunch": 65.8
+    },
+    "combo": {
+     "commit": 65.2,
+     "spread": 60.8,
+     "bunch": 56.2
+    }
+   }
+  }
+ }
+}

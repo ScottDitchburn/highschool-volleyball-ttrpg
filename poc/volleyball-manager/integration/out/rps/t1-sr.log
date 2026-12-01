@@ -1,0 +1,21 @@
+
+== serveVsReceive [t1-sr] typical squads ==
+               deep  forward   shield   row avg
+power         44.2%    49.1%    55.0%     49.4%
+short         54.1%    41.4%    46.4%     47.3%
+target        48.8%    56.3%    43.6%     49.6%
+col avg       49.0%    48.9%    48.3%
+
+== serveVsReceive [t1-sr] A has strong servers ==
+               deep  forward   shield   row avg
+power         51.2%    56.2%    63.0%     56.8%
+short         60.7%    47.0%    54.8%     54.2%
+target        58.4%    64.6%    52.1%     58.4%
+col avg       56.8%    55.9%    56.6%
+
+== serveVsReceive [t1-sr] B has one weak passer ==
+               deep  forward   shield   row avg
+power         46.5%    51.5%    57.2%     51.7%
+short         56.7%    44.0%    50.5%     50.4%
+target        55.4%    60.4%    48.3%     54.7%
+col avg       52.9%    52.0%    52.0%

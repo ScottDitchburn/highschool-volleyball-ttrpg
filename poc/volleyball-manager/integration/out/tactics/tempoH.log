@@ -1,0 +1,10 @@
+
+== tempo [tempoH] ==
+  even                           fast 48.4%  balanced 46.8%  high 54.9%   best: high (spread 8.1)
+  own passing strong             fast 52.6%  balanced   56%  high 61.9%   best: high (spread 9.3)
+  own passing weak               fast 40.2%  balanced   43%  high 50.3%   best: high (spread 10.1)
+  own setter strong              fast 53.2%  balanced   55%  high 60.8%   best: high (spread 7.6)
+  own setter weak                fast 42.5%  balanced 43.3%  high 52.6%   best: high (spread 10.1)
+  opp block strong               fast   41%  balanced 40.1%  high 47.9%   best: high (spread 7.8)
+  opp middles sharp (IQ/Speed)   fast 46.1%  balanced 47.7%  high 55.7%   best: high (spread 9.6)
+  own one big ace                fast 51.7%  balanced 53.3%  high 60.9%   best: high (spread 9.2)

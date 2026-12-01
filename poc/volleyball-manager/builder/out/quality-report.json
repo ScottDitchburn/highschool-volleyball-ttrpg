@@ -1,0 +1,1391 @@
+{
+  "seedsPerPosition": 300,
+  "generatedWith": "scripts/report.ts",
+  "perPosition": {
+    "S": {
+      "fit": {
+        "optimiser": {
+          "mean": 43.72,
+          "p10": 36.61,
+          "p50": 43.88,
+          "p90": 50.68,
+          "min": 29.77,
+          "max": 57.02
+        },
+        "greedy": {
+          "mean": 39.75,
+          "p10": 30.87,
+          "p50": 39.1,
+          "p90": 49.29,
+          "min": 23.89,
+          "max": 57.12
+        },
+        "naive": {
+          "mean": 31.21,
+          "p10": 26,
+          "p50": 30.73,
+          "p90": 36.91,
+          "min": 21.57,
+          "max": 45.48
+        },
+        "random": {
+          "mean": 26.15,
+          "p10": 22.13,
+          "p50": 26.06,
+          "p90": 30.91,
+          "min": 18.68,
+          "max": 36.94
+        }
+      },
+      "meanGainVsGreedy": 3.97,
+      "beatsGreedyPct": 83.33,
+      "worseThanGreedy": 19,
+      "noStyleJitter": {
+        "fit": {
+          "mean": 43.78,
+          "p10": 36.76,
+          "p50": 43.95,
+          "p90": 50.68,
+          "min": 30.29,
+          "max": 57.22
+        },
+        "meanCostOfJitter": 0.07,
+        "worseThanGreedy": 0,
+        "worseThanNaive": 0
+      },
+      "meanGainVsNaive": 12.5,
+      "meanGainVsRandom": 17.56,
+      "beatsNaivePct": 100,
+      "worseThanNaive": 0,
+      "byYear": {
+        "1": {
+          "n": 111,
+          "optimiser": 39.6,
+          "naive": 30.35
+        },
+        "2": {
+          "n": 100,
+          "optimiser": 44.02,
+          "naive": 31.37
+        },
+        "3": {
+          "n": 89,
+          "optimiser": 48.51,
+          "naive": 32.12
+        }
+      },
+      "keyStats": {
+        "Set": {
+          "mean": 3.53,
+          "p10": 3.5,
+          "p50": 3.5,
+          "p90": 3.75,
+          "min": 2.75,
+          "max": 4
+        },
+        "IQ": {
+          "mean": 3.08,
+          "p10": 3,
+          "p50": 3,
+          "p90": 3.25,
+          "min": 2,
+          "max": 4
+        },
+        "Speed": {
+          "mean": 2.84,
+          "p10": 2.5,
+          "p50": 2.75,
+          "p90": 3.25,
+          "min": 2.25,
+          "max": 3.75
+        },
+        "Serve": {
+          "mean": 2.68,
+          "p10": 2.5,
+          "p50": 2.75,
+          "p90": 3,
+          "min": 1.75,
+          "max": 3.5
+        },
+        "Stamina": {
+          "mean": 2.49,
+          "p10": 2,
+          "p50": 2.5,
+          "p90": 3,
+          "min": 1.75,
+          "max": 3.5
+        }
+      },
+      "heightCm": {
+        "mean": 175.83,
+        "p10": 166,
+        "p50": 176,
+        "p90": 186,
+        "min": 160,
+        "max": 198
+      },
+      "spikeReachCm": {
+        "mean": 320.1,
+        "p10": 305,
+        "p50": 320.2,
+        "p90": 337.2,
+        "min": 282.6,
+        "max": 350.2
+      },
+      "blockReachCm": {
+        "mean": 306.4,
+        "p10": 292.4,
+        "p50": 305.4,
+        "p90": 320.9,
+        "min": 271.8,
+        "max": 333.6
+      },
+      "abilities": [
+        {
+          "id": "setting-form",
+          "name": "Setting Form",
+          "boughtPct": 98,
+          "meanTierOrCount": 2.08
+        },
+        {
+          "id": "athletic-setting",
+          "name": "Athletic Setting",
+          "boughtPct": 94,
+          "meanTierOrCount": 2.21
+        },
+        {
+          "id": "playcalling",
+          "name": "Playcalling",
+          "boughtPct": 88.67,
+          "meanTierOrCount": 2.1
+        },
+        {
+          "id": "setter-dumps",
+          "name": "Setter Dumps",
+          "boughtPct": 68.33,
+          "meanTierOrCount": 1.65
+        },
+        {
+          "id": "jump-float-serve",
+          "name": "Jump Float Serve",
+          "boughtPct": 62.33,
+          "meanTierOrCount": 1.69
+        },
+        {
+          "id": "quick-learner",
+          "name": "Quick Learner",
+          "boughtPct": 53.67,
+          "meanTierOrCount": 1.33
+        },
+        {
+          "id": "mental-fortitude",
+          "name": "Mental Fortitude",
+          "boughtPct": 29,
+          "meanTierOrCount": 1.34
+        },
+        {
+          "id": "overhand-pass",
+          "name": "Overhand Pass",
+          "boughtPct": 17.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "game-study",
+          "name": "Game Study",
+          "boughtPct": 13.67,
+          "meanTierOrCount": 1.07
+        },
+        {
+          "id": "rest",
+          "name": "Rest",
+          "boughtPct": 9,
+          "meanTierOrCount": 1.19
+        },
+        {
+          "id": "hustle",
+          "name": "Hustle",
+          "boughtPct": 5.67,
+          "meanTierOrCount": 1.88
+        },
+        {
+          "id": "jump-serve",
+          "name": "Jump Serve",
+          "boughtPct": 5,
+          "meanTierOrCount": 2
+        },
+        {
+          "id": "captain-reliability",
+          "name": "Captain Reliability",
+          "boughtPct": 2.67,
+          "meanTierOrCount": 1.75
+        },
+        {
+          "id": "left-handed",
+          "name": "Left Handed",
+          "boughtPct": 1,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "training",
+          "name": "Training",
+          "boughtPct": 0.33,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "weight-lifting",
+          "name": "Weight Lifting",
+          "boughtPct": 0.33,
+          "meanTierOrCount": 1
+        }
+      ],
+      "apUnspent": {
+        "mean": 0,
+        "zeroPct": 99.67,
+        "onePct": 0.33,
+        "twoPlusPct": 0,
+        "max": 1
+      },
+      "variety": {
+        "distinctAbilitySetsWithTiers": 207,
+        "distinctAbilitySetsIgnoringTiers": 81,
+        "mostCommonSetSharePct": 10.67,
+        "meanJaccardDistance": 0.43,
+        "meanJaccardDistanceSameYear": 0.4,
+        "abilitiesPerBuild": {
+          "mean": 5.49,
+          "p10": 4,
+          "p50": 5,
+          "p90": 7,
+          "min": 3,
+          "max": 10
+        }
+      },
+      "runtimeMs": {
+        "mean": 72.26,
+        "p10": 27.52,
+        "p50": 56.9,
+        "p90": 134,
+        "min": 14.6,
+        "max": 272.59
+      }
+    },
+    "WS": {
+      "fit": {
+        "optimiser": {
+          "mean": 44.42,
+          "p10": 38.68,
+          "p50": 44.15,
+          "p90": 50.65,
+          "min": 32.32,
+          "max": 57.62
+        },
+        "greedy": {
+          "mean": 41.16,
+          "p10": 35.68,
+          "p50": 40.97,
+          "p90": 46.75,
+          "min": 28.55,
+          "max": 55.96
+        },
+        "naive": {
+          "mean": 32.26,
+          "p10": 27.08,
+          "p50": 32.33,
+          "p90": 37.53,
+          "min": 20.72,
+          "max": 42.41
+        },
+        "random": {
+          "mean": 28.77,
+          "p10": 23.7,
+          "p50": 28.89,
+          "p90": 34.26,
+          "min": 17.18,
+          "max": 39.94
+        }
+      },
+      "meanGainVsGreedy": 3.27,
+      "beatsGreedyPct": 98.67,
+      "worseThanGreedy": 2,
+      "noStyleJitter": {
+        "fit": {
+          "mean": 44.55,
+          "p10": 38.78,
+          "p50": 44.33,
+          "p90": 50.65,
+          "min": 32.44,
+          "max": 57.67
+        },
+        "meanCostOfJitter": 0.13,
+        "worseThanGreedy": 0,
+        "worseThanNaive": 0
+      },
+      "meanGainVsNaive": 12.17,
+      "meanGainVsRandom": 15.66,
+      "beatsNaivePct": 100,
+      "worseThanNaive": 0,
+      "byYear": {
+        "1": {
+          "n": 111,
+          "optimiser": 40.86,
+          "naive": 30.45
+        },
+        "2": {
+          "n": 100,
+          "optimiser": 44.75,
+          "naive": 32.75
+        },
+        "3": {
+          "n": 89,
+          "optimiser": 48.51,
+          "naive": 33.96
+        }
+      },
+      "keyStats": {
+        "Spike": {
+          "mean": 3.36,
+          "p10": 3,
+          "p50": 3.25,
+          "p90": 3.75,
+          "min": 2.75,
+          "max": 4
+        },
+        "Pass": {
+          "mean": 2.83,
+          "p10": 2.25,
+          "p50": 2.75,
+          "p90": 3.25,
+          "min": 1.75,
+          "max": 3.75
+        },
+        "Power": {
+          "mean": 2.64,
+          "p10": 2.25,
+          "p50": 2.75,
+          "p90": 3.25,
+          "min": 1.75,
+          "max": 3.75
+        },
+        "Serve": {
+          "mean": 2.62,
+          "p10": 2.25,
+          "p50": 2.75,
+          "p90": 3,
+          "min": 1.5,
+          "max": 3.75
+        },
+        "Stamina": {
+          "mean": 2.28,
+          "p10": 2,
+          "p50": 2.25,
+          "p90": 3,
+          "min": 2,
+          "max": 3.25
+        }
+      },
+      "heightCm": {
+        "mean": 175.71,
+        "p10": 166,
+        "p50": 176,
+        "p90": 186,
+        "min": 160,
+        "max": 198
+      },
+      "spikeReachCm": {
+        "mean": 320.13,
+        "p10": 305,
+        "p50": 320.2,
+        "p90": 337.2,
+        "min": 282.6,
+        "max": 350.2
+      },
+      "blockReachCm": {
+        "mean": 306.4,
+        "p10": 292.4,
+        "p50": 305.4,
+        "p90": 320.9,
+        "min": 271.8,
+        "max": 333.6
+      },
+      "abilities": [
+        {
+          "id": "backrow-attack",
+          "name": "Backrow Attack",
+          "boughtPct": 99,
+          "meanTierOrCount": 1.7
+        },
+        {
+          "id": "route-running-ws",
+          "name": "Route Running (WS)",
+          "boughtPct": 99,
+          "meanTierOrCount": 2.51
+        },
+        {
+          "id": "hitting-angles",
+          "name": "Hitting Angles",
+          "boughtPct": 97.67,
+          "meanTierOrCount": 1.57
+        },
+        {
+          "id": "out-of-system-hitting",
+          "name": "Out of System Hitting",
+          "boughtPct": 79,
+          "meanTierOrCount": 1.31
+        },
+        {
+          "id": "tooling-the-block",
+          "name": "Tooling the Block",
+          "boughtPct": 65.33,
+          "meanTierOrCount": 2.02
+        },
+        {
+          "id": "jump-float-serve",
+          "name": "Jump Float Serve",
+          "boughtPct": 64.67,
+          "meanTierOrCount": 1.71
+        },
+        {
+          "id": "overhand-pass",
+          "name": "Overhand Pass",
+          "boughtPct": 38.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "mental-fortitude",
+          "name": "Mental Fortitude",
+          "boughtPct": 17,
+          "meanTierOrCount": 1.53
+        },
+        {
+          "id": "block-breaker",
+          "name": "Block Breaker",
+          "boughtPct": 15,
+          "meanTierOrCount": 2.13
+        },
+        {
+          "id": "jump-serve",
+          "name": "Jump Serve",
+          "boughtPct": 14.67,
+          "meanTierOrCount": 2.2
+        },
+        {
+          "id": "game-study",
+          "name": "Game Study",
+          "boughtPct": 9.67,
+          "meanTierOrCount": 1.07
+        },
+        {
+          "id": "rest",
+          "name": "Rest",
+          "boughtPct": 6,
+          "meanTierOrCount": 1.06
+        },
+        {
+          "id": "quick-learner",
+          "name": "Quick Learner",
+          "boughtPct": 5.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "hustle",
+          "name": "Hustle",
+          "boughtPct": 3,
+          "meanTierOrCount": 1.89
+        },
+        {
+          "id": "captain-reliability",
+          "name": "Captain Reliability",
+          "boughtPct": 1.67,
+          "meanTierOrCount": 1.4
+        },
+        {
+          "id": "left-handed",
+          "name": "Left Handed",
+          "boughtPct": 0.67,
+          "meanTierOrCount": 1
+        }
+      ],
+      "apUnspent": {
+        "mean": 0.05,
+        "zeroPct": 94.67,
+        "onePct": 5.33,
+        "twoPlusPct": 0,
+        "max": 1
+      },
+      "variety": {
+        "distinctAbilitySetsWithTiers": 203,
+        "distinctAbilitySetsIgnoringTiers": 94,
+        "mostCommonSetSharePct": 10,
+        "meanJaccardDistance": 0.39,
+        "meanJaccardDistanceSameYear": 0.35,
+        "abilitiesPerBuild": {
+          "mean": 6.17,
+          "p10": 5,
+          "p50": 6,
+          "p90": 8,
+          "min": 3,
+          "max": 10
+        }
+      },
+      "runtimeMs": {
+        "mean": 71.88,
+        "p10": 26.87,
+        "p50": 59.88,
+        "p90": 125.46,
+        "min": 11.32,
+        "max": 339.8
+      }
+    },
+    "OP": {
+      "fit": {
+        "optimiser": {
+          "mean": 44.7,
+          "p10": 38.45,
+          "p50": 44.35,
+          "p90": 52.02,
+          "min": 31.78,
+          "max": 59.49
+        },
+        "greedy": {
+          "mean": 42.85,
+          "p10": 36.05,
+          "p50": 42.55,
+          "p90": 49.71,
+          "min": 28.73,
+          "max": 58.44
+        },
+        "naive": {
+          "mean": 33.17,
+          "p10": 27.62,
+          "p50": 33.17,
+          "p90": 39.2,
+          "min": 22.04,
+          "max": 47.16
+        },
+        "random": {
+          "mean": 29.14,
+          "p10": 23.09,
+          "p50": 28.89,
+          "p90": 35.24,
+          "min": 17.6,
+          "max": 44.84
+        }
+      },
+      "meanGainVsGreedy": 1.85,
+      "beatsGreedyPct": 91.67,
+      "worseThanGreedy": 18,
+      "noStyleJitter": {
+        "fit": {
+          "mean": 44.84,
+          "p10": 38.53,
+          "p50": 44.57,
+          "p90": 52.02,
+          "min": 31.78,
+          "max": 59.49
+        },
+        "meanCostOfJitter": 0.14,
+        "worseThanGreedy": 0,
+        "worseThanNaive": 0
+      },
+      "meanGainVsNaive": 11.52,
+      "meanGainVsRandom": 15.56,
+      "beatsNaivePct": 100,
+      "worseThanNaive": 0,
+      "byYear": {
+        "1": {
+          "n": 111,
+          "optimiser": 41,
+          "naive": 31.61
+        },
+        "2": {
+          "n": 100,
+          "optimiser": 45.01,
+          "naive": 33.33
+        },
+        "3": {
+          "n": 89,
+          "optimiser": 48.96,
+          "naive": 34.94
+        }
+      },
+      "keyStats": {
+        "Spike": {
+          "mean": 3.36,
+          "p10": 3,
+          "p50": 3.25,
+          "p90": 3.75,
+          "min": 2.75,
+          "max": 4
+        },
+        "Power": {
+          "mean": 2.96,
+          "p10": 2.5,
+          "p50": 3,
+          "p90": 3.5,
+          "min": 2,
+          "max": 4
+        },
+        "Block": {
+          "mean": 2.58,
+          "p10": 2.25,
+          "p50": 2.75,
+          "p90": 3,
+          "min": 1.75,
+          "max": 3.75
+        },
+        "Serve": {
+          "mean": 2.75,
+          "p10": 2.5,
+          "p50": 2.75,
+          "p90": 3,
+          "min": 1.75,
+          "max": 3.5
+        },
+        "Stamina": {
+          "mean": 2.39,
+          "p10": 2,
+          "p50": 2.25,
+          "p90": 3,
+          "min": 2,
+          "max": 3.25
+        }
+      },
+      "heightCm": {
+        "mean": 175.71,
+        "p10": 166,
+        "p50": 176,
+        "p90": 186,
+        "min": 160,
+        "max": 198
+      },
+      "spikeReachCm": {
+        "mean": 320.13,
+        "p10": 305,
+        "p50": 320.2,
+        "p90": 337.2,
+        "min": 282.6,
+        "max": 350.2
+      },
+      "blockReachCm": {
+        "mean": 306.4,
+        "p10": 292.4,
+        "p50": 305.4,
+        "p90": 320.9,
+        "min": 271.8,
+        "max": 333.6
+      },
+      "abilities": [
+        {
+          "id": "backrow-attack",
+          "name": "Backrow Attack",
+          "boughtPct": 100,
+          "meanTierOrCount": 1.64
+        },
+        {
+          "id": "hitting-angles",
+          "name": "Hitting Angles",
+          "boughtPct": 98,
+          "meanTierOrCount": 1.73
+        },
+        {
+          "id": "out-of-system-hitting",
+          "name": "Out of System Hitting",
+          "boughtPct": 85.33,
+          "meanTierOrCount": 1.52
+        },
+        {
+          "id": "route-running-ws",
+          "name": "Route Running (WS)",
+          "boughtPct": 84,
+          "meanTierOrCount": 1.96
+        },
+        {
+          "id": "tooling-the-block",
+          "name": "Tooling the Block",
+          "boughtPct": 54,
+          "meanTierOrCount": 1.98
+        },
+        {
+          "id": "jump-float-serve",
+          "name": "Jump Float Serve",
+          "boughtPct": 39,
+          "meanTierOrCount": 1.58
+        },
+        {
+          "id": "block-breaker",
+          "name": "Block Breaker",
+          "boughtPct": 37.33,
+          "meanTierOrCount": 2.29
+        },
+        {
+          "id": "jump-serve",
+          "name": "Jump Serve",
+          "boughtPct": 36,
+          "meanTierOrCount": 2.25
+        },
+        {
+          "id": "mental-fortitude",
+          "name": "Mental Fortitude",
+          "boughtPct": 19,
+          "meanTierOrCount": 1.35
+        },
+        {
+          "id": "quick-learner",
+          "name": "Quick Learner",
+          "boughtPct": 12.67,
+          "meanTierOrCount": 1.11
+        },
+        {
+          "id": "game-study",
+          "name": "Game Study",
+          "boughtPct": 12.33,
+          "meanTierOrCount": 1.05
+        },
+        {
+          "id": "left-handed",
+          "name": "Left Handed",
+          "boughtPct": 7.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "rest",
+          "name": "Rest",
+          "boughtPct": 5,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "read-block",
+          "name": "Read Block",
+          "boughtPct": 2,
+          "meanTierOrCount": 2
+        },
+        {
+          "id": "captain-reliability",
+          "name": "Captain Reliability",
+          "boughtPct": 1.67,
+          "meanTierOrCount": 1.6
+        },
+        {
+          "id": "weight-lifting",
+          "name": "Weight Lifting",
+          "boughtPct": 1,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "aggressive-spiker",
+          "name": "Aggressive Spiker",
+          "boughtPct": 0.33,
+          "meanTierOrCount": 1
+        }
+      ],
+      "apUnspent": {
+        "mean": 0.02,
+        "zeroPct": 97.67,
+        "onePct": 2.33,
+        "twoPlusPct": 0,
+        "max": 1
+      },
+      "variety": {
+        "distinctAbilitySetsWithTiers": 232,
+        "distinctAbilitySetsIgnoringTiers": 119,
+        "mostCommonSetSharePct": 6.33,
+        "meanJaccardDistance": 0.45,
+        "meanJaccardDistanceSameYear": 0.43,
+        "abilitiesPerBuild": {
+          "mean": 5.95,
+          "p10": 4,
+          "p50": 6,
+          "p90": 8,
+          "min": 3,
+          "max": 9
+        }
+      },
+      "runtimeMs": {
+        "mean": 73.29,
+        "p10": 27.46,
+        "p50": 62.32,
+        "p90": 135.71,
+        "min": 11.03,
+        "max": 271.26
+      }
+    },
+    "MB": {
+      "fit": {
+        "optimiser": {
+          "mean": 33.74,
+          "p10": 27.74,
+          "p50": 33.47,
+          "p90": 40.77,
+          "min": 21.28,
+          "max": 47.45
+        },
+        "greedy": {
+          "mean": 31.63,
+          "p10": 22.98,
+          "p50": 32.2,
+          "p90": 39.14,
+          "min": 9.7,
+          "max": 46.55
+        },
+        "naive": {
+          "mean": 23.72,
+          "p10": 16.93,
+          "p50": 23.72,
+          "p90": 30.82,
+          "min": 12.19,
+          "max": 39.55
+        },
+        "random": {
+          "mean": 17.64,
+          "p10": 11.89,
+          "p50": 17.51,
+          "p90": 24.11,
+          "min": 2.29,
+          "max": 32.79
+        }
+      },
+      "meanGainVsGreedy": 2.11,
+      "beatsGreedyPct": 85,
+      "worseThanGreedy": 24,
+      "noStyleJitter": {
+        "fit": {
+          "mean": 33.8,
+          "p10": 27.76,
+          "p50": 33.37,
+          "p90": 40.84,
+          "min": 21.28,
+          "max": 47.45
+        },
+        "meanCostOfJitter": 0.06,
+        "worseThanGreedy": 0,
+        "worseThanNaive": 0
+      },
+      "meanGainVsNaive": 10.02,
+      "meanGainVsRandom": 16.1,
+      "beatsNaivePct": 100,
+      "worseThanNaive": 0,
+      "byYear": {
+        "1": {
+          "n": 111,
+          "optimiser": 30.54,
+          "naive": 22.21
+        },
+        "2": {
+          "n": 100,
+          "optimiser": 33.76,
+          "naive": 23.61
+        },
+        "3": {
+          "n": 89,
+          "optimiser": 37.7,
+          "naive": 25.71
+        }
+      },
+      "keyStats": {
+        "Block": {
+          "mean": 3.41,
+          "p10": 3.25,
+          "p50": 3.25,
+          "p90": 3.75,
+          "min": 2.25,
+          "max": 4
+        },
+        "Spike": {
+          "mean": 3,
+          "p10": 2.25,
+          "p50": 3,
+          "p90": 3.25,
+          "min": 2,
+          "max": 3.75
+        },
+        "Speed": {
+          "mean": 2.83,
+          "p10": 2.5,
+          "p50": 2.75,
+          "p90": 3.25,
+          "min": 2.5,
+          "max": 3.75
+        },
+        "IQ": {
+          "mean": 2.72,
+          "p10": 2.5,
+          "p50": 2.75,
+          "p90": 3,
+          "min": 2.5,
+          "max": 3.5
+        },
+        "Stamina": {
+          "mean": 2.41,
+          "p10": 1.75,
+          "p50": 2.25,
+          "p90": 3,
+          "min": 1.75,
+          "max": 3.5
+        }
+      },
+      "heightCm": {
+        "mean": 189.71,
+        "p10": 178,
+        "p50": 190,
+        "p90": 200,
+        "min": 164,
+        "max": 210
+      },
+      "spikeReachCm": {
+        "mean": 309.31,
+        "p10": 295.2,
+        "p50": 308.4,
+        "p90": 322.6,
+        "min": 279.2,
+        "max": 345.4
+      },
+      "blockReachCm": {
+        "mean": 299.95,
+        "p10": 287.5,
+        "p50": 300.3,
+        "p90": 313.4,
+        "min": 269.3,
+        "max": 334.2
+      },
+      "abilities": [
+        {
+          "id": "route-running-mb",
+          "name": "Route Running (MB)",
+          "boughtPct": 100,
+          "meanTierOrCount": 2.71
+        },
+        {
+          "id": "read-block",
+          "name": "Read Block",
+          "boughtPct": 99,
+          "meanTierOrCount": 2.4
+        },
+        {
+          "id": "jump-float-serve",
+          "name": "Jump Float Serve",
+          "boughtPct": 72,
+          "meanTierOrCount": 1.64
+        },
+        {
+          "id": "hitting-angles",
+          "name": "Hitting Angles",
+          "boughtPct": 64.33,
+          "meanTierOrCount": 1.04
+        },
+        {
+          "id": "mental-fortitude",
+          "name": "Mental Fortitude",
+          "boughtPct": 38,
+          "meanTierOrCount": 1.39
+        },
+        {
+          "id": "growth-spurt",
+          "name": "Growth Spurt",
+          "boughtPct": 38,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "double-jump",
+          "name": "Double Jump",
+          "boughtPct": 27,
+          "meanTierOrCount": 2.94
+        },
+        {
+          "id": "footage-maestro",
+          "name": "Footage Maestro",
+          "boughtPct": 23.67,
+          "meanTierOrCount": 1.07
+        },
+        {
+          "id": "tooling-the-block",
+          "name": "Tooling the Block",
+          "boughtPct": 10.33,
+          "meanTierOrCount": 1.45
+        },
+        {
+          "id": "captain-reliability",
+          "name": "Captain Reliability",
+          "boughtPct": 6.33,
+          "meanTierOrCount": 1.89
+        },
+        {
+          "id": "standing-block",
+          "name": "Standing Block",
+          "boughtPct": 3.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "game-study",
+          "name": "Game Study",
+          "boughtPct": 1.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "rest",
+          "name": "Rest",
+          "boughtPct": 1.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "jump-serve",
+          "name": "Jump Serve",
+          "boughtPct": 1.33,
+          "meanTierOrCount": 2
+        },
+        {
+          "id": "left-handed",
+          "name": "Left Handed",
+          "boughtPct": 0.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "quick-learner",
+          "name": "Quick Learner",
+          "boughtPct": 0.67,
+          "meanTierOrCount": 1.5
+        },
+        {
+          "id": "swing-block",
+          "name": "Swing Block",
+          "boughtPct": 0.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "out-of-system-hitting",
+          "name": "Out of System Hitting",
+          "boughtPct": 0.33,
+          "meanTierOrCount": 1
+        }
+      ],
+      "apUnspent": {
+        "mean": 0.04,
+        "zeroPct": 96,
+        "onePct": 4,
+        "twoPlusPct": 0,
+        "max": 1
+      },
+      "variety": {
+        "distinctAbilitySetsWithTiers": 193,
+        "distinctAbilitySetsIgnoringTiers": 87,
+        "mostCommonSetSharePct": 9.33,
+        "meanJaccardDistance": 0.46,
+        "meanJaccardDistanceSameYear": 0.41,
+        "abilitiesPerBuild": {
+          "mean": 4.89,
+          "p10": 3,
+          "p50": 5,
+          "p90": 7,
+          "min": 2,
+          "max": 9
+        }
+      },
+      "runtimeMs": {
+        "mean": 58.25,
+        "p10": 23.77,
+        "p50": 50.57,
+        "p90": 106.66,
+        "min": 12.08,
+        "max": 182.63
+      }
+    },
+    "Li": {
+      "fit": {
+        "optimiser": {
+          "mean": 41.97,
+          "p10": 37.02,
+          "p50": 42.26,
+          "p90": 47.05,
+          "min": 30.55,
+          "max": 54.83
+        },
+        "greedy": {
+          "mean": 34.96,
+          "p10": 29.05,
+          "p50": 34.39,
+          "p90": 42.82,
+          "min": 26.8,
+          "max": 54.03
+        },
+        "naive": {
+          "mean": 30.45,
+          "p10": 26.47,
+          "p50": 30.09,
+          "p90": 35.04,
+          "min": 21.07,
+          "max": 45.11
+        },
+        "random": {
+          "mean": 25.37,
+          "p10": 21.28,
+          "p50": 25.29,
+          "p90": 29.6,
+          "min": 14.38,
+          "max": 37.1
+        }
+      },
+      "meanGainVsGreedy": 7.01,
+      "beatsGreedyPct": 96.33,
+      "worseThanGreedy": 0,
+      "noStyleJitter": {
+        "fit": {
+          "mean": 42.02,
+          "p10": 37.09,
+          "p50": 42.26,
+          "p90": 47.05,
+          "min": 30.55,
+          "max": 54.83
+        },
+        "meanCostOfJitter": 0.05,
+        "worseThanGreedy": 0,
+        "worseThanNaive": 0
+      },
+      "meanGainVsNaive": 11.52,
+      "meanGainVsRandom": 16.6,
+      "beatsNaivePct": 100,
+      "worseThanNaive": 0,
+      "byYear": {
+        "1": {
+          "n": 111,
+          "optimiser": 39.49,
+          "naive": 30.56
+        },
+        "2": {
+          "n": 100,
+          "optimiser": 42.03,
+          "naive": 30.31
+        },
+        "3": {
+          "n": 89,
+          "optimiser": 44.99,
+          "naive": 30.48
+        }
+      },
+      "keyStats": {
+        "Dig": {
+          "mean": 3.15,
+          "p10": 3,
+          "p50": 3,
+          "p90": 3.5,
+          "min": 2.5,
+          "max": 4
+        },
+        "Pass": {
+          "mean": 2.85,
+          "p10": 2.5,
+          "p50": 2.75,
+          "p90": 3.5,
+          "min": 2,
+          "max": 4
+        },
+        "Speed": {
+          "mean": 3.31,
+          "p10": 3.25,
+          "p50": 3.25,
+          "p90": 3.5,
+          "min": 2.25,
+          "max": 4
+        },
+        "IQ": {
+          "mean": 2.56,
+          "p10": 2.25,
+          "p50": 2.5,
+          "p90": 2.75,
+          "min": 1.75,
+          "max": 3.25
+        },
+        "Stamina": {
+          "mean": 2.71,
+          "p10": 2,
+          "p50": 3,
+          "p90": 3,
+          "min": 2,
+          "max": 4
+        }
+      },
+      "heightCm": {
+        "mean": 175.71,
+        "p10": 166,
+        "p50": 176,
+        "p90": 186,
+        "min": 160,
+        "max": 198
+      },
+      "spikeReachCm": {
+        "mean": 320.13,
+        "p10": 305,
+        "p50": 320.2,
+        "p90": 337.2,
+        "min": 282.6,
+        "max": 350.2
+      },
+      "blockReachCm": {
+        "mean": 306.4,
+        "p10": 292.4,
+        "p50": 305.4,
+        "p90": 320.9,
+        "min": 271.8,
+        "max": 333.6
+      },
+      "abilities": [
+        {
+          "id": "overhand-pass",
+          "name": "Overhand Pass",
+          "boughtPct": 100,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "hustle",
+          "name": "Hustle",
+          "boughtPct": 98,
+          "meanTierOrCount": 3.03
+        },
+        {
+          "id": "block-follow",
+          "name": "Block Follow",
+          "boughtPct": 95,
+          "meanTierOrCount": 2.98
+        },
+        {
+          "id": "mental-fortitude",
+          "name": "Mental Fortitude",
+          "boughtPct": 60,
+          "meanTierOrCount": 2.85
+        },
+        {
+          "id": "rest",
+          "name": "Rest",
+          "boughtPct": 42,
+          "meanTierOrCount": 1.72
+        },
+        {
+          "id": "emergency-setting",
+          "name": "Emergency Setting",
+          "boughtPct": 24.33,
+          "meanTierOrCount": 2.36
+        },
+        {
+          "id": "weight-lifting",
+          "name": "Weight Lifting",
+          "boughtPct": 19.33,
+          "meanTierOrCount": 1.1
+        },
+        {
+          "id": "quick-learner",
+          "name": "Quick Learner",
+          "boughtPct": 12.67,
+          "meanTierOrCount": 1.11
+        },
+        {
+          "id": "footage-maestro",
+          "name": "Footage Maestro",
+          "boughtPct": 6.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "captain-reliability",
+          "name": "Captain Reliability",
+          "boughtPct": 4.33,
+          "meanTierOrCount": 1.85
+        },
+        {
+          "id": "form-reading",
+          "name": "Form Reading",
+          "boughtPct": 1.67,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "training",
+          "name": "Training",
+          "boughtPct": 0.33,
+          "meanTierOrCount": 1
+        },
+        {
+          "id": "game-study",
+          "name": "Game Study",
+          "boughtPct": 0.33,
+          "meanTierOrCount": 1
+        }
+      ],
+      "apUnspent": {
+        "mean": 0.11,
+        "zeroPct": 89,
+        "onePct": 11,
+        "twoPlusPct": 0,
+        "max": 1
+      },
+      "variety": {
+        "distinctAbilitySetsWithTiers": 160,
+        "distinctAbilitySetsIgnoringTiers": 42,
+        "mostCommonSetSharePct": 19.33,
+        "meanJaccardDistance": 0.37,
+        "meanJaccardDistanceSameYear": 0.34,
+        "abilitiesPerBuild": {
+          "mean": 4.65,
+          "p10": 3,
+          "p50": 5,
+          "p90": 6,
+          "min": 2,
+          "max": 7
+        }
+      },
+      "runtimeMs": {
+        "mean": 48.2,
+        "p10": 15.11,
+        "p50": 39.07,
+        "p90": 91.27,
+        "min": 7.35,
+        "max": 223.88
+      }
+    }
+  },
+  "legality": {
+    "optimiserBuilds": 1500,
+    "optimiserIllegal": 0,
+    "baselineBuilds": 4500,
+    "baselineIllegal": 0
+  },
+  "runtimeMs": {
+    "full": {
+      "mean": 64.78,
+      "p10": 23.51,
+      "p50": 53.95,
+      "p90": 122.92,
+      "min": 7.35,
+      "max": 339.8
+    },
+    "fullP95": 148.8,
+    "fast": {
+      "mean": 19.98,
+      "p10": 7.99,
+      "p50": 17.22,
+      "p90": 34.85,
+      "min": 1.94,
+      "max": 86.73
+    },
+    "fastP95": 43.57,
+    "fastEffortFitLoss": {
+      "mean": 0.11,
+      "p10": 0,
+      "p50": 0,
+      "p90": 0.4,
+      "min": -1,
+      "max": 3.7
+    },
+    "fastEffortWorsePct": 19.13
+  },
+  "oracleBeamVsExhaustive": {
+    "cases": 60,
+    "beamOptimal": 60,
+    "maxGap": 0,
+    "meanGap": 0
+  },
+  "oracleAssignmentPerturbation": {
+    "cases": 80,
+    "beaten": 29,
+    "maxGap": 0.9,
+    "meanGapWhenBeaten": 0.06,
+    "samplesPerCase": 150
+  },
+  "deterministic": true,
+  "importCheck": "adoptCharacter accepted 200/200 generated characters; 0 were altered by the app's migrations"
+}

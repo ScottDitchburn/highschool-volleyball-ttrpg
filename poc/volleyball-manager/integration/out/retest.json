@@ -1,0 +1,222 @@
+{
+ "matchesPerPairing": 60,
+ "physicalBefore": {
+  "WS": {
+   "n": 20,
+   "heightCm": 175.7,
+   "min": 162,
+   "max": 190,
+   "spikeReachCm": 326.5,
+   "blockReachCm": 311.8
+  },
+  "MB": {
+   "n": 20,
+   "heightCm": 180.1,
+   "min": 164,
+   "max": 204,
+   "spikeReachCm": 336.6,
+   "blockReachCm": 323.9
+  },
+  "Li": {
+   "n": 10,
+   "heightCm": 170.6,
+   "min": 164,
+   "max": 186,
+   "spikeReachCm": 306.4,
+   "blockReachCm": 293.7
+  },
+  "S": {
+   "n": 10,
+   "heightCm": 175,
+   "min": 168,
+   "max": 182,
+   "spikeReachCm": 315.7,
+   "blockReachCm": 302.5
+  },
+  "OP": {
+   "n": 10,
+   "heightCm": 176.4,
+   "min": 164,
+   "max": 192,
+   "spikeReachCm": 332.2,
+   "blockReachCm": 316.8
+  }
+ },
+ "physicalNow": {
+  "MB": {
+   "n": 20,
+   "heightCm": 199.2,
+   "min": 186,
+   "max": 214,
+   "spikeReachCm": 322.7,
+   "blockReachCm": 313.2
+  },
+  "WS": {
+   "n": 20,
+   "heightCm": 174.7,
+   "min": 164,
+   "max": 184,
+   "spikeReachCm": 324,
+   "blockReachCm": 309.5
+  },
+  "S": {
+   "n": 10,
+   "heightCm": 173.4,
+   "min": 164,
+   "max": 182,
+   "spikeReachCm": 312.1,
+   "blockReachCm": 299.1
+  },
+  "Li": {
+   "n": 10,
+   "heightCm": 172.6,
+   "min": 166,
+   "max": 186,
+   "spikeReachCm": 313.2,
+   "blockReachCm": 299.9
+  },
+  "OP": {
+   "n": 10,
+   "heightCm": 175.8,
+   "min": 164,
+   "max": 180,
+   "spikeReachCm": 334.7,
+   "blockReachCm": 318.8
+  }
+ },
+ "newVsOld": [
+  {
+   "name": "Your School",
+   "archetype": "balanced",
+   "newBuildWinPct": 47.7
+  },
+  {
+   "name": "Tsukikage Academy",
+   "archetype": "iron-wall",
+   "newBuildWinPct": 53.3
+  },
+  {
+   "name": "Tokiwa Commercial",
+   "archetype": "serve-receive",
+   "newBuildWinPct": 41.3
+  },
+  {
+   "name": "Asagiri North",
+   "archetype": "power-offence",
+   "newBuildWinPct": 53.7
+  },
+  {
+   "name": "Aozora High",
+   "archetype": "speed-combination",
+   "newBuildWinPct": 57.7
+  },
+  {
+   "name": "Seiran High",
+   "archetype": "balanced",
+   "newBuildWinPct": 59.3
+  },
+  {
+   "name": "Kumori High",
+   "archetype": "iron-wall",
+   "newBuildWinPct": 56
+  },
+  {
+   "name": "Morino Tech",
+   "archetype": "power-offence",
+   "newBuildWinPct": 48.7
+  },
+  {
+   "name": "Unabara High",
+   "archetype": "speed-combination",
+   "newBuildWinPct": 55
+  },
+  {
+   "name": "Kogarashi Commercial",
+   "archetype": "serve-receive",
+   "newBuildWinPct": 54.7
+  }
+ ],
+ "league": [
+  {
+   "name": "Kogarashi Commercial",
+   "archetype": "serve-receive",
+   "strength": "elite",
+   "rating": 73.1,
+   "winPct": 79.1,
+   "pointShare": 53
+  },
+  {
+   "name": "Asagiri North",
+   "archetype": "power-offence",
+   "strength": "elite",
+   "rating": 74.5,
+   "winPct": 65,
+   "pointShare": 51.7
+  },
+  {
+   "name": "Tokiwa Commercial",
+   "archetype": "serve-receive",
+   "strength": "average",
+   "rating": 64,
+   "winPct": 63.1,
+   "pointShare": 51.6
+  },
+  {
+   "name": "Aozora High",
+   "archetype": "speed-combination",
+   "strength": "strong",
+   "rating": 67.6,
+   "winPct": 61.5,
+   "pointShare": 51.5
+  },
+  {
+   "name": "Your School",
+   "archetype": "balanced",
+   "strength": "average",
+   "rating": 64.2,
+   "winPct": 53.3,
+   "pointShare": 50.3
+  },
+  {
+   "name": "Tsukikage Academy",
+   "archetype": "iron-wall",
+   "strength": "strong",
+   "rating": 64.3,
+   "winPct": 49.8,
+   "pointShare": 49.9
+  },
+  {
+   "name": "Unabara High",
+   "archetype": "speed-combination",
+   "strength": "average",
+   "rating": 64.8,
+   "winPct": 49.6,
+   "pointShare": 50.5
+  },
+  {
+   "name": "Seiran High",
+   "archetype": "balanced",
+   "strength": "average",
+   "rating": 62.2,
+   "winPct": 49.4,
+   "pointShare": 49.9
+  },
+  {
+   "name": "Kumori High",
+   "archetype": "iron-wall",
+   "strength": "below-average",
+   "rating": 52,
+   "winPct": 22.4,
+   "pointShare": 46.9
+  },
+  {
+   "name": "Morino Tech",
+   "archetype": "power-offence",
+   "strength": "weak",
+   "rating": 41.2,
+   "winPct": 6.7,
+   "pointShare": 44
+  }
+ ],
+ "upsetPct": 29.1
+}

@@ -1,0 +1,6588 @@
+{
+  "poolSeed": "user-pool-2026",
+  "quotas": {
+    "S": 2,
+    "WS": 5,
+    "OP": 2,
+    "MB": 4,
+    "Li": 2
+  },
+  "positions": [
+    "S",
+    "WS",
+    "OP",
+    "MB",
+    "Li"
+  ],
+  "note": "rating = fit rescaled per position (50 = average optimised build, 15 per sd). fitMatrix rows follow students[], columns follow positions[].",
+  "fitMatrix": [
+    [
+      76.7,
+      78.6,
+      77.5,
+      79.6,
+      81
+    ],
+    [
+      48.9,
+      47.5,
+      47.6,
+      43.7,
+      46.4
+    ],
+    [
+      42,
+      46,
+      47.1,
+      51.3,
+      30.1
+    ],
+    [
+      27.3,
+      42.8,
+      42.3,
+      45.4,
+      35.8
+    ],
+    [
+      44.8,
+      39.3,
+      41.2,
+      37.5,
+      52.6
+    ],
+    [
+      59.2,
+      56.4,
+      52.1,
+      48.3,
+      64.1
+    ],
+    [
+      52.7,
+      47.7,
+      45.6,
+      42.7,
+      54
+    ],
+    [
+      22.7,
+      28.3,
+      23.7,
+      21.9,
+      23.3
+    ],
+    [
+      21.3,
+      32.2,
+      32.2,
+      30.2,
+      26.5
+    ],
+    [
+      56.8,
+      48.1,
+      49.2,
+      44.5,
+      60.4
+    ],
+    [
+      54.5,
+      52.2,
+      51.3,
+      52,
+      61.6
+    ],
+    [
+      75.9,
+      83.5,
+      84.7,
+      80.8,
+      71.8
+    ],
+    [
+      48.3,
+      46.8,
+      47.3,
+      51.6,
+      49.2
+    ],
+    [
+      59,
+      59,
+      57.5,
+      54.3,
+      59.5
+    ],
+    [
+      36.8,
+      22.9,
+      26.7,
+      25.2,
+      39.3
+    ]
+  ],
+  "students": [
+    {
+      "seed": "user-pool-2026/s01",
+      "name": "Yokozuka Mitsuru",
+      "rolls": {
+        "seed": "user-pool-2026/s01",
+        "physical": [
+          21,
+          21
+        ],
+        "physicalDice": [
+          [
+            9,
+            6,
+            6
+          ],
+          [
+            10,
+            4,
+            7
+          ]
+        ],
+        "chips": [
+          2,
+          2,
+          2.75,
+          3,
+          3.5,
+          3.25,
+          3,
+          4,
+          2.75,
+          3
+        ],
+        "year": 2,
+        "yearBonus": 11,
+        "experienceRoll": 9,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 23,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 76.7,
+        "WS": 78.6,
+        "OP": 77.5,
+        "MB": 79.6,
+        "Li": 81
+      },
+      "fit": {
+        "S": 54.325,
+        "WS": 54.525,
+        "OP": 55.542,
+        "MB": 44.692,
+        "Li": 51.7
+      },
+      "bestAt": "Li",
+      "alsoGoodAt": [
+        "MB",
+        "WS",
+        "OP",
+        "S"
+      ],
+      "suggestedPosition": "MB",
+      "autoBuild": {
+        "position": "MB",
+        "fit": 44.692,
+        "fitBreakdown": {
+          "stats": 32.95,
+          "reach": -5.3577,
+          "abilities": 17.1,
+          "staminaPenalty": 0,
+          "total": 44.6923
+        },
+        "rating": 79.6,
+        "apTotal": 23,
+        "apSpent": 23,
+        "apRemaining": 0,
+        "rationale": [
+          "Both physical rolls are 21: 190 cm tall, 78 cm jump (-8 height modifier).",
+          "Best chips to the Middle Blocker priorities: Block 4.00, Spike 3.50, Speed 3.00, IQ 3.00.",
+          "Put the 3.25 chip on Power (strict priority order gives it 3.00) to unlock Block Breaker.",
+          "Put the 3.00 chip on Stamina (strict priority order gives it 2.75) to unlock Mental Fortitude.",
+          "Abilities (23 AP): Jump Float Serve I, Read Block II, Route Running (MB) III, Hitting Angles I, Tooling the Block I, Block Breaker II, Mental Fortitude I, Captain Reliability II.",
+          "All 23 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s01",
+          "name": "Yokozuka Mitsuru",
+          "number": 0,
+          "position": "MB",
+          "year": 2,
+          "heightCm": 190,
+          "spikeReachCm": 325,
+          "blockReachCm": 313.3,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2.75,
+            "Pass": 2.75,
+            "Dig": 2,
+            "Set": 2,
+            "Block": 4,
+            "Speed": 3,
+            "Power": 3.25,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "abilities": {
+            "jump-float-serve": 1,
+            "read-block": 2,
+            "route-running-mb": 3,
+            "hitting-angles": 1,
+            "tooling-the-block": 1,
+            "block-breaker": 2,
+            "mental-fortitude": 1,
+            "captain-reliability": 2
+          }
+        },
+        "character": {
+          "name": "Yokozuka Mitsuru",
+          "schoolYear": 2,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                9,
+                6,
+                6
+              ],
+              "total": 21
+            },
+            "rollB": {
+              "dice": [
+                10,
+                4,
+                7
+              ],
+              "total": 21
+            }
+          },
+          "physical": {
+            "heightRoll": 21,
+            "verticalRoll": 21,
+            "heightCm": 190,
+            "verticalModifier": -8,
+            "verticalCm": 78
+          },
+          "reaches": {
+            "effectiveHeightCm": 190,
+            "effectiveVerticalCm": 78,
+            "standingReachCm": 247,
+            "spikingReachCm": 325,
+            "blockingReachCm": 313.3,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  1,
+                  3,
+                  2,
+                  2
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  3,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  1,
+                  3,
+                  3,
+                  4
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  2,
+                  3
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  3,
+                  3
+                ],
+                "value": 3.5
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  2,
+                  4
+                ],
+                "value": 3.25
+              },
+              {
+                "dice": [
+                  3,
+                  3,
+                  3,
+                  3
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "value": 4
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  4,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  3,
+                  3,
+                  2,
+                  4
+                ],
+                "value": 3
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3.5,
+            "Serve": 2.75,
+            "Pass": 2.75,
+            "Dig": 2,
+            "Set": 2,
+            "Block": 4,
+            "Speed": 3,
+            "Power": 3.25,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "yearRoll": 2,
+          "experience": {
+            "roll": 9,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 11,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 23,
+            "spent": 23,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s01:MB-1",
+              "abilityId": "jump-float-serve",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s01:MB-2",
+              "abilityId": "read-block",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s01:MB-3",
+              "abilityId": "route-running-mb",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s01:MB-4",
+              "abilityId": "hitting-angles",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s01:MB-5",
+              "abilityId": "tooling-the-block",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s01:MB-6",
+              "abilityId": "block-breaker",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s01:MB-7",
+              "abilityId": "mental-fortitude",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s01:MB-8",
+              "abilityId": "captain-reliability",
+              "tier": 2,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "calm",
+              "loud"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "MB",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s01",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 54.325,
+          "rating": 76.7,
+          "stats": {
+            "Spike": 2,
+            "Serve": 3,
+            "Pass": 2.75,
+            "Dig": 3,
+            "Set": 4,
+            "Block": 2.75,
+            "Speed": 3.25,
+            "Power": 2,
+            "IQ": 3.5,
+            "Stamina": 3
+          },
+          "spikeReachCm": 325,
+          "blockReachCm": 313.3,
+          "abilities": {
+            "jump-float-serve": 2,
+            "athletic-setting": 3,
+            "playcalling": 2,
+            "setting-form": 2,
+            "setter-dumps": 2,
+            "mental-fortitude": 1,
+            "captain-reliability": 2
+          }
+        },
+        "WS": {
+          "fit": 54.525,
+          "rating": 78.6,
+          "stats": {
+            "Spike": 4,
+            "Serve": 2.75,
+            "Pass": 3.5,
+            "Dig": 3,
+            "Set": 2,
+            "Block": 2,
+            "Speed": 2.75,
+            "Power": 3.25,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "spikeReachCm": 325,
+          "blockReachCm": 313.3,
+          "abilities": {
+            "jump-float-serve": 1,
+            "route-running-ws": 2,
+            "backrow-attack": 2,
+            "hitting-angles": 1,
+            "tooling-the-block": 2,
+            "block-breaker": 2,
+            "out-of-system-hitting": 1,
+            "mental-fortitude": 1,
+            "captain-reliability": 1
+          }
+        },
+        "OP": {
+          "fit": 55.542,
+          "rating": 77.5,
+          "stats": {
+            "Spike": 4,
+            "Serve": 3,
+            "Pass": 2,
+            "Dig": 2.75,
+            "Set": 2,
+            "Block": 3.25,
+            "Speed": 2.75,
+            "Power": 3.5,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "spikeReachCm": 325,
+          "blockReachCm": 313.3,
+          "abilities": {
+            "jump-serve": 2,
+            "block-breaker": 2,
+            "backrow-attack": 2,
+            "hitting-angles": 1,
+            "out-of-system-hitting": 1,
+            "tooling-the-block": 2,
+            "mental-fortitude": 1,
+            "captain-reliability": 2
+          }
+        },
+        "Li": {
+          "fit": 51.7,
+          "rating": 81,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.75,
+            "Pass": 3.5,
+            "Dig": 4,
+            "Set": 3,
+            "Block": 2,
+            "Speed": 3.25,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "spikeReachCm": 325,
+          "blockReachCm": 313.3,
+          "abilities": {
+            "form-reading": 1,
+            "hustle": 2,
+            "block-follow": 2,
+            "overhand-pass": 1,
+            "emergency-setting": 2,
+            "mental-fortitude": 2,
+            "captain-reliability": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s02",
+      "name": "Sorabe Nozomu",
+      "rolls": {
+        "seed": "user-pool-2026/s02",
+        "physical": [
+          11,
+          18
+        ],
+        "physicalDice": [
+          [
+            4,
+            5,
+            2
+          ],
+          [
+            7,
+            1,
+            10
+          ]
+        ],
+        "chips": [
+          2.75,
+          2.25,
+          3.25,
+          2.75,
+          2,
+          2.75,
+          2.5,
+          2.75,
+          1.5,
+          2.25
+        ],
+        "year": 2,
+        "yearBonus": 9,
+        "experienceRoll": 13,
+        "experienceBonus": 3,
+        "experienceLabel": "Middle School Starter",
+        "apTotal": 22,
+        "leftHanded": true
+      },
+      "rating": {
+        "S": 48.9,
+        "WS": 47.5,
+        "OP": 47.6,
+        "MB": 43.7,
+        "Li": 46.4
+      },
+      "fit": {
+        "S": 43.759,
+        "WS": 44.039,
+        "OP": 44.3,
+        "MB": 31.827,
+        "Li": 41.12
+      },
+      "bestAt": "S",
+      "alsoGoodAt": [
+        "OP",
+        "WS",
+        "Li"
+      ],
+      "suggestedPosition": "OP",
+      "autoBuild": {
+        "position": "OP",
+        "fit": 44.3,
+        "fitBreakdown": {
+          "stats": 27.125000000000004,
+          "reach": 1.1744999999999979,
+          "abilities": 16,
+          "staminaPenalty": 0,
+          "total": 44.2995
+        },
+        "rating": 47.6,
+        "apTotal": 22,
+        "apSpent": 22,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 11 roll on Height (170 cm) and the 18 on Vertical (no height modifier, 93 cm jump): spike reach 314 cm vs 296.2 cm the other way.",
+          "Best chips to the Opposite priorities: Spike 3.25, Power 2.75, Block 2.75, Serve 2.75.",
+          "Put the 2.75 chip on IQ (strict priority order gives it 2.25) to unlock Tooling the Block.",
+          "Game Study on IQ (2 AP; IQ 2.75 -> 3.00) to unlock Tooling the Block.",
+          "Abilities (20 AP): Jump Float Serve I, Backrow Attack II, Hitting Angles II, Out of System Hitting I, Tooling the Block II, Route Running (WS) II, Left Handed.",
+          "Naturally left-handed (from the seed), so Left Handed was available at creation.",
+          "Stamina ends at 2.00 (chip 2.25).",
+          "All 22 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s02",
+          "name": "Sorabe Nozomu",
+          "number": 0,
+          "position": "OP",
+          "year": 2,
+          "heightCm": 170,
+          "spikeReachCm": 314,
+          "blockReachCm": 300.1,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 2.75,
+            "Pass": 2,
+            "Dig": 2.25,
+            "Set": 1.5,
+            "Block": 2.75,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "abilities": {
+            "game-study": 1,
+            "jump-float-serve": 1,
+            "backrow-attack": 2,
+            "hitting-angles": 2,
+            "out-of-system-hitting": 1,
+            "tooling-the-block": 2,
+            "route-running-ws": 2,
+            "left-handed": 1
+          }
+        },
+        "character": {
+          "name": "Sorabe Nozomu",
+          "schoolYear": 2,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                4,
+                5,
+                2
+              ],
+              "total": 11
+            },
+            "rollB": {
+              "dice": [
+                7,
+                1,
+                10
+              ],
+              "total": 18
+            }
+          },
+          "physical": {
+            "heightRoll": 11,
+            "verticalRoll": 18,
+            "heightCm": 170,
+            "verticalModifier": 0,
+            "verticalCm": 93
+          },
+          "reaches": {
+            "effectiveHeightCm": 170,
+            "effectiveVerticalCm": 93,
+            "standingReachCm": 221,
+            "spikingReachCm": 314,
+            "blockingReachCm": 300.05,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  3,
+                  3,
+                  4,
+                  1
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  4,
+                  1
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  3,
+                  3
+                ],
+                "value": 3.25
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  4,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  2,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  2,
+                  1
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  2,
+                  1
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  2,
+                  1
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  2,
+                  2,
+                  1,
+                  4
+                ],
+                "value": 2.25
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3.25,
+            "Serve": 2.75,
+            "Pass": 2,
+            "Dig": 2.25,
+            "Set": 1.5,
+            "Block": 2.75,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 2.75,
+            "Stamina": 2.25
+          },
+          "yearRoll": 2,
+          "experience": {
+            "roll": 13,
+            "bonus": 3,
+            "label": "Middle School Starter"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 9,
+            "experienceBonus": 3,
+            "levelUpGains": 0,
+            "total": 22,
+            "spent": 22,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s02:OP-1",
+              "abilityId": "game-study",
+              "tier": 0,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s02:OP-2",
+              "abilityId": "jump-float-serve",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s02:OP-3",
+              "abilityId": "backrow-attack",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s02:OP-4",
+              "abilityId": "hitting-angles",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s02:OP-5",
+              "abilityId": "out-of-system-hitting",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s02:OP-6",
+              "abilityId": "tooling-the-block",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s02:OP-7",
+              "abilityId": "route-running-ws",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s02:OP-8",
+              "abilityId": "left-handed",
+              "tier": 0,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "aggressive",
+              "quiet"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "OPP",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s02",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 43.759,
+          "rating": 48.9,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.75,
+            "Pass": 2.25,
+            "Dig": 2.5,
+            "Set": 3.5,
+            "Block": 2.25,
+            "Speed": 2.75,
+            "Power": 1.5,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 314,
+          "blockReachCm": 300.1,
+          "abilities": {
+            "quick-learner": 1,
+            "game-study": 1,
+            "jump-float-serve": 1,
+            "athletic-setting": 2,
+            "playcalling": 2,
+            "setting-form": 2,
+            "setter-dumps": 2
+          }
+        },
+        "WS": {
+          "fit": 44.039,
+          "rating": 47.5,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 2.75,
+            "Pass": 2.75,
+            "Dig": 2.25,
+            "Set": 1.5,
+            "Block": 2,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "spikeReachCm": 314,
+          "blockReachCm": 300.1,
+          "abilities": {
+            "game-study": 1,
+            "jump-float-serve": 1,
+            "route-running-ws": 2,
+            "backrow-attack": 2,
+            "hitting-angles": 2,
+            "tooling-the-block": 2,
+            "out-of-system-hitting": 1,
+            "overhand-pass": 1
+          }
+        },
+        "MB": {
+          "fit": 31.827,
+          "rating": 43.7,
+          "stats": {
+            "Spike": 2.75,
+            "Serve": 2.5,
+            "Pass": 2.25,
+            "Dig": 2,
+            "Set": 1.5,
+            "Block": 3.25,
+            "Speed": 2.75,
+            "Power": 2.75,
+            "IQ": 2.75,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 306.6,
+          "blockReachCm": 298.1,
+          "abilities": {
+            "growth-spurt": 1,
+            "jump-float-serve": 2,
+            "read-block": 3,
+            "route-running-mb": 2
+          }
+        },
+        "Li": {
+          "fit": 41.12,
+          "rating": 46.4,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.25,
+            "Pass": 2.75,
+            "Dig": 3,
+            "Set": 2.5,
+            "Block": 1.5,
+            "Speed": 3.25,
+            "Power": 2.25,
+            "IQ": 2.75,
+            "Stamina": 3
+          },
+          "spikeReachCm": 314,
+          "blockReachCm": 300.1,
+          "abilities": {
+            "quick-learner": 1,
+            "rest": 2,
+            "hustle": 3,
+            "block-follow": 2,
+            "overhand-pass": 1,
+            "mental-fortitude": 3
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s03",
+      "name": "Tsujimura Hinoki",
+      "rolls": {
+        "seed": "user-pool-2026/s03",
+        "physical": [
+          18,
+          25
+        ],
+        "physicalDice": [
+          [
+            7,
+            6,
+            5
+          ],
+          [
+            8,
+            8,
+            9
+          ]
+        ],
+        "chips": [
+          2.5,
+          2.25,
+          3.75,
+          2,
+          2.25,
+          2.5,
+          1.75,
+          2.25,
+          2.25,
+          2.75
+        ],
+        "year": 1,
+        "yearBonus": 0,
+        "experienceRoll": 9,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 12,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 42,
+        "WS": 46,
+        "OP": 47.1,
+        "MB": 51.3,
+        "Li": 30.1
+      },
+      "fit": {
+        "S": 41.135,
+        "WS": 43.519,
+        "OP": 44.142,
+        "MB": 34.547,
+        "Li": 36.154
+      },
+      "bestAt": "MB",
+      "alsoGoodAt": [
+        "OP"
+      ],
+      "suggestedPosition": "MB",
+      "autoBuild": {
+        "position": "MB",
+        "fit": 34.547,
+        "fitBreakdown": {
+          "stats": 27.625000000000007,
+          "reach": -4.177549999999991,
+          "abilities": 11.1,
+          "staminaPenalty": 0,
+          "total": 34.54745000000002
+        },
+        "rating": 51.3,
+        "apTotal": 12,
+        "apSpent": 12,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 25 roll on Height (198 cm) and the 18 on Vertical (-12 height modifier, 57 cm jump): a middle hits quicks and closes blocks on about half a jump, so height wins (198 cm tall vs 184 cm the other way; full-jump block reach 305.9 cm vs 323.4 cm).",
+          "Best chips to the Middle Blocker priorities: Block 3.75, Spike 2.25, Speed 2.75, IQ 2.50.",
+          "Put the 2.50 chip on Serve (strict priority order gives it 2.25) to unlock Jump Float Serve.",
+          "Also shifted chips off strict priority order for a better overall fit: Speed 2.50 -> 2.75, Set 1.75 -> 2.25.",
+          "Abilities (12 AP): Jump Float Serve II, Read Block II, Route Running (MB) III.",
+          "All 12 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s03",
+          "name": "Tsujimura Hinoki",
+          "number": 0,
+          "position": "MB",
+          "year": 1,
+          "heightCm": 198,
+          "spikeReachCm": 314.4,
+          "blockReachCm": 305.9,
+          "stats": {
+            "Spike": 2.25,
+            "Serve": 2.5,
+            "Pass": 2,
+            "Dig": 1.75,
+            "Set": 2.25,
+            "Block": 3.75,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 2.5,
+            "Stamina": 2.25
+          },
+          "abilities": {
+            "jump-float-serve": 2,
+            "read-block": 2,
+            "route-running-mb": 3
+          }
+        },
+        "character": {
+          "name": "Tsujimura Hinoki",
+          "schoolYear": 1,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                7,
+                6,
+                5
+              ],
+              "total": 18
+            },
+            "rollB": {
+              "dice": [
+                8,
+                8,
+                9
+              ],
+              "total": 25
+            }
+          },
+          "physical": {
+            "heightRoll": 25,
+            "verticalRoll": 18,
+            "heightCm": 198,
+            "verticalModifier": -12,
+            "verticalCm": 57
+          },
+          "reaches": {
+            "effectiveHeightCm": 198,
+            "effectiveVerticalCm": 57,
+            "standingReachCm": 257.40000000000003,
+            "spikingReachCm": 314.40000000000003,
+            "blockingReachCm": 305.85,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  3,
+                  2,
+                  2,
+                  3
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  3,
+                  1
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  4,
+                  4
+                ],
+                "value": 3.75
+              },
+              {
+                "dice": [
+                  2,
+                  3,
+                  2,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  3,
+                  3,
+                  2,
+                  1
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  1,
+                  3,
+                  3,
+                  3
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  1,
+                  1
+                ],
+                "value": 1.75
+              },
+              {
+                "dice": [
+                  2,
+                  1,
+                  3,
+                  3
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  3,
+                  2
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  2,
+                  2,
+                  3,
+                  4
+                ],
+                "value": 2.75
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 2.25,
+            "Serve": 2.5,
+            "Pass": 2,
+            "Dig": 1.75,
+            "Set": 2.25,
+            "Block": 3.75,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 2.5,
+            "Stamina": 2.25
+          },
+          "yearRoll": 1,
+          "experience": {
+            "roll": 9,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 0,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 12,
+            "spent": 12,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s03:MB-1",
+              "abilityId": "jump-float-serve",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s03:MB-2",
+              "abilityId": "read-block",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s03:MB-3",
+              "abilityId": "route-running-mb",
+              "tier": 3,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "trusting",
+              "conservative"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "MB",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s03",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 41.135,
+          "rating": 42,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.5,
+            "Pass": 2.25,
+            "Dig": 2.25,
+            "Set": 3.75,
+            "Block": 2.25,
+            "Speed": 2.5,
+            "Power": 1.75,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "spikeReachCm": 338.2,
+          "blockReachCm": 323.4,
+          "abilities": {
+            "game-study": 1,
+            "jump-float-serve": 1,
+            "athletic-setting": 1,
+            "playcalling": 2,
+            "setting-form": 1
+          }
+        },
+        "WS": {
+          "fit": 43.519,
+          "rating": 46,
+          "stats": {
+            "Spike": 3.75,
+            "Serve": 2.75,
+            "Pass": 2.25,
+            "Dig": 2.25,
+            "Set": 1.75,
+            "Block": 2,
+            "Speed": 2.5,
+            "Power": 2.25,
+            "IQ": 2.5,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 338.2,
+          "blockReachCm": 323.4,
+          "abilities": {
+            "jump-float-serve": 2,
+            "route-running-ws": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1,
+            "out-of-system-hitting": 1
+          }
+        },
+        "OP": {
+          "fit": 44.142,
+          "rating": 47.1,
+          "stats": {
+            "Spike": 3.75,
+            "Serve": 2.75,
+            "Pass": 2,
+            "Dig": 2.25,
+            "Set": 1.75,
+            "Block": 2.25,
+            "Speed": 2.5,
+            "Power": 2.25,
+            "IQ": 2.5,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 338.2,
+          "blockReachCm": 323.4,
+          "abilities": {
+            "jump-float-serve": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1,
+            "out-of-system-hitting": 1,
+            "route-running-ws": 2
+          }
+        },
+        "Li": {
+          "fit": 36.154,
+          "rating": 30.1,
+          "stats": {
+            "Spike": 1.75,
+            "Serve": 2.25,
+            "Pass": 2.25,
+            "Dig": 3,
+            "Set": 2.25,
+            "Block": 2,
+            "Speed": 3.75,
+            "Power": 2.25,
+            "IQ": 2.5,
+            "Stamina": 2
+          },
+          "spikeReachCm": 338.2,
+          "blockReachCm": 323.4,
+          "abilities": {
+            "footage-maestro": 1,
+            "hustle": 2,
+            "block-follow": 2,
+            "overhand-pass": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s04",
+      "name": "Tachitani Eiji",
+      "rolls": {
+        "seed": "user-pool-2026/s04",
+        "physical": [
+          18,
+          23
+        ],
+        "physicalDice": [
+          [
+            1,
+            8,
+            9
+          ],
+          [
+            8,
+            10,
+            5
+          ]
+        ],
+        "chips": [
+          2.25,
+          1.75,
+          3,
+          2.5,
+          2.75,
+          3,
+          3,
+          1.75,
+          2.5,
+          2
+        ],
+        "year": 1,
+        "yearBonus": 0,
+        "experienceRoll": 8,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 12,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 27.3,
+        "WS": 42.8,
+        "OP": 42.3,
+        "MB": 45.4,
+        "Li": 35.8
+      },
+      "fit": {
+        "S": 35.565,
+        "WS": 42.454,
+        "OP": 42.343,
+        "MB": 32.43,
+        "Li": 37.886
+      },
+      "bestAt": "MB",
+      "alsoGoodAt": [
+        "WS",
+        "OP"
+      ],
+      "suggestedPosition": "MB",
+      "autoBuild": {
+        "position": "MB",
+        "fit": 32.43,
+        "fitBreakdown": {
+          "stats": 27.750000000000007,
+          "reach": -5.320449999999997,
+          "abilities": 10,
+          "staminaPenalty": 0,
+          "total": 32.429550000000006
+        },
+        "rating": 45.4,
+        "apTotal": 12,
+        "apSpent": 12,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 23 roll on Height (194 cm) and the 18 on Vertical (-10 height modifier, 63 cm jump): a middle hits quicks and closes blocks on about half a jump, so height wins (194 cm tall vs 184 cm the other way; full-jump block reach 305.8 cm vs 318.3 cm).",
+          "Best chips to the Middle Blocker priorities: Block 3.00, Spike 3.00, Speed 3.00, IQ 2.75.",
+          "Footage Maestro on Block (2 AP; Block 3.00 -> 3.25) to unlock Read Block.",
+          "Abilities (10 AP): Jump Float Serve II, Read Block II, Route Running (MB) II.",
+          "Stamina ends at 1.75 (chip 2.25).",
+          "All 12 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s04",
+          "name": "Tachitani Eiji",
+          "number": 0,
+          "position": "MB",
+          "year": 1,
+          "heightCm": 194,
+          "spikeReachCm": 315.2,
+          "blockReachCm": 305.8,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2.5,
+            "Pass": 2,
+            "Dig": 1.75,
+            "Set": 1.75,
+            "Block": 3.25,
+            "Speed": 3,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 1.75
+          },
+          "abilities": {
+            "footage-maestro": 1,
+            "jump-float-serve": 2,
+            "read-block": 2,
+            "route-running-mb": 2
+          }
+        },
+        "character": {
+          "name": "Tachitani Eiji",
+          "schoolYear": 1,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                1,
+                8,
+                9
+              ],
+              "total": 18
+            },
+            "rollB": {
+              "dice": [
+                8,
+                10,
+                5
+              ],
+              "total": 23
+            }
+          },
+          "physical": {
+            "heightRoll": 23,
+            "verticalRoll": 18,
+            "heightCm": 194,
+            "verticalModifier": -10,
+            "verticalCm": 63
+          },
+          "reaches": {
+            "effectiveHeightCm": 194,
+            "effectiveVerticalCm": 63,
+            "standingReachCm": 252.20000000000002,
+            "spikingReachCm": 315.20000000000005,
+            "blockingReachCm": 305.75,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  1,
+                  2,
+                  4,
+                  2
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  3,
+                  1
+                ],
+                "value": 1.75
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  4,
+                  1
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  1,
+                  2
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  2,
+                  4,
+                  1,
+                  4
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  1,
+                  3
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  2,
+                  2
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  1,
+                  3
+                ],
+                "value": 1.75
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  1,
+                  2
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  2,
+                  2
+                ],
+                "value": 2
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3,
+            "Serve": 2.5,
+            "Pass": 2,
+            "Dig": 1.75,
+            "Set": 1.75,
+            "Block": 3,
+            "Speed": 3,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 2.25
+          },
+          "yearRoll": 1,
+          "experience": {
+            "roll": 8,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 0,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 12,
+            "spent": 12,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s04:MB-1",
+              "abilityId": "footage-maestro",
+              "tier": 0,
+              "chooserSelections": {
+                "0": "Block"
+              }
+            },
+            {
+              "uid": "user-pool-2026/s04:MB-2",
+              "abilityId": "jump-float-serve",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s04:MB-3",
+              "abilityId": "read-block",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s04:MB-4",
+              "abilityId": "route-running-mb",
+              "tier": 2,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "energetic",
+              "serious"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "MB",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s04",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 35.565,
+          "rating": 27.3,
+          "stats": {
+            "Spike": 1.75,
+            "Serve": 2.75,
+            "Pass": 2,
+            "Dig": 2.5,
+            "Set": 3.5,
+            "Block": 2.25,
+            "Speed": 3,
+            "Power": 1.75,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "spikeReachCm": 332.2,
+          "blockReachCm": 318.3,
+          "abilities": {
+            "quick-learner": 2,
+            "athletic-setting": 1,
+            "playcalling": 1
+          }
+        },
+        "WS": {
+          "fit": 42.454,
+          "rating": 42.8,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2.5,
+            "Pass": 3,
+            "Dig": 2.25,
+            "Set": 1.75,
+            "Block": 1.75,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "spikeReachCm": 332.2,
+          "blockReachCm": 318.3,
+          "abilities": {
+            "jump-float-serve": 1,
+            "route-running-ws": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1,
+            "tooling-the-block": 2
+          }
+        },
+        "OP": {
+          "fit": 42.343,
+          "rating": 42.3,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2.5,
+            "Pass": 1.75,
+            "Dig": 2,
+            "Set": 1.75,
+            "Block": 2.75,
+            "Speed": 2.5,
+            "Power": 3,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 332.2,
+          "blockReachCm": 318.3,
+          "abilities": {
+            "backrow-attack": 2,
+            "hitting-angles": 1,
+            "tooling-the-block": 2,
+            "route-running-ws": 2
+          }
+        },
+        "Li": {
+          "fit": 37.886,
+          "rating": 35.8,
+          "stats": {
+            "Spike": 1.75,
+            "Serve": 2,
+            "Pass": 3,
+            "Dig": 3,
+            "Set": 2.5,
+            "Block": 1.75,
+            "Speed": 3.25,
+            "Power": 2.25,
+            "IQ": 2.75,
+            "Stamina": 2
+          },
+          "spikeReachCm": 332.2,
+          "blockReachCm": 318.3,
+          "abilities": {
+            "weight-lifting": 1,
+            "hustle": 2,
+            "block-follow": 2,
+            "overhand-pass": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s05",
+      "name": "Akishiro Manabu",
+      "rolls": {
+        "seed": "user-pool-2026/s05",
+        "physical": [
+          12,
+          13
+        ],
+        "physicalDice": [
+          [
+            1,
+            5,
+            6
+          ],
+          [
+            6,
+            6,
+            1
+          ]
+        ],
+        "chips": [
+          2.75,
+          3.25,
+          2.5,
+          1.5,
+          2.75,
+          3,
+          2,
+          2.75,
+          2.25,
+          3.25
+        ],
+        "year": 2,
+        "yearBonus": 5,
+        "experienceRoll": 10,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 17,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 44.8,
+        "WS": 39.3,
+        "OP": 41.2,
+        "MB": 37.5,
+        "Li": 52.6
+      },
+      "fit": {
+        "S": 42.213,
+        "WS": 41.27,
+        "OP": 41.926,
+        "MB": 29.604,
+        "Li": 43.008
+      },
+      "bestAt": "Li",
+      "alsoGoodAt": [],
+      "suggestedPosition": "Li",
+      "autoBuild": {
+        "position": "Li",
+        "fit": 43.008,
+        "fitBreakdown": {
+          "stats": 29.8,
+          "reach": 0.008000000000000115,
+          "abilities": 13.200000000000001,
+          "staminaPenalty": 0,
+          "total": 43.008
+        },
+        "rating": 52.6,
+        "apTotal": 17,
+        "apSpent": 17,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 12 roll on Height (172 cm) and the 13 on Vertical (no height modifier, 78 cm jump): reach barely matters for a libero (spike reach 301.6 cm vs 301.2 cm the other way).",
+          "Best chips to the Libero priorities: Pass 2.75, Dig 3.25, Speed 3.25, IQ 2.75.",
+          "Put the 3.25 chip on Speed (strict priority order gives it 3.00) to unlock Hustle.",
+          "Put the 3.00 chip on Set (strict priority order gives it 2.75) to unlock Emergency Setting.",
+          "Also shifted chips off strict priority order for a better overall fit: Block 1.50 -> 2.00.",
+          "Rest (2 AP) lifts Stamina to 3.00 to unlock Mental Fortitude.",
+          "Abilities (15 AP): Hustle II, Block Follow II, Overhand Pass, Emergency Setting II, Mental Fortitude II.",
+          "Stamina ends at 3.00 (chip 2.75).",
+          "All 17 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s05",
+          "name": "Akishiro Manabu",
+          "number": 0,
+          "position": "Li",
+          "year": 2,
+          "heightCm": 172,
+          "spikeReachCm": 301.6,
+          "blockReachCm": 289.9,
+          "stats": {
+            "Spike": 1.5,
+            "Serve": 2.25,
+            "Pass": 2.75,
+            "Dig": 3.25,
+            "Set": 3,
+            "Block": 2,
+            "Speed": 3.25,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 3
+          },
+          "abilities": {
+            "rest": 1,
+            "hustle": 2,
+            "block-follow": 2,
+            "overhand-pass": 1,
+            "emergency-setting": 2,
+            "mental-fortitude": 2
+          }
+        },
+        "character": {
+          "name": "Akishiro Manabu",
+          "schoolYear": 2,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                1,
+                5,
+                6
+              ],
+              "total": 12
+            },
+            "rollB": {
+              "dice": [
+                6,
+                6,
+                1
+              ],
+              "total": 13
+            }
+          },
+          "physical": {
+            "heightRoll": 12,
+            "verticalRoll": 13,
+            "heightCm": 172,
+            "verticalModifier": 0,
+            "verticalCm": 78
+          },
+          "reaches": {
+            "effectiveHeightCm": 172,
+            "effectiveVerticalCm": 78,
+            "standingReachCm": 223.6,
+            "spikingReachCm": 301.6,
+            "blockingReachCm": 289.9,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  2,
+                  4,
+                  3,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  4,
+                  4
+                ],
+                "value": 3.25
+              },
+              {
+                "dice": [
+                  3,
+                  3,
+                  1,
+                  3
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  1,
+                  2
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  4,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  4,
+                  3
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  2,
+                  1,
+                  3,
+                  2
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  2,
+                  4,
+                  4,
+                  1
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  1,
+                  3,
+                  4
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  4,
+                  4
+                ],
+                "value": 3.25
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 1.5,
+            "Serve": 2.25,
+            "Pass": 2.75,
+            "Dig": 3.25,
+            "Set": 3,
+            "Block": 2,
+            "Speed": 3.25,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 2.75
+          },
+          "yearRoll": 2,
+          "experience": {
+            "roll": 10,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 5,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 17,
+            "spent": 17,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s05:Li-1",
+              "abilityId": "rest",
+              "tier": 0,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s05:Li-2",
+              "abilityId": "hustle",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s05:Li-3",
+              "abilityId": "block-follow",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s05:Li-4",
+              "abilityId": "overhand-pass",
+              "tier": 0,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s05:Li-5",
+              "abilityId": "emergency-setting",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s05:Li-6",
+              "abilityId": "mental-fortitude",
+              "tier": 2,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "attentive",
+              "egotistical"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "Li",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s05",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 42.213,
+          "rating": 44.8,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.75,
+            "Pass": 2.25,
+            "Dig": 2.75,
+            "Set": 3.5,
+            "Block": 2.5,
+            "Speed": 3,
+            "Power": 1.5,
+            "IQ": 3.25,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 301.2,
+          "blockReachCm": 290,
+          "abilities": {
+            "quick-learner": 1,
+            "athletic-setting": 2,
+            "playcalling": 2,
+            "setting-form": 2,
+            "setter-dumps": 1
+          }
+        },
+        "WS": {
+          "fit": 41.27,
+          "rating": 39.3,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 3.25,
+            "Pass": 2.75,
+            "Dig": 2.75,
+            "Set": 1.5,
+            "Block": 2,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 301.6,
+          "blockReachCm": 289.9,
+          "abilities": {
+            "jump-serve": 2,
+            "route-running-ws": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1,
+            "tooling-the-block": 1,
+            "out-of-system-hitting": 1,
+            "overhand-pass": 1
+          }
+        },
+        "OP": {
+          "fit": 41.926,
+          "rating": 41.2,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 3,
+            "Pass": 2,
+            "Dig": 2.25,
+            "Set": 1.5,
+            "Block": 2.75,
+            "Speed": 2.75,
+            "Power": 3.25,
+            "IQ": 2.5,
+            "Stamina": 2.75
+          },
+          "spikeReachCm": 301.6,
+          "blockReachCm": 289.9,
+          "abilities": {
+            "jump-serve": 2,
+            "block-breaker": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1,
+            "out-of-system-hitting": 1,
+            "route-running-ws": 2
+          }
+        },
+        "MB": {
+          "fit": 29.604,
+          "rating": 37.5,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 2.5,
+            "Pass": 2,
+            "Dig": 1.5,
+            "Set": 2.25,
+            "Block": 3.25,
+            "Speed": 2.75,
+            "Power": 2.75,
+            "IQ": 2.75,
+            "Stamina": 3
+          },
+          "spikeReachCm": 301.2,
+          "blockReachCm": 290,
+          "abilities": {
+            "jump-float-serve": 1,
+            "read-block": 3,
+            "route-running-mb": 3,
+            "hitting-angles": 1,
+            "mental-fortitude": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s06",
+      "name": "Yokomiya Ukyo",
+      "rolls": {
+        "seed": "user-pool-2026/s06",
+        "physical": [
+          8,
+          14
+        ],
+        "physicalDice": [
+          [
+            2,
+            5,
+            1
+          ],
+          [
+            7,
+            5,
+            2
+          ]
+        ],
+        "chips": [
+          2.25,
+          2.75,
+          2.75,
+          2.5,
+          3,
+          3,
+          2.5,
+          3,
+          3,
+          3
+        ],
+        "year": 3,
+        "yearBonus": 17,
+        "experienceRoll": 12,
+        "experienceBonus": 3,
+        "experienceLabel": "Middle School Starter",
+        "apTotal": 30,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 59.2,
+        "WS": 56.4,
+        "OP": 52.1,
+        "MB": 48.3,
+        "Li": 64.1
+      },
+      "fit": {
+        "S": 47.689,
+        "WS": 47.038,
+        "OP": 46.004,
+        "MB": 33.486,
+        "Li": 46.539
+      },
+      "bestAt": "Li",
+      "alsoGoodAt": [
+        "S"
+      ],
+      "suggestedPosition": "WS",
+      "autoBuild": {
+        "position": "WS",
+        "fit": 47.038,
+        "fitBreakdown": {
+          "stats": 28.625000000000007,
+          "reach": -1.1866999999999905,
+          "abilities": 19.6,
+          "staminaPenalty": 0,
+          "total": 47.03830000000002
+        },
+        "rating": 56.4,
+        "apTotal": 30,
+        "apSpent": 30,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 8 roll on Height (164 cm) and the 14 on Vertical (+2 height modifier, 87 cm jump): spike reach 300.2 cm vs 288.8 cm the other way.",
+          "Best chips to the Wing Spiker priorities: Spike 3.00, Pass 3.00, Power 2.75, Serve 3.00.",
+          "Put the 3.00 chip on Stamina (strict priority order gives it 2.75) to unlock Mental Fortitude.",
+          "Put the 3.00 chip on IQ (strict priority order gives it 2.50) to unlock Tooling the Block.",
+          "Abilities (30 AP): Jump Serve III, Route Running (WS) III, Backrow Attack II, Hitting Angles III, Tooling the Block III, Overhand Pass, Mental Fortitude II.",
+          "All 30 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s06",
+          "name": "Yokomiya Ukyo",
+          "number": 0,
+          "position": "WS",
+          "year": 3,
+          "heightCm": 164,
+          "spikeReachCm": 300.2,
+          "blockReachCm": 287.2,
+          "stats": {
+            "Spike": 3,
+            "Serve": 3,
+            "Pass": 3,
+            "Dig": 2.75,
+            "Set": 2.25,
+            "Block": 2.5,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "abilities": {
+            "jump-serve": 3,
+            "route-running-ws": 3,
+            "backrow-attack": 2,
+            "hitting-angles": 3,
+            "tooling-the-block": 3,
+            "overhand-pass": 1,
+            "mental-fortitude": 2
+          }
+        },
+        "character": {
+          "name": "Yokomiya Ukyo",
+          "schoolYear": 3,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                2,
+                5,
+                1
+              ],
+              "total": 8
+            },
+            "rollB": {
+              "dice": [
+                7,
+                5,
+                2
+              ],
+              "total": 14
+            }
+          },
+          "physical": {
+            "heightRoll": 8,
+            "verticalRoll": 14,
+            "heightCm": 164,
+            "verticalModifier": 2,
+            "verticalCm": 87
+          },
+          "reaches": {
+            "effectiveHeightCm": 164,
+            "effectiveVerticalCm": 87,
+            "standingReachCm": 213.20000000000002,
+            "spikingReachCm": 300.20000000000005,
+            "blockingReachCm": 287.15000000000003,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  2,
+                  2,
+                  1,
+                  4
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  4,
+                  3
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  2,
+                  4,
+                  3,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  1,
+                  2
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  2,
+                  3,
+                  3,
+                  4
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  4,
+                  4
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  2,
+                  3,
+                  1,
+                  4
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  2,
+                  3
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  2,
+                  4,
+                  2,
+                  4
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  3,
+                  4
+                ],
+                "value": 3
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3,
+            "Serve": 3,
+            "Pass": 3,
+            "Dig": 2.75,
+            "Set": 2.25,
+            "Block": 2.5,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "yearRoll": 3,
+          "experience": {
+            "roll": 12,
+            "bonus": 3,
+            "label": "Middle School Starter"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 17,
+            "experienceBonus": 3,
+            "levelUpGains": 0,
+            "total": 30,
+            "spent": 30,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s06:WS-1",
+              "abilityId": "jump-serve",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s06:WS-2",
+              "abilityId": "route-running-ws",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s06:WS-3",
+              "abilityId": "backrow-attack",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s06:WS-4",
+              "abilityId": "hitting-angles",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s06:WS-5",
+              "abilityId": "tooling-the-block",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s06:WS-6",
+              "abilityId": "overhand-pass",
+              "tier": 0,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s06:WS-7",
+              "abilityId": "mental-fortitude",
+              "tier": 2,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "cheerful",
+              "jealous"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "OH",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s06",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 47.689,
+          "rating": 59.2,
+          "stats": {
+            "Spike": 2.5,
+            "Serve": 3,
+            "Pass": 2.5,
+            "Dig": 2.75,
+            "Set": 3.5,
+            "Block": 2.75,
+            "Speed": 3,
+            "Power": 2.25,
+            "IQ": 3,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 300.2,
+          "blockReachCm": 287.2,
+          "abilities": {
+            "quick-learner": 2,
+            "jump-float-serve": 2,
+            "athletic-setting": 3,
+            "playcalling": 3,
+            "setting-form": 2,
+            "setter-dumps": 2
+          }
+        },
+        "OP": {
+          "fit": 46.004,
+          "rating": 52.1,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 3,
+            "Pass": 2.5,
+            "Dig": 2.5,
+            "Set": 2.25,
+            "Block": 3,
+            "Speed": 2.75,
+            "Power": 3,
+            "IQ": 3,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 300.2,
+          "blockReachCm": 287.2,
+          "abilities": {
+            "quick-learner": 1,
+            "jump-serve": 3,
+            "backrow-attack": 2,
+            "hitting-angles": 3,
+            "out-of-system-hitting": 2,
+            "tooling-the-block": 2,
+            "route-running-ws": 2
+          }
+        },
+        "MB": {
+          "fit": 33.486,
+          "rating": 48.3,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2.75,
+            "Pass": 2.5,
+            "Dig": 2.5,
+            "Set": 2.25,
+            "Block": 3.25,
+            "Speed": 3,
+            "Power": 3,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 299.2,
+          "blockReachCm": 290.2,
+          "abilities": {
+            "footage-maestro": 1,
+            "growth-spurt": 1,
+            "jump-float-serve": 2,
+            "read-block": 3,
+            "route-running-mb": 3,
+            "hitting-angles": 1,
+            "tooling-the-block": 1
+          }
+        },
+        "Li": {
+          "fit": 46.539,
+          "rating": 64.1,
+          "stats": {
+            "Spike": 2.5,
+            "Serve": 2.5,
+            "Pass": 3,
+            "Dig": 3,
+            "Set": 3,
+            "Block": 2.25,
+            "Speed": 3.25,
+            "Power": 2.75,
+            "IQ": 2.75,
+            "Stamina": 3
+          },
+          "spikeReachCm": 300.2,
+          "blockReachCm": 287.2,
+          "abilities": {
+            "weight-lifting": 1,
+            "rest": 2,
+            "hustle": 3,
+            "block-follow": 4,
+            "overhand-pass": 1,
+            "emergency-setting": 2,
+            "mental-fortitude": 3
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s07",
+      "name": "Amaoka Taiga",
+      "rolls": {
+        "seed": "user-pool-2026/s07",
+        "physical": [
+          16,
+          7
+        ],
+        "physicalDice": [
+          [
+            2,
+            8,
+            6
+          ],
+          [
+            2,
+            4,
+            1
+          ]
+        ],
+        "chips": [
+          2.75,
+          2,
+          3,
+          3,
+          2.75,
+          2,
+          2.25,
+          2.25,
+          3,
+          2.25
+        ],
+        "year": 3,
+        "yearBonus": 15,
+        "experienceRoll": 10,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 27,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 52.7,
+        "WS": 47.7,
+        "OP": 45.6,
+        "MB": 42.7,
+        "Li": 54
+      },
+      "fit": {
+        "S": 45.199,
+        "WS": 44.091,
+        "OP": 43.553,
+        "MB": 31.46,
+        "Li": 43.458
+      },
+      "bestAt": "Li",
+      "alsoGoodAt": [
+        "S"
+      ],
+      "suggestedPosition": "WS",
+      "autoBuild": {
+        "position": "WS",
+        "fit": 44.091,
+        "fitBreakdown": {
+          "stats": 26.425,
+          "reach": -0.033599999999999144,
+          "abilities": 17.7,
+          "staminaPenalty": 0,
+          "total": 44.0914
+        },
+        "rating": 47.7,
+        "apTotal": 27,
+        "apSpent": 26,
+        "apRemaining": 1,
+        "rationale": [
+          "Put the 7 roll on Height (162 cm) and the 16 on Vertical (+3 height modifier, 96 cm jump): spike reach 306.6 cm vs 285 cm the other way.",
+          "Best chips to the Wing Spiker priorities: Spike 3.00, Pass 2.75, Power 2.25, Serve 3.00.",
+          "Put the 3.00 chip on Serve (strict priority order gives it 2.75) to unlock Jump Serve.",
+          "Put the 2.75 chip on Speed (strict priority order gives it 2.25) to unlock Route Running (WS).",
+          "Put the 3.00 chip on IQ (strict priority order gives it 2.00) to unlock Route Running (WS), Tooling the Block.",
+          "Abilities (26 AP): Jump Serve III, Route Running (WS) III, Backrow Attack II, Hitting Angles III, Tooling the Block II, Overhand Pass.",
+          "1 of 27 AP left unspent: nothing worthwhile costs 1 AP or less."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s07",
+          "name": "Amaoka Taiga",
+          "number": 0,
+          "position": "WS",
+          "year": 3,
+          "heightCm": 162,
+          "spikeReachCm": 306.6,
+          "blockReachCm": 292.2,
+          "stats": {
+            "Spike": 3,
+            "Serve": 3,
+            "Pass": 2.75,
+            "Dig": 2.25,
+            "Set": 2,
+            "Block": 2,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "abilities": {
+            "jump-serve": 3,
+            "route-running-ws": 3,
+            "backrow-attack": 2,
+            "hitting-angles": 3,
+            "tooling-the-block": 2,
+            "overhand-pass": 1
+          }
+        },
+        "character": {
+          "name": "Amaoka Taiga",
+          "schoolYear": 3,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                2,
+                8,
+                6
+              ],
+              "total": 16
+            },
+            "rollB": {
+              "dice": [
+                2,
+                4,
+                1
+              ],
+              "total": 7
+            }
+          },
+          "physical": {
+            "heightRoll": 7,
+            "verticalRoll": 16,
+            "heightCm": 162,
+            "verticalModifier": 3,
+            "verticalCm": 96
+          },
+          "reaches": {
+            "effectiveHeightCm": 162,
+            "effectiveVerticalCm": 96,
+            "standingReachCm": 210.6,
+            "spikingReachCm": 306.6,
+            "blockingReachCm": 292.2,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  4,
+                  2,
+                  3,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  1,
+                  2,
+                  4
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  3,
+                  3,
+                  4,
+                  2
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  2,
+                  3,
+                  4,
+                  3
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  3,
+                  3,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  4,
+                  1
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  3,
+                  2
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  4,
+                  2,
+                  4,
+                  2
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  1,
+                  3
+                ],
+                "value": 2.25
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3,
+            "Serve": 3,
+            "Pass": 2.75,
+            "Dig": 2.25,
+            "Set": 2,
+            "Block": 2,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "yearRoll": 3,
+          "experience": {
+            "roll": 10,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 15,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 27,
+            "spent": 26,
+            "remaining": 1
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s07:WS-1",
+              "abilityId": "jump-serve",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s07:WS-2",
+              "abilityId": "route-running-ws",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s07:WS-3",
+              "abilityId": "backrow-attack",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s07:WS-4",
+              "abilityId": "hitting-angles",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s07:WS-5",
+              "abilityId": "tooling-the-block",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s07:WS-6",
+              "abilityId": "overhand-pass",
+              "tier": 0,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "attentive",
+              "goofball"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "OH",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s07",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 45.199,
+          "rating": 52.7,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.75,
+            "Pass": 2.25,
+            "Dig": 2.25,
+            "Set": 3.5,
+            "Block": 2.25,
+            "Speed": 3,
+            "Power": 2,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 306.6,
+          "blockReachCm": 292.2,
+          "abilities": {
+            "quick-learner": 2,
+            "jump-float-serve": 2,
+            "athletic-setting": 3,
+            "playcalling": 2,
+            "setting-form": 2,
+            "setter-dumps": 2
+          }
+        },
+        "OP": {
+          "fit": 43.553,
+          "rating": 45.6,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 3,
+            "Pass": 2,
+            "Dig": 2.25,
+            "Set": 2,
+            "Block": 2.25,
+            "Speed": 2.75,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "spikeReachCm": 306.6,
+          "blockReachCm": 292.2,
+          "abilities": {
+            "quick-learner": 1,
+            "jump-serve": 2,
+            "backrow-attack": 2,
+            "hitting-angles": 3,
+            "out-of-system-hitting": 2,
+            "tooling-the-block": 2,
+            "route-running-ws": 1
+          }
+        },
+        "MB": {
+          "fit": 31.46,
+          "rating": 42.7,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2.75,
+            "Pass": 2,
+            "Dig": 2,
+            "Set": 2.25,
+            "Block": 3.25,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 3,
+            "Stamina": 1.75
+          },
+          "spikeReachCm": 295.4,
+          "blockReachCm": 287.8,
+          "abilities": {
+            "footage-maestro": 1,
+            "growth-spurt": 1,
+            "jump-float-serve": 2,
+            "read-block": 2,
+            "route-running-mb": 3,
+            "hitting-angles": 1,
+            "tooling-the-block": 1
+          }
+        },
+        "Li": {
+          "fit": 43.458,
+          "rating": 54,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.25,
+            "Pass": 2.75,
+            "Dig": 3,
+            "Set": 3,
+            "Block": 2,
+            "Speed": 3.25,
+            "Power": 2.25,
+            "IQ": 2.25,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 306.6,
+          "blockReachCm": 292.2,
+          "abilities": {
+            "weight-lifting": 1,
+            "hustle": 4,
+            "block-follow": 4,
+            "overhand-pass": 1,
+            "emergency-setting": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s08",
+      "name": "Momokura Shota",
+      "rolls": {
+        "seed": "user-pool-2026/s08",
+        "physical": [
+          5,
+          15
+        ],
+        "physicalDice": [
+          [
+            3,
+            1,
+            1
+          ],
+          [
+            7,
+            7,
+            1
+          ]
+        ],
+        "chips": [
+          2.75,
+          2.5,
+          1.75,
+          2.25,
+          2.75,
+          2.5,
+          2.75,
+          2.75,
+          2,
+          1.25
+        ],
+        "year": 2,
+        "yearBonus": 8,
+        "experienceRoll": 5,
+        "experienceBonus": 1,
+        "experienceLabel": "Recreational Player",
+        "apTotal": 19,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 22.7,
+        "WS": 28.3,
+        "OP": 23.7,
+        "MB": 21.9,
+        "Li": 23.3
+      },
+      "fit": {
+        "S": 33.781,
+        "WS": 37.559,
+        "OP": 35.355,
+        "MB": 23.992,
+        "Li": 34.072
+      },
+      "bestAt": "WS",
+      "alsoGoodAt": [
+        "OP",
+        "Li"
+      ],
+      "suggestedPosition": "WS",
+      "autoBuild": {
+        "position": "WS",
+        "fit": 37.559,
+        "fitBreakdown": {
+          "stats": 25.075000000000003,
+          "reach": -0.5159000000000036,
+          "abilities": 13,
+          "staminaPenalty": 0,
+          "total": 37.5591
+        },
+        "rating": 28.3,
+        "apTotal": 19,
+        "apSpent": 19,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 5 roll on Height (158 cm) and the 15 on Vertical (+5 height modifier, 99 cm jump): spike reach 304.4 cm vs 279.4 cm the other way.",
+          "Best chips to the Wing Spiker priorities: Spike 2.75, Pass 2.75, Power 2.75, Serve 2.50.",
+          "Put the 2.75 chip on IQ (strict priority order gives it 1.75) to unlock Route Running (WS), Tooling the Block.",
+          "Game Study on IQ (2 AP; IQ 2.75 -> 3.00) to unlock Tooling the Block.",
+          "Abilities (17 AP): Jump Float Serve II, Route Running (WS) III, Backrow Attack II, Tooling the Block II, Overhand Pass.",
+          "Stamina ends at 2.00 (chip 2.25).",
+          "All 19 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s08",
+          "name": "Momokura Shota",
+          "number": 0,
+          "position": "WS",
+          "year": 2,
+          "heightCm": 158,
+          "spikeReachCm": 304.4,
+          "blockReachCm": 289.6,
+          "stats": {
+            "Spike": 2.75,
+            "Serve": 2.5,
+            "Pass": 2.75,
+            "Dig": 2,
+            "Set": 1.25,
+            "Block": 1.75,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "abilities": {
+            "game-study": 1,
+            "jump-float-serve": 2,
+            "route-running-ws": 3,
+            "backrow-attack": 2,
+            "tooling-the-block": 2,
+            "overhand-pass": 1
+          }
+        },
+        "character": {
+          "name": "Momokura Shota",
+          "schoolYear": 2,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                3,
+                1,
+                1
+              ],
+              "total": 5
+            },
+            "rollB": {
+              "dice": [
+                7,
+                7,
+                1
+              ],
+              "total": 15
+            }
+          },
+          "physical": {
+            "heightRoll": 5,
+            "verticalRoll": 15,
+            "heightCm": 158,
+            "verticalModifier": 5,
+            "verticalCm": 99
+          },
+          "reaches": {
+            "effectiveHeightCm": 158,
+            "effectiveVerticalCm": 99,
+            "standingReachCm": 205.4,
+            "spikingReachCm": 304.4,
+            "blockingReachCm": 289.55,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  4,
+                  1,
+                  3,
+                  3
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  2,
+                  2,
+                  4,
+                  2
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  1,
+                  3,
+                  1,
+                  2
+                ],
+                "value": 1.75
+              },
+              {
+                "dice": [
+                  2,
+                  2,
+                  2,
+                  3
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  1,
+                  3,
+                  4,
+                  3
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  2,
+                  3
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  2,
+                  2,
+                  4,
+                  3
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  4,
+                  2,
+                  4
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  2,
+                  3,
+                  1,
+                  2
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  2,
+                  1,
+                  1,
+                  1
+                ],
+                "value": 1.25
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 2.75,
+            "Serve": 2.5,
+            "Pass": 2.75,
+            "Dig": 2,
+            "Set": 1.25,
+            "Block": 1.75,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 2.75,
+            "Stamina": 2.25
+          },
+          "yearRoll": 2,
+          "experience": {
+            "roll": 5,
+            "bonus": 1,
+            "label": "Recreational Player"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 8,
+            "experienceBonus": 1,
+            "levelUpGains": 0,
+            "total": 19,
+            "spent": 19,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s08:WS-1",
+              "abilityId": "game-study",
+              "tier": 0,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s08:WS-2",
+              "abilityId": "jump-float-serve",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s08:WS-3",
+              "abilityId": "route-running-ws",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s08:WS-4",
+              "abilityId": "backrow-attack",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s08:WS-5",
+              "abilityId": "tooling-the-block",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s08:WS-6",
+              "abilityId": "overhand-pass",
+              "tier": 0,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "happy",
+              "jealous"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "OH",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s08",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 33.781,
+          "rating": 22.7,
+          "stats": {
+            "Spike": 1.75,
+            "Serve": 2.5,
+            "Pass": 2,
+            "Dig": 2.5,
+            "Set": 3.5,
+            "Block": 2.25,
+            "Speed": 2.75,
+            "Power": 1.25,
+            "IQ": 2.75,
+            "Stamina": 2
+          },
+          "spikeReachCm": 304.4,
+          "blockReachCm": 289.6,
+          "abilities": {
+            "quick-learner": 3,
+            "athletic-setting": 2,
+            "setting-form": 2
+          }
+        },
+        "OP": {
+          "fit": 35.355,
+          "rating": 23.7,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2.75,
+            "Pass": 1.75,
+            "Dig": 2,
+            "Set": 1.25,
+            "Block": 2.75,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 2.5,
+            "Stamina": 2
+          },
+          "spikeReachCm": 304.4,
+          "blockReachCm": 289.6,
+          "abilities": {
+            "quick-learner": 1,
+            "jump-float-serve": 1,
+            "backrow-attack": 2,
+            "hitting-angles": 3,
+            "route-running-ws": 2
+          }
+        },
+        "MB": {
+          "fit": 23.992,
+          "rating": 21.9,
+          "stats": {
+            "Spike": 2.75,
+            "Serve": 2.5,
+            "Pass": 1.75,
+            "Dig": 1.25,
+            "Set": 2,
+            "Block": 3.25,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 2.5,
+            "Stamina": 1.75
+          },
+          "spikeReachCm": 279.4,
+          "blockReachCm": 272.2,
+          "abilities": {
+            "footage-maestro": 2,
+            "jump-float-serve": 2,
+            "read-block": 3,
+            "route-running-mb": 3
+          }
+        },
+        "Li": {
+          "fit": 34.072,
+          "rating": 23.3,
+          "stats": {
+            "Spike": 1.75,
+            "Serve": 2,
+            "Pass": 2.75,
+            "Dig": 2.75,
+            "Set": 2.5,
+            "Block": 1.25,
+            "Speed": 3.25,
+            "Power": 2.25,
+            "IQ": 2.75,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 304.4,
+          "blockReachCm": 289.6,
+          "abilities": {
+            "weight-lifting": 2,
+            "rest": 3,
+            "hustle": 3,
+            "overhand-pass": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s09",
+      "name": "Fuyukura Hikaru",
+      "rolls": {
+        "seed": "user-pool-2026/s09",
+        "physical": [
+          12,
+          22
+        ],
+        "physicalDice": [
+          [
+            4,
+            6,
+            2
+          ],
+          [
+            7,
+            10,
+            5
+          ]
+        ],
+        "chips": [
+          3,
+          1.5,
+          2.25,
+          2.25,
+          3,
+          1.5,
+          2,
+          2,
+          2.5,
+          2.25
+        ],
+        "year": 1,
+        "yearBonus": 0,
+        "experienceRoll": 9,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 12,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 21.3,
+        "WS": 32.2,
+        "OP": 32.2,
+        "MB": 30.2,
+        "Li": 26.5
+      },
+      "fit": {
+        "S": 33.283,
+        "WS": 38.89,
+        "OP": 38.522,
+        "MB": 26.972,
+        "Li": 35.043
+      },
+      "bestAt": "WS",
+      "alsoGoodAt": [
+        "OP",
+        "MB"
+      ],
+      "suggestedPosition": "WS",
+      "autoBuild": {
+        "position": "WS",
+        "fit": 38.89,
+        "fitBreakdown": {
+          "stats": 23.85,
+          "reach": 4.239500000000003,
+          "abilities": 10.8,
+          "staminaPenalty": 0,
+          "total": 38.889500000000005
+        },
+        "rating": 32.2,
+        "apTotal": 12,
+        "apSpent": 12,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 12 roll on Height (172 cm) and the 22 on Vertical (no height modifier, 105 cm jump): spike reach 328.6 cm vs 297.6 cm the other way.",
+          "Best chips to the Wing Spiker priorities: Spike 3.00, Pass 2.25, Power 2.25, Serve 2.00.",
+          "Put the 2.50 chip on Speed (strict priority order gives it 2.25) to unlock Route Running (WS).",
+          "Put the 3.00 chip on IQ (strict priority order gives it 1.50) to unlock Route Running (WS), Tooling the Block.",
+          "Abilities (12 AP): Route Running (WS) II, Backrow Attack II, Hitting Angles I, Tooling the Block II.",
+          "All 12 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s09",
+          "name": "Fuyukura Hikaru",
+          "number": 0,
+          "position": "WS",
+          "year": 1,
+          "heightCm": 172,
+          "spikeReachCm": 328.6,
+          "blockReachCm": 312.9,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2,
+            "Pass": 2.25,
+            "Dig": 2.25,
+            "Set": 1.5,
+            "Block": 1.5,
+            "Speed": 2.5,
+            "Power": 2.25,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "abilities": {
+            "route-running-ws": 2,
+            "backrow-attack": 2,
+            "hitting-angles": 1,
+            "tooling-the-block": 2
+          }
+        },
+        "character": {
+          "name": "Fuyukura Hikaru",
+          "schoolYear": 1,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                4,
+                6,
+                2
+              ],
+              "total": 12
+            },
+            "rollB": {
+              "dice": [
+                7,
+                10,
+                5
+              ],
+              "total": 22
+            }
+          },
+          "physical": {
+            "heightRoll": 12,
+            "verticalRoll": 22,
+            "heightCm": 172,
+            "verticalModifier": 0,
+            "verticalCm": 105
+          },
+          "reaches": {
+            "effectiveHeightCm": 172,
+            "effectiveVerticalCm": 105,
+            "standingReachCm": 223.6,
+            "spikingReachCm": 328.6,
+            "blockingReachCm": 312.85,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  3,
+                  4,
+                  2,
+                  3
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  2,
+                  1
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  1,
+                  1
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  1,
+                  4,
+                  2,
+                  2
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  2,
+                  3
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  1,
+                  1
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  1,
+                  1,
+                  3,
+                  3
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  2,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  4,
+                  2,
+                  1,
+                  3
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  1,
+                  3,
+                  2,
+                  3
+                ],
+                "value": 2.25
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3,
+            "Serve": 2,
+            "Pass": 2.25,
+            "Dig": 2.25,
+            "Set": 1.5,
+            "Block": 1.5,
+            "Speed": 2.5,
+            "Power": 2.25,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "yearRoll": 1,
+          "experience": {
+            "roll": 9,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 0,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 12,
+            "spent": 12,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s09:WS-1",
+              "abilityId": "route-running-ws",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s09:WS-2",
+              "abilityId": "backrow-attack",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s09:WS-3",
+              "abilityId": "hitting-angles",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s09:WS-4",
+              "abilityId": "tooling-the-block",
+              "tier": 2,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "obedient",
+              "crazy"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "OH",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s09",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 33.283,
+          "rating": 21.3,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.5,
+            "Pass": 1.5,
+            "Dig": 2.25,
+            "Set": 3.25,
+            "Block": 2,
+            "Speed": 2.25,
+            "Power": 1.5,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "spikeReachCm": 328.6,
+          "blockReachCm": 312.9,
+          "abilities": {
+            "quick-learner": 1,
+            "jump-float-serve": 1,
+            "setting-form": 2,
+            "setter-dumps": 2
+          }
+        },
+        "OP": {
+          "fit": 38.522,
+          "rating": 32.2,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2.25,
+            "Pass": 1.5,
+            "Dig": 2,
+            "Set": 1.5,
+            "Block": 2.25,
+            "Speed": 2.5,
+            "Power": 2.25,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "spikeReachCm": 328.6,
+          "blockReachCm": 312.9,
+          "abilities": {
+            "backrow-attack": 1,
+            "hitting-angles": 2,
+            "tooling-the-block": 2,
+            "route-running-ws": 2
+          }
+        },
+        "MB": {
+          "fit": 26.972,
+          "rating": 30.2,
+          "stats": {
+            "Spike": 2.25,
+            "Serve": 2,
+            "Pass": 1.5,
+            "Dig": 2,
+            "Set": 1.5,
+            "Block": 3.25,
+            "Speed": 3,
+            "Power": 2.25,
+            "IQ": 2.5,
+            "Stamina": 1.75
+          },
+          "spikeReachCm": 297.6,
+          "blockReachCm": 290.4,
+          "abilities": {
+            "footage-maestro": 1,
+            "read-block": 3,
+            "route-running-mb": 2
+          }
+        },
+        "Li": {
+          "fit": 35.043,
+          "rating": 26.5,
+          "stats": {
+            "Spike": 1.5,
+            "Serve": 2,
+            "Pass": 2.25,
+            "Dig": 3,
+            "Set": 2.25,
+            "Block": 1.5,
+            "Speed": 3.25,
+            "Power": 2,
+            "IQ": 2.25,
+            "Stamina": 2
+          },
+          "spikeReachCm": 328.6,
+          "blockReachCm": 312.9,
+          "abilities": {
+            "weight-lifting": 1,
+            "hustle": 2,
+            "block-follow": 2,
+            "overhand-pass": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s10",
+      "name": "Amagawa Toma",
+      "rolls": {
+        "seed": "user-pool-2026/s10",
+        "physical": [
+          11,
+          15
+        ],
+        "physicalDice": [
+          [
+            5,
+            5,
+            1
+          ],
+          [
+            7,
+            7,
+            1
+          ]
+        ],
+        "chips": [
+          2.5,
+          2.75,
+          3,
+          2.75,
+          2.5,
+          1.5,
+          1.5,
+          3.5,
+          3.5,
+          1.25
+        ],
+        "year": 2,
+        "yearBonus": 9,
+        "experienceRoll": 9,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 21,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 56.8,
+        "WS": 48.1,
+        "OP": 49.2,
+        "MB": 44.5,
+        "Li": 60.4
+      },
+      "fit": {
+        "S": 46.766,
+        "WS": 44.241,
+        "OP": 44.901,
+        "MB": 32.103,
+        "Li": 45.412
+      },
+      "bestAt": "Li",
+      "alsoGoodAt": [
+        "S"
+      ],
+      "suggestedPosition": "S",
+      "autoBuild": {
+        "position": "S",
+        "fit": 46.766,
+        "fitBreakdown": {
+          "stats": 29.050000000000004,
+          "reach": -0.7844000000000004,
+          "abilities": 18.5,
+          "staminaPenalty": 0,
+          "total": 46.765600000000006
+        },
+        "rating": 56.8,
+        "apTotal": 21,
+        "apSpent": 21,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 11 roll on Height (170 cm) and the 15 on Vertical (no height modifier, 84 cm jump): block reach 292.4 cm vs 287.5 cm the other way.",
+          "Best chips to the Setter priorities: Set 3.50, IQ 3.50, Speed 2.75, Serve 2.75.",
+          "Put the 3.00 chip on Stamina (strict priority order gives it 2.75) to unlock Mental Fortitude.",
+          "Put the 2.50 chip on Spike (strict priority order gives it 1.50) to unlock Setter Dumps.",
+          "Abilities (21 AP): Jump Float Serve II, Athletic Setting II, Playcalling III, Setting Form II, Setter Dumps II, Mental Fortitude I.",
+          "All 21 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s10",
+          "name": "Amagawa Toma",
+          "number": 0,
+          "position": "S",
+          "year": 2,
+          "heightCm": 170,
+          "spikeReachCm": 305,
+          "blockReachCm": 292.4,
+          "stats": {
+            "Spike": 2.5,
+            "Serve": 2.75,
+            "Pass": 1.5,
+            "Dig": 2.5,
+            "Set": 3.5,
+            "Block": 1.5,
+            "Speed": 2.75,
+            "Power": 1.25,
+            "IQ": 3.5,
+            "Stamina": 3
+          },
+          "abilities": {
+            "jump-float-serve": 2,
+            "athletic-setting": 2,
+            "playcalling": 3,
+            "setting-form": 2,
+            "setter-dumps": 2,
+            "mental-fortitude": 1
+          }
+        },
+        "character": {
+          "name": "Amagawa Toma",
+          "schoolYear": 2,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                5,
+                5,
+                1
+              ],
+              "total": 11
+            },
+            "rollB": {
+              "dice": [
+                7,
+                7,
+                1
+              ],
+              "total": 15
+            }
+          },
+          "physical": {
+            "heightRoll": 11,
+            "verticalRoll": 15,
+            "heightCm": 170,
+            "verticalModifier": 0,
+            "verticalCm": 84
+          },
+          "reaches": {
+            "effectiveHeightCm": 170,
+            "effectiveVerticalCm": 84,
+            "standingReachCm": 221,
+            "spikingReachCm": 305,
+            "blockingReachCm": 292.4,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  3,
+                  4,
+                  2,
+                  1
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  4,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  2,
+                  2
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  4,
+                  4
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  4,
+                  3,
+                  2
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  2,
+                  2,
+                  1,
+                  1
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  2,
+                  1,
+                  1,
+                  2
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  3,
+                  4
+                ],
+                "value": 3.5
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  3,
+                  4
+                ],
+                "value": 3.5
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  1,
+                  1
+                ],
+                "value": 1.25
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 2.5,
+            "Serve": 2.75,
+            "Pass": 1.5,
+            "Dig": 2.5,
+            "Set": 3.5,
+            "Block": 1.5,
+            "Speed": 2.75,
+            "Power": 1.25,
+            "IQ": 3.5,
+            "Stamina": 3
+          },
+          "yearRoll": 2,
+          "experience": {
+            "roll": 9,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 9,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 21,
+            "spent": 21,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s10:S-1",
+              "abilityId": "jump-float-serve",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s10:S-2",
+              "abilityId": "athletic-setting",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s10:S-3",
+              "abilityId": "playcalling",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s10:S-4",
+              "abilityId": "setting-form",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s10:S-5",
+              "abilityId": "setter-dumps",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s10:S-6",
+              "abilityId": "mental-fortitude",
+              "tier": 1,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "nonchalant",
+              "aggressive"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "S",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s10",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "WS": {
+          "fit": 44.241,
+          "rating": 48.1,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2.75,
+            "Pass": 2.75,
+            "Dig": 1.5,
+            "Set": 1.25,
+            "Block": 1.5,
+            "Speed": 2.5,
+            "Power": 3.5,
+            "IQ": 3,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 305,
+          "blockReachCm": 292.4,
+          "abilities": {
+            "jump-float-serve": 2,
+            "route-running-ws": 2,
+            "backrow-attack": 2,
+            "hitting-angles": 1,
+            "tooling-the-block": 2,
+            "block-breaker": 2,
+            "out-of-system-hitting": 1
+          }
+        },
+        "OP": {
+          "fit": 44.901,
+          "rating": 49.2,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 3,
+            "Pass": 1.5,
+            "Dig": 1.5,
+            "Set": 1.25,
+            "Block": 2.75,
+            "Speed": 2.5,
+            "Power": 3.5,
+            "IQ": 2.5,
+            "Stamina": 2.75
+          },
+          "spikeReachCm": 305,
+          "blockReachCm": 292.4,
+          "abilities": {
+            "jump-serve": 2,
+            "block-breaker": 2,
+            "backrow-attack": 2,
+            "hitting-angles": 2,
+            "out-of-system-hitting": 1,
+            "route-running-ws": 2
+          }
+        },
+        "MB": {
+          "fit": 32.103,
+          "rating": 44.5,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2.5,
+            "Pass": 1.5,
+            "Dig": 1.25,
+            "Set": 1.5,
+            "Block": 4,
+            "Speed": 3,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 1.75
+          },
+          "spikeReachCm": 297.4,
+          "blockReachCm": 287.5,
+          "abilities": {
+            "footage-maestro": 2,
+            "jump-float-serve": 2,
+            "read-block": 2,
+            "route-running-mb": 3,
+            "hitting-angles": 1,
+            "captain-reliability": 2
+          }
+        },
+        "Li": {
+          "fit": 45.412,
+          "rating": 60.4,
+          "stats": {
+            "Spike": 1.5,
+            "Serve": 1.5,
+            "Pass": 2.75,
+            "Dig": 3.5,
+            "Set": 3,
+            "Block": 1.25,
+            "Speed": 3.5,
+            "Power": 2.5,
+            "IQ": 2.5,
+            "Stamina": 3
+          },
+          "spikeReachCm": 305,
+          "blockReachCm": 292.4,
+          "abilities": {
+            "rest": 1,
+            "hustle": 3,
+            "block-follow": 2,
+            "overhand-pass": 1,
+            "emergency-setting": 3,
+            "mental-fortitude": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s11",
+      "name": "Kuwagaki Isao",
+      "rolls": {
+        "seed": "user-pool-2026/s11",
+        "physical": [
+          13,
+          20
+        ],
+        "physicalDice": [
+          [
+            9,
+            1,
+            3
+          ],
+          [
+            8,
+            2,
+            10
+          ]
+        ],
+        "chips": [
+          1.5,
+          2.25,
+          3.25,
+          2.5,
+          4,
+          2.75,
+          3.75,
+          3.25,
+          2.75,
+          2.5
+        ],
+        "year": 1,
+        "yearBonus": 0,
+        "experienceRoll": 5,
+        "experienceBonus": 1,
+        "experienceLabel": "Recreational Player",
+        "apTotal": 11,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 54.5,
+        "WS": 52.2,
+        "OP": 51.3,
+        "MB": 52,
+        "Li": 61.6
+      },
+      "fit": {
+        "S": 45.87,
+        "WS": 45.619,
+        "OP": 45.697,
+        "MB": 34.797,
+        "Li": 45.763
+      },
+      "bestAt": "Li",
+      "alsoGoodAt": [],
+      "suggestedPosition": "Li",
+      "autoBuild": {
+        "position": "Li",
+        "fit": 45.763,
+        "fitBreakdown": {
+          "stats": 34.8375,
+          "reach": 0.12600000000000025,
+          "abilities": 10.8,
+          "staminaPenalty": 0,
+          "total": 45.76349999999999
+        },
+        "rating": 61.6,
+        "apTotal": 11,
+        "apSpent": 11,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 13 roll on Height (174 cm) and the 20 on Vertical (no height modifier, 99 cm jump): reach barely matters for a libero (spike reach 325.2 cm vs 301.4 cm the other way).",
+          "Best chips to the Libero priorities: Pass 4.00, Dig 3.75, Speed 3.25, IQ 2.75.",
+          "Put the 3.25 chip on Stamina (strict priority order gives it 2.75) to unlock Mental Fortitude.",
+          "Also shifted chips off strict priority order for a better overall fit: Block 1.50 -> 2.25.",
+          "Abilities (11 AP): Hustle II, Block Follow II, Overhand Pass, Mental Fortitude II.",
+          "All 11 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s11",
+          "name": "Kuwagaki Isao",
+          "number": 0,
+          "position": "Li",
+          "year": 1,
+          "heightCm": 174,
+          "spikeReachCm": 325.2,
+          "blockReachCm": 310.4,
+          "stats": {
+            "Spike": 1.5,
+            "Serve": 2.5,
+            "Pass": 4,
+            "Dig": 3.75,
+            "Set": 2.75,
+            "Block": 2.25,
+            "Speed": 3.25,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 3.25
+          },
+          "abilities": {
+            "hustle": 2,
+            "block-follow": 2,
+            "overhand-pass": 1,
+            "mental-fortitude": 2
+          }
+        },
+        "character": {
+          "name": "Kuwagaki Isao",
+          "schoolYear": 1,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                9,
+                1,
+                3
+              ],
+              "total": 13
+            },
+            "rollB": {
+              "dice": [
+                8,
+                2,
+                10
+              ],
+              "total": 20
+            }
+          },
+          "physical": {
+            "heightRoll": 13,
+            "verticalRoll": 20,
+            "heightCm": 174,
+            "verticalModifier": 0,
+            "verticalCm": 99
+          },
+          "reaches": {
+            "effectiveHeightCm": 174,
+            "effectiveVerticalCm": 99,
+            "standingReachCm": 226.20000000000002,
+            "spikingReachCm": 325.20000000000005,
+            "blockingReachCm": 310.35,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  1,
+                  1,
+                  3,
+                  1
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  2,
+                  2
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  4,
+                  4
+                ],
+                "value": 3.25
+              },
+              {
+                "dice": [
+                  1,
+                  4,
+                  4,
+                  1
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  4,
+                  4
+                ],
+                "value": 4
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  1,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  3,
+                  4,
+                  4,
+                  4
+                ],
+                "value": 3.75
+              },
+              {
+                "dice": [
+                  2,
+                  4,
+                  3,
+                  4
+                ],
+                "value": 3.25
+              },
+              {
+                "dice": [
+                  4,
+                  2,
+                  2,
+                  3
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  1,
+                  4,
+                  4
+                ],
+                "value": 2.5
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 1.5,
+            "Serve": 2.5,
+            "Pass": 4,
+            "Dig": 3.75,
+            "Set": 2.75,
+            "Block": 2.25,
+            "Speed": 3.25,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 3.25
+          },
+          "yearRoll": 1,
+          "experience": {
+            "roll": 5,
+            "bonus": 1,
+            "label": "Recreational Player"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 0,
+            "experienceBonus": 1,
+            "levelUpGains": 0,
+            "total": 11,
+            "spent": 11,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s11:Li-1",
+              "abilityId": "hustle",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s11:Li-2",
+              "abilityId": "block-follow",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s11:Li-3",
+              "abilityId": "overhand-pass",
+              "tier": 0,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s11:Li-4",
+              "abilityId": "mental-fortitude",
+              "tier": 2,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "wholesome",
+              "wealthy"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "Li",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s11",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 45.87,
+          "rating": 54.5,
+          "stats": {
+            "Spike": 2.25,
+            "Serve": 3.25,
+            "Pass": 2.5,
+            "Dig": 2.75,
+            "Set": 4,
+            "Block": 2.5,
+            "Speed": 3.25,
+            "Power": 1.5,
+            "IQ": 3.75,
+            "Stamina": 2.75
+          },
+          "spikeReachCm": 325.2,
+          "blockReachCm": 310.4,
+          "abilities": {
+            "athletic-setting": 1,
+            "playcalling": 2,
+            "setting-form": 2,
+            "setter-dumps": 1
+          }
+        },
+        "WS": {
+          "fit": 45.619,
+          "rating": 52.2,
+          "stats": {
+            "Spike": 4,
+            "Serve": 3.25,
+            "Pass": 3.75,
+            "Dig": 2.75,
+            "Set": 1.5,
+            "Block": 2.25,
+            "Speed": 2.75,
+            "Power": 3.25,
+            "IQ": 2.5,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 325.2,
+          "blockReachCm": 310.4,
+          "abilities": {
+            "jump-serve": 2,
+            "route-running-ws": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1
+          }
+        },
+        "OP": {
+          "fit": 45.697,
+          "rating": 51.3,
+          "stats": {
+            "Spike": 4,
+            "Serve": 3.25,
+            "Pass": 2.25,
+            "Dig": 2.5,
+            "Set": 1.5,
+            "Block": 3.25,
+            "Speed": 2.75,
+            "Power": 3.75,
+            "IQ": 2.5,
+            "Stamina": 2.75
+          },
+          "spikeReachCm": 325.2,
+          "blockReachCm": 310.4,
+          "abilities": {
+            "jump-serve": 1,
+            "block-breaker": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1
+          }
+        },
+        "MB": {
+          "fit": 34.797,
+          "rating": 52,
+          "stats": {
+            "Spike": 3.75,
+            "Serve": 2.75,
+            "Pass": 2.5,
+            "Dig": 2.25,
+            "Set": 1.5,
+            "Block": 4,
+            "Speed": 3.25,
+            "Power": 2.75,
+            "IQ": 3.25,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 301.4,
+          "blockReachCm": 292.9,
+          "abilities": {
+            "read-block": 2,
+            "route-running-mb": 3,
+            "hitting-angles": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s12",
+      "name": "Utanuma Minato",
+      "rolls": {
+        "seed": "user-pool-2026/s12",
+        "physical": [
+          25,
+          16
+        ],
+        "physicalDice": [
+          [
+            10,
+            8,
+            7
+          ],
+          [
+            7,
+            8,
+            1
+          ]
+        ],
+        "chips": [
+          3.5,
+          2.75,
+          2.5,
+          2,
+          2.75,
+          2.5,
+          2,
+          2.5,
+          3.25,
+          3
+        ],
+        "year": 3,
+        "yearBonus": 18,
+        "experienceRoll": 14,
+        "experienceBonus": 3,
+        "experienceLabel": "Middle School Starter",
+        "apTotal": 31,
+        "leftHanded": true
+      },
+      "rating": {
+        "S": 75.9,
+        "WS": 83.5,
+        "OP": 84.7,
+        "MB": 80.8,
+        "Li": 71.8
+      },
+      "fit": {
+        "S": 54.015,
+        "WS": 56.17,
+        "OP": 58.242,
+        "MB": 45.12,
+        "Li": 48.895
+      },
+      "bestAt": "OP",
+      "alsoGoodAt": [
+        "WS",
+        "MB"
+      ],
+      "suggestedPosition": "OP",
+      "autoBuild": {
+        "position": "OP",
+        "fit": 58.242,
+        "fitBreakdown": {
+          "stats": 29.65,
+          "reach": 6.892499999999998,
+          "abilities": 21.7,
+          "staminaPenalty": 0,
+          "total": 58.24249999999999
+        },
+        "rating": 84.7,
+        "apTotal": 31,
+        "apSpent": 31,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 16 roll on Height (180 cm) and the 25 on Vertical (-3 height modifier, 105 cm jump): spike reach 339 cm vs 308.4 cm the other way.",
+          "Best chips to the Opposite priorities: Spike 3.50, Power 3.25, Block 2.75, Serve 3.00.",
+          "Put the 3.00 chip on Serve (strict priority order gives it 2.75) to unlock Jump Serve.",
+          "Rest (2 AP) lifts Stamina to 3.00 to unlock Mental Fortitude.",
+          "Abilities (29 AP): Jump Serve II, Block Breaker III, Backrow Attack II, Hitting Angles II, Out of System Hitting II, Route Running (WS) II, Left Handed, Mental Fortitude II.",
+          "Naturally left-handed (from the seed), so Left Handed was available at creation.",
+          "Stamina ends at 3.00 (chip 2.75).",
+          "All 31 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s12",
+          "name": "Utanuma Minato",
+          "number": 0,
+          "position": "OP",
+          "year": 3,
+          "heightCm": 180,
+          "spikeReachCm": 339,
+          "blockReachCm": 323.3,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 3,
+            "Pass": 2,
+            "Dig": 2.5,
+            "Set": 2,
+            "Block": 2.75,
+            "Speed": 2.5,
+            "Power": 3.25,
+            "IQ": 2.5,
+            "Stamina": 3
+          },
+          "abilities": {
+            "rest": 1,
+            "jump-serve": 2,
+            "block-breaker": 3,
+            "backrow-attack": 2,
+            "hitting-angles": 2,
+            "out-of-system-hitting": 2,
+            "route-running-ws": 2,
+            "left-handed": 1,
+            "mental-fortitude": 2
+          }
+        },
+        "character": {
+          "name": "Utanuma Minato",
+          "schoolYear": 3,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                10,
+                8,
+                7
+              ],
+              "total": 25
+            },
+            "rollB": {
+              "dice": [
+                7,
+                8,
+                1
+              ],
+              "total": 16
+            }
+          },
+          "physical": {
+            "heightRoll": 16,
+            "verticalRoll": 25,
+            "heightCm": 180,
+            "verticalModifier": -3,
+            "verticalCm": 105
+          },
+          "reaches": {
+            "effectiveHeightCm": 180,
+            "effectiveVerticalCm": 105,
+            "standingReachCm": 234,
+            "spikingReachCm": 339,
+            "blockingReachCm": 323.25,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  4,
+                  2,
+                  4,
+                  4
+                ],
+                "value": 3.5
+              },
+              {
+                "dice": [
+                  3,
+                  3,
+                  3,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  3,
+                  3
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  2,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  1,
+                  4,
+                  4
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  1,
+                  4,
+                  2,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  1,
+                  4,
+                  4,
+                  1
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  3,
+                  2
+                ],
+                "value": 3.25
+              },
+              {
+                "dice": [
+                  2,
+                  4,
+                  2,
+                  4
+                ],
+                "value": 3
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3.5,
+            "Serve": 3,
+            "Pass": 2,
+            "Dig": 2.5,
+            "Set": 2,
+            "Block": 2.75,
+            "Speed": 2.5,
+            "Power": 3.25,
+            "IQ": 2.5,
+            "Stamina": 2.75
+          },
+          "yearRoll": 3,
+          "experience": {
+            "roll": 14,
+            "bonus": 3,
+            "label": "Middle School Starter"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 18,
+            "experienceBonus": 3,
+            "levelUpGains": 0,
+            "total": 31,
+            "spent": 31,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s12:OP-1",
+              "abilityId": "rest",
+              "tier": 0,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s12:OP-2",
+              "abilityId": "jump-serve",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s12:OP-3",
+              "abilityId": "block-breaker",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s12:OP-4",
+              "abilityId": "backrow-attack",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s12:OP-5",
+              "abilityId": "hitting-angles",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s12:OP-6",
+              "abilityId": "out-of-system-hitting",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s12:OP-7",
+              "abilityId": "route-running-ws",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s12:OP-8",
+              "abilityId": "left-handed",
+              "tier": 0,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s12:OP-9",
+              "abilityId": "mental-fortitude",
+              "tier": 2,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "upbringing",
+              "gloomy"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "OPP",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s12",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 54.015,
+          "rating": 75.9,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.75,
+            "Pass": 2.5,
+            "Dig": 2.5,
+            "Set": 3.5,
+            "Block": 2.5,
+            "Speed": 3.25,
+            "Power": 2,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "spikeReachCm": 339,
+          "blockReachCm": 323.3,
+          "abilities": {
+            "rest": 1,
+            "jump-float-serve": 2,
+            "athletic-setting": 3,
+            "playcalling": 3,
+            "setting-form": 2,
+            "setter-dumps": 2,
+            "overhand-pass": 1,
+            "hustle": 2,
+            "mental-fortitude": 2
+          }
+        },
+        "WS": {
+          "fit": 56.17,
+          "rating": 83.5,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2.5,
+            "Pass": 2.75,
+            "Dig": 2.5,
+            "Set": 2,
+            "Block": 2,
+            "Speed": 2.5,
+            "Power": 3.25,
+            "IQ": 3,
+            "Stamina": 3
+          },
+          "spikeReachCm": 339,
+          "blockReachCm": 323.3,
+          "abilities": {
+            "rest": 1,
+            "jump-float-serve": 2,
+            "route-running-ws": 3,
+            "backrow-attack": 2,
+            "hitting-angles": 2,
+            "tooling-the-block": 2,
+            "block-breaker": 2,
+            "out-of-system-hitting": 1,
+            "overhand-pass": 1,
+            "mental-fortitude": 2
+          }
+        },
+        "MB": {
+          "fit": 45.12,
+          "rating": 80.8,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 2.5,
+            "Pass": 2.5,
+            "Dig": 2,
+            "Set": 2,
+            "Block": 3.5,
+            "Speed": 2.75,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 3
+          },
+          "spikeReachCm": 318.8,
+          "blockReachCm": 311.2,
+          "abilities": {
+            "growth-spurt": 1,
+            "jump-float-serve": 1,
+            "read-block": 2,
+            "route-running-mb": 3,
+            "double-jump": 3,
+            "standing-block": 1,
+            "hitting-angles": 1,
+            "mental-fortitude": 2
+          }
+        },
+        "Li": {
+          "fit": 48.895,
+          "rating": 71.8,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.5,
+            "Pass": 2.75,
+            "Dig": 3.5,
+            "Set": 3,
+            "Block": 2,
+            "Speed": 3.25,
+            "Power": 2.5,
+            "IQ": 2.5,
+            "Stamina": 3
+          },
+          "spikeReachCm": 339,
+          "blockReachCm": 323.3,
+          "abilities": {
+            "rest": 1,
+            "hustle": 4,
+            "block-follow": 4,
+            "overhand-pass": 1,
+            "emergency-setting": 3,
+            "mental-fortitude": 4
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s13",
+      "name": "Akioka Isamu",
+      "rolls": {
+        "seed": "user-pool-2026/s13",
+        "physical": [
+          18,
+          21
+        ],
+        "physicalDice": [
+          [
+            5,
+            5,
+            8
+          ],
+          [
+            7,
+            8,
+            6
+          ]
+        ],
+        "chips": [
+          2.5,
+          2.75,
+          1.25,
+          2.25,
+          3.5,
+          2.75,
+          3.5,
+          2,
+          3,
+          2
+        ],
+        "year": 1,
+        "yearBonus": 0,
+        "experienceRoll": 10,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 12,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 48.3,
+        "WS": 46.8,
+        "OP": 47.3,
+        "MB": 51.6,
+        "Li": 49.2
+      },
+      "fit": {
+        "S": 43.519,
+        "WS": 43.788,
+        "OP": 44.219,
+        "MB": 34.637,
+        "Li": 41.994
+      },
+      "bestAt": "MB",
+      "alsoGoodAt": [
+        "Li",
+        "S",
+        "OP",
+        "WS"
+      ],
+      "suggestedPosition": "MB",
+      "autoBuild": {
+        "position": "MB",
+        "fit": 34.637,
+        "fitBreakdown": {
+          "stats": 29.500000000000007,
+          "reach": -6.463350000000003,
+          "abilities": 11.6,
+          "staminaPenalty": 0,
+          "total": 34.63665
+        },
+        "rating": 51.6,
+        "apTotal": 12,
+        "apSpent": 12,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 21 roll on Height (190 cm) and the 18 on Vertical (-8 height modifier, 69 cm jump): a middle hits quicks and closes blocks on about half a jump, so height wins (190 cm tall vs 184 cm the other way; full-jump block reach 305.7 cm vs 313.2 cm).",
+          "Best chips to the Middle Blocker priorities: Block 3.50, Spike 3.50, Speed 2.75, IQ 2.75.",
+          "Put the 3.00 chip on Stamina (strict priority order gives it 2.25) to unlock Mental Fortitude.",
+          "Also shifted chips off strict priority order for a better overall fit: Set 1.25 -> 2.00.",
+          "Abilities (12 AP): Jump Float Serve I, Read Block II, Route Running (MB) II, Hitting Angles I, Mental Fortitude I.",
+          "All 12 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s13",
+          "name": "Akioka Isamu",
+          "number": 0,
+          "position": "MB",
+          "year": 1,
+          "heightCm": 190,
+          "spikeReachCm": 316,
+          "blockReachCm": 305.7,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2.5,
+            "Pass": 2,
+            "Dig": 1.25,
+            "Set": 2,
+            "Block": 3.5,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 2.75,
+            "Stamina": 3
+          },
+          "abilities": {
+            "jump-float-serve": 1,
+            "read-block": 2,
+            "route-running-mb": 2,
+            "hitting-angles": 1,
+            "mental-fortitude": 1
+          }
+        },
+        "character": {
+          "name": "Akioka Isamu",
+          "schoolYear": 1,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                5,
+                5,
+                8
+              ],
+              "total": 18
+            },
+            "rollB": {
+              "dice": [
+                7,
+                8,
+                6
+              ],
+              "total": 21
+            }
+          },
+          "physical": {
+            "heightRoll": 21,
+            "verticalRoll": 18,
+            "heightCm": 190,
+            "verticalModifier": -8,
+            "verticalCm": 69
+          },
+          "reaches": {
+            "effectiveHeightCm": 190,
+            "effectiveVerticalCm": 69,
+            "standingReachCm": 247,
+            "spikingReachCm": 316,
+            "blockingReachCm": 305.65,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  3,
+                  3,
+                  3,
+                  1
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  2,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  1,
+                  1,
+                  2
+                ],
+                "value": 1.25
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  3,
+                  1
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  2,
+                  4,
+                  4,
+                  4
+                ],
+                "value": 3.5
+              },
+              {
+                "dice": [
+                  4,
+                  2,
+                  3,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  4,
+                  3,
+                  4,
+                  3
+                ],
+                "value": 3.5
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  1,
+                  4
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  2,
+                  4,
+                  4,
+                  2
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  4,
+                  2,
+                  1,
+                  1
+                ],
+                "value": 2
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3.5,
+            "Serve": 2.5,
+            "Pass": 2,
+            "Dig": 1.25,
+            "Set": 2,
+            "Block": 3.5,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 2.75,
+            "Stamina": 3
+          },
+          "yearRoll": 1,
+          "experience": {
+            "roll": 10,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 0,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 12,
+            "spent": 12,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s13:MB-1",
+              "abilityId": "jump-float-serve",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s13:MB-2",
+              "abilityId": "read-block",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s13:MB-3",
+              "abilityId": "route-running-mb",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s13:MB-4",
+              "abilityId": "hitting-angles",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s13:MB-5",
+              "abilityId": "mental-fortitude",
+              "tier": 1,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "attentive",
+              "crazy"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "MB",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s13",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 43.519,
+          "rating": 48.3,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.75,
+            "Pass": 2,
+            "Dig": 2.5,
+            "Set": 3.5,
+            "Block": 2.25,
+            "Speed": 2.75,
+            "Power": 1.25,
+            "IQ": 3.5,
+            "Stamina": 3
+          },
+          "spikeReachCm": 326.2,
+          "blockReachCm": 313.2,
+          "abilities": {
+            "athletic-setting": 1,
+            "playcalling": 2,
+            "setting-form": 2,
+            "setter-dumps": 1,
+            "mental-fortitude": 1
+          }
+        },
+        "WS": {
+          "fit": 43.788,
+          "rating": 46.8,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2.75,
+            "Pass": 3.5,
+            "Dig": 2.25,
+            "Set": 1.25,
+            "Block": 2,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 2
+          },
+          "spikeReachCm": 326.2,
+          "blockReachCm": 313.2,
+          "abilities": {
+            "route-running-ws": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1,
+            "tooling-the-block": 2,
+            "out-of-system-hitting": 1
+          }
+        },
+        "OP": {
+          "fit": 44.219,
+          "rating": 47.3,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2.75,
+            "Pass": 2,
+            "Dig": 2,
+            "Set": 1.25,
+            "Block": 2.75,
+            "Speed": 2.25,
+            "Power": 3.5,
+            "IQ": 3,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 326.2,
+          "blockReachCm": 313.2,
+          "abilities": {
+            "block-breaker": 2,
+            "backrow-attack": 1,
+            "hitting-angles": 1,
+            "out-of-system-hitting": 1,
+            "tooling-the-block": 1
+          }
+        },
+        "Li": {
+          "fit": 41.994,
+          "rating": 49.2,
+          "stats": {
+            "Spike": 1.25,
+            "Serve": 2,
+            "Pass": 2.75,
+            "Dig": 3.5,
+            "Set": 2.5,
+            "Block": 2,
+            "Speed": 3.5,
+            "Power": 2.25,
+            "IQ": 2.75,
+            "Stamina": 3
+          },
+          "spikeReachCm": 326.2,
+          "blockReachCm": 313.2,
+          "abilities": {
+            "hustle": 3,
+            "block-follow": 2,
+            "overhand-pass": 1,
+            "mental-fortitude": 1
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s14",
+      "name": "Tsujigawa Jiro",
+      "rolls": {
+        "seed": "user-pool-2026/s14",
+        "physical": [
+          19,
+          11
+        ],
+        "physicalDice": [
+          [
+            4,
+            10,
+            5
+          ],
+          [
+            8,
+            1,
+            2
+          ]
+        ],
+        "chips": [
+          1.5,
+          2.5,
+          2.25,
+          2.75,
+          2.5,
+          3.25,
+          2.5,
+          3,
+          2,
+          3
+        ],
+        "year": 3,
+        "yearBonus": 14,
+        "experienceRoll": 8,
+        "experienceBonus": 2,
+        "experienceLabel": "Middle School Team",
+        "apTotal": 26,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 59,
+        "WS": 59,
+        "OP": 57.5,
+        "MB": 54.3,
+        "Li": 59.5
+      },
+      "fit": {
+        "S": 47.606,
+        "WS": 47.896,
+        "OP": 48.024,
+        "MB": 35.624,
+        "Li": 45.135
+      },
+      "bestAt": "Li",
+      "alsoGoodAt": [
+        "S",
+        "WS",
+        "OP"
+      ],
+      "suggestedPosition": "WS",
+      "autoBuild": {
+        "position": "WS",
+        "fit": 47.896,
+        "fitBreakdown": {
+          "stats": 27.25,
+          "reach": 2.046400000000003,
+          "abilities": 18.6,
+          "staminaPenalty": 0,
+          "total": 47.8964
+        },
+        "rating": 59,
+        "apTotal": 26,
+        "apSpent": 26,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 11 roll on Height (170 cm) and the 19 on Vertical (no height modifier, 96 cm jump): spike reach 317 cm vs 295.8 cm the other way.",
+          "Best chips to the Wing Spiker priorities: Spike 3.25, Pass 2.75, Power 2.50, Serve 3.00.",
+          "Put the 3.00 chip on Serve (strict priority order gives it 2.75) to unlock Jump Serve.",
+          "Put the 3.00 chip on IQ (strict priority order gives it 2.00) to unlock Route Running (WS), Tooling the Block.",
+          "Abilities (26 AP): Jump Serve III, Route Running (WS) III, Backrow Attack II, Hitting Angles II, Tooling the Block II, Out of System Hitting I, Overhand Pass.",
+          "All 26 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s14",
+          "name": "Tsujigawa Jiro",
+          "number": 0,
+          "position": "WS",
+          "year": 3,
+          "heightCm": 170,
+          "spikeReachCm": 317,
+          "blockReachCm": 302.6,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 3,
+            "Pass": 2.75,
+            "Dig": 2.5,
+            "Set": 1.5,
+            "Block": 2,
+            "Speed": 2.5,
+            "Power": 2.5,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "abilities": {
+            "jump-serve": 3,
+            "route-running-ws": 3,
+            "backrow-attack": 2,
+            "hitting-angles": 2,
+            "tooling-the-block": 2,
+            "out-of-system-hitting": 1,
+            "overhand-pass": 1
+          }
+        },
+        "character": {
+          "name": "Tsujigawa Jiro",
+          "schoolYear": 3,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                4,
+                10,
+                5
+              ],
+              "total": 19
+            },
+            "rollB": {
+              "dice": [
+                8,
+                1,
+                2
+              ],
+              "total": 11
+            }
+          },
+          "physical": {
+            "heightRoll": 11,
+            "verticalRoll": 19,
+            "heightCm": 170,
+            "verticalModifier": 0,
+            "verticalCm": 96
+          },
+          "reaches": {
+            "effectiveHeightCm": 170,
+            "effectiveVerticalCm": 96,
+            "standingReachCm": 221,
+            "spikingReachCm": 317,
+            "blockingReachCm": 302.6,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  3,
+                  1,
+                  1,
+                  1
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  2,
+                  2,
+                  2,
+                  4
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  1,
+                  3,
+                  1,
+                  4
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  4,
+                  2,
+                  3,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  2,
+                  3,
+                  1,
+                  4
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  4,
+                  4
+                ],
+                "value": 3.25
+              },
+              {
+                "dice": [
+                  3,
+                  1,
+                  4,
+                  2
+                ],
+                "value": 2.5
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  3,
+                  4
+                ],
+                "value": 3
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  2,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  4,
+                  3
+                ],
+                "value": 3
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 3.25,
+            "Serve": 3,
+            "Pass": 2.75,
+            "Dig": 2.5,
+            "Set": 1.5,
+            "Block": 2,
+            "Speed": 2.5,
+            "Power": 2.5,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "yearRoll": 3,
+          "experience": {
+            "roll": 8,
+            "bonus": 2,
+            "label": "Middle School Team"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 14,
+            "experienceBonus": 2,
+            "levelUpGains": 0,
+            "total": 26,
+            "spent": 26,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s14:WS-1",
+              "abilityId": "jump-serve",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s14:WS-2",
+              "abilityId": "route-running-ws",
+              "tier": 3,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s14:WS-3",
+              "abilityId": "backrow-attack",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s14:WS-4",
+              "abilityId": "hitting-angles",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s14:WS-5",
+              "abilityId": "tooling-the-block",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s14:WS-6",
+              "abilityId": "out-of-system-hitting",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s14:WS-7",
+              "abilityId": "overhand-pass",
+              "tier": 0,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "wealthy",
+              "gloomy"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "OH",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s14",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "S": {
+          "fit": 47.606,
+          "rating": 59,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.75,
+            "Pass": 2.25,
+            "Dig": 2.5,
+            "Set": 3.5,
+            "Block": 2.5,
+            "Speed": 3,
+            "Power": 1.5,
+            "IQ": 3,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 317,
+          "blockReachCm": 302.6,
+          "abilities": {
+            "quick-learner": 1,
+            "jump-float-serve": 2,
+            "athletic-setting": 3,
+            "playcalling": 3,
+            "setting-form": 2,
+            "setter-dumps": 2
+          }
+        },
+        "OP": {
+          "fit": 48.024,
+          "rating": 57.5,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 3,
+            "Pass": 2,
+            "Dig": 2.25,
+            "Set": 1.5,
+            "Block": 2.5,
+            "Speed": 2.5,
+            "Power": 2.75,
+            "IQ": 3,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 317,
+          "blockReachCm": 302.6,
+          "abilities": {
+            "jump-serve": 3,
+            "backrow-attack": 2,
+            "hitting-angles": 3,
+            "out-of-system-hitting": 2,
+            "tooling-the-block": 2,
+            "route-running-ws": 2
+          }
+        },
+        "MB": {
+          "fit": 35.624,
+          "rating": 54.3,
+          "stats": {
+            "Spike": 3,
+            "Serve": 2.5,
+            "Pass": 2.25,
+            "Dig": 2,
+            "Set": 1.5,
+            "Block": 3.25,
+            "Speed": 3,
+            "Power": 2.5,
+            "IQ": 2.75,
+            "Stamina": 2.5
+          },
+          "spikeReachCm": 306.2,
+          "blockReachCm": 298.1,
+          "abilities": {
+            "growth-spurt": 1,
+            "jump-float-serve": 2,
+            "read-block": 2,
+            "route-running-mb": 3,
+            "double-jump": 3
+          }
+        },
+        "Li": {
+          "fit": 45.135,
+          "rating": 59.5,
+          "stats": {
+            "Spike": 1.5,
+            "Serve": 2.25,
+            "Pass": 2.75,
+            "Dig": 3,
+            "Set": 3,
+            "Block": 2,
+            "Speed": 3.25,
+            "Power": 2.5,
+            "IQ": 2.5,
+            "Stamina": 3
+          },
+          "spikeReachCm": 317,
+          "blockReachCm": 302.6,
+          "abilities": {
+            "rest": 2,
+            "hustle": 3,
+            "block-follow": 4,
+            "overhand-pass": 1,
+            "emergency-setting": 2,
+            "mental-fortitude": 2
+          }
+        }
+      }
+    },
+    {
+      "seed": "user-pool-2026/s15",
+      "name": "Akisato Shinya",
+      "rolls": {
+        "seed": "user-pool-2026/s15",
+        "physical": [
+          16,
+          11
+        ],
+        "physicalDice": [
+          [
+            5,
+            3,
+            8
+          ],
+          [
+            3,
+            4,
+            4
+          ]
+        ],
+        "chips": [
+          2,
+          3.25,
+          2.75,
+          2,
+          1.5,
+          1.75,
+          3.5,
+          2,
+          2.25,
+          2.25
+        ],
+        "year": 1,
+        "yearBonus": 0,
+        "experienceRoll": 6,
+        "experienceBonus": 1,
+        "experienceLabel": "Recreational Player",
+        "apTotal": 11,
+        "leftHanded": false
+      },
+      "rating": {
+        "S": 36.8,
+        "WS": 22.9,
+        "OP": 26.7,
+        "MB": 25.2,
+        "Li": 39.3
+      },
+      "fit": {
+        "S": 39.163,
+        "WS": 35.748,
+        "OP": 36.476,
+        "MB": 25.2,
+        "Li": 38.952
+      },
+      "bestAt": "Li",
+      "alsoGoodAt": [
+        "S"
+      ],
+      "suggestedPosition": "S",
+      "autoBuild": {
+        "position": "S",
+        "fit": 39.163,
+        "fitBreakdown": {
+          "stats": 27.55,
+          "reach": -0.5866999999999996,
+          "abilities": 12.200000000000001,
+          "staminaPenalty": 0,
+          "total": 39.1633
+        },
+        "rating": 36.8,
+        "apTotal": 11,
+        "apSpent": 11,
+        "apRemaining": 0,
+        "rationale": [
+          "Put the 11 roll on Height (170 cm) and the 16 on Vertical (no height modifier, 87 cm jump): block reach 295 cm vs 287.6 cm the other way.",
+          "Best chips to the Setter priorities: Set 3.50, IQ 3.25, Speed 2.75, Serve 2.25.",
+          "Put the 2.00 chip on Spike (strict priority order gives it 1.75) to unlock Setter Dumps.",
+          "Abilities (11 AP): Athletic Setting I, Playcalling II, Setting Form II, Setter Dumps I.",
+          "All 11 AP spent."
+        ],
+        "sim": {
+          "id": "user-pool-2026/s15",
+          "name": "Akisato Shinya",
+          "number": 0,
+          "position": "S",
+          "year": 1,
+          "heightCm": 170,
+          "spikeReachCm": 308,
+          "blockReachCm": 295,
+          "stats": {
+            "Spike": 2,
+            "Serve": 2.25,
+            "Pass": 1.75,
+            "Dig": 2,
+            "Set": 3.5,
+            "Block": 2,
+            "Speed": 2.75,
+            "Power": 1.5,
+            "IQ": 3.25,
+            "Stamina": 2.25
+          },
+          "abilities": {
+            "athletic-setting": 1,
+            "playcalling": 2,
+            "setting-form": 2,
+            "setter-dumps": 1
+          }
+        },
+        "character": {
+          "name": "Akisato Shinya",
+          "schoolYear": 1,
+          "graduated": false,
+          "physicalPool": {
+            "rollA": {
+              "dice": [
+                5,
+                3,
+                8
+              ],
+              "total": 16
+            },
+            "rollB": {
+              "dice": [
+                3,
+                4,
+                4
+              ],
+              "total": 11
+            }
+          },
+          "physical": {
+            "heightRoll": 11,
+            "verticalRoll": 16,
+            "heightCm": 170,
+            "verticalModifier": 0,
+            "verticalCm": 87
+          },
+          "reaches": {
+            "effectiveHeightCm": 170,
+            "effectiveVerticalCm": 87,
+            "standingReachCm": 221,
+            "spikingReachCm": 308,
+            "blockingReachCm": 294.95,
+            "blockingCoef": 0.85
+          },
+          "skillPool": {
+            "rolls": [
+              {
+                "dice": [
+                  4,
+                  1,
+                  2,
+                  1
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  2,
+                  3,
+                  4,
+                  4
+                ],
+                "value": 3.25
+              },
+              {
+                "dice": [
+                  4,
+                  1,
+                  4,
+                  2
+                ],
+                "value": 2.75
+              },
+              {
+                "dice": [
+                  1,
+                  2,
+                  2,
+                  3
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  2,
+                  1,
+                  2,
+                  1
+                ],
+                "value": 1.5
+              },
+              {
+                "dice": [
+                  1,
+                  1,
+                  1,
+                  4
+                ],
+                "value": 1.75
+              },
+              {
+                "dice": [
+                  4,
+                  4,
+                  2,
+                  4
+                ],
+                "value": 3.5
+              },
+              {
+                "dice": [
+                  1,
+                  3,
+                  2,
+                  2
+                ],
+                "value": 2
+              },
+              {
+                "dice": [
+                  3,
+                  2,
+                  1,
+                  3
+                ],
+                "value": 2.25
+              },
+              {
+                "dice": [
+                  1,
+                  4,
+                  3,
+                  1
+                ],
+                "value": 2.25
+              }
+            ]
+          },
+          "skills": {
+            "Spike": 2,
+            "Serve": 2.25,
+            "Pass": 1.75,
+            "Dig": 2,
+            "Set": 3.5,
+            "Block": 2,
+            "Speed": 2.75,
+            "Power": 1.5,
+            "IQ": 3.25,
+            "Stamina": 2.25
+          },
+          "yearRoll": 1,
+          "experience": {
+            "roll": 6,
+            "bonus": 1,
+            "label": "Recreational Player"
+          },
+          "apBudget": {
+            "base": 10,
+            "yearBonus": 0,
+            "experienceBonus": 1,
+            "levelUpGains": 0,
+            "total": 11,
+            "spent": 11,
+            "remaining": 0
+          },
+          "selectedAbilities": [
+            {
+              "uid": "user-pool-2026/s15:S-1",
+              "abilityId": "athletic-setting",
+              "tier": 1,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s15:S-2",
+              "abilityId": "playcalling",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s15:S-3",
+              "abilityId": "setting-form",
+              "tier": 2,
+              "chooserSelections": {}
+            },
+            {
+              "uid": "user-pool-2026/s15:S-4",
+              "abilityId": "setter-dumps",
+              "tier": 1,
+              "chooserSelections": {}
+            }
+          ],
+          "levelUpHistory": [],
+          "weeklyMatches": [],
+          "profile": {
+            "traits": [
+              "supportive",
+              "obedient"
+            ],
+            "bio": "",
+            "positions": {
+              "primary": "S",
+              "secondary": null,
+              "tertiary": null
+            }
+          },
+          "seed": "user-pool-2026/s15",
+          "seeded": true
+        }
+      },
+      "otherPositions": {
+        "WS": {
+          "fit": 35.748,
+          "rating": 22.9,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2,
+            "Pass": 2.25,
+            "Dig": 2,
+            "Set": 1.5,
+            "Block": 1.75,
+            "Speed": 3.25,
+            "Power": 2.25,
+            "IQ": 2.75,
+            "Stamina": 2
+          },
+          "spikeReachCm": 308,
+          "blockReachCm": 295,
+          "abilities": {
+            "route-running-ws": 2,
+            "backrow-attack": 2,
+            "hitting-angles": 1,
+            "out-of-system-hitting": 1
+          }
+        },
+        "OP": {
+          "fit": 36.476,
+          "rating": 26.7,
+          "stats": {
+            "Spike": 3.5,
+            "Serve": 2.25,
+            "Pass": 1.75,
+            "Dig": 2,
+            "Set": 1.5,
+            "Block": 2.75,
+            "Speed": 2,
+            "Power": 3.25,
+            "IQ": 2,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 308,
+          "blockReachCm": 295,
+          "abilities": {
+            "block-breaker": 1,
+            "backrow-attack": 2,
+            "hitting-angles": 1,
+            "out-of-system-hitting": 1
+          }
+        },
+        "MB": {
+          "fit": 25.2,
+          "rating": 25.2,
+          "stats": {
+            "Spike": 3.25,
+            "Serve": 2,
+            "Pass": 2,
+            "Dig": 1.75,
+            "Set": 1.5,
+            "Block": 3.5,
+            "Speed": 2.75,
+            "Power": 2.25,
+            "IQ": 2.5,
+            "Stamina": 1.75
+          },
+          "spikeReachCm": 297,
+          "blockReachCm": 287.6,
+          "abilities": {
+            "game-study": 1,
+            "read-block": 2,
+            "route-running-mb": 2,
+            "hitting-angles": 1
+          }
+        },
+        "Li": {
+          "fit": 38.952,
+          "rating": 39.3,
+          "stats": {
+            "Spike": 1.5,
+            "Serve": 2,
+            "Pass": 2.75,
+            "Dig": 3.5,
+            "Set": 2,
+            "Block": 1.75,
+            "Speed": 3.25,
+            "Power": 2,
+            "IQ": 2.25,
+            "Stamina": 2.25
+          },
+          "spikeReachCm": 308,
+          "blockReachCm": 295,
+          "abilities": {
+            "hustle": 3,
+            "block-follow": 2,
+            "overhand-pass": 1
+          }
+        }
+      }
+    }
+  ]
+}

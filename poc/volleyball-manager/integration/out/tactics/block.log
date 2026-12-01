@@ -1,0 +1,18 @@
+
+== blockScheme [blockA] ==
+  opp quick-heavy                read 52.3%  commit 51.3%  stack   55%   best: stack (spread 3.7)
+  opp pin-heavy                  read 54.6%  commit 51.4%  stack 55.9%   best: stack (spread 4.5)
+  opp one big ace                read 45.1%  commit 45.6%  stack 49.6%   best: stack (spread 4.5)
+  opp full combination           read 35.2%  commit 34.7%  stack 37.1%   best: stack (spread 2.4)
+
+== blockScheme [blockB] ==
+  opp quick-heavy                read 52.3%  commit 51.2%  stack 56.3%   best: stack (spread 5.1)
+  opp pin-heavy                  read 54.6%  commit 51.1%  stack 59.6%   best: stack (spread 8.5)
+  opp one big ace                read 45.1%  commit 44.8%  stack 52.6%   best: stack (spread 7.8)
+  opp full combination           read 35.2%  commit   35%  stack 39.6%   best: stack (spread 4.6)
+
+== blockScheme [blockC] ==
+  opp quick-heavy                read 52.3%  commit 53.6%  stack 57.2%   best: stack (spread 4.9)
+  opp pin-heavy                  read 54.6%  commit 54.6%  stack 59.3%   best: stack (spread 4.7)
+  opp one big ace                read 45.1%  commit   46%  stack 54.4%   best: stack (spread 9.3)
+  opp full combination           read 35.2%  commit 37.2%  stack 39.2%   best: stack (spread 4)

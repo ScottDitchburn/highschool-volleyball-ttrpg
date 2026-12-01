@@ -1,0 +1,55 @@
+{
+ "riskA": {
+  "serveRisk": {
+   "even": {
+    "safe": 50.2,
+    "normal": 50,
+    "aggressive": 41.3,
+    "best": "safe",
+    "spread": 8.9
+   },
+   "opp passes well": {
+    "safe": 45.2,
+    "normal": 44.2,
+    "aggressive": 36.1,
+    "best": "safe",
+    "spread": 9.1
+   },
+   "opp passes badly": {
+    "safe": 54.2,
+    "normal": 55.7,
+    "aggressive": 47.5,
+    "best": "normal",
+    "spread": 8.2
+   },
+   "own servers strong": {
+    "safe": 54.9,
+    "normal": 59.7,
+    "aggressive": 49.4,
+    "best": "normal",
+    "spread": 10.3
+   },
+   "own servers weak": {
+    "safe": 42.2,
+    "normal": 41.5,
+    "aggressive": 34.4,
+    "best": "safe",
+    "spread": 7.8
+   },
+   "opp attack strong": {
+    "safe": 34.7,
+    "normal": 38.2,
+    "aggressive": 34.6,
+    "best": "normal",
+    "spread": 3.6
+   },
+   "own block and defence strong": {
+    "safe": 61.4,
+    "normal": 61.7,
+    "aggressive": 52,
+    "best": "normal",
+    "spread": 9.7
+   }
+  }
+ }
+}

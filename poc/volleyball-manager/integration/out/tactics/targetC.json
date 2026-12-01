@@ -1,0 +1,34 @@
+{
+ "targetC": {
+  "serveTarget": {
+   "even passers": {
+    "weakest": 49.8,
+    "ace": 44.9,
+    "zone": 52.6,
+    "best": "zone",
+    "spread": 7.7
+   },
+   "opp has one weak passer": {
+    "weakest": 54.7,
+    "ace": 46.4,
+    "zone": 57.1,
+    "best": "zone",
+    "spread": 10.7
+   },
+   "opp one big ace": {
+    "weakest": 47.4,
+    "ace": 39,
+    "zone": 51.4,
+    "best": "zone",
+    "spread": 12.4
+   },
+   "own servers strong": {
+    "weakest": 57.6,
+    "ace": 54.1,
+    "zone": 59.9,
+    "best": "zone",
+    "spread": 5.8
+   }
+  }
+ }
+}

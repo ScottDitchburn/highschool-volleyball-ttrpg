@@ -1,0 +1,14 @@
+starters, before: {"WS":{"n":20,"heightCm":175.7,"min":162,"max":190,"spikeReachCm":326.5,"blockReachCm":311.8},"MB":{"n":20,"heightCm":180.1,"min":164,"max":204,"spikeReachCm":336.6,"blockReachCm":323.9},"Li":{"n":10,"heightCm":170.6,"min":164,"max":186,"spikeReachCm":306.4,"blockReachCm":293.7},"S":{"n":10,"heightCm":175,"min":168,"max":182,"spikeReachCm":315.7,"blockReachCm":302.5},"OP":{"n":10,"heightCm":176.4,"min":164,"max":192,"spikeReachCm":332.2,"blockReachCm":316.8}}
+starters, now:    {"MB":{"n":20,"heightCm":199.2,"min":186,"max":214,"spikeReachCm":322.7,"blockReachCm":313.2},"WS":{"n":20,"heightCm":174.7,"min":164,"max":184,"spikeReachCm":324,"blockReachCm":309.5},"S":{"n":10,"heightCm":173.4,"min":164,"max":182,"spikeReachCm":312.1,"blockReachCm":299.1},"Li":{"n":10,"heightCm":172.6,"min":166,"max":186,"spikeReachCm":313.2,"blockReachCm":299.9},"OP":{"n":10,"heightCm":175.8,"min":164,"max":180,"spikeReachCm":334.7,"blockReachCm":318.8}}
+new builds vs old builds: Your School 47.7% | Tsukikage Academy 53.3% | Tokiwa Commercial 41.3% | Asagiri North 53.7% | Aozora High 57.7% | Seiran High 59.3% | Kumori High 56% | Morino Tech 48.7% | Unabara High 55% | Kogarashi Commercial 54.7% | mean 52.7
+  Kogarashi Commercial   serve-receive      elite          rating 73.1  win  79.1%  pts 53%
+  Asagiri North          power-offence      elite          rating 74.5  win    65%  pts 51.7%
+  Tokiwa Commercial      serve-receive      average        rating 64    win  63.1%  pts 51.6%
+  Aozora High            speed-combination  strong         rating 67.6  win  61.5%  pts 51.5%
+  Your School            balanced           average        rating 64.2  win  53.3%  pts 50.3%
+  Tsukikage Academy      iron-wall          strong         rating 64.3  win  49.8%  pts 49.9%
+  Unabara High           speed-combination  average        rating 64.8  win  49.6%  pts 50.5%
+  Seiran High            balanced           average        rating 62.2  win  49.4%  pts 49.9%
+  Kumori High            iron-wall          below-average  rating 52    win  22.4%  pts 46.9%
+  Morino Tech            power-offence      weak           rating 41.2  win   6.7%  pts 44%
+lower-rated school wins 29.1% of matches

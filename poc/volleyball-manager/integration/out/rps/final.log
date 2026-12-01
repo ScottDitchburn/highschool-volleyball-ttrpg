@@ -1,0 +1,63 @@
+
+== offenceVsBlock [final] typical squads ==
+             commit   spread    bunch   row avg
+quick         48.2%    61.0%    52.9%     54.0%
+wide          50.9%    40.3%    58.5%     49.9%
+combo         53.0%    50.7%    45.3%     49.7%
+col avg       50.7%    50.7%    52.2%
+
+== offenceVsBlock [final] both squads run every route ==
+             commit   spread    bunch   row avg
+quick         46.5%    57.2%    50.5%     51.4%
+wide          49.7%    42.0%    55.2%     49.0%
+combo         59.1%    51.1%    42.4%     50.9%
+col avg       51.8%    50.1%    49.4%
+
+== offenceVsBlock [final] A has strong middles ==
+             commit   spread    bunch   row avg
+quick         51.1%    65.8%    55.8%     57.6%
+wide          57.1%    48.3%    61.8%     55.7%
+combo         63.7%    56.3%    48.9%     56.3%
+col avg       57.3%    56.8%    55.5%
+
+== offenceVsBlock [final] A has strong wings ==
+             commit   spread    bunch   row avg
+quick         54.7%    65.0%    59.8%     59.8%
+wide          61.1%    52.6%    68.4%     60.7%
+combo         69.5%    60.7%    52.8%     61.0%
+col avg       61.8%    59.4%    60.3%
+
+== serveVsReceive [final] typical squads ==
+               deep  forward   shield   row avg
+power         42.9%    52.9%    58.7%     51.5%
+short         54.6%    40.0%    47.7%     47.4%
+target        50.2%    58.1%    47.6%     52.0%
+col avg       49.2%    50.3%    51.3%
+
+== serveVsReceive [final] A has strong servers ==
+               deep  forward   shield   row avg
+power         54.4%    62.1%    70.9%     62.5%
+short         62.4%    49.8%    55.5%     55.9%
+target        61.0%    68.7%    60.5%     63.4%
+col avg       59.3%    60.2%    62.3%
+
+== serveVsReceive [final] B has one weak passer ==
+               deep  forward   shield   row avg
+power         46.9%    53.1%    60.2%     53.4%
+short         55.6%    41.5%    49.5%     48.9%
+target        54.2%    62.6%    50.2%     55.7%
+col avg       52.2%    52.4%    53.3%
+
+== serveVsReceive [final] B has a slightly weak passer ==
+               deep  forward   shield   row avg
+power         45.7%    52.7%    59.0%     52.5%
+short         56.1%    41.3%    48.9%     48.8%
+target        49.2%    59.4%    50.3%     53.0%
+col avg       50.3%    51.1%    52.7%
+
+== serveVsReceive [final] B has a liability passer ==
+               deep  forward   shield   row avg
+power         48.7%    54.3%    60.4%     54.5%
+short         58.8%    42.9%    49.4%     50.4%
+target        57.1%    64.1%    50.8%     57.3%
+col avg       54.9%    53.8%    53.5%

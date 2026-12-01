@@ -1,0 +1,60 @@
+{
+ "label": "base-sr",
+ "n": 2000,
+ "params": {},
+ "results": {
+  "serveVsReceive": {
+   "typical squads": {
+    "power": {
+     "deep": 28.3,
+     "forward": 50.3,
+     "shield": 74.2
+    },
+    "short": {
+     "deep": 70.1,
+     "forward": 30.2,
+     "shield": 46.8
+    },
+    "target": {
+     "deep": 48.9,
+     "forward": 74.3,
+     "shield": 31.2
+    }
+   },
+   "A has strong servers": {
+    "power": {
+     "deep": 34.2,
+     "forward": 57,
+     "shield": 80.8
+    },
+    "short": {
+     "deep": 76.6,
+     "forward": 35.2,
+     "shield": 55.8
+    },
+    "target": {
+     "deep": 57.8,
+     "forward": 79,
+     "shield": 37.6
+    }
+   },
+   "B has one weak passer": {
+    "power": {
+     "deep": 31,
+     "forward": 51.8,
+     "shield": 76.1
+    },
+    "short": {
+     "deep": 74.4,
+     "forward": 31,
+     "shield": 51.2
+    },
+    "target": {
+     "deep": 55.1,
+     "forward": 76.8,
+     "shield": 33
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "n": 1000,
+ "loss": 0.7795075555555546,
+ "hits": 44,
+ "overrides": {
+  "dig": {
+   "base": 0.5,
+   "openNet": 2.5,
+   "tempoHeat": {
+    "0": 3,
+    "1": 2,
+    "2": 2,
+    "3": 0
+   },
+   "channel": {
+    "1": 0,
+    "2": 1.75,
+    "3": 3
+   },
+   "powerWeight": 0.5,
+   "speedWeight": 0.25,
+   "rallyHeatFrom": 10,
+   "rallyHeatPer": 1.5,
+   "bands": {
+    "kill": -0.75,
+    "over": -1.25,
+    "poorFar": -3.5,
+    "poor": -7,
+    "medium": -11.5,
+    "good": -13.5
+   },
+   "weights": {
+    "Li": 1.6,
+    "WS": 1,
+    "OP": 0.9,
+    "MB": 0.8,
+    "S": 0.5,
+    "frontOff": 0.35,
+    "frontOffTip": 1.2
+   }
+  },
+  "block": {
+   "base": -1,
+   "blockers": {
+    "1": 0,
+    "2": 0.5,
+    "3": 3.5
+   },
+   "tempo": {
+    "0": -5.5,
+    "1": -5.5,
+    "2": -2,
+    "3": 0
+   },
+   "late": -2.5,
+   "wellFormed": 1.5,
+   "stuffAt": -5.5,
+   "softAt": -2,
+   "cleanAt": 3,
+   "softHeat": -6,
+   "deflectHeat": -1.5
+  },
+  "read": {
+   "bands": {
+    "0": [
+     -17.5,
+     -1,
+     99
+    ],
+    "1": [
+     -18.5,
+     -4,
+     99
+    ],
+    "2": [
+     -20,
+     -9.5,
+     6.5
+    ],
+    "3": [
+     -99,
+     -11.5,
+     6.5
+    ]
+   },
+   "lateBand": 5,
+   "wellFormedAt": 6.5,
+   "scheme": {
+    "read": {},
+    "commit": {
+     "hit": 7.5,
+     "miss": -3.5
+    },
+    "stack": {
+     "hit": 3.5,
+     "miss": -3.5
+    }
+   }
+  },
+  "attack": {
+   "setQuality": {
+    "poor": -3.5,
+    "ok": 0,
+    "perfect": 1.5
+   },
+   "errorLine": {
+    "poor": 10.5,
+    "ok": 10.5,
+    "perfect": 8
+   },
+   "overpassErrorLine": 6.5,
+   "poorPass": -0.5,
+   "reachPer10cm": 0.4,
+   "reachMin": -1.25,
+   "reachMax": 1.75,
+   "overpass": 3.5,
+   "firstContact": -0.5
+  },
+  "cover": {
+   "dc": 23.5,
+   "perfectAt": 6.5
+  }
+ },
+ "misses": [
+  "rallies with 4+ attacks % 4.3"
+ ]
+}

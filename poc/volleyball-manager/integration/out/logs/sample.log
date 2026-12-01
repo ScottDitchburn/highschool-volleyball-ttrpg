@@ -1,0 +1,13 @@
+25-21, 25-18
+libero_swap    libero_in | libero_out
+serve          in | fault
+receive        medium | shank | overpass | ace | good | perfect | poor | overpass_tight
+set            ok | perfect | poor | ball_handling_error | dump
+block_read     2_blockers | 1_blockers | 3_blockers
+attack         in | error
+block          deflection | clean | tool | soft_touch | stuff
+dig            kill | medium | poor | overdig | good | perfect
+rotation       rotate
+timeout        timeout
+cover          not_covered
+freeball       freeball
