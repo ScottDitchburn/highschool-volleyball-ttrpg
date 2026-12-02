@@ -23,9 +23,32 @@ const IDX = { S: 0, WS: 1, MB: 2, OP: 3, Li: 6 };
 const list = [['jump-serve', 'WS'], ['jump-float-serve', 'S'], ['read-block', 'MB'], ['guess-blocking', 'MB'], ['double-jump', 'MB'], ['swing-block', 'MB'],
   ['route-running-mb', 'MB'], ['route-running-ws', 'WS'], ['backrow-attack', 'WS'], ['setting-form', 'S'], ['athletic-setting', 'S'], ['emergency-setting', 'Li'],
   ['playcalling', 'S'], ['setter-dumps', 'S'], ['tooling-the-block', 'WS'], ['hitting-angles', 'WS'], ['block-breaker', 'OP'], ['out-of-system-hitting', 'WS'],
-  ['hustle', 'Li'], ['block-follow', 'Li'], ['form-reading', 'Li'], ['overhand-pass', 'Li'], ['mental-fortitude', 'WS'], ['captain-reliability', 'S'], ['left-handed', 'OP']];
+  ['hustle', 'Li'], ['block-follow', 'Li'], ['form-reading', 'Li'], ['overhand-pass', 'Li'], ['mental-fortitude', 'WS'], ['captain-reliability', 'S'], ['left-handed', 'OP'],
+  ['momentum-player', 'WS'], ['antagonize', 'MB'], ['aura', 'MB']];
 
 const jobs = [{ label: 'control', mod: () => {} }];
+// Abilities that need choices or a partner get their own rows; the mirror never owns them.
+const special = [
+  { id: 'teammate-chemistry', pos: 'S+WS', tier: 1, label: 'teammate-chemistry pair S+WS', mod: own => {
+    const s = own.players[IDX.S], w = own.players[IDX.WS];
+    s.abilities['teammate-chemistry'] = w.abilities['teammate-chemistry'] = 1;
+    s.choices = { 'teammate-chemistry': [w.id] };
+    w.choices = { 'teammate-chemistry': [s.id] };
+  } },
+  { id: 'standing-block', pos: 'MB', tier: 1, label: 'standing-block on MB vs double-jump 3', mod: (own, other) => {
+    own.players[IDX.MB].abilities['double-jump'] = other.players[IDX.MB].abilities['double-jump'] = 3;
+    own.players[IDX.MB].abilities['standing-block'] = 1;
+  } },
+  ...[['spin', 'spin'], ['midair-rotation', 'midair-rotation']].map(([opt, tag]) => ({ id: 'flexibility', pos: 'WS', tier: 1, option: opt, label: `flexibility ${tag} on WS`, mod: own => {
+    own.players[IDX.WS].abilities.flexibility = 1;
+    own.players[IDX.WS].choices = { flexibility: [opt] };
+  } })),
+  { id: 'flexibility', pos: 'WS', tier: 1, option: 'midair-rotation', variant: 'halve reach advantage', label: 'flexibility rotation (alt: half reach deficit) on WS',
+    params: { abilities: { flexibility: { rotation: 0, rotationReachShare: 0.5 } } }, mod: own => {
+      own.players[IDX.WS].abilities.flexibility = 1;
+      own.players[IDX.WS].choices = { flexibility: ['midair-rotation'] };
+    } },
+];
 for (const [id, pos] of list) for (let tier = 1; tier <= ABILITIES[id].maxTier; tier++) {
   jobs.push({ id, pos, tier, label: `${id} ${tier} on ${pos}`, mod: (own, other) => {
     const po = own.players[IDX[pos]], px = other.players[IDX[pos]];
@@ -36,6 +59,7 @@ for (const [id, pos] of list) for (let tier = 1; tier <= ABILITIES[id].maxTier; 
     po.abilities[id] = tier;
   } });
 }
+jobs.push(...special);
 for (const [stat, pos] of [['Spike', 'WS'], ['Spike', 'OP'], ['Spike', 'MB'], ['Serve', 'WS'], ['Set', 'S'], ['Pass', 'Li'], ['Pass', 'WS'], ['Dig', 'Li'], ['Block', 'MB']])
   jobs.push({ stat, pos, label: `+0.25 ${stat} on ${pos}`, mod: own => { own.players[IDX[pos]].stats[stat] += 0.25; } });
 
@@ -47,7 +71,7 @@ jobs.forEach((job, order) => {
     const a = generateTeam('g' + i, { id: 'A', name: 'Home' }), b = cloneTeam(a, 'B', 'Away');
     const ownIsA = i % 2 === 0;
     job.mod(ownIsA ? a : b, ownIsA ? b : a);
-    const res = simulateMatch(a, b, { seed: `tiers:${i}`, bestOf: 3, log: false });
+    const res = simulateMatch(a, b, { seed: `tiers:${i}`, bestOf: 3, log: false, params: job.params });
     const o = ownIsA ? 0 : 1;
     if (res.result.winner === o) wins++;
     for (const s of res.sets) { pts += s.score[o]; all += s.score[0] + s.score[1]; }

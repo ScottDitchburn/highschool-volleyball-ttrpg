@@ -5,7 +5,11 @@ import { formatMatch } from '../engine/commentary.mjs';
 const here = new URL('.', import.meta.url);
 const schools = JSON.parse(fs.readFileSync(new URL('../builder/out/schools.json', here), 'utf8')).schools;
 const a = schools.find(s => s.isUser), b = schools.find(s => s.name === 'Aozora High');
-const match = simulateMatch(a.team, b.team, { seed: process.argv[2] || 'history-sample-1', bestOf: 3 });
+// No generated build buys Momentum Player yet; one user wing owns it here so the history shows the match-start roll.
+const home = JSON.parse(JSON.stringify(a.team));
+const wing = home.players.find(p => p.position === 'WS' && home.lineup.rotation.includes(p.id));
+wing.abilities['momentum-player'] = 1;
+const match = simulateMatch(home, b.team, { seed: process.argv[2] || 'history-sample-1', bestOf: 3 });
 fs.writeFileSync(new URL('./out/sample-match.json', here), JSON.stringify(match));
 fs.writeFileSync(new URL('./out/sample-match.txt', here), formatMatch(match));
 const types = {};

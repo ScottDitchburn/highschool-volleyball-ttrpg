@@ -111,6 +111,48 @@ export const ABILITIES = {
     summary: 'Bonus hitting from the right side and on dumps, small penalty from the left; the spin costs the receiver on float and jump-float serves.',
     rightSide: 0.25, leftSide: -0.25, dump: 0.5, serveSpin: 0.25, serveSpinOn: ['float', 'jump-float'],
   },
+  // Choices per player arrive on SimPlayer.choices (see README); each entry here has a default.
+  // flexibility tier = number of options owned (1 or 2); options are picked from choices.flexibility.
+  flexibility: {
+    maxTier: 2,
+    summary: 'Spin: the opponent passing or digging his serves and spikes takes a penalty. Midair rotation: bonus on his spike against two or more blockers.',
+    options: ['spin', 'midair-rotation'], defaultOptions: ['spin', 'midair-rotation'],
+    spin: -0.5, rotation: 0.5, rotationMinBlockers: 2, rotationReachShare: 1,
+  },
+  // A blocker who would arrive late (always on a double jump; on a quick when he is the late last blocker)
+  // stays on the floor instead: no late penalty, standing reach (1.3 x height). standingClose is a block-check
+  // modifier on those touches (0 = none).
+  'standing-block': {
+    maxTier: 1,
+    summary: 'Never late on a double jump or a commit to a quick: blocks at standing reach instead of jump reach on those touches.',
+    needsDoubleJump: 3, standingClose: 0,
+  },
+
+  // --- presence ------------------------------------------------------------
+  // deltaByFace[face] is added to both chosen stats for the whole match (index 0 unused).
+  'momentum-player': {
+    maxTier: 1,
+    summary: 'Rolls 1d4 at the start of each match: on 3 or 4 both chosen stats gain +0.5, on 1 both lose 0.75.',
+    die: 4, deltaByFace: [0, -0.75, 0, 0.5, 0.5],
+    defaultStats: { S: ['Set', 'IQ'], WS: ['Spike', 'Pass'], OP: ['Spike', 'Power'], MB: ['Block', 'Spike'], Li: ['Dig', 'Pass'] },
+  },
+  antagonize: {
+    maxTier: 1,
+    summary: 'One opponent with lower IQ takes a penalty on one stat, on touches made directly against the antagonizer.',
+    penalty: -0.5, defaultStat: 'Spike',
+  },
+  // tier = number of copies (one partner each); both players must own it and name each other.
+  'teammate-chemistry': {
+    maxTier: 6,
+    summary: 'Bonus on a touch that directly follows the named partner\'s touch (pass or dig to set, set to attack).',
+    bonus: 0.25,
+  },
+  // Tier t covers the first t situations: opponents take the penalty in each.
+  aura: {
+    maxTier: 4,
+    summary: 'Opponents take a penalty: hitting into his block (I), reading while he is front row (II), blocking or digging his spike (III), receiving his serve (IV).',
+    penalty: -0.25, situations: ['block', 'read', 'spike', 'serve'],
+  },
 };
 
 export function cleanAbilities(raw, table = ABILITIES) {

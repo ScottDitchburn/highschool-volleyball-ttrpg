@@ -23,7 +23,7 @@ const FIXED = {
   'block base': 'Block base', 'height at the net': 'Tall blocker against a quick', 'tall middle closing': 'Tall middle joining the block', 'late close': 'Last blocker late',
   'well formed': 'Block well set', 'soft block touch': 'Slowed by the block', deflected: 'Deflected by the block', 'open net': 'No block up', 'long rally': 'Long rally',
   'dig base': 'Dig base', 'block channels the hit': 'Block funnels the hit', 'stuff depth': 'How hard it was stuffed', 'guess: right': 'Guess Blocking: guessed right',
-  'guess: wrong': 'Guess Blocking: guessed wrong', 'tip shot': 'Tip: soft ball', 'dump shot': 'Dump: soft ball', 'fast tempo': 'Fast-tempo tactic', 'high tempo': 'High-ball tactic',
+  'guess: wrong': 'Guess Blocking: guessed wrong', spin: 'Flexibility: spin', 'midair rotation': 'Flexibility: midair rotation', aura: 'Aura (ability)', antagonize: 'Antagonized (ability)', 'tip shot': 'Tip: soft ball', 'dump shot': 'Dump: soft ball', 'fast tempo': 'Fast-tempo tactic', 'high tempo': 'High-ball tactic',
 };
 
 // The engine reuses labels, so a name depends on the check it sits in and on its sign.
@@ -137,7 +137,7 @@ export function buildHistory(match, opts = {}) {
       };
       const cRead = e => {
         const n = e.blockerCount;
-        const word = (n ? `${n} blocker${n > 1 ? 's' : ''}` : 'Open net') + (n ? (e.late ? ', last one late' : e.wellFormed ? ', well set' : '') : '') + (e.doubleJump ? ', second jump' : '') + (e.middleHeld ? '; middle held' : '');
+        const word = (n ? `${n} blocker${n > 1 ? 's' : ''}` : 'Open net') + (n ? (e.late ? ', last one late' : e.wellFormed ? ', well set' : '') : '') + (e.doubleJump ? ', second jump' : '') + (e.standingBlock ? ', standing block' : '') + (e.middleHeld ? '; middle held' : '');
         return { name: 'Block read', result: word, tone: 'neutral', roll: part(e.roll, who(e.player, e.team), 'Read', 'read', 'Read (IQ and Speed average)'),
           against: part(e.vs, playerOf(lastSet) || 'Setter', 'Deception', 'disguise', 'Disguise (Set and IQ average)'), margin: e.margin, bands: readBands(e.thresholds, n),
           note: n ? `Blockers: ${e.blockers.map(nm).join(', ')}.` : '' };
@@ -161,6 +161,8 @@ export function buildHistory(match, opts = {}) {
 
       ev.forEach((e, i) => {
         if (e.type === 'rotation') notes.push(`${codes[e.team]} rotate.`);
+        else if (e.type === 'momentum') row(e, 'Momentum', `1d${e.die} rolled ${e.face}: ${e.delta ? `${e.stats.join(' and ')} ${e.delta > 0 ? '+' : ''}${trim(e.delta)} for the match` : 'no change'}`, e.delta > 0 ? 'Up' : e.delta < 0 ? 'Down' : 'No change', e.delta > 0 ? 'good' : e.delta < 0 ? 'bad' : 'neutral');
+        else if (e.type === 'antagonize') row(e, 'Antagonize', `${nm(e.target)}: ${e.stat} ${trim(P.abilities.antagonize.penalty)} against him`, '', 'neutral');
         else if (e.type === 'libero_swap') notes.push(e.outcome === 'libero_in' ? `${codes[e.team]} libero ${nm(e.in)} on for ${nm(e.out)}.` : `${codes[e.team]} ${nm(e.in)} back on for libero ${nm(e.out)}.`);
         else if (e.type === 'timeout') {
           let run = 0;

@@ -39,13 +39,19 @@ construction (box score and set scores only, same dice, same result) for Monte C
 ```
 SimPlayer = { id, name, number, position: 'S'|'WS'|'OP'|'MB'|'Li', year, heightCm, spikeReachCm, blockReachCm,
   stats: { Spike, Serve, Pass, Dig, Set, Block, Speed, Power, IQ, Stamina },
-  abilities: { [abilityId]: tier } }          // unknown ids ignored, tiers clamped to the ability's max
+  abilities: { [abilityId]: tier },           // unknown ids ignored, tiers clamped to the ability's max
+  choices?: { 'momentum-player': [stat, stat], flexibility: ['spin' | 'midair-rotation'],
+              'teammate-chemistry': [teammate ids], antagonize: { target: opponent id, stat } } }
 SimTeam = { id, name, players: SimPlayer[], lineup: { rotation: [6 ids, index 0 = court position 1], libero: id|null, bench: ids },
   tactics: { offencePlan: 'wide'|'quick'|'combo', blockPlan: 'commit'|'spread'|'bunch',
              servePlan: 'target'|'power'|'short', receivePlan: 'deep'|'forward'|'shield' } }
 ```
 
-Missing stats default to 2.5, missing plans to wide / commit / target / deep (a neutral pairing on both sides). With `plans.enabled: false` the older dials (`serveRisk`, `blockScheme`, `serveTarget`, `tempo`) are read instead. The engine throws if `lineup.rotation`
+Every `choices` entry is optional. Defaults: Momentum Player uses the two stats the position leans on most
+(S Set/IQ, WS Spike/Pass, OP Spike/Power, MB Block/Spike, Li Dig/Pass); Flexibility takes spin, then midair
+rotation; Teammate Chemistry with no mutual partner does nothing; Antagonize targets the opponent's best Spike
+(starters first, liberos skipped) whose IQ is below the antagonizer's, on Spike. A named Antagonize target with
+IQ not below the antagonizer's gets no penalty. Missing stats default to 2.5, missing plans to wide / commit / target / deep (a neutral pairing on both sides). With `plans.enabled: false` the older dials (`serveRisk`, `blockScheme`, `serveTarget`, `tempo`) are read instead. The engine throws if `lineup.rotation`
 is not 6 distinct known ids. Roles are read from `position`: the on-court `S` sets (fallback: best Set), the libero
 replaces a back-row `MB`.
 
@@ -92,6 +98,8 @@ point of view (negative on a `receive` means the serve won by that much). `text`
 | `libero_swap` | team; libero | none | `in`, `out`, `replaced` | `libero_in`, `libero_out` |
 | `substitution` | team; player coming in | none | `out`, `reason` (`pinch server`, `pinch server returns`, `fatigue`) | = reason |
 | `timeout` | team calling it | none | | `timeout` |
+| `momentum` | owner's team; owner | none (1d`die` from the match RNG) | `die`, `face`, `stats`, `delta` (added to both stats for the match) | `up`, `down`, `even` |
+| `antagonize` | antagonizer's team; antagonizer | none | `target`, `stat` | `antagonize` |
 | `serve` | server | Serve check, `vs: null` | `serveType` (`float`, `jump-float`, `jump`), `serveRisk`, `target`, `targetMode`, `faultAt` (the fault line: fault when kept d20 + Serve is at or under it) | `fault`, `in` |
 | `receive` | receiver | Pass check vs the serve roll | `passGrade` (4..-1), `passSymbol`, `passName`, `far` | `perfect`, `good`, `medium`, `poor`, `overpass`, `overpass_tight`, `shank`, `ace` |
 | `set` | setter (or emergency setter) | Set check vs `Set DC` (null for a dump) | `emergency`, `passGrade`, `passSymbol`, `effectiveGrade`, `athleticUpgrade`, `liveOptions: [{ player, route, tempo, backRow }]`, `threats`, `chosen`, `setQuality` | `perfect`, `ok`, `poor`, `ball_handling_error`, `dump` |
@@ -103,6 +111,7 @@ point of view (negative on a `receive` means the serve won by that much). `text`
 | `freeball` | team sending it | none | | `freeball` |
 
 Pre-rally events (`rotation`, `substitution`, `timeout`, `libero_swap`) are the first events of the rally they precede.
+Match-start events (`momentum`, `antagonize`) open the first rally of set 1. `block_read` also carries `standingBlock`.
 Routes: `high-outside`, `high-right`, `go`, `fast-right`, `cut-in`, `A`, `B`, `C`, `slide`, `minus`, `pipe`, `bic`, `D`,
 `dump`, `overpass`. Tempo: 0 = minus tempo, 1 = 1st tempo, 2 = 2nd tempo, 3 = high ball.
 
@@ -161,6 +170,15 @@ ralliesNoAttack, ralliesEndFirstAttack, rallies2plus, rallies4plus, longestRally
    (`dig.bands`): kill, overdig, or a dug ball graded poor to perfect, which becomes the pass for the next attack.
 7. **Fatigue and clutch.** Load builds per action against a Stamina cap and costs `fatigue.penStep` per step; late
    in close sets and in long rallies the clutch abilities apply.
+8. **Choice abilities.** At match start each Momentum Player owner rolls 1d4 (3-4: both stats +0.5, 1: -0.75)
+   and Antagonize picks its target. Antagonize: the target takes the penalty on the chosen stat only on touches
+   against the antagonizer (receiving his serve, digging or blocking his attack, hitting into his block).
+   Teammate Chemistry: bonus on a set off the partner's pass or dig and an attack off the partner's set. Standing
+   Block (needs Double Jump III): on a double jump, or on a quick where he would be the late last blocker, he is
+   not late but blocks at standing reach. Flexibility spin: penalty on the pass of his serve and the dig of his
+   attack; midair rotation: bonus on his attack against 2+ blockers. Aura: opponents take the penalty hitting
+   into his block (I), on the block read while he is front row (II), blocking and digging his attack (III),
+   receiving his serve (IV).
 
 Match structure (rotation, libero swaps, substitutions, timeouts, deciding set) and the full first-tuning
 write-up with every band spelled out are in `legacy-2d12scale/README-first-tuning.md`; the structure is unchanged,

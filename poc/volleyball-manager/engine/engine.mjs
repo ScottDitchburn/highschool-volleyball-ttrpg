@@ -173,6 +173,7 @@ class Sim {
     const setsWon = [0, 0];
     const sets = [];
     this.firstServe = this.rng() < 0.5 ? 0 : 1;
+    this.matchPre = this.matchStart();
     let n = 0;
     while (setsWon[0] < need && setsWon[1] < need) {
       n++;
@@ -192,6 +193,67 @@ class Sim {
     };
   }
 
+  // Per-match choices: the Momentum Player roll, Flexibility options, chemistry pairs and Antagonize
+  // targets. Only owners touch the RNG, so a match without these abilities is unchanged.
+  matchStart() {
+    const AB = this.AB, pre = [];
+    const ev = e => { if (this.log) pre.push({ roll: null, vs: null, margin: null, ...e }); };
+    const MP = AB['momentum-player'], F = AB.flexibility, An = AB.antagonize;
+    const isStat = (pr, s) => typeof s === 'string' && s in pr.s;
+    for (const t of this.teams) for (const pr of t.players.values()) {
+      const ch = pr.p.choices || {};
+      if (pr.ab['momentum-player']) {
+        const pick = ch['momentum-player'];
+        const stats = Array.isArray(pick) && pick.length === 2 && pick[0] !== pick[1] && pick.every(s => isStat(pr, s)) ? pick.slice() : MP.defaultStats[pr.pos] || MP.defaultStats.WS;
+        const face = 1 + Math.floor(this.rng() * MP.die);
+        const delta = MP.deltaByFace[face] || 0;
+        for (const s of stats) pr.s[s] += delta;
+        ev({ type: 'momentum', team: t.idx, player: pr.id, die: MP.die, face, stats, delta, outcome: delta > 0 ? 'up' : delta < 0 ? 'down' : 'even',
+          text: `${pr.label} rolls ${face} on 1d${MP.die} for Momentum Player: ${delta ? `${stats.join(' and ')} ${sg(delta)} for the match` : 'no change'}.` });
+      }
+      if (pr.ab.flexibility) {
+        const pick = Array.isArray(ch.flexibility) ? [...new Set(ch.flexibility.filter(o => F.options.includes(o)))] : [];
+        pr.flex = new Set((pick.length ? pick : F.defaultOptions).slice(0, pr.ab.flexibility));
+      }
+    }
+    for (const t of this.teams) {
+      const named = pr => (pr.ab['teammate-chemistry'] && Array.isArray(pr.p.choices?.['teammate-chemistry']) ? pr.p.choices['teammate-chemistry'].slice(0, pr.ab['teammate-chemistry']) : []);
+      for (const pr of t.players.values()) {
+        const partners = named(pr).map(id => t.players.get(id)).filter(q => q && q !== pr && named(q).includes(pr.id));
+        if (partners.length) pr.chem = new Set(partners);
+      }
+    }
+    for (const t of this.teams) for (const pr of t.players.values()) {
+      if (!pr.ab.antagonize) continue;
+      const O = this.teams[1 - t.idx], pick = pr.p.choices?.antagonize || {};
+      const stat = isStat(pr, pick.stat) ? pick.stat : An.defaultStat;
+      let target = null;
+      if (pick.target && O.players.has(pick.target)) {
+        const x = O.players.get(pick.target);
+        if (x.s.IQ < pr.s.IQ) target = x;
+      } else {
+        const bySpike = list => list.filter(x => x.pos !== 'Li').sort((a, b) => b.s.Spike - a.s.Spike);
+        const all = [...O.players.values()];
+        target = [...bySpike(all.filter(x => O.baseRot.includes(x.id))), ...bySpike(all.filter(x => !O.baseRot.includes(x.id)))].find(x => x.s.IQ < pr.s.IQ) || null;
+      }
+      if (!target) continue;
+      pr.antag = { target, stat };
+      ev({ type: 'antagonize', team: t.idx, player: pr.id, target: target.id, stat, outcome: 'antagonize',
+        text: `${pr.label} antagonizes ${target.label} (${O.name}): ${stat} ${sg(An.penalty)} on touches against him.` });
+    }
+    return pre;
+  }
+
+  // Penalty on victim's check on stat when the touch is made directly against src and src antagonizes him.
+  antag(victim, src, stat) {
+    return src && src.antag && src.antag.target === victim && src.antag.stat === stat ? this.AB.antagonize.penalty : 0;
+  }
+
+  aura(pr, situation) {
+    const t = pr.ab.aura | 0;
+    return t > 0 && t > this.AB.aura.situations.indexOf(situation);
+  }
+
   playSet(n, target, deciding) {
     const P = this.P;
     const sc = [0, 0];
@@ -208,7 +270,7 @@ class Sim {
     }
     let serving = deciding ? (this.rng() < 0.5 ? 0 : 1) : (this.firstServe + n - 1) % 2;
     let run = 0;
-    let pre = [];
+    let pre = n === 1 ? this.matchPre : [];
     const rallies = [];
     for (;;) {
       this.preRally(serving, run, pre);
@@ -533,6 +595,9 @@ class Sim {
       if (rPlan) M(rmods, `${rPlan} formation`, RECV_BEATS[rPlan] === sPlan ? (rPlan === 'shield' ? P.plans.shield.targetHit : P.plans.receive.hit) : RECV_LOSES[rPlan] === sPlan ? P.plans.receive.miss : 0);
     }
     if (shield && prim.includes(rc)) M(rmods, 'two-passer coverage', -P.plans.shield.penalty);
+    if (sv.flex?.has('spin')) M(rmods, 'spin', AB.flexibility.spin);
+    if (this.aura(sv, 'serve')) M(rmods, 'aura', AB.aura.penalty);
+    M(rmods, 'antagonize', this.antag(rc, sv, 'Pass'));
     const rr = this.check(rc, 'Pass', rc.s.Pass, rmods);
     rc.load += P.fatigue.load.receive;
     rs.contacts++;
@@ -695,6 +760,7 @@ class Sim {
         M(mods, 'emergency bump set', P.set.emergencyPenalty);
         M(mods, 'emergency-setting', tv(setter, AB, 'emergency-setting', 'setByTier'));
       }
+      if (setter.chem && pass.by && setter.chem.has(T.players.get(pass.by))) M(mods, 'teammate-chemistry', AB['teammate-chemistry'].bonus);
       const dmods = [];
       M(dmods, `pass ${GRADE[eg].sym}`, P.set.gradeDC[eg]);
       M(dmods, opt.route, P.set.routeDC[opt.route] || 0);
@@ -722,7 +788,7 @@ class Sim {
     }
     // block read
     const br = this.blockRead(T, D, setter, opt, opts, nThreat, fastAtt.size, q, eg, quickLive);
-    return this.attackPhase(T, D, opt, { q, pass, setter, blockers: br.blockers, late: br.late, well: br.well, quickLive }, rs);
+    return this.attackPhase(T, D, opt, { q, pass, setter, blockers: br.blockers, late: br.late, well: br.well, standing: br.standing, quickLive }, rs);
   }
 
   freeball(T, D, pr, rs, why) {
@@ -783,6 +849,7 @@ class Sim {
       M(rmods, guess ? 'guess: right' : 'guess: wrong', guess ? AB['guess-blocking'].hit : AB['guess-blocking'].miss);
     }
     if (reader.ab['swing-block'] && opt.tempo <= 1) M(rmods, 'swing-block: slow to the quick', AB['swing-block'].quickRead || 0);
+    if (T.front.some(pr => this.aura(pr, 'read'))) M(rmods, 'aura', AB.aura.penalty);
     const rd = this.check(reader, 'IQ/Speed', (reader.s.IQ + reader.s.Speed) / 2, rmods);
     const r = r2(rd.total - dis.total);
     const bands = P.read.bands[opt.tempo];
@@ -796,9 +863,14 @@ class Sim {
     const cap = opt.route === 'dump' ? 1 : opt.tempo <= 1 ? 2 : 3;
     const covers = AB['double-jump'].coversByTier[dj] || [];
     const djBall = opt.route === 'bic' ? 'bic' : opt.tempo === 3 ? 'high' : opt.tempo === 2 ? '2nd' : null;
+    const stands = reader.ab['standing-block'] && dj >= AB['standing-block'].needsDoubleJump;
+    let standing = null;
     if (dj && quickLive && !isQuick && covers.includes(djBall) && n < cap && n < AB['double-jump'].maxBlockers) {
       n++;
-      late = late || AB['double-jump'].arrivesLate;
+      if (stands) {
+        late = false;
+        standing = reader;
+      } else late = late || AB['double-jump'].arrivesLate;
       doubleJump = true;
     }
     // who blocks
@@ -806,6 +878,10 @@ class Sim {
       : [D.mid, ...(D.leftB.s.Block >= D.rightB.s.Block ? [D.leftB, D.rightB] : [D.rightB, D.leftB])];
     let blockers = order.slice(0, n);
     if (doubleJump && !blockers.includes(D.mid)) blockers = [...order.filter(pr => pr !== D.mid).slice(0, n - 1), D.mid];
+    if (stands && !standing && isQuick && late && blockers[blockers.length - 1] === reader) {
+      late = false;
+      standing = reader;
+    }
     // stats
     const tb = T.box;
     const sit = isQuick && eg === 4 ? 'quick#' : opt.back && (opt.route === 'pipe' || opt.route === 'bic') ? 'pipe'
@@ -819,11 +895,11 @@ class Sim {
     if (this.log) {
       this.ev({ type: 'block_read', team: D.idx, player: reader.id, roll: rd, vs: dis, margin: r, tempo: opt.tempo, scheme,
         deception: { threats: nThreat, routes: opts.length, optionBonus, variety: r2(variety), settingForm: r2(form), combo, tempoBonus: De.tempo[opt.tempo], total: r2(decSum) },
-        thresholds: bands.map(r2), blockers: blockers.map(b => b.id), blockerCount: n, late, wellFormed: well, doubleJump, guess, middleHeld: midHeld,
+        thresholds: bands.map(r2), blockers: blockers.map(b => b.id), blockerCount: n, late, wellFormed: well, doubleJump, standingBlock: !!standing, guess, middleHeld: midHeld,
         outcome: `${n}_blockers`,
-        text: `${reader.label} reads: ${rollText(rd)} vs disguise ${rollText(dis)} (${D.name === T.name ? '' : setter.label}) -> ${sg(r)}: ${n === 0 ? 'nobody up' : n === 1 ? 'single block' : n === 2 ? 'double block' : 'triple block'}${n ? ' (' + blockers.map(b => b.label).join(', ') + ')' : ''}${late ? ', closing late' : well ? ', well formed' : ''}${combo ? ` [${combo.name}]` : ''}.` });
+        text: `${reader.label} reads: ${rollText(rd)} vs disguise ${rollText(dis)} (${D.name === T.name ? '' : setter.label}) -> ${sg(r)}: ${n === 0 ? 'nobody up' : n === 1 ? 'single block' : n === 2 ? 'double block' : 'triple block'}${n ? ' (' + blockers.map(b => b.label).join(', ') + ')' : ''}${late ? ', closing late' : well ? ', well formed' : ''}${standing ? `, ${reader.label} blocks standing` : ''}${combo ? ` [${combo.name}]` : ''}.` });
     }
-    return { blockers, late, well };
+    return { blockers, late, well, standing };
   }
 
   // ---------------------------------------------------------------- attack / block / dig
@@ -856,6 +932,13 @@ class Sim {
     if (att.ab['left-handed']) M(mods, 'left-handed', dump ? AB['left-handed'].dump : opt.side === 'right' ? AB['left-handed'].rightSide : opt.side === 'left' ? AB['left-handed'].leftSide : 0);
     if (opt.route === 'overpass') M(mods, 'overpass on top of the net', A.overpass);
     if (dump) M(mods, 'setter-dumps', tv(att, AB, 'setter-dumps', 'attackByTier'));
+    const prevTouch = dump ? (pass.by ? T.players.get(pass.by) : null) : ctx.setter !== att ? ctx.setter : null;
+    if (att.chem && prevTouch && att.chem.has(prevTouch)) M(mods, 'teammate-chemistry', AB['teammate-chemistry'].bonus);
+    if (blockers.some(b => this.aura(b, 'block'))) M(mods, 'aura', AB.aura.penalty);
+    const antStat = dump ? 'Set' : 'Spike';
+    M(mods, 'antagonize', Math.min(0, ...blockers.map(b => this.antag(att, b, antStat))));
+    const F = AB.flexibility, rotates = !dump && att.flex?.has('midair-rotation') && n >= F.rotationMinBlockers;
+    if (rotates) M(mods, 'midair rotation', F.rotation);
     let lead = null;
     if (n && shot !== 'tip') {
       // Height vs tempo: on faster sets neither side gets a full jump, so standing reach
@@ -868,13 +951,15 @@ class Sim {
         if (!lead || b.s.Block > lead.s.Block) lead = b;
         const sw = AB['swing-block'];
         const full = b.ab['swing-block'] && b.p.heightCm && b.p.spikeReachCm ? b.p.blockReachCm + (sw.verticalShare - sw.baseVerticalShare) * (b.p.spikeReachCm - 1.3 * b.p.heightCm) : b.p.blockReachCm;
-        const br = partial(b.p, full, fB * (b === blockers[0] ? 1 : b.ab['swing-block'] ? sw.travelJump ?? H.helpJump : H.helpJump));
+        const br = b === ctx.standing ? partial(b.p, full, 0) : partial(b.p, full, fB * (b === blockers[0] ? 1 : b.ab['swing-block'] ? sw.travelJump ?? H.helpJump : H.helpJump));
         if (br > reach) reach = br;
       }
       if (!dump && att.p.spikeReachCm && reach) {
         const centre = (1 - fB) * 0.85 * H.refVerticalCm - (1 - fA) * H.refVerticalCm;
         const scale = quick ? H.quickReachScale : 1;
-        M(mods, 'reach', clamp(((partial(att.p, att.p.spikeReachCm, fA) - reach - centre) / 10) * A.reachPer10cm * scale, A.reachMin * scale, A.reachMax * scale));
+        let rm = ((partial(att.p, att.p.spikeReachCm, fA) - reach - centre) / 10) * A.reachPer10cm * scale;
+        if (rotates && rm < 0) rm *= F.rotationReachShare;
+        M(mods, 'reach', clamp(rm, A.reachMin * scale, A.reachMax * scale));
       }
       if (shot === 'power') { if (ctx.late || !ctx.well) M(mods, 'block-breaker', tv(att, AB, 'block-breaker', 'attackByTier')); }
       else if (shot === 'angle') M(mods, 'angle shot', Sh.angle.vsBlock + tv(att, AB, 'hitting-angles', 'attackByTier'));
@@ -930,7 +1015,10 @@ class Sim {
       if (opt.tempo <= 1 && P.height.wallPer10cm && lead.p.heightCm) M(bmods, 'height at the net', clamp(((lead.p.heightCm - P.height.wallRefCm) / 10) * P.height.wallPer10cm, -P.height.wallMax, P.height.wallMax));
       if (P.height.closePer10cm && n >= 2 && D.mid !== blockers[0] && blockers.includes(D.mid) && D.mid.p.heightCm) M(bmods, 'tall middle closing', clamp(((D.mid.p.heightCm - P.height.wallRefCm) / 10) * P.height.closePer10cm * (opt.tempo === 3 ? P.height.closeHighBall : 1), -P.height.wallMax, P.height.wallMax));
       if (ctx.late) M(bmods, 'late close', B.late);
+      if (ctx.standing) M(bmods, 'standing block', AB['standing-block'].standingClose);
       if (ctx.well) M(bmods, 'well formed', B.wellFormed);
+      if (this.aura(att, 'spike')) M(bmods, 'aura', AB.aura.penalty);
+      M(bmods, 'antagonize', this.antag(lead, att, 'Block'));
       const br = this.check(lead, 'Block', lead.s.Block, bmods);
       for (const b of blockers) b.load += P.fatigue.load.block;
       const bm = r2(roll.total - br.total);
@@ -1019,6 +1107,9 @@ class Sim {
     M(dmods, 'hustle', tv(dg, AB, 'hustle', 'digByTier'));
     if ((shot === 'power' || shot === 'angle') && dg.ab['form-reading']) M(dmods, 'form-reading', AB['form-reading'].dig);
     if (n && shot !== 'tip') M(dmods, 'block channels the hit', Dg.channel[n] || 0);
+    if (!dump && att.flex?.has('spin')) M(dmods, 'spin', AB.flexibility.spin);
+    if (this.aura(att, 'spike')) M(dmods, 'aura', AB.aura.penalty);
+    M(dmods, 'antagonize', this.antag(dg, att, 'Dig'));
     const dr = this.check(dg, 'Dig', dg.s.Dig, dmods);
     dg.load += P.fatigue.load.dig;
     const dm = r2(hv.total - dr.total);

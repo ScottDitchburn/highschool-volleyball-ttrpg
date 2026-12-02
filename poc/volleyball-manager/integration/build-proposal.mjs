@@ -74,6 +74,12 @@ const rules = {
     ['Mental Fortitude (V)', `Late in close sets and in long rallies, by tier: ${bt(A['mental-fortitude'].clutchByTier)}`],
     ['Captain Reliability (V)', `Whole team, larger that applies. Long rallies (${P.clutch.longRally}+ crossings): ${bt(A['captain-reliability'].longRallyByTier)}. Late in close sets: ${bt(A['captain-reliability'].lateByTier)}`],
     ['Left Handed', `${ds(A['left-handed'].rightSide)} from the right side, ${ds(A['left-handed'].leftSide)} from the left, ${ds(A['left-handed'].dump)} on setter dumps; the receiver takes ${ds(-A['left-handed'].serveSpin)} on this player's ${A['left-handed'].serveSpinOn.join(' and ')} serves`],
+    ['Momentum Player', `Rolls 1d${A['momentum-player'].die} at the start of each match (shown in the match history): on 3 or 4 both chosen stats ${ds(A['momentum-player'].deltaByFace[3])} for the match, on 1 both ${ds(A['momentum-player'].deltaByFace[1])}, on 2 no change. Without a choice, the two stats the position uses most`],
+    ['Antagonize', `One opponent whose IQ is lower (default: their best hitter, on Spike) takes ${ds(A.antagonize.penalty)} on the chosen stat, only on touches against this player: receiving his serve, digging or blocking his attack, hitting into a block he is in`],
+    ['Teammate Chemistry', `Two players who name each other: ${ds(A['teammate-chemistry'].bonus)} on a set off the partner's pass or dig, and on an attack off the partner's set. One copy per partner`],
+    ['Standing Block', `Needs Double Jump III. On a double jump, or on a quick he would close late, he blocks without jumping: never late, but at standing reach (1.3 x height) instead of jump reach`],
+    ['Flexibility (2 options)', `Spin: the opponent passing his serve or digging his attack takes ${ds(A.flexibility.spin)}. Midair rotation: ${ds(A.flexibility.rotation)} on his attack against ${A.flexibility.rotationMinBlockers} or more blockers`],
+    ['Aura (IV)', `Opponents take ${ds(A.aura.penalty)} hitting into a block he is in (I), on the block read while he is front row (II), blocking or digging his attack (III), receiving his serve (IV)`],
   ],
 };
 

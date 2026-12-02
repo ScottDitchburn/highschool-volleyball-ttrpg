@@ -27,6 +27,18 @@ export interface SimPlayer {
   blockReachCm: number;
   stats: Record<SkillStat, number>;
   abilities: Record<string, number>;
+  /** Choices for abilities that need them; the engine falls back to a default for anything missing. */
+  choices?: SimChoices;
+}
+
+export interface SimChoices {
+  'momentum-player'?: [SkillStat, SkillStat];
+  /** Flexibility option ids, one per purchase: 'spin' | 'midair-rotation'. */
+  flexibility?: string[];
+  /** Teammate ids, one per Teammate Chemistry copy; only a partner who names this player back counts. */
+  'teammate-chemistry'?: string[];
+  /** Opponent player id (set per match) and the stat to reduce. */
+  antagonize?: { target?: string; stat?: SkillStat };
 }
 
 export interface SimLineup {

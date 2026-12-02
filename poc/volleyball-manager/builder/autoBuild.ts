@@ -32,7 +32,7 @@ import {
   seededDiceFaces,
 } from '../../../src/rng/seeded';
 
-import type { Archetype, AutoBuildResult, FitBreakdown, Position, SeedRolls, SimPlayer } from './types';
+import type { Archetype, AutoBuildResult, FitBreakdown, Position, SeedRolls, SimChoices, SimPlayer } from './types';
 import { POSITION_NAME } from './types';
 import {
   EXCLUSIVE_GROUPS,
@@ -847,7 +847,18 @@ export function toSimPlayer(character: Character, position: Position, id: string
     blockReachCm: r1(reaches.blockingReachCm),
     stats: Object.fromEntries(SKILL_STAT_NAMES.map((s) => [s, r2(eff[s])])) as Record<SkillStat, number>,
     abilities: Object.fromEntries(abilityTiers(character)),
+    ...simChoices(character),
   };
+}
+
+function simChoices(character: Character): { choices?: SimChoices } {
+  const out: SimChoices = {};
+  for (const sel of character.selectedAbilities) {
+    const pick = sel.chooserSelections[0];
+    if (sel.abilityId === 'momentum-player' && Array.isArray(pick) && pick.length === 2) out['momentum-player'] = [pick[0], pick[1]];
+    if (sel.abilityId === 'flexibility' && typeof pick === 'string') (out.flexibility ??= []).push(pick);
+  }
+  return Object.keys(out).length ? { choices: out } : {};
 }
 
 function orderedSelections(ctx: Ctx, baseQ: number[], node: NodeEval, uidPrefix: string): SelectedAbility[] {

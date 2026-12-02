@@ -811,6 +811,117 @@
   },
   {
    "order": 90,
+   "id": "momentum-player",
+   "pos": "WS",
+   "tier": 1,
+   "label": "momentum-player 1 on WS",
+   "winDelta": 0.75,
+   "pointShareDelta": 0.061
+  },
+  {
+   "order": 91,
+   "id": "antagonize",
+   "pos": "MB",
+   "tier": 1,
+   "label": "antagonize 1 on MB",
+   "winDelta": 1.23,
+   "pointShareDelta": 0.146
+  },
+  {
+   "order": 92,
+   "id": "aura",
+   "pos": "MB",
+   "tier": 1,
+   "label": "aura 1 on MB",
+   "winDelta": 2.9,
+   "pointShareDelta": 0.285
+  },
+  {
+   "order": 93,
+   "id": "aura",
+   "pos": "MB",
+   "tier": 2,
+   "label": "aura 2 on MB",
+   "winDelta": 3.39,
+   "pointShareDelta": 0.32
+  },
+  {
+   "order": 94,
+   "id": "aura",
+   "pos": "MB",
+   "tier": 3,
+   "label": "aura 3 on MB",
+   "winDelta": 3.76,
+   "pointShareDelta": 0.37
+  },
+  {
+   "order": 95,
+   "id": "aura",
+   "pos": "MB",
+   "tier": 4,
+   "label": "aura 4 on MB",
+   "winDelta": 3.85,
+   "pointShareDelta": 0.393
+  },
+  {
+   "order": 96,
+   "id": "teammate-chemistry",
+   "pos": "S+WS",
+   "tier": 1,
+   "label": "teammate-chemistry pair S+WS",
+   "winDelta": 1.98,
+   "pointShareDelta": 0.207
+  },
+  {
+   "order": 97,
+   "id": "standing-block",
+   "pos": "MB",
+   "tier": 1,
+   "label": "standing-block on MB vs double-jump 3",
+   "winDelta": 4.17,
+   "pointShareDelta": 0.401
+  },
+  {
+   "order": 98,
+   "id": "flexibility",
+   "pos": "WS",
+   "tier": 1,
+   "option": "spin",
+   "label": "flexibility spin on WS",
+   "winDelta": 3.07,
+   "pointShareDelta": 0.296
+  },
+  {
+   "order": 99,
+   "id": "flexibility",
+   "pos": "WS",
+   "tier": 1,
+   "option": "midair-rotation",
+   "label": "flexibility midair-rotation on WS",
+   "winDelta": 2.76,
+   "pointShareDelta": 0.275
+  },
+  {
+   "order": 100,
+   "id": "flexibility",
+   "pos": "WS",
+   "tier": 1,
+   "option": "midair-rotation",
+   "variant": "halve reach advantage",
+   "label": "flexibility rotation (alt: half reach deficit) on WS",
+   "params": {
+    "abilities": {
+     "flexibility": {
+      "rotation": 0,
+      "rotationReachShare": 0.5
+     }
+    }
+   },
+   "winDelta": 0.17,
+   "pointShareDelta": 0.03
+  },
+  {
+   "order": 101,
    "stat": "Spike",
    "pos": "WS",
    "label": "+0.25 Spike on WS",
@@ -818,7 +929,7 @@
    "pointShareDelta": 0.174
   },
   {
-   "order": 91,
+   "order": 102,
    "stat": "Spike",
    "pos": "OP",
    "label": "+0.25 Spike on OP",
@@ -826,7 +937,7 @@
    "pointShareDelta": 0.176
   },
   {
-   "order": 92,
+   "order": 103,
    "stat": "Spike",
    "pos": "MB",
    "label": "+0.25 Spike on MB",
@@ -834,7 +945,7 @@
    "pointShareDelta": 0.151
   },
   {
-   "order": 93,
+   "order": 104,
    "stat": "Serve",
    "pos": "WS",
    "label": "+0.25 Serve on WS",
@@ -842,7 +953,7 @@
    "pointShareDelta": 0.067
   },
   {
-   "order": 94,
+   "order": 105,
    "stat": "Set",
    "pos": "S",
    "label": "+0.25 Set on S",
@@ -850,7 +961,7 @@
    "pointShareDelta": 0.238
   },
   {
-   "order": 95,
+   "order": 106,
    "stat": "Pass",
    "pos": "Li",
    "label": "+0.25 Pass on Li",
@@ -858,7 +969,7 @@
    "pointShareDelta": 0.035
   },
   {
-   "order": 96,
+   "order": 107,
    "stat": "Pass",
    "pos": "WS",
    "label": "+0.25 Pass on WS",
@@ -866,7 +977,7 @@
    "pointShareDelta": 0.084
   },
   {
-   "order": 97,
+   "order": 108,
    "stat": "Dig",
    "pos": "Li",
    "label": "+0.25 Dig on Li",
@@ -874,7 +985,7 @@
    "pointShareDelta": 0.152
   },
   {
-   "order": 98,
+   "order": 109,
    "stat": "Block",
    "pos": "MB",
    "label": "+0.25 Block on MB",

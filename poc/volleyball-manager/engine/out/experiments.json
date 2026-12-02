@@ -762,9 +762,9 @@
   "ralliesHittingTheCap": 0,
   "maxSubsInASet": 5,
   "maxTimeoutsInASet": 2,
-  "msPerBo3WithLog": 4.14,
-  "msPerBo3BoxOnly": 3.84,
-  "avgBo3LogKB": 612
+  "msPerBo3WithLog": 3.53,
+  "msPerBo3BoxOnly": 2.97,
+  "avgBo3LogKB": 615
  },
- "runtimeSeconds": 644.9
+ "runtimeSeconds": 14
 }

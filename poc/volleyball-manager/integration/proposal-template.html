@@ -171,7 +171,7 @@ code{background:var(--surface2);padding:1px 5px;border-radius:4px;font-size:12.5
 
 <details><summary>What each ability does in the prototype (needs your sign-off)</summary>
 <div class="scroll"><table id="abil"></table></div>
-<p class="note">Values are in d20 points, and every modifier is a multiple of 0.25: where an ability grows by tier, the table gives the value at each tier rather than a per-tier step. The rules document gives these abilities names and costs but no match mechanics, so every effect here is the prototype's invention. Abilities with no effect yet: Fan, Aura, Nationally Recognized, Teammate Chemistry, New Technique, Coaching Potential, Momentum Player, Flexibility, Bully, Antagonize, Standing Block.</p>
+<p class="note">Values are in d20 points, and every modifier is a multiple of 0.25: where an ability grows by tier, the table gives the value at each tier rather than a per-tier step. The rules document gives these abilities names and costs but no match mechanics, so every effect here is the prototype's invention. Abilities with no effect yet: Fan, Nationally Recognized, New Technique, Coaching Potential, Bully.</p>
 </details>
 </section>
 
@@ -541,7 +541,7 @@ $('#showcase').onclick = () => {
 // ---------- backlog and decisions ----------
 const PHASES = [
   ['Phase 0', 'Rules sign-off', 'Mostly decisions. Unblocks everything else.', [
-    ['Review the ability effects table and mark each as keep, change or drop', 'M'], ['Re-price or re-scale abilities from the measured win-rate values', 'M'], ['Decide how computer-run schools vary their game plans', 'S'], ['Rule on Bully, Antagonize and the other flavour abilities in manager mode', 'S']]],
+    ['Review the ability effects table and mark each as keep, change or drop', 'M'], ['Re-price or re-scale abilities from the measured win-rate values', 'M'], ['Decide how computer-run schools vary their game plans', 'S'], ['Rule on Bully and the other flavour abilities in manager mode', 'S']]],
   ['Phase 1', 'Engine into the codebase', 'Playable result: a hidden developer page that runs and replays a match.', [
     ['Port the prototype engine to typed modules under its own folder, pure and seeded', 'L'], ['Turn the realism targets into an automated regression suite', 'M'], ['Compact the event log (indexed players, no duplicated rolls) and version it', 'M'], ['Run matches in a web worker; match history component (short rows, expandable detail with sliders) and box score', 'L'], ['Fix the known gaps: long rallies, setter and shot decision quality, setter handling errors on skill', 'L']]],
   ['Phase 2', 'Found a school', 'Playable result: a signed-in player creates a school and a full squad.', [
@@ -553,7 +553,7 @@ const PHASES = [
   ['Phase 5', 'Progression', 'Playable result: a squad that grows over a season.', [
     ['Ability Points from league matches using the existing Weekly rule (win +2, loss +1)', 'M'], ['Spend AP on students between matches under the normal rules', 'M'], ['Stamina and fatigue across a three-match week, so rotation of the bench matters', 'M'], ['Season end: year advance, height growth, graduation of third-years, a new intake of seeds', 'L']]],
   ['Later', 'Depth', 'After the core loop is proven.', [
-    ['Tournaments in the Interhigh format (best of 3, best of 5 from the semi-finals)', 'L'], ['Scouting reports on the next opponent\'s plans and tendencies', 'M'], ['Plans per rotation or per set, and mid-match changes at timeouts', 'M'], ['Two-setter and other systems beyond the 5-1', 'M'], ['Team chemistry and the remaining flavour abilities', 'M']]],
+    ['Tournaments in the Interhigh format (best of 3, best of 5 from the semi-finals)', 'L'], ['Scouting reports on the next opponent\'s plans and tendencies', 'M'], ['Plans per rotation or per set, and mid-match changes at timeouts', 'M'], ['Two-setter and other systems beyond the 5-1', 'M'], ['Squad screens to pick chemistry partners, Antagonize targets and Momentum stats', 'M']]],
 ];
 $('#phases').innerHTML = PHASES.map(([ph, name, goal, items]) => `<div class="card" style="margin:10px 0"><span class="ph">${ph}</span> <b style="font-size:16px;margin-left:6px">${name}</b><div class="muted" style="margin:4px 0 8px">${goal}</div><table>${items.map(([t, s]) => `<tr><td>${t}</td><td class="n" style="width:50px"><span class="pill">${s}</span></td></tr>`).join('')}</table></div>`).join('');
 const card = ([t, q, r]) => `<div class="card" style="margin:10px 0"><h4>${t}</h4><div>${q}</div><div class="muted" style="margin-top:4px">${r}</div></div>`;
@@ -575,7 +575,7 @@ $('#dec').innerHTML = [
   ['Coach control', 'Are league matches hands-off (saved line-up and plans only) or can a coach intervene live?', 'Recommend hands-off. It is what makes a central run fair and simple.'],
   ['Practice matches', 'Should practice matches earn anything?', 'Recommend no AP from practice, to avoid farming; they exist for testing line-ups and plans.'],
   ['Squad rules', 'One school per account? All fifteen students dress for a match, or a match-day twelve?', 'Recommend one school per account and all fifteen available.'],
-  ['Flavour abilities', 'Bully is the best stat-per-AP purchase in the data. Is it legal in manager mode?', 'Recommend excluding Bully and Antagonize until they have a designed team effect.'],
+  ['Flavour abilities', 'Bully is the best stat-per-AP purchase in the data. Is it legal in manager mode?', 'Recommend excluding Bully until it has a designed team effect.'],
 ].map(card).join('');
 
 renderStep(); renderMatchChrome(); renderHistory();
