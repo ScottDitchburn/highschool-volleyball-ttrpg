@@ -832,21 +832,21 @@ SET 1 to Your School: 27-25
 
 [12-11] rally 24 - Aozora High serving
    serve        #1 Kuwazawa Nozomu jump-serves at #10 Kuwagaki Isao: 12+3+3.5 = 18.5.
-   receive      #10 Kuwagaki Isao receives: 10+4-0.75 = 13.25 vs 18.5 -> serve margin +5.25: medium pass (!).
-   set          #6 Amagawa Toma sets go to #2 Tsujigawa Jiro (6 routes, 3 threats live): 17+3.5 = 20.5 vs DC 12.5 -> +8: ok set.
-   block_read   #6 Tomise Minato reads: 18+3.13+1.25+1-1.5+3.75 = 25.63 vs disguise 14+3.5+2.5+2+3.5+1+1.5 = 28 (#6 Amagawa Toma) -> -2.37: double block (#5 Kazebayashi Ukyo, #6 Tomise Minato), well formed [time-lag].
-   attack       #2 Tsujigawa Jiro swings for the hands (go, 2 up): 7+3.25+0.25-0.25+0.25 = 10.5 - hit out.
+   receive      #10 Kuwagaki Isao receives: 10+4-0.75+0.25 = 13.5 vs 18.5 -> serve margin +5: medium pass (!).
+   set          #6 Amagawa Toma sets go to #2 Tsujigawa Jiro (6 routes, 3 threats live): 17+3.5+0.25 = 20.75 vs DC 12.5 -> +8.25: ok set.
+   block_read   #6 Tomise Minato reads: 18+3.13+1.25+1-1.5+3.75 = 25.63 vs disguise 14+3.5+2.5+2+3.5+1+1.5+0.25 = 28.25 (#6 Amagawa Toma) -> -2.62: double block (#5 Kazebayashi Ukyo, #6 Tomise Minato) [time-lag].
+   attack       #2 Tsujigawa Jiro swings for the hands (go, 2 up): 7+3.25+0.25-0.25+0.25+0.25 = 10.75 - hit out.
    => point Aozora High (attack_error), 12-12  [2 net crossings, 4 contacts]
 
 [12-12] rally 25 - Aozora High serving
    timeout      Your School call a timeout after a 3-point serving run (score 12-12).
    serve        #1 Kuwazawa Nozomu jump-serves at #3 Yokomiya Ukyo: 14+3+3.5-1.5 = 19.
-   receive      #3 Yokomiya Ukyo receives: 16+3.5-0.75 = 18.75 vs 19 -> serve margin +0.25: good pass (+).
-   set          #6 Amagawa Toma sets fast-right to #1 Utanuma Minato (9 routes, 3 threats live): 8+3.5 = 11.5 vs DC 11 -> +0.5: ok set.
-   block_read   #6 Tomise Minato reads: 17+3.13+1.25+1-1.5+3.75 = 24.63 vs disguise 19+3.5+2.5+2+1.75+1+1.5 = 31.25 (#6 Amagawa Toma) -> -6.62: triple block (#11 Tsujibayashi Chihiro, #6 Tomise Minato, #5 Kazebayashi Ukyo), closing late [time-lag].
-   attack       #1 Utanuma Minato swings (fast-right, 3 up): 15+3.5+0.25+0.25+1.25+2 = 22.25.
-   block        #6 Tomise Minato +2 block: 7+3.75-1+4-2-2.5 = 9.25 vs 22.25 -> attack margin +13: clean past the block.
-   dig          #9 Ebidera Tokio digs: 15+3.5+0.5+0.25+0.75+3 = 23 vs heat 25.25 -> attack margin +2.25: KILL for #1 Utanuma Minato.
+   receive      #3 Yokomiya Ukyo receives: 16+3.5-0.75+0.25 = 19 vs 19 -> serve margin +0: good pass (+).
+   set          #6 Amagawa Toma sets fast-right to #1 Utanuma Minato (9 routes, 3 threats live): 8+3.5+0.25 = 11.75 vs DC 11 -> +0.75: ok set.
+   block_read   #6 Tomise Minato reads: 17+3.13+1.25+1-1.5+3.75 = 24.63 vs disguise 19+3.5+2.5+2+1.75+1+1.5+0.25 = 31.5 (#6 Amagawa Toma) -> -6.87: triple block (#11 Tsujibayashi Chihiro, #6 Tomise Minato, #5 Kazebayashi Ukyo), closing late [time-lag].
+   attack       #1 Utanuma Minato swings (fast-right, 3 up): 15+3.5+0.25+0.25+1.25+2+0.25 = 22.5.
+   block        #6 Tomise Minato +2 block: 7+3.75-1+4-2-2.5 = 9.25 vs 22.5 -> attack margin +13.25: clean past the block.
+   dig          #9 Ebidera Tokio digs: 15+3.5+0.5+0.25+0.75+3 = 23 vs heat 25.5 -> attack margin +2.5: KILL for #1 Utanuma Minato.
    => point Your School (kill), 13-12  [2 net crossings, 4 contacts]
 
 [13-12] rally 26 - Your School serving
@@ -1582,12 +1582,12 @@ SET 2 to Aozora High: 21-25
 
 [21-20] rally 42 - Aozora High serving
    serve        #10 Hoshitani Banri jump-floats at #3 Yokomiya Ukyo: 14+2.75+2.25+0.25 = 19.25.
-   receive      #3 Yokomiya Ukyo receives: 12+3.5+1-0.75+0.5 = 16.25 vs 19.25 -> serve margin +3: medium pass (!).
-   set          #6 Amagawa Toma sets cut-in to #2 Tsujigawa Jiro (9 routes, 3 threats live): 10+3.5+0.25 = 13.75 vs DC 12 -> +1.75: ok set.
-   block_read   #6 Tomise Minato reads: 18+3.13+1.25+1+0.25 = 23.63 vs disguise 11+3.5+2.5+2+1.75+1+1.5+0.25 = 23.5 (#6 Amagawa Toma) -> +0.13: triple block (#6 Tomise Minato, #5 Kazebayashi Ukyo, #1 Kuwazawa Nozomu), closing late [time-lag].
-   attack       #2 Tsujigawa Jiro swings for the hands (cut-in, 3 up): 16+3.25+0.25+0.5+0.25 = 20.25.
-   block        #6 Tomise Minato +2 block: 10+3.75-1+4-2-2.5+1.5+0.25 = 14 vs 20.25 -> attack margin +6.25: clean past the block.
-   dig          #9 Ebidera Tokio digs: 4+3.5+0.5+0.25+0.75+3+0.75 = 12.75 vs heat 20.25 -> attack margin +7.5: KILL for #2 Tsujigawa Jiro.
+   receive      #3 Yokomiya Ukyo receives: 12+3.5+1-0.75+0.5+0.25 = 16.5 vs 19.25 -> serve margin +2.75: medium pass (!).
+   set          #6 Amagawa Toma sets cut-in to #2 Tsujigawa Jiro (9 routes, 3 threats live): 10+3.5+0.25+0.25 = 14 vs DC 12 -> +2: ok set.
+   block_read   #6 Tomise Minato reads: 18+3.13+1.25+1+0.25 = 23.63 vs disguise 11+3.5+2.5+2+1.75+1+1.5+0.25+0.25 = 23.75 (#6 Amagawa Toma) -> -0.12: triple block (#6 Tomise Minato, #5 Kazebayashi Ukyo, #1 Kuwazawa Nozomu), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings for the hands (cut-in, 3 up): 16+3.25+0.25+0.5+0.25+0.25 = 20.5.
+   block        #6 Tomise Minato +2 block: 10+3.75-1+4-2-2.5+1.5+0.25 = 14 vs 20.5 -> attack margin +6.5: clean past the block.
+   dig          #9 Ebidera Tokio digs: 4+3.5+0.5+0.25+0.75+3+0.75 = 12.75 vs heat 20.5 -> attack margin +7.75: KILL for #2 Tsujigawa Jiro.
    => point Your School (kill), 22-20  [2 net crossings, 4 contacts]
 
 [22-20] rally 43 - Your School serving
@@ -1640,35 +1640,35 @@ SET 2 to Aozora High: 21-25
 
 [23-23] rally 47 - Aozora High serving
    serve        #14 Sekibayashi Genta jump-floats at #10 Kuwagaki Isao: 12+2.5+2.25 = 16.75.
-   receive      #10 Kuwagaki Isao receives: 13+4+1-0.75+0.5 = 17.75 vs 16.75 -> serve margin -1: good pass (+).
-   set          #6 Amagawa Toma sets bic to #2 Tsujigawa Jiro (11 routes, 4 threats live): 14+3.5+0.25 = 17.75 vs DC 11.5 -> +6.25: ok set.
-   block_read   #6 Tomise Minato reads: 15+3.13+1.25+2+0.25 = 21.63 vs disguise 15+3.5+5+2+3.5+1+3.5+0.25 = 33.75 (#6 Amagawa Toma) -> -12.12: double block (#6 Tomise Minato, #5 Kazebayashi Ukyo), closing late [time-lag].
-   attack       #2 Tsujigawa Jiro swings (bic, 2 up): 13+3.25-0.25-0.25 = 15.75.
-   block        #6 Tomise Minato +1 block: 16+3.75-1+0.5-4+2-2.5+0.25 = 15 vs 15.75 -> attack margin +0.75: deflected off the block.
-   dig          #14 Sekibayashi Genta digs: 20+2.5+0.5+1.75 = 24.75 vs heat 16.25 -> attack margin -8.5: dug, medium (!).
+   receive      #10 Kuwagaki Isao receives: 13+4+1-0.75+0.5+0.25 = 18 vs 16.75 -> serve margin -1.25: good pass (+).
+   set          #6 Amagawa Toma sets bic to #2 Tsujigawa Jiro (11 routes, 4 threats live): 14+3.5+0.25+0.25 = 18 vs DC 11.5 -> +6.5: ok set.
+   block_read   #6 Tomise Minato reads: 15+3.13+1.25+2+0.25 = 21.63 vs disguise 15+3.5+5+2+3.5+1+3.5+0.25+0.25 = 34 (#6 Amagawa Toma) -> -12.37: double block (#6 Tomise Minato, #5 Kazebayashi Ukyo), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings (bic, 2 up): 13+3.25-0.25-0.25+0.25 = 16.
+   block        #6 Tomise Minato +1 block: 16+3.75-1+0.5-4+2-2.5+0.25 = 15 vs 16 -> attack margin +1: deflected off the block.
+   dig          #14 Sekibayashi Genta digs: 20+2.5+0.5+1.75 = 24.75 vs heat 16.5 -> attack margin -8.25: dug, medium (!).
    set          #10 Hoshitani Banri sets go to #12 Utashiro Sota (5 routes, 2 threats live): 18+3.75+0.25 = 22 vs DC 12.5 -> +9.5: ok set.
-   block_read   #5 Yokozuka Mitsuru reads: 10+3+1.25+0.75+0.25 = 15.25 vs disguise 10+3.5-1+2+2.5+1.5+1.5+0.25 = 20.25 (#10 Hoshitani Banri) -> -5: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), closing late [tandem].
+   block_read   #5 Yokozuka Mitsuru reads: 10+3+1.25+0.75+0.25+0.25 = 15.5 vs disguise 10+3.5-1+2+2.5+1.5+1.5+0.25 = 20.25 (#10 Hoshitani Banri) -> -4.75: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), closing late [tandem].
    attack       #12 Utashiro Sota tips (go, 2 up): 18+3.25+0.25 = 21.5.
-   dig          #10 Kuwagaki Isao digs: 11+3.75+0.5+0.25+0.5+0.5 = 16.5 vs heat 13 -> attack margin -3.5: dug, poor (-), far off the net.
-   set          #3 Yokomiya Ukyo emergency-sets high-right to #1 Utanuma Minato (1 routes, 1 threats live): 11+2.25+0.5 = 13.75 vs DC 12 -> +1.75: ok set.
-   block_read   #6 Tomise Minato reads: 16+3.13+1.25-1.5+3.75+0.25 = 22.88 vs disguise 12+2.63-4+0.5 = 11.13 (#3 Yokomiya Ukyo) -> +11.75: triple block (#12 Utashiro Sota, #6 Tomise Minato, #5 Kazebayashi Ukyo).
-   attack       #1 Utanuma Minato swings (high-right, 3 up): 5+3.5-0.5+0.75+0.25+1+2+0.5 = 12.5 - hit out.
+   dig          #10 Kuwagaki Isao digs: 11+3.75+0.5+0.25+0.5+0.5+0.25 = 16.75 vs heat 13 -> attack margin -3.75: dug, poor (-).
+   set          #6 Amagawa Toma sets high-outside to #3 Yokomiya Ukyo (2 routes, 1 threats live): 11+3.5+0.25+0.25 = 15 vs DC 11 -> +4: ok set.
+   block_read   #6 Tomise Minato reads: 16+3.13+1.25-1.5+3.75+0.25 = 22.88 vs disguise 12+3.5-4+1+0.25+0.25 = 13 (#6 Amagawa Toma) -> +9.88: triple block (#5 Kazebayashi Ukyo, #6 Tomise Minato, #12 Utashiro Sota), closing late.
+   attack       #3 Yokomiya Ukyo cuts the angle (high-outside, 3 up): 5+3.5-0.5-1+2.5+0.5+0.25 = 10.25 - hit out.
    => point Aozora High (attack_error), 23-24  [4 net crossings, 11 contacts]
 
 [23-24] rally 48 - Aozora High serving
    timeout      Your School call a timeout after a 3-point serving run (score 23-24).
    serve        #14 Sekibayashi Genta jump-floats at #10 Kuwagaki Isao: 19+2.5+2.25-1.5 = 22.25.
-   receive      #10 Kuwagaki Isao receives: 9+4+1-0.75+0.5 = 13.75 vs 22.25 -> serve margin +8.5: poor pass (-), far off the net.
-   set          #6 Amagawa Toma sets high-outside to #3 Yokomiya Ukyo (2 routes, 1 threats live): 11+3.5+0.25 = 14.75 vs DC 12 -> +2.75: ok set.
-   block_read   #6 Tomise Minato reads: 10+3.13+1.25-1.5+3.75+0.25 = 16.88 vs disguise 8+3.5-4+1+0.25 = 8.75 (#6 Amagawa Toma) -> +8.13: triple block (#5 Kazebayashi Ukyo, #6 Tomise Minato, #12 Utashiro Sota), closing late.
-   attack       #3 Yokomiya Ukyo cuts the angle (high-outside, 3 up): 18+3.5-0.5-1+2.5+0.5 = 23.
-   block        #6 Tomise Minato +2 block: 20+3.75-1+4-2.5+0.25 = 24.5 vs 23 -> attack margin -1.5: deflected off the block.
-   dig          #9 Ebidera Tokio digs: 15+3.5+0.5+0.25+0.75+3+0.75 = 23.75 vs heat 20.25 -> attack margin -3.5: dug, poor (-), far off the net.
+   receive      #10 Kuwagaki Isao receives: 9+4+1-0.75+0.5+0.25 = 14 vs 22.25 -> serve margin +8.25: poor pass (-), far off the net.
+   set          #6 Amagawa Toma sets high-outside to #3 Yokomiya Ukyo (2 routes, 1 threats live): 11+3.5+0.25+0.25 = 15 vs DC 12 -> +3: ok set.
+   block_read   #6 Tomise Minato reads: 10+3.13+1.25-1.5+3.75+0.25 = 16.88 vs disguise 8+3.5-4+1+0.25+0.25 = 9 (#6 Amagawa Toma) -> +7.88: triple block (#5 Kazebayashi Ukyo, #6 Tomise Minato, #12 Utashiro Sota), closing late.
+   attack       #3 Yokomiya Ukyo cuts the angle (high-outside, 3 up): 18+3.5-0.5-1+2.5+0.5+0.25 = 23.25.
+   block        #6 Tomise Minato +2 block: 20+3.75-1+4-2.5+0.25 = 24.5 vs 23.25 -> attack margin -1.25: deflected off the block.
+   dig          #9 Ebidera Tokio digs: 15+3.5+0.5+0.25+0.75+3+0.75 = 23.75 vs heat 20.5 -> attack margin -3.25: dug, poor (-), far off the net.
    set          #10 Hoshitani Banri sets high-outside to #12 Utashiro Sota (2 routes, 1 threats live): 19+3.75+0.25 = 23 vs DC 12 -> +11: perfect set.
-   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25+0.25 = 19.5 vs disguise 16+3.5-4+1.5+1+0.25 = 18.25 (#10 Hoshitani Banri) -> +1.25: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), well formed.
+   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25+0.25+0.25 = 19.75 vs disguise 16+3.5-4+1.5+1+0.25 = 18.25 (#10 Hoshitani Banri) -> +1.5: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), well formed.
    attack       #12 Utashiro Sota swings (high-outside, 2 up): 14+3.25+1.5-0.5+0.5+0.25 = 19.
-   block        #5 Yokozuka Mitsuru +1 block: 20+4-1+0.5+1.5+0.25 = 25.25 vs 19 -> attack margin -6.25: STUFFED.
-   cover        #9 Ebidera Tokio cannot cover: 10+3.5+1.5+0.75+0.75 = 16.5 vs DC 23.75 -> -7.25. Point Your School.
+   block        #5 Yokozuka Mitsuru +1 block: 20+4-1+0.5+1.5+0.25+0.25 = 25.5 vs 19 -> attack margin -6.5: STUFFED.
+   cover        #9 Ebidera Tokio cannot cover: 10+3.5+1.5+0.75+0.75 = 16.5 vs DC 24 -> -7.5. Point Your School.
    => point Your School (stuff_block), 24-24  [3 net crossings, 9 contacts]
 
 [24-24] rally 49 - Your School serving
@@ -1721,11 +1721,11 @@ Your School: 73 pts | sideout 57.14% | first-ball sideout 41.38% | kill 48.31% e
   kill% by pass {"#":40,"+":52.63,"!":62.07,"-":34.62,"direct":null}  by blockers {"0":100,"1":58.82,"2":50,"3":38.24}
   #  name         pos  pts | srv ace err | rec  #  +  !  -  /  = | att  k  e  b   eff | ast | blk tch | dig
    5 Yokozuka Mitsuru MB   11 |  12   0   0 |   3  1  1  0  0  1  0 |  11  7  2  0  0.450 |   1 |   4   8 |   3
-   3 Yokomiya Ukyo WS   17 |  10   2   2 |  20  3  3  7  2  1  4 |  29 15  2  5  0.280 |   0 |   0   0 |   4
+   3 Yokomiya Ukyo WS   17 |  10   2   2 |  20  3  3  7  2  1  4 |  30 15  3  5  0.230 |   0 |   0   0 |   4
    4 Amaoka Taiga WS    0 |   2   0   1 |   0  0  0  0  0  0  0 |   0  0  0  0      - |   0 |   0   0 |   0
    6 Amagawa Toma S     2 |  10   1   0 |   0  0  0  0  0  0  0 |   3  1  0  0  0.330 |  39 |   0   0 |   2
   10 Kuwagaki Isao Li    0 |   0   0   0 |  20  1  8  5  3  1  2 |   0  0  0  0      - |   2 |   0   0 |  13
-   1 Utanuma Minato OP   11 |  13   2   2 |   6  0  4  0  2  0  0 |  18  9  3  3  0.170 |   0 |   0   2 |   3
+   1 Utanuma Minato OP   11 |  13   2   2 |   6  0  4  0  2  0  0 |  17  9  2  3  0.240 |   0 |   0   2 |   3
   11 Akioka Isamu MB    3 |   7   1   1 |   3  1  0  1  0  1  0 |   4  1  0  0  0.250 |   0 |   1  10 |   0
    2 Tsujigawa Jiro WS   13 |  19   3   3 |  15  0  3  5  4  0  3 |  24 10  2  3  0.210 |   0 |   0   0 |   6
 

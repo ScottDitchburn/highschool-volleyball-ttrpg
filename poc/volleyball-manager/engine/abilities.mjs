@@ -98,11 +98,14 @@ export const ABILITIES = {
 
   // --- mental --------------------------------------------------------------
   'mental-fortitude': { maxTier: 5, summary: 'Personal bonus in clutch situations (late close sets, long rallies).', clutchByTier: [0, 0.25, 0.5, 0.75, 1, 1.25] },
-  // The larger value that applies is used; the two do not stack.
+  // The largest value that applies is used; the three do not stack. The run channel applies while the
+  // opponent has won runLength or more points in a row in this set. Tier V trades long-rally and run value
+  // for the larger late-set value, which keeps its total in its AP price.
   'captain-reliability': {
     maxTier: 5,
-    summary: 'Team-wide bonus while on court: long rallies (from I), late close sets (from III).',
-    longRallyByTier: [0, 0.25, 0.5, 0.5, 0.75, 0.75], lateByTier: [0, 0, 0, 0.25, 0.25, 0.5],
+    summary: 'Team-wide bonus while on court: long rallies (from I), the opponent on a scoring run (from II), late close sets (from III).',
+    longRallyByTier: [0, 0.25, 0.5, 0.5, 0.75, 0.5], lateByTier: [0, 0, 0, 0.25, 0.25, 0.5],
+    runByTier: [0, 0, 0.25, 0.25, 0.5, 0.25], runLength: 3,
   },
 
   // --- physical ------------------------------------------------------------

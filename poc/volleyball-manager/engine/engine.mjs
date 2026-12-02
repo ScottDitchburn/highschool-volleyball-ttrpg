@@ -140,7 +140,8 @@ class Sim {
     const cap = this.teams[pr.team].cap;
     if (cap) {
       const C = this.AB['captain-reliability'];
-      M(mods, 'captain', Math.max(this.longRally ? C.longRallyByTier[cap] : 0, this.late ? C.lateByTier[cap] : 0));
+      const run = this.conceded[pr.team] >= C.runLength ? C.runByTier[cap] : 0;
+      M(mods, 'captain', Math.max(this.longRally ? C.longRallyByTier[cap] : 0, this.late ? C.lateByTier[cap] : 0, run));
     }
     let total = d.kept + statValue;
     for (const m of mods) total += m.value;
@@ -270,6 +271,7 @@ class Sim {
     }
     let serving = deciding ? (this.rng() < 0.5 ? 0 : 1) : (this.firstServe + n - 1) % 2;
     let run = 0;
+    this.conceded = [0, 0];
     let pre = n === 1 ? this.matchPre : [];
     const rallies = [];
     for (;;) {
@@ -278,6 +280,8 @@ class Sim {
       const court = this.log ? this.teams.map(t => t.court.map(pr => pr.id)) : null;
       const res = this.playRally(serving, pre);
       sc[res.winner]++;
+      this.conceded[res.winner] = 0;
+      this.conceded[1 - res.winner]++;
       this.account(res, serving);
       if (this.log) {
         rallies.push({ n: rallies.length + 1, scoreBefore, servingTeam: serving, court, events: res.rs.events, winner: res.winner, reason: res.reason,
