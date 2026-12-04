@@ -1,13 +1,15 @@
-25-21, 25-18
+27-25, 21-25, 25-27
+momentum       up
 libero_swap    libero_in | libero_out
 serve          in | fault
-receive        medium | shank | overpass | ace | good | perfect | poor | overpass_tight
-set            ok | perfect | poor | ball_handling_error | dump
-block_read     2_blockers | 1_blockers | 3_blockers
+receive        medium | good | shank | overpass | ace | poor | perfect | overpass_tight
+set            ok | perfect | dump | poor
+block_read     2_blockers | 1_blockers | 3_blockers | 0_blockers
 attack         in | error
-block          deflection | clean | tool | soft_touch | stuff
-dig            kill | medium | poor | overdig | good | perfect
+block          clean | stuff | deflection | tool | soft_touch
+dig            kill | poor | perfect | medium | overdig
 rotation       rotate
+cover          not_covered | covered
 timeout        timeout
-cover          not_covered
+substitution   pinch server | pinch server returns | fatigue
 freeball       freeball

@@ -418,10 +418,10 @@
    },
    {
     "ability": "captain-reliability 5 on S",
-    "matchWinPct": 62.1,
-    "winDelta": 12.1,
-    "pointSharePct": 50.74,
-    "pointShareDelta": 0.74
+    "matchWinPct": 64,
+    "winDelta": 14,
+    "pointSharePct": 50.92,
+    "pointShareDelta": 0.92
    },
    {
     "ability": "left-handed 1 on OP",
@@ -763,8 +763,8 @@
   "maxSubsInASet": 6,
   "maxTimeoutsInASet": 2,
   "msPerBo3WithLog": 2.44,
-  "msPerBo3BoxOnly": 2.35,
+  "msPerBo3BoxOnly": 1.81,
   "avgBo3LogKB": 621
  },
- "runtimeSeconds": 655.4
+ "runtimeSeconds": 666.3
 }

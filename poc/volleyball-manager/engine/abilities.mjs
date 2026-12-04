@@ -99,13 +99,12 @@ export const ABILITIES = {
   // --- mental --------------------------------------------------------------
   'mental-fortitude': { maxTier: 5, summary: 'Personal bonus in clutch situations (late close sets, long rallies).', clutchByTier: [0, 0.25, 0.5, 0.75, 1, 1.25] },
   // The largest value that applies is used; the three do not stack. The run channel applies while the
-  // opponent has won runLength or more points in a row in this set. Tier V trades long-rally and run value
-  // for the larger late-set value, which keeps its total in its AP price.
+  // opponent has won runLength or more points in a row in this set.
   'captain-reliability': {
     maxTier: 5,
     summary: 'Team-wide bonus while on court: long rallies (from I), the opponent on a scoring run (from II), late close sets (from III).',
-    longRallyByTier: [0, 0.25, 0.5, 0.5, 0.75, 0.5], lateByTier: [0, 0, 0, 0.25, 0.25, 0.5],
-    runByTier: [0, 0, 0.25, 0.25, 0.5, 0.25], runLength: 3,
+    longRallyByTier: [0, 0.25, 0.5, 0.5, 0.75, 0.75], lateByTier: [0, 0, 0, 0.25, 0.25, 0.5],
+    runByTier: [0, 0, 0.25, 0.25, 0.5, 0.5], runLength: 3,
   },
 
   // --- physical ------------------------------------------------------------
@@ -128,7 +127,7 @@ export const ABILITIES = {
   'standing-block': {
     maxTier: 1,
     summary: 'Never late on a double jump or a commit to a quick: blocks at standing reach instead of jump reach on those touches.',
-    needsDoubleJump: 3, standingClose: 0,
+    needsDoubleJump: 3, standingClose: -1.25,
   },
 
   // --- presence ------------------------------------------------------------
@@ -142,7 +141,7 @@ export const ABILITIES = {
   antagonize: {
     maxTier: 1,
     summary: 'One opponent with lower IQ takes a penalty on one stat, on touches made directly against the antagonizer.',
-    penalty: -0.5, defaultStat: 'Spike',
+    penalty: -0.75, defaultStat: 'Spike',
   },
   // tier = number of copies (one partner each); both players must own it and name each other.
   'teammate-chemistry': {
@@ -150,11 +149,14 @@ export const ABILITIES = {
     summary: 'Bonus on a touch that directly follows the named partner\'s touch (pass or dig to set, set to attack).',
     bonus: 0.25,
   },
-  // Tier t covers the first t situations: opponents take the penalty in each.
+  // tierOf[situation] = the tier from which opponents take the penalty in that situation (cumulative).
+  // serve: receiving his serve; read: the opposing read check while he is front row; soleBlock: hitting
+  // into his block when he is the only blocker; spike: the lead blocker's block check and the dig check on
+  // his attack; block: hitting into any block he is in.
   aura: {
     maxTier: 4,
-    summary: 'Opponents take a penalty: hitting into his block (I), reading while he is front row (II), blocking or digging his spike (III), receiving his serve (IV).',
-    penalty: -0.25, situations: ['block', 'read', 'spike', 'serve'],
+    summary: 'Opponents take a penalty: receiving his serve and reading while he is front row (I), hitting into his single block (II), blocking or digging his spike (III), hitting into any block he is in (IV).',
+    penalty: -0.25, tierOf: { serve: 1, read: 1, soleBlock: 2, spike: 3, block: 4 },
   },
 };
 

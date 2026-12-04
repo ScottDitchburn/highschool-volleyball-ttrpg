@@ -103,7 +103,7 @@
   {
    "name": "Asagiri North",
    "archetype": "power-offence",
-   "newBuildWinPct": 57.3
+   "newBuildWinPct": 58.7
   },
   {
    "name": "Aozora High",
@@ -113,7 +113,7 @@
   {
    "name": "Seiran High",
    "archetype": "balanced",
-   "newBuildWinPct": 63.3
+   "newBuildWinPct": 64.7
   },
   {
    "name": "Kumori High",
@@ -128,7 +128,7 @@
   {
    "name": "Unabara High",
    "archetype": "speed-combination",
-   "newBuildWinPct": 49
+   "newBuildWinPct": 47.3
   },
   {
    "name": "Kogarashi Commercial",
@@ -142,24 +142,24 @@
    "archetype": "serve-receive",
    "strength": "elite",
    "rating": 73.1,
-   "winPct": 75.9,
-   "pointShare": 52.9
+   "winPct": 78,
+   "pointShare": 53
   },
   {
    "name": "Asagiri North",
    "archetype": "power-offence",
    "strength": "elite",
    "rating": 74.5,
-   "winPct": 71.1,
-   "pointShare": 52.2
+   "winPct": 67,
+   "pointShare": 51.8
   },
   {
    "name": "Tokiwa Commercial",
    "archetype": "serve-receive",
    "strength": "average",
    "rating": 64,
-   "winPct": 63.9,
-   "pointShare": 51.5
+   "winPct": 65.6,
+   "pointShare": 51.6
   },
   {
    "name": "Aozora High",
@@ -174,7 +174,7 @@
    "archetype": "speed-combination",
    "strength": "average",
    "rating": 64.8,
-   "winPct": 53.7,
+   "winPct": 53.9,
    "pointShare": 50.6
   },
   {
@@ -182,31 +182,31 @@
    "archetype": "balanced",
    "strength": "average",
    "rating": 64.2,
-   "winPct": 50.6,
-   "pointShare": 50.1
-  },
-  {
-   "name": "Seiran High",
-   "archetype": "balanced",
-   "strength": "average",
-   "rating": 62.2,
-   "winPct": 49.3,
-   "pointShare": 49.8
+   "winPct": 51.9,
+   "pointShare": 50.2
   },
   {
    "name": "Tsukikage Academy",
    "archetype": "iron-wall",
    "strength": "strong",
    "rating": 64.3,
-   "winPct": 44.1,
-   "pointShare": 49.8
+   "winPct": 47.2,
+   "pointShare": 49.9
+  },
+  {
+   "name": "Seiran High",
+   "archetype": "balanced",
+   "strength": "average",
+   "rating": 62.2,
+   "winPct": 45.6,
+   "pointShare": 49.6
   },
   {
    "name": "Kumori High",
    "archetype": "iron-wall",
    "strength": "below-average",
    "rating": 52,
-   "winPct": 24.4,
+   "winPct": 24.3,
    "pointShare": 47.1
   },
   {
@@ -214,9 +214,9 @@
    "archetype": "power-offence",
    "strength": "weak",
    "rating": 41.2,
-   "winPct": 5.9,
-   "pointShare": 44.1
+   "winPct": 5.6,
+   "pointShare": 44
   }
  ],
- "upsetPct": 29.3
+ "upsetPct": 29.1
 }

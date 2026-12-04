@@ -251,8 +251,8 @@ class Sim {
   }
 
   aura(pr, situation) {
-    const t = pr.ab.aura | 0;
-    return t > 0 && t > this.AB.aura.situations.indexOf(situation);
+    const t = pr.ab.aura | 0, need = this.AB.aura.tierOf[situation];
+    return t > 0 && need > 0 && t >= need;
   }
 
   playSet(n, target, deciding) {
@@ -938,7 +938,7 @@ class Sim {
     if (dump) M(mods, 'setter-dumps', tv(att, AB, 'setter-dumps', 'attackByTier'));
     const prevTouch = dump ? (pass.by ? T.players.get(pass.by) : null) : ctx.setter !== att ? ctx.setter : null;
     if (att.chem && prevTouch && att.chem.has(prevTouch)) M(mods, 'teammate-chemistry', AB['teammate-chemistry'].bonus);
-    if (blockers.some(b => this.aura(b, 'block'))) M(mods, 'aura', AB.aura.penalty);
+    if (blockers.some(b => this.aura(b, 'block')) || (n === 1 && this.aura(blockers[0], 'soleBlock'))) M(mods, 'aura', AB.aura.penalty);
     const antStat = dump ? 'Set' : 'Spike';
     M(mods, 'antagonize', Math.min(0, ...blockers.map(b => this.antag(att, b, antStat))));
     const F = AB.flexibility, rotates = !dump && att.flex?.has('midair-rotation') && n >= F.rotationMinBlockers;

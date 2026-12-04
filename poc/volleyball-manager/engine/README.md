@@ -175,10 +175,10 @@ ralliesNoAttack, ralliesEndFirstAttack, rallies2plus, rallies4plus, longestRally
    against the antagonizer (receiving his serve, digging or blocking his attack, hitting into his block).
    Teammate Chemistry: bonus on a set off the partner's pass or dig and an attack off the partner's set. Standing
    Block (needs Double Jump III): on a double jump, or on a quick where he would be the late last blocker, he is
-   not late but blocks at standing reach. Flexibility spin: penalty on the pass of his serve and the dig of his
-   attack; midair rotation: bonus on his attack against 2+ blockers. Aura: opponents take the penalty hitting
-   into his block (I), on the block read while he is front row (II), blocking and digging his attack (III),
-   receiving his serve (IV).
+   not late but blocks at standing reach, with `standingClose` on his block check. Flexibility spin: penalty on the pass of his serve and the dig of his
+   attack; midair rotation: bonus on his attack against 2+ blockers. Aura: opponents take the penalty receiving
+   his serve and on the block read while he is front row (I), hitting into his block when he is the only
+   blocker (II), blocking and digging his attack (III), hitting into any block he is in (IV).
 
 Match structure (rotation, libero swaps, substitutions, timeouts, deciding set) and the full first-tuning
 write-up with every band spelled out are in `legacy-2d12scale/README-first-tuning.md`; the structure is unchanged,

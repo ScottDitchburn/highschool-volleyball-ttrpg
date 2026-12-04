@@ -797,8 +797,8 @@
    "pos": "S",
    "tier": 5,
    "label": "captain-reliability 5 on S",
-   "winDelta": 10.99,
-   "pointShareDelta": 0.716
+   "winDelta": 12.46,
+   "pointShareDelta": 0.88
   },
   {
    "order": 89,
@@ -824,8 +824,8 @@
    "pos": "MB",
    "tier": 1,
    "label": "antagonize 1 on MB",
-   "winDelta": 1.3,
-   "pointShareDelta": 0.139
+   "winDelta": 2.27,
+   "pointShareDelta": 0.228
   },
   {
    "order": 92,
@@ -833,8 +833,8 @@
    "pos": "MB",
    "tier": 1,
    "label": "aura 1 on MB",
-   "winDelta": 2.86,
-   "pointShareDelta": 0.291
+   "winDelta": 0.67,
+   "pointShareDelta": 0.083
   },
   {
    "order": 93,
@@ -842,8 +842,8 @@
    "pos": "MB",
    "tier": 2,
    "label": "aura 2 on MB",
-   "winDelta": 3.19,
-   "pointShareDelta": 0.309
+   "winDelta": 1.33,
+   "pointShareDelta": 0.122
   },
   {
    "order": 94,
@@ -851,8 +851,8 @@
    "pos": "MB",
    "tier": 3,
    "label": "aura 3 on MB",
-   "winDelta": 3.67,
-   "pointShareDelta": 0.365
+   "winDelta": 1.83,
+   "pointShareDelta": 0.174
   },
   {
    "order": 95,
@@ -878,8 +878,8 @@
    "pos": "MB",
    "tier": 1,
    "label": "standing-block on MB vs double-jump 3",
-   "winDelta": 4.05,
-   "pointShareDelta": 0.379
+   "winDelta": 1.92,
+   "pointShareDelta": 0.17
   },
   {
    "order": 98,

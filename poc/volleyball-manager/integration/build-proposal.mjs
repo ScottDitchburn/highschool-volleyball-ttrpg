@@ -77,9 +77,9 @@ const rules = {
     ['Momentum Player', `Rolls 1d${A['momentum-player'].die} at the start of each match (shown in the match history): on 3 or 4 both chosen stats ${ds(A['momentum-player'].deltaByFace[3])} for the match, on 1 both ${ds(A['momentum-player'].deltaByFace[1])}, on 2 no change. Without a choice, the two stats the position uses most`],
     ['Antagonize', `One opponent whose IQ is lower (default: their best hitter, on Spike) takes ${ds(A.antagonize.penalty)} on the chosen stat, only on touches against this player: receiving his serve, digging or blocking his attack, hitting into a block he is in`],
     ['Teammate Chemistry', `Two players who name each other: ${ds(A['teammate-chemistry'].bonus)} on a set off the partner's pass or dig, and on an attack off the partner's set. One copy per partner`],
-    ['Standing Block', `Needs Double Jump III. On a double jump, or on a quick he would close late, he blocks without jumping: never late, but at standing reach (1.3 x height) instead of jump reach`],
+    ['Standing Block', `Needs Double Jump III. On a double jump, or on a quick he would close late, he blocks without jumping: never late, but at standing reach (1.3 x height) instead of jump reach, and ${ds(A['standing-block'].standingClose)} on his block check on those touches`],
     ['Flexibility (2 options)', `Spin: the opponent passing his serve or digging his attack takes ${ds(A.flexibility.spin)}. Midair rotation: ${ds(A.flexibility.rotation)} on his attack against ${A.flexibility.rotationMinBlockers} or more blockers`],
-    ['Aura (IV)', `Opponents take ${ds(A.aura.penalty)} hitting into a block he is in (I), on the block read while he is front row (II), blocking or digging his attack (III), receiving his serve (IV)`],
+    ['Aura (IV)', `Opponents take ${ds(A.aura.penalty)} receiving his serve and on the block read while he is front row (I), hitting into his block when he is the only blocker (II), blocking or digging his attack (III), hitting into any block he is in (IV)`],
   ],
 };
 
