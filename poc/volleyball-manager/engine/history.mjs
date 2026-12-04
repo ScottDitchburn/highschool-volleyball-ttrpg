@@ -13,6 +13,7 @@ const SERVING = { power: 'power', short: 'short', target: 'targeted' };
 const RECV = { deep: ['power', 'short'], forward: ['short', 'target'], shield: ['target', 'power'] };
 const OFFENCE = { quick: 'quicks', wide: 'a wide offence', combo: 'combination plays' };
 const BLOCK_PLAN = { commit: ['quick', 'combo'], spread: ['wide', 'quick'], bunch: ['combo', 'wide'] };
+const PLAN_WORD = { offencePlan: 'Offence', blockPlan: 'Block', servePlan: 'Serve', receivePlan: 'Receive' };
 
 const FIXED = {
   'jump float': 'Jump float', 'jump serve': 'Jump serve', float: 'Float serve', 'safe serve': 'Safe serving', 'aggressive serve': 'Power serving', 'normal serve': 'Normal serving',
@@ -163,6 +164,7 @@ export function buildHistory(match, opts = {}) {
         if (e.type === 'rotation') notes.push(`${codes[e.team]} rotate.`);
         else if (e.type === 'momentum') row(e, 'Momentum', `1d${e.die} rolled ${e.face}: ${e.delta ? `${e.stats.join(' and ')} ${e.delta > 0 ? '+' : ''}${trim(e.delta)} for the match` : 'no change'}`, e.delta > 0 ? 'Up' : e.delta < 0 ? 'Down' : 'No change', e.delta > 0 ? 'good' : e.delta < 0 ? 'bad' : 'neutral');
         else if (e.type === 'antagonize') row(e, 'Antagonize', `${nm(e.target)}: ${e.stat} ${trim(P.abilities.antagonize.penalty)} against him`, '', 'neutral');
+        else if (e.type === 'plans') row(e, 'Game plan', e.changes.map(c => `${PLAN_WORD[c.plan]} ${c.from} to ${c.to}${c.reason === 'counter' ? ` (answers their ${c.answers})` : ''}`).join('; '), `Set ${e.set}`, 'neutral');
         else if (e.type === 'libero_swap') notes.push(e.outcome === 'libero_in' ? `${codes[e.team]} libero ${nm(e.in)} on for ${nm(e.out)}.` : `${codes[e.team]} ${nm(e.in)} back on for libero ${nm(e.out)}.`);
         else if (e.type === 'timeout') {
           let run = 0;

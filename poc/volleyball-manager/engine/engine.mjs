@@ -39,6 +39,15 @@ const PLAN_OPTIONS = { offencePlan: ['wide', 'quick', 'combo'], blockPlan: ['com
 const LEGACY_TACTICS = { serveRisk: 'normal', blockScheme: 'read', serveTarget: 'weakest', tempo: 'balanced' };
 const planTactics = t => ({ ...LEGACY_TACTICS, ...Object.fromEntries(Object.entries(PLAN_OPTIONS).map(([k, opts]) => [k, opts.includes(t?.[k]) ? t[k] : opts[0]])) });
 const RECV_BEATS = { deep: 'power', forward: 'short', shield: 'target' }, RECV_LOSES = { deep: 'short', forward: 'target', shield: 'power' };
+const inverse = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [v, k]));
+// For each own plan: the opponent plan it answers, and the own plan that counters each opponent plan.
+const COUNTER = {
+  offencePlan: { vs: 'blockPlan', pick: BLOCK_LOSES },
+  blockPlan: { vs: 'offencePlan', pick: inverse(BLOCK_BEATS) },
+  servePlan: { vs: 'receivePlan', pick: RECV_LOSES },
+  receivePlan: { vs: 'servePlan', pick: inverse(RECV_BEATS) },
+};
+const PLAN_WORD = { offencePlan: 'offence', blockPlan: 'block', servePlan: 'serve', receivePlan: 'receive' };
 
 function newLine() {
   return { serves: 0, aces: 0, serveErrors: 0, rec: { '#': 0, '+': 0, '!': 0, '-': 0, '/': 0, '=': 0 }, sets: 0, assists: 0, setErrors: 0,
@@ -106,6 +115,7 @@ class Sim {
     return {
       idx, def, name: def.name, players, baseRot, libero, benchIds,
       tactics: this.P.plans.enabled ? planTactics(def.tactics) : { ...LEGACY_TACTICS, ...(def.tactics || {}) },
+      ai: def.ai === true,
       rot: [], court: [], liberoOut: null, subsUsed: 0, timeouts: 0, pinch: null, spent: new Set(), iced: false,
       box: newTeamBox(),
     };
@@ -255,8 +265,39 @@ class Sim {
     return t > 0 && need > 0 && t >= need;
   }
 
+  // Computer-run plan choice at the start of a set. Only varying teams touch the RNG, so a match
+  // without them is unchanged. Returns one 'plans' event per team whose plans changed.
+  planSet(n) {
+    const P = this.P, A = P.plans.ai, out = [];
+    if (!P.plans.enabled || !A.vary) return out;
+    const prev = this.teams.map(t => ({ ...t.tactics }));
+    for (const t of this.teams) {
+      if (!t.ai) continue;
+      const house = planTactics(t.def.tactics), opp = prev[1 - t.idx];
+      const lost = this.lastSetWinner != null && this.lastSetWinner !== t.idx;
+      const changes = [];
+      for (const k of Object.keys(PLAN_OPTIONS)) {
+        let to, why = 'mix';
+        if (lost && this.rng() < A.reactChance) {
+          to = COUNTER[k].pick[opp[COUNTER[k].vs]];
+          why = 'counter';
+        } else {
+          const opts = PLAN_OPTIONS[k];
+          to = this.pick(opts, opts.map(o => (o === house[k] ? A.houseWeight : A.altWeight)));
+        }
+        if (to !== prev[t.idx][k]) changes.push({ plan: k, from: prev[t.idx][k], to, reason: why, ...(why === 'counter' ? { answers: opp[COUNTER[k].vs] } : {}) });
+        t.tactics[k] = to;
+      }
+      if (changes.length && this.log) out.push({ type: 'plans', team: t.idx, player: null, roll: null, vs: null, margin: null, outcome: 'plans', set: n,
+        plans: Object.fromEntries(Object.keys(PLAN_OPTIONS).map(k => [k, t.tactics[k]])), changes,
+        text: `${t.name} game plan for set ${n}: ${changes.map(c => `${PLAN_WORD[c.plan]} ${c.from} -> ${c.to}${c.reason === 'counter' ? ` (answers their ${c.answers})` : ''}`).join('; ')}.` });
+    }
+    return out;
+  }
+
   playSet(n, target, deciding) {
     const P = this.P;
+    const planEvents = this.planSet(n);
     const sc = [0, 0];
     this.score = sc;
     this.setTarget = target;
@@ -272,7 +313,7 @@ class Sim {
     let serving = deciding ? (this.rng() < 0.5 ? 0 : 1) : (this.firstServe + n - 1) % 2;
     let run = 0;
     this.conceded = [0, 0];
-    let pre = n === 1 ? this.matchPre : [];
+    let pre = [...(n === 1 ? this.matchPre : []), ...planEvents];
     const rallies = [];
     for (;;) {
       this.preRally(serving, run, pre);
@@ -306,7 +347,9 @@ class Sim {
       this.mbox.loserScoreSum += Math.min(sc[0], sc[1]);
       if (Math.min(sc[0], sc[1]) >= 24) this.mbox.deuceSets++;
     }
+    this.lastSetWinner = winner;
     const out = { n, target, score: [sc[0], sc[1]], winner };
+    if (P.plans.enabled) out.plans = this.teams.map(t => Object.fromEntries(Object.keys(PLAN_OPTIONS).map(k => [k, t.tactics[k]])));
     if (this.log) out.rallies = rallies;
     return out;
   }

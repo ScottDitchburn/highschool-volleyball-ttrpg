@@ -36,17 +36,33 @@ out.newVsOld = now.map((s, i) => {
 });
 console.log('new builds vs old builds:', out.newVsOld.map(r => `${r.name} ${r.newBuildWinPct}%`).join(' | '), '| mean', avg(out.newVsOld.map(r => r.newBuildWinPct)));
 
-const rec = now.map(s => ({ name: s.name, archetype: s.archetype, strength: s.strength, rating: s.summary.starterRating, w: 0, l: 0, pf: 0, pa: 0 }));
-const upsets = { n: 0, lowerRatedWins: 0 };
-for (let i = 0; i < now.length; i++) for (let j = i + 1; j < now.length; j++) for (let k = 0; k < N; k++) {
-  const m = simulateMatch(now[i].team, now[j].team, { seed: `lg-${i}-${j}-${k}`, bestOf: 3, log: false });
-  const w = m.result.winner === 0 ? i : j, l = w === i ? j : i;
-  rec[w].w++; rec[l].l++;
-  if (rec[w].rating !== rec[l].rating) { upsets.n++; if (rec[w].rating < rec[l].rating) upsets.lowerRatedWins++; }
-  for (const s of m.sets) { rec[i].pf += s.score[0]; rec[i].pa += s.score[1]; rec[j].pf += s.score[1]; rec[j].pa += s.score[0]; }
+// Round robin. Every school but the user's is computer-run (ai: true); vary false keeps them on house plans.
+const league = vary => {
+  const params = { plans: { ai: { vary } } };
+  const rec = now.map(s => ({ name: s.name, archetype: s.archetype, strength: s.strength, rating: s.summary.starterRating, w: 0, l: 0, pf: 0, pa: 0 }));
+  const upsets = { n: 0, lowerRatedWins: 0 };
+  const team = s => (s.isUser ? s.team : { ...s.team, ai: true });
+  for (let i = 0; i < now.length; i++) for (let j = i + 1; j < now.length; j++) for (let k = 0; k < N; k++) {
+    const m = simulateMatch(team(now[i]), team(now[j]), { seed: `lg-${i}-${j}-${k}`, bestOf: 3, log: false, params });
+    const w = m.result.winner === 0 ? i : j, l = w === i ? j : i;
+    rec[w].w++; rec[l].l++;
+    if (rec[w].rating !== rec[l].rating) { upsets.n++; if (rec[w].rating < rec[l].rating) upsets.lowerRatedWins++; }
+    for (const s of m.sets) { rec[i].pf += s.score[0]; rec[i].pa += s.score[1]; rec[j].pf += s.score[1]; rec[j].pa += s.score[0]; }
+  }
+  const rows = rec.map(r => ({ name: r.name, archetype: r.archetype, strength: r.strength, rating: r.rating, winPct: +(100 * r.w / (r.w + r.l)).toFixed(1), pointShare: +(100 * r.pf / (r.pf + r.pa)).toFixed(1) })).sort((a, b) => b.winPct - a.winPct);
+  return { rows, upsetPct: +(100 * upsets.lowerRatedWins / upsets.n).toFixed(1) };
+};
+const fixed = league(false), varied = league(true);
+out.league = varied.rows;
+out.upsetPct = varied.upsetPct;
+out.leagueFixed = fixed.rows;
+out.upsetPctFixed = fixed.upsetPct;
+for (const [label, L] of [['house plans only', fixed], ['computer-run schools vary and react', varied]]) {
+  console.log(`league, ${label}:`);
+  for (const r of L.rows) {
+    const f = fixed.rows.find(x => x.name === r.name);
+    console.log(`  ${r.name.padEnd(22)} ${r.archetype.padEnd(18)} ${r.strength.padEnd(14)} rating ${String(r.rating).padEnd(5)} win ${String(r.winPct).padStart(5)}%  pts ${r.pointShare}%${L === varied ? `  (${r.winPct - f.winPct >= 0 ? '+' : ''}${(r.winPct - f.winPct).toFixed(1)})` : ''}`);
+  }
+  console.log('lower-rated school wins', L.upsetPct + '% of matches');
 }
-out.league = rec.map(r => ({ name: r.name, archetype: r.archetype, strength: r.strength, rating: r.rating, winPct: +(100 * r.w / (r.w + r.l)).toFixed(1), pointShare: +(100 * r.pf / (r.pf + r.pa)).toFixed(1) })).sort((a, b) => b.winPct - a.winPct);
-out.upsetPct = +(100 * upsets.lowerRatedWins / upsets.n).toFixed(1);
-for (const r of out.league) console.log(`  ${r.name.padEnd(22)} ${r.archetype.padEnd(18)} ${r.strength.padEnd(14)} rating ${String(r.rating).padEnd(5)} win ${String(r.winPct).padStart(5)}%  pts ${r.pointShare}%`);
-console.log('lower-rated school wins', out.upsetPct + '% of matches');
 fs.writeFileSync(new URL('./out/retest.json', here), JSON.stringify(out, null, 1));

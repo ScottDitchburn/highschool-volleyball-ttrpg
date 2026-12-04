@@ -883,6 +883,36 @@
   },
   {
    "order": 98,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 1,
+   "variant": "vs back-row quicks",
+   "label": "double-jump 1 on MB vs bic wings",
+   "winDelta": 2.63,
+   "pointShareDelta": 0.271
+  },
+  {
+   "order": 99,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 2,
+   "variant": "vs back-row quicks",
+   "label": "double-jump 2 on MB vs bic wings",
+   "winDelta": 3.42,
+   "pointShareDelta": 0.346
+  },
+  {
+   "order": 100,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 3,
+   "variant": "vs back-row quicks",
+   "label": "double-jump 3 on MB vs bic wings",
+   "winDelta": 3.67,
+   "pointShareDelta": 0.373
+  },
+  {
+   "order": 101,
    "id": "flexibility",
    "pos": "WS",
    "tier": 1,
@@ -892,7 +922,7 @@
    "pointShareDelta": 0.314
   },
   {
-   "order": 99,
+   "order": 102,
    "id": "flexibility",
    "pos": "WS",
    "tier": 1,
@@ -902,7 +932,7 @@
    "pointShareDelta": 0.305
   },
   {
-   "order": 100,
+   "order": 103,
    "id": "flexibility",
    "pos": "WS",
    "tier": 1,
@@ -921,7 +951,7 @@
    "pointShareDelta": 0.037
   },
   {
-   "order": 101,
+   "order": 104,
    "stat": "Spike",
    "pos": "WS",
    "label": "+0.25 Spike on WS",
@@ -929,7 +959,7 @@
    "pointShareDelta": 0.208
   },
   {
-   "order": 102,
+   "order": 105,
    "stat": "Spike",
    "pos": "OP",
    "label": "+0.25 Spike on OP",
@@ -937,7 +967,7 @@
    "pointShareDelta": 0.155
   },
   {
-   "order": 103,
+   "order": 106,
    "stat": "Spike",
    "pos": "MB",
    "label": "+0.25 Spike on MB",
@@ -945,7 +975,7 @@
    "pointShareDelta": 0.146
   },
   {
-   "order": 104,
+   "order": 107,
    "stat": "Serve",
    "pos": "WS",
    "label": "+0.25 Serve on WS",
@@ -953,7 +983,7 @@
    "pointShareDelta": 0.098
   },
   {
-   "order": 105,
+   "order": 108,
    "stat": "Set",
    "pos": "S",
    "label": "+0.25 Set on S",
@@ -961,7 +991,7 @@
    "pointShareDelta": 0.216
   },
   {
-   "order": 106,
+   "order": 109,
    "stat": "Pass",
    "pos": "Li",
    "label": "+0.25 Pass on Li",
@@ -969,7 +999,7 @@
    "pointShareDelta": 0.033
   },
   {
-   "order": 107,
+   "order": 110,
    "stat": "Pass",
    "pos": "WS",
    "label": "+0.25 Pass on WS",
@@ -977,7 +1007,7 @@
    "pointShareDelta": 0.062
   },
   {
-   "order": 108,
+   "order": 111,
    "stat": "Dig",
    "pos": "Li",
    "label": "+0.25 Dig on Li",
@@ -985,7 +1015,7 @@
    "pointShareDelta": 0.149
   },
   {
-   "order": 109,
+   "order": 112,
    "stat": "Block",
    "pos": "MB",
    "label": "+0.25 Block on MB",

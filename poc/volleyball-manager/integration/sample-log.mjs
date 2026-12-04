@@ -9,7 +9,7 @@ const a = schools.find(s => s.isUser), b = schools.find(s => s.name === 'Aozora 
 const home = JSON.parse(JSON.stringify(a.team));
 const wing = home.players.find(p => p.position === 'WS' && home.lineup.rotation.includes(p.id));
 wing.abilities['momentum-player'] = 1;
-const match = simulateMatch(home, b.team, { seed: process.argv[2] || 'history-sample-1', bestOf: 3 });
+const match = simulateMatch(home, { ...b.team, ai: true }, { seed: process.argv[2] || 'history-sample-1', bestOf: 3 });
 fs.writeFileSync(new URL('./out/sample-match.json', here), JSON.stringify(match));
 fs.writeFileSync(new URL('./out/sample-match.txt', here), formatMatch(match));
 const types = {};

@@ -127,6 +127,11 @@ export const PARAMS = {
     // Shield is a two-passer receive: the weakest passer is taken out of the pattern, the other two
     // pass at -penalty; targetHit is any extra bonus it still gets against target serving.
     shield: { penalty: 0.25, targetHit: 0 },
+    // Computer-run teams (SimTeam.ai true) only. vary false = they play their house plans all match.
+    // Otherwise each plan is drawn at the start of every set: the house plan with weight houseWeight,
+    // each alternative with altWeight. After losing a set, each plan is instead, with probability
+    // reactChance, the counter to the plan the opponent ran in that set.
+    ai: { vary: true, houseWeight: 0.6, altWeight: 0.2, reactChance: 0.5 },
   },
 
   // errorLine: shift of the hitting-error line for that shot.

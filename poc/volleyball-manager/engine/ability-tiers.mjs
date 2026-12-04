@@ -39,6 +39,13 @@ const special = [
     own.players[IDX.MB].abilities['double-jump'] = other.players[IDX.MB].abilities['double-jump'] = 3;
     own.players[IDX.MB].abilities['standing-block'] = 1;
   } },
+  // Generated wings never get backrow-attack II, so nobody runs the bic that Double Jump III covers.
+  // Here both teams' starting wings run it; the owner's middle has Double Jump at the tier.
+  ...[1, 2, 3].map(tier => ({ id: 'double-jump', pos: 'MB', tier, variant: 'vs back-row quicks', label: `double-jump ${tier} on MB vs bic wings`, mod: (own, other) => {
+    for (const t of [own, other]) for (const i of [1, 4]) t.players[i].abilities['backrow-attack'] = 2;
+    delete other.players[IDX.MB].abilities['double-jump'];
+    own.players[IDX.MB].abilities['double-jump'] = tier;
+  } })),
   ...[['spin', 'spin'], ['midair-rotation', 'midair-rotation']].map(([opt, tag]) => ({ id: 'flexibility', pos: 'WS', tier: 1, option: opt, label: `flexibility ${tag} on WS`, mod: own => {
     own.players[IDX.WS].abilities.flexibility = 1;
     own.players[IDX.WS].choices = { flexibility: [opt] };

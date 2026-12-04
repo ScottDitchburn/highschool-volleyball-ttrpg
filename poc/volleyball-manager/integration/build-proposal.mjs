@@ -20,6 +20,7 @@ const height = read('./out/height.json');
 const retest = read('./out/retest.json');
 const rps = read('./out/rps/final.json');
 const rpsSchools = read('./out/rps/schools.json');
+const variation = read('./out/rps/variation.json');
 const quality = read('../builder/out/quality-report.json');
 
 // ---- rules (the engine's own numbers: everything is in d20 points) ---------------------------
@@ -134,7 +135,8 @@ const data = {
   e6: exp.E6,
   quality: { seeds: quality.seedsPerPosition, runtimeMs: [Math.round(quality.runtimeMs.fast.mean), Math.round(quality.runtimeMs.full.mean)], legality: quality.legality, importCheck: quality.importCheck,
     perPosition: Object.fromEntries(Object.entries(quality.perPosition).map(([k, v]) => [k, { optimiser: v.fit.optimiser.mean, greedy: v.fit.greedy.mean, naive: v.fit.naive.mean, random: v.fit.random.mean, heightCm: v.heightCm.mean, top: v.abilities.slice(0, 3).map(a => `${a.name} ${Math.round(a.boughtPct)}%`).join(', ') }])) },
-  league: { n: retest.matchesPerPairing, rows: retest.league, upsetPct: retest.upsetPct, newVsOld: retest.newVsOld },
+  league: { n: retest.matchesPerPairing, rows: retest.league, upsetPct: retest.upsetPct, fixed: retest.leagueFixed, upsetPctFixed: retest.upsetPctFixed, newVsOld: retest.newVsOld },
+  variation: { plans: P.plans.ai, screenN: variation.screenN, n: variation.n, schools: variation.schools, rows: variation.rows.map(({ perSchool, ...r }) => r) },
 };
 
 const tpl = fs.readFileSync(new URL('./proposal-template.html', here), 'utf8');

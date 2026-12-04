@@ -91,9 +91,9 @@ jump        tier 5 ace 16 err 14.5 BP 46.5 match win 69.3
  "ralliesHittingTheCap": 0,
  "maxSubsInASet": 6,
  "maxTimeoutsInASet": 2,
- "msPerBo3WithLog": 2.44,
- "msPerBo3BoxOnly": 1.81,
- "avgBo3LogKB": 621
+ "msPerBo3WithLog": 2.15,
+ "msPerBo3BoxOnly": 1.71,
+ "avgBo3LogKB": 622
 }
 
-wrote out/experiments.json in 666.3s
+wrote out/experiments.json in 744.4s

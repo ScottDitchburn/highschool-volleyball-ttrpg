@@ -44,7 +44,8 @@ SimPlayer = { id, name, number, position: 'S'|'WS'|'OP'|'MB'|'Li', year, heightC
               'teammate-chemistry': [teammate ids], antagonize: { target: opponent id, stat } } }
 SimTeam = { id, name, players: SimPlayer[], lineup: { rotation: [6 ids, index 0 = court position 1], libero: id|null, bench: ids },
   tactics: { offencePlan: 'wide'|'quick'|'combo', blockPlan: 'commit'|'spread'|'bunch',
-             servePlan: 'target'|'power'|'short', receivePlan: 'deep'|'forward'|'shield' } }
+             servePlan: 'target'|'power'|'short', receivePlan: 'deep'|'forward'|'shield' },
+  ai?: boolean }                              // true = computer-run: plans vary by set (plans.ai)
 ```
 
 Every `choices` entry is optional. Defaults: Momentum Player uses the two stats the position leans on most
@@ -100,6 +101,7 @@ point of view (negative on a `receive` means the serve won by that much). `text`
 | `timeout` | team calling it | none | | `timeout` |
 | `momentum` | owner's team; owner | none (1d`die` from the match RNG) | `die`, `face`, `stats`, `delta` (added to both stats for the match) | `up`, `down`, `even` |
 | `antagonize` | antagonizer's team; antagonizer | none | `target`, `stat` | `antagonize` |
+| `plans` | computer-run team; null | none | `set`, `plans` (the four plans for this set), `changes: [{ plan, from, to, reason: 'mix'\|'counter', answers? }]` | `plans` |
 | `serve` | server | Serve check, `vs: null` | `serveType` (`float`, `jump-float`, `jump`), `serveRisk`, `target`, `targetMode`, `faultAt` (the fault line: fault when kept d20 + Serve is at or under it) | `fault`, `in` |
 | `receive` | receiver | Pass check vs the serve roll | `passGrade` (4..-1), `passSymbol`, `passName`, `far` | `perfect`, `good`, `medium`, `poor`, `overpass`, `overpass_tight`, `shank`, `ace` |
 | `set` | setter (or emergency setter) | Set check vs `Set DC` (null for a dump) | `emergency`, `passGrade`, `passSymbol`, `effectiveGrade`, `athleticUpgrade`, `liveOptions: [{ player, route, tempo, backRow }]`, `threats`, `chosen`, `setQuality` | `perfect`, `ok`, `poor`, `ball_handling_error`, `dump` |
@@ -111,7 +113,7 @@ point of view (negative on a `receive` means the serve won by that much). `text`
 | `freeball` | team sending it | none | | `freeball` |
 
 Pre-rally events (`rotation`, `substitution`, `timeout`, `libero_swap`) are the first events of the rally they precede.
-Match-start events (`momentum`, `antagonize`) open the first rally of set 1. `block_read` also carries `standingBlock`.
+Match-start events (`momentum`, `antagonize`) open the first rally of set 1; `plans` events open the first rally of the set they apply to (only when a plan changed). Each set in the output carries `plans` (both teams' four plans in that set). `block_read` also carries `standingBlock`.
 Routes: `high-outside`, `high-right`, `go`, `fast-right`, `cut-in`, `A`, `B`, `C`, `slide`, `minus`, `pipe`, `bic`, `D`,
 `dump`, `overpass`. Tempo: 0 = minus tempo, 1 = 1st tempo, 2 = 2nd tempo, 3 = high ball.
 
@@ -168,9 +170,15 @@ ralliesNoAttack, ralliesEndFirstAttack, rallies2plus, rallies4plus, longestRally
    clean past. A stuff can be covered (Dig against `cover.dc` plus how hard it was stuffed).
 6. **Dig.** The attack total plus heat modifiers (open net, tempo, Power, block touch) against a Dig check
    (`dig.bands`): kill, overdig, or a dug ball graded poor to perfect, which becomes the pass for the next attack.
-7. **Fatigue and clutch.** Load builds per action against a Stamina cap and costs `fatigue.penStep` per step; late
+7. **Computer-run plans.** A team with `ai: true` re-picks each plan at the start of every set when
+   `plans.ai.vary` is on: its house plan (the `tactics` given) with weight `houseWeight`, each alternative
+   with `altWeight`. After losing a set, each plan is instead, with chance `reactChance`, the counter to the
+   plan the opponent ran in that set (block plan against their offence, receive formation against their
+   serve, offence against their block, serve against their formation). Teams without the flag keep their plans,
+   and only flagged teams touch the RNG, so unflagged matches are unchanged.
+8. **Fatigue and clutch.** Load builds per action against a Stamina cap and costs `fatigue.penStep` per step; late
    in close sets and in long rallies the clutch abilities apply.
-8. **Choice abilities.** At match start each Momentum Player owner rolls 1d4 (3-4: both stats +0.5, 1: -0.75)
+9. **Choice abilities.** At match start each Momentum Player owner rolls 1d4 (3-4: both stats +0.5, 1: -0.75)
    and Antagonize picks its target. Antagonize: the target takes the penalty on the chosen stat only on touches
    against the antagonizer (receiving his serve, digging or blocking his attack, hitting into his block).
    Teammate Chemistry: bonus on a set off the partner's pass or dig and an attack off the partner's set. Standing
