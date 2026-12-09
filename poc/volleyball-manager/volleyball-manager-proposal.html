@@ -787,10 +787,11 @@ $('#decMade').innerHTML = [
   ['Practice matches', 'Practice matches earn no Ability Points.', 'They exist for testing line-ups and plans; AP comes from league matches only.'],
   ['Bully', 'Bully is not legal in manager mode.', 'A coach would only use it to drain a bench player so that a starter gains.'],
   ['Squad rules', 'One school per account, and all fifteen students are available for every match.', 'No match-day twelve to pick; the coach chooses starters, libero and bench from the full squad.'],
+  ['Result colours', 'In the match history, green and red are from the point of view of the player on the row.', 'It reads the same for any match, including ones your school is not in.'],
+  ['Aura order', 'Aura keeps the order the test tables gave: serve and read at tier I, a lone block at II, spikes at III, every block at IV.', 'Each tier then adds value in step with its cost.'],
 ].map(card).join('');
 $('#dec').innerHTML = [
   ['Ability mechanics', 'The rules give most abilities a name and a cost but no effect. Are the prototype\'s effects what you intended?', 'Recommend reviewing the table in "How a rally works" line by line; then abilities get re-scaled so a top tier is worth about the same as its AP cost in stat training.'],
-  ['Result colours', 'In the match history, green and red are from the point of view of the player on the row. Should they instead always be from your school\'s point of view?', 'Recommend the player on the row; it reads the same for any match, including ones your school is not in.'],
 ].map(card).join('');
 
 renderStep(); renderMatchChrome(); renderHistory();
