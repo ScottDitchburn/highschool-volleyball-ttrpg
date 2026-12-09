@@ -1,63 +1,63 @@
 
 == offenceVsBlock [final] typical squads ==
              commit   spread    bunch   row avg
-quick         49.6%    63.7%    54.2%     55.8%
-wide          50.5%    41.3%    60.5%     50.8%
-combo         56.6%    52.8%    45.8%     51.7%
-col avg       52.2%    52.6%    53.5%
+quick         40.4%    60.5%    50.3%     50.4%
+wide          50.6%    40.2%    59.3%     50.0%
+combo         55.2%    50.4%    42.5%     49.4%
+col avg       48.7%    50.4%    50.7%
 
 == offenceVsBlock [final] both squads run every route ==
              commit   spread    bunch   row avg
-quick         44.4%    60.4%    49.4%     51.4%
-wide          50.8%    39.6%    57.7%     49.4%
-combo         60.7%    52.4%    41.7%     51.6%
-col avg       52.0%    50.8%    49.6%
+quick         40.3%    58.4%    49.1%     49.3%
+wide          50.0%    41.6%    56.0%     49.2%
+combo         61.6%    50.2%    38.3%     50.0%
+col avg       50.6%    50.1%    47.8%
 
 == offenceVsBlock [final] A has strong middles ==
              commit   spread    bunch   row avg
-quick         50.7%    68.8%    56.2%     58.6%
-wide          56.1%    48.8%    60.6%     55.2%
-combo         63.3%    56.8%    49.7%     56.6%
-col avg       56.7%    58.1%    55.5%
+quick         47.1%    66.2%    57.7%     57.0%
+wide          53.3%    48.1%    60.6%     54.0%
+combo         65.2%    56.6%    47.3%     56.4%
+col avg       55.2%    57.0%    55.2%
 
 == offenceVsBlock [final] A has strong wings ==
              commit   spread    bunch   row avg
-quick         52.6%    67.4%    57.9%     59.3%
-wide          61.3%    51.3%    66.6%     59.7%
-combo         70.7%    61.3%    54.0%     62.0%
-col avg       61.5%    60.0%    59.5%
+quick         50.7%    64.4%    57.0%     57.4%
+wide          61.1%    51.3%    67.5%     60.0%
+combo         71.7%    60.9%    49.9%     60.8%
+col avg       61.2%    58.9%    58.1%
 
 == serveVsReceive [final] typical squads ==
                deep  forward   shield   row avg
-power         41.3%    51.6%    57.9%     50.3%
-short         54.7%    42.2%    46.8%     47.9%
-target        48.8%    58.2%    50.4%     52.5%
-col avg       48.3%    50.7%    51.7%
+power         44.1%    50.9%    56.9%     50.6%
+short         53.1%    39.5%    47.3%     46.6%
+target        49.9%    57.9%    49.2%     52.3%
+col avg       49.0%    49.4%    51.1%
 
 == serveVsReceive [final] A has strong servers ==
                deep  forward   shield   row avg
-power         55.8%    64.8%    69.3%     63.3%
-short         65.6%    51.4%    55.2%     57.4%
-target        60.5%    66.6%    59.0%     62.0%
-col avg       60.6%    60.9%    61.2%
+power         53.8%    63.2%    71.0%     62.7%
+short         65.3%    50.4%    57.5%     57.7%
+target        61.8%    67.9%    60.6%     63.4%
+col avg       60.3%    60.5%    63.0%
 
 == serveVsReceive [final] B has one weak passer ==
                deep  forward   shield   row avg
-power         45.5%    56.6%    60.6%     54.2%
-short         58.6%    41.8%    47.9%     49.4%
-target        54.6%    62.2%    49.8%     55.5%
-col avg       52.9%    53.5%    52.8%
+power         46.2%    54.3%    59.4%     53.3%
+short         56.1%    43.0%    50.1%     49.7%
+target        54.2%    63.6%    49.9%     55.9%
+col avg       52.2%    53.6%    53.1%
 
 == serveVsReceive [final] B has a slightly weak passer ==
                deep  forward   shield   row avg
-power         43.4%    53.7%    59.7%     52.3%
-short         57.3%    42.7%    45.8%     48.6%
-target        52.3%    60.2%    49.7%     54.1%
-col avg       51.0%    52.2%    51.7%
+power         45.9%    52.9%    58.9%     52.6%
+short         53.0%    39.8%    49.0%     47.3%
+target        52.4%    59.8%    48.7%     53.6%
+col avg       50.4%    50.8%    52.2%
 
 == serveVsReceive [final] B has a liability passer ==
                deep  forward   shield   row avg
-power         46.5%    54.7%    60.9%     54.0%
-short         58.1%    42.3%    48.5%     49.6%
-target        58.1%    65.2%    50.0%     57.8%
-col avg       54.2%    54.1%    53.1%
+power         47.4%    55.7%    59.7%     54.3%
+short         57.7%    45.2%    49.5%     50.8%
+target        56.2%    65.3%    49.1%     56.9%
+col avg       53.8%    55.4%    52.8%

@@ -1,27 +1,27 @@
 starters, before: {"WS":{"n":20,"heightCm":175.7,"min":162,"max":190,"spikeReachCm":326.5,"blockReachCm":311.8},"MB":{"n":20,"heightCm":180.1,"min":164,"max":204,"spikeReachCm":336.6,"blockReachCm":323.9},"Li":{"n":10,"heightCm":170.6,"min":164,"max":186,"spikeReachCm":306.4,"blockReachCm":293.7},"S":{"n":10,"heightCm":175,"min":168,"max":182,"spikeReachCm":315.7,"blockReachCm":302.5},"OP":{"n":10,"heightCm":176.4,"min":164,"max":192,"spikeReachCm":332.2,"blockReachCm":316.8}}
 starters, now:    {"MB":{"n":20,"heightCm":199.2,"min":186,"max":214,"spikeReachCm":322.7,"blockReachCm":313.2},"WS":{"n":20,"heightCm":174.7,"min":164,"max":184,"spikeReachCm":324,"blockReachCm":309.5},"S":{"n":10,"heightCm":173.4,"min":164,"max":182,"spikeReachCm":312.1,"blockReachCm":299.1},"Li":{"n":10,"heightCm":172.6,"min":166,"max":186,"spikeReachCm":313.2,"blockReachCm":299.9},"OP":{"n":10,"heightCm":175.8,"min":164,"max":180,"spikeReachCm":334.7,"blockReachCm":318.8}}
-new builds vs old builds: Your School 45.7% | Tsukikage Academy 57% | Tokiwa Commercial 41% | Asagiri North 58.7% | Aozora High 47.7% | Seiran High 64.7% | Kumori High 58.7% | Morino Tech 54% | Unabara High 47.3% | Kogarashi Commercial 45% | mean 52
+new builds vs old builds: Your School 57% | Tsukikage Academy 47.3% | Tokiwa Commercial 42.3% | Asagiri North 57.7% | Aozora High 48% | Seiran High 61% | Kumori High 61.3% | Morino Tech 52% | Unabara High 43.7% | Kogarashi Commercial 52.7% | mean 52.3
 league, house plans only:
-  Kogarashi Commercial   serve-receive      elite          rating 73.1  win    78%  pts 53%
-  Asagiri North          power-offence      elite          rating 74.5  win    67%  pts 51.8%
-  Tokiwa Commercial      serve-receive      average        rating 64    win  65.6%  pts 51.6%
-  Aozora High            speed-combination  strong         rating 67.6  win  61.1%  pts 51.3%
-  Unabara High           speed-combination  average        rating 64.8  win  53.9%  pts 50.6%
-  Your School            balanced           average        rating 64.2  win  51.9%  pts 50.2%
-  Tsukikage Academy      iron-wall          strong         rating 64.3  win  47.2%  pts 49.9%
-  Seiran High            balanced           average        rating 62.2  win  45.6%  pts 49.6%
-  Kumori High            iron-wall          below-average  rating 52    win  24.3%  pts 47.1%
-  Morino Tech            power-offence      weak           rating 41.2  win   5.6%  pts 44%
-lower-rated school wins 29.1% of matches
+  Kogarashi Commercial   serve-receive      elite          rating 73.1  win  78.7%  pts 53.2%
+  Asagiri North          power-offence      elite          rating 74.5  win  68.7%  pts 51.9%
+  Tokiwa Commercial      serve-receive      average        rating 64    win    62%  pts 51.5%
+  Aozora High            speed-combination  strong         rating 67.6  win  61.7%  pts 51.4%
+  Your School            balanced           average        rating 64.2  win  53.9%  pts 50.1%
+  Seiran High            balanced           average        rating 62.2  win  48.7%  pts 50%
+  Unabara High           speed-combination  average        rating 64.8  win  48.5%  pts 50.3%
+  Tsukikage Academy      iron-wall          strong         rating 64.3  win  47.4%  pts 49.9%
+  Kumori High            iron-wall          below-average  rating 52    win  25.4%  pts 47%
+  Morino Tech            power-offence      weak           rating 41.2  win     5%  pts 44.1%
+lower-rated school wins 28.3% of matches
 league, computer-run schools vary and react:
-  Kogarashi Commercial   serve-receive      elite          rating 73.1  win  75.2%  pts 52.7%  (-2.8)
-  Asagiri North          power-offence      elite          rating 74.5  win  67.4%  pts 51.8%  (+0.4)
-  Tokiwa Commercial      serve-receive      average        rating 64    win  64.8%  pts 51.6%  (-0.8)
-  Aozora High            speed-combination  strong         rating 67.6  win  58.7%  pts 51.1%  (-2.4)
-  Tsukikage Academy      iron-wall          strong         rating 64.3  win  55.4%  pts 50.6%  (+8.2)
-  Your School            balanced           average        rating 64.2  win  50.7%  pts 50%  (-1.2)
-  Unabara High           speed-combination  average        rating 64.8  win  48.5%  pts 50.1%  (-5.4)
-  Seiran High            balanced           average        rating 62.2  win  47.4%  pts 49.9%  (+1.8)
-  Kumori High            iron-wall          below-average  rating 52    win  25.4%  pts 47.4%  (+1.1)
-  Morino Tech            power-offence      weak           rating 41.2  win   6.5%  pts 44.4%  (+0.9)
-lower-rated school wins 31.4% of matches
+  Kogarashi Commercial   serve-receive      elite          rating 73.1  win  74.8%  pts 53%  (-3.9)
+  Asagiri North          power-offence      elite          rating 74.5  win  67.4%  pts 52%  (-1.3)
+  Tokiwa Commercial      serve-receive      average        rating 64    win    62%  pts 51.4%  (+0.0)
+  Aozora High            speed-combination  strong         rating 67.6  win  59.8%  pts 51%  (-1.9)
+  Tsukikage Academy      iron-wall          strong         rating 64.3  win  56.3%  pts 50.7%  (+8.9)
+  Unabara High           speed-combination  average        rating 64.8  win  50.4%  pts 50.3%  (+1.9)
+  Your School            balanced           average        rating 64.2  win  48.5%  pts 49.9%  (-5.4)
+  Seiran High            balanced           average        rating 62.2  win  48.5%  pts 49.7%  (-0.2)
+  Kumori High            iron-wall          below-average  rating 52    win  24.8%  pts 47.2%  (-0.6)
+  Morino Tech            power-offence      weak           rating 41.2  win   7.4%  pts 44.2%  (+2.4)
+lower-rated school wins 30.2% of matches

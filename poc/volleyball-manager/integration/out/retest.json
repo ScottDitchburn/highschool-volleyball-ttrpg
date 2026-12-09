@@ -88,52 +88,52 @@
   {
    "name": "Your School",
    "archetype": "balanced",
-   "newBuildWinPct": 45.7
+   "newBuildWinPct": 57
   },
   {
    "name": "Tsukikage Academy",
    "archetype": "iron-wall",
-   "newBuildWinPct": 57
+   "newBuildWinPct": 47.3
   },
   {
    "name": "Tokiwa Commercial",
    "archetype": "serve-receive",
-   "newBuildWinPct": 41
+   "newBuildWinPct": 42.3
   },
   {
    "name": "Asagiri North",
    "archetype": "power-offence",
-   "newBuildWinPct": 58.7
+   "newBuildWinPct": 57.7
   },
   {
    "name": "Aozora High",
    "archetype": "speed-combination",
-   "newBuildWinPct": 47.7
+   "newBuildWinPct": 48
   },
   {
    "name": "Seiran High",
    "archetype": "balanced",
-   "newBuildWinPct": 64.7
+   "newBuildWinPct": 61
   },
   {
    "name": "Kumori High",
    "archetype": "iron-wall",
-   "newBuildWinPct": 58.7
+   "newBuildWinPct": 61.3
   },
   {
    "name": "Morino Tech",
    "archetype": "power-offence",
-   "newBuildWinPct": 54
+   "newBuildWinPct": 52
   },
   {
    "name": "Unabara High",
    "archetype": "speed-combination",
-   "newBuildWinPct": 47.3
+   "newBuildWinPct": 43.7
   },
   {
    "name": "Kogarashi Commercial",
    "archetype": "serve-receive",
-   "newBuildWinPct": 45
+   "newBuildWinPct": 52.7
   }
  ],
  "league": [
@@ -142,8 +142,8 @@
    "archetype": "serve-receive",
    "strength": "elite",
    "rating": 73.1,
-   "winPct": 75.2,
-   "pointShare": 52.7
+   "winPct": 74.8,
+   "pointShare": 53
   },
   {
    "name": "Asagiri North",
@@ -151,38 +151,121 @@
    "strength": "elite",
    "rating": 74.5,
    "winPct": 67.4,
-   "pointShare": 51.8
+   "pointShare": 52
   },
   {
    "name": "Tokiwa Commercial",
    "archetype": "serve-receive",
    "strength": "average",
    "rating": 64,
-   "winPct": 64.8,
-   "pointShare": 51.6
+   "winPct": 62,
+   "pointShare": 51.4
   },
   {
    "name": "Aozora High",
    "archetype": "speed-combination",
    "strength": "strong",
    "rating": 67.6,
-   "winPct": 58.7,
-   "pointShare": 51.1
+   "winPct": 59.8,
+   "pointShare": 51
   },
   {
    "name": "Tsukikage Academy",
    "archetype": "iron-wall",
    "strength": "strong",
    "rating": 64.3,
-   "winPct": 55.4,
-   "pointShare": 50.6
+   "winPct": 56.3,
+   "pointShare": 50.7
+  },
+  {
+   "name": "Unabara High",
+   "archetype": "speed-combination",
+   "strength": "average",
+   "rating": 64.8,
+   "winPct": 50.4,
+   "pointShare": 50.3
   },
   {
    "name": "Your School",
    "archetype": "balanced",
    "strength": "average",
    "rating": 64.2,
-   "winPct": 50.7,
+   "winPct": 48.5,
+   "pointShare": 49.9
+  },
+  {
+   "name": "Seiran High",
+   "archetype": "balanced",
+   "strength": "average",
+   "rating": 62.2,
+   "winPct": 48.5,
+   "pointShare": 49.7
+  },
+  {
+   "name": "Kumori High",
+   "archetype": "iron-wall",
+   "strength": "below-average",
+   "rating": 52,
+   "winPct": 24.8,
+   "pointShare": 47.2
+  },
+  {
+   "name": "Morino Tech",
+   "archetype": "power-offence",
+   "strength": "weak",
+   "rating": 41.2,
+   "winPct": 7.4,
+   "pointShare": 44.2
+  }
+ ],
+ "upsetPct": 30.2,
+ "leagueFixed": [
+  {
+   "name": "Kogarashi Commercial",
+   "archetype": "serve-receive",
+   "strength": "elite",
+   "rating": 73.1,
+   "winPct": 78.7,
+   "pointShare": 53.2
+  },
+  {
+   "name": "Asagiri North",
+   "archetype": "power-offence",
+   "strength": "elite",
+   "rating": 74.5,
+   "winPct": 68.7,
+   "pointShare": 51.9
+  },
+  {
+   "name": "Tokiwa Commercial",
+   "archetype": "serve-receive",
+   "strength": "average",
+   "rating": 64,
+   "winPct": 62,
+   "pointShare": 51.5
+  },
+  {
+   "name": "Aozora High",
+   "archetype": "speed-combination",
+   "strength": "strong",
+   "rating": 67.6,
+   "winPct": 61.7,
+   "pointShare": 51.4
+  },
+  {
+   "name": "Your School",
+   "archetype": "balanced",
+   "strength": "average",
+   "rating": 64.2,
+   "winPct": 53.9,
+   "pointShare": 50.1
+  },
+  {
+   "name": "Seiran High",
+   "archetype": "balanced",
+   "strength": "average",
+   "rating": 62.2,
+   "winPct": 48.7,
    "pointShare": 50
   },
   {
@@ -191,13 +274,13 @@
    "strength": "average",
    "rating": 64.8,
    "winPct": 48.5,
-   "pointShare": 50.1
+   "pointShare": 50.3
   },
   {
-   "name": "Seiran High",
-   "archetype": "balanced",
-   "strength": "average",
-   "rating": 62.2,
+   "name": "Tsukikage Academy",
+   "archetype": "iron-wall",
+   "strength": "strong",
+   "rating": 64.3,
    "winPct": 47.4,
    "pointShare": 49.9
   },
@@ -207,99 +290,16 @@
    "strength": "below-average",
    "rating": 52,
    "winPct": 25.4,
-   "pointShare": 47.4
+   "pointShare": 47
   },
   {
    "name": "Morino Tech",
    "archetype": "power-offence",
    "strength": "weak",
    "rating": 41.2,
-   "winPct": 6.5,
-   "pointShare": 44.4
+   "winPct": 5,
+   "pointShare": 44.1
   }
  ],
- "upsetPct": 31.4,
- "leagueFixed": [
-  {
-   "name": "Kogarashi Commercial",
-   "archetype": "serve-receive",
-   "strength": "elite",
-   "rating": 73.1,
-   "winPct": 78,
-   "pointShare": 53
-  },
-  {
-   "name": "Asagiri North",
-   "archetype": "power-offence",
-   "strength": "elite",
-   "rating": 74.5,
-   "winPct": 67,
-   "pointShare": 51.8
-  },
-  {
-   "name": "Tokiwa Commercial",
-   "archetype": "serve-receive",
-   "strength": "average",
-   "rating": 64,
-   "winPct": 65.6,
-   "pointShare": 51.6
-  },
-  {
-   "name": "Aozora High",
-   "archetype": "speed-combination",
-   "strength": "strong",
-   "rating": 67.6,
-   "winPct": 61.1,
-   "pointShare": 51.3
-  },
-  {
-   "name": "Unabara High",
-   "archetype": "speed-combination",
-   "strength": "average",
-   "rating": 64.8,
-   "winPct": 53.9,
-   "pointShare": 50.6
-  },
-  {
-   "name": "Your School",
-   "archetype": "balanced",
-   "strength": "average",
-   "rating": 64.2,
-   "winPct": 51.9,
-   "pointShare": 50.2
-  },
-  {
-   "name": "Tsukikage Academy",
-   "archetype": "iron-wall",
-   "strength": "strong",
-   "rating": 64.3,
-   "winPct": 47.2,
-   "pointShare": 49.9
-  },
-  {
-   "name": "Seiran High",
-   "archetype": "balanced",
-   "strength": "average",
-   "rating": 62.2,
-   "winPct": 45.6,
-   "pointShare": 49.6
-  },
-  {
-   "name": "Kumori High",
-   "archetype": "iron-wall",
-   "strength": "below-average",
-   "rating": 52,
-   "winPct": 24.3,
-   "pointShare": 47.1
-  },
-  {
-   "name": "Morino Tech",
-   "archetype": "power-offence",
-   "strength": "weak",
-   "rating": 41.2,
-   "winPct": 5.6,
-   "pointShare": 44
-  }
- ],
- "upsetPctFixed": 29.1
+ "upsetPctFixed": 28.3
 }

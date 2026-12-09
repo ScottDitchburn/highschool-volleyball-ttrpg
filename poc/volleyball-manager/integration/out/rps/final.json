@@ -6,157 +6,157 @@
   "offenceVsBlock": {
    "typical squads": {
     "quick": {
-     "commit": 49.6,
-     "spread": 63.7,
-     "bunch": 54.2
+     "commit": 40.4,
+     "spread": 60.5,
+     "bunch": 50.3
     },
     "wide": {
-     "commit": 50.5,
-     "spread": 41.3,
-     "bunch": 60.5
+     "commit": 50.6,
+     "spread": 40.2,
+     "bunch": 59.3
     },
     "combo": {
-     "commit": 56.6,
-     "spread": 52.8,
-     "bunch": 45.8
+     "commit": 55.2,
+     "spread": 50.4,
+     "bunch": 42.5
     }
    },
    "both squads run every route": {
     "quick": {
-     "commit": 44.4,
-     "spread": 60.4,
-     "bunch": 49.4
+     "commit": 40.3,
+     "spread": 58.4,
+     "bunch": 49.1
     },
     "wide": {
-     "commit": 50.8,
-     "spread": 39.6,
-     "bunch": 57.7
+     "commit": 50,
+     "spread": 41.6,
+     "bunch": 56
     },
     "combo": {
-     "commit": 60.7,
-     "spread": 52.4,
-     "bunch": 41.7
+     "commit": 61.6,
+     "spread": 50.2,
+     "bunch": 38.3
     }
    },
    "A has strong middles": {
     "quick": {
-     "commit": 50.7,
-     "spread": 68.8,
-     "bunch": 56.2
+     "commit": 47.1,
+     "spread": 66.2,
+     "bunch": 57.7
     },
     "wide": {
-     "commit": 56.1,
-     "spread": 48.8,
+     "commit": 53.3,
+     "spread": 48.1,
      "bunch": 60.6
     },
     "combo": {
-     "commit": 63.3,
-     "spread": 56.8,
-     "bunch": 49.7
+     "commit": 65.2,
+     "spread": 56.6,
+     "bunch": 47.3
     }
    },
    "A has strong wings": {
     "quick": {
-     "commit": 52.6,
-     "spread": 67.4,
-     "bunch": 57.9
+     "commit": 50.7,
+     "spread": 64.4,
+     "bunch": 57
     },
     "wide": {
-     "commit": 61.3,
+     "commit": 61.1,
      "spread": 51.3,
-     "bunch": 66.6
+     "bunch": 67.5
     },
     "combo": {
-     "commit": 70.7,
-     "spread": 61.3,
-     "bunch": 54
+     "commit": 71.7,
+     "spread": 60.9,
+     "bunch": 49.9
     }
    }
   },
   "serveVsReceive": {
    "typical squads": {
     "power": {
-     "deep": 41.3,
-     "forward": 51.6,
-     "shield": 57.9
+     "deep": 44.1,
+     "forward": 50.9,
+     "shield": 56.9
     },
     "short": {
-     "deep": 54.7,
-     "forward": 42.2,
-     "shield": 46.8
+     "deep": 53.1,
+     "forward": 39.5,
+     "shield": 47.3
     },
     "target": {
-     "deep": 48.8,
-     "forward": 58.2,
-     "shield": 50.4
+     "deep": 49.9,
+     "forward": 57.9,
+     "shield": 49.2
     }
    },
    "A has strong servers": {
     "power": {
-     "deep": 55.8,
-     "forward": 64.8,
-     "shield": 69.3
+     "deep": 53.8,
+     "forward": 63.2,
+     "shield": 71
     },
     "short": {
-     "deep": 65.6,
-     "forward": 51.4,
-     "shield": 55.2
+     "deep": 65.3,
+     "forward": 50.4,
+     "shield": 57.5
     },
     "target": {
-     "deep": 60.5,
-     "forward": 66.6,
-     "shield": 59
+     "deep": 61.8,
+     "forward": 67.9,
+     "shield": 60.6
     }
    },
    "B has one weak passer": {
     "power": {
-     "deep": 45.5,
-     "forward": 56.6,
-     "shield": 60.6
+     "deep": 46.2,
+     "forward": 54.3,
+     "shield": 59.4
     },
     "short": {
-     "deep": 58.6,
-     "forward": 41.8,
-     "shield": 47.9
+     "deep": 56.1,
+     "forward": 43,
+     "shield": 50.1
     },
     "target": {
-     "deep": 54.6,
-     "forward": 62.2,
-     "shield": 49.8
+     "deep": 54.2,
+     "forward": 63.6,
+     "shield": 49.9
     }
    },
    "B has a slightly weak passer": {
     "power": {
-     "deep": 43.4,
-     "forward": 53.7,
-     "shield": 59.7
+     "deep": 45.9,
+     "forward": 52.9,
+     "shield": 58.9
     },
     "short": {
-     "deep": 57.3,
-     "forward": 42.7,
-     "shield": 45.8
+     "deep": 53,
+     "forward": 39.8,
+     "shield": 49
     },
     "target": {
-     "deep": 52.3,
-     "forward": 60.2,
-     "shield": 49.7
+     "deep": 52.4,
+     "forward": 59.8,
+     "shield": 48.7
     }
    },
    "B has a liability passer": {
     "power": {
-     "deep": 46.5,
-     "forward": 54.7,
-     "shield": 60.9
+     "deep": 47.4,
+     "forward": 55.7,
+     "shield": 59.7
     },
     "short": {
-     "deep": 58.1,
-     "forward": 42.3,
-     "shield": 48.5
+     "deep": 57.7,
+     "forward": 45.2,
+     "shield": 49.5
     },
     "target": {
-     "deep": 58.1,
-     "forward": 65.2,
-     "shield": 50
+     "deep": 56.2,
+     "forward": 65.3,
+     "shield": 49.1
     }
    }
   }

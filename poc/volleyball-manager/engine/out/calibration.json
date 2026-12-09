@@ -2,280 +2,280 @@
  "matchesPerCell": 3000,
  "bestOf": 3,
  "evenMirror": {
-  "winPctA": 48.8,
+  "winPctA": 50,
   "metrics": {
    "serve": {
-    "errorPct": 11.1,
+    "errorPct": 11.4,
     "acePct": 9.3,
     "overpassPct": 4.7,
-    "poorPct": 15.7,
+    "poorPct": 15.5,
     "mediumPct": 20.3,
     "goodPct": 22.9,
-    "perfectPct": 16,
+    "perfectPct": 15.8,
     "byType": {
      "float": {
-      "share": 22.2,
+      "share": 22.3,
       "acePct": 4.6,
-      "errorPct": 2.9,
-      "breakPointPct": 39.3
+      "errorPct": 3.8,
+      "breakPointPct": 38.5
      },
      "jump-float": {
-      "share": 54.4,
-      "acePct": 8.8,
-      "errorPct": 10.9,
-      "breakPointPct": 41.6
+      "share": 54.3,
+      "acePct": 8.9,
+      "errorPct": 11,
+      "breakPointPct": 40.8
      },
      "jump": {
       "share": 23.4,
       "acePct": 14.9,
-      "errorPct": 19.1,
-      "breakPointPct": 44.2
+      "errorPct": 19.3,
+      "breakPointPct": 43.5
      }
     }
    },
-   "sideoutPct": 58.3,
-   "pointsOnOwnServePct": 41.7,
-   "firstBallSideoutPct": 40.9,
-   "firstBallSideoutInclServeErrorsPct": 43.6,
+   "sideoutPct": 59.1,
+   "pointsOnOwnServePct": 40.9,
+   "firstBallSideoutPct": 42.1,
+   "firstBallSideoutInclServeErrorsPct": 44.7,
    "sideoutByPass": {
-    "#": 68.4,
-    "+": 64.9,
-    "!": 58.1,
-    "-": 52.6,
-    "/": 29.6,
+    "#": 69.1,
+    "+": 65.3,
+    "!": 58.7,
+    "-": 54.8,
+    "/": 29,
     "=": 0
    },
    "attack": {
-    "killPct": 43.6,
+    "killPct": 42.5,
     "errorPct": 9.8,
-    "blockedPct": 8.2,
-    "continuePct": 38.4,
-    "eff": 0.256,
-    "killInSystemPct": 50.5,
+    "blockedPct": 8.4,
+    "continuePct": 39.3,
+    "eff": 0.244,
+    "killInSystemPct": 50.8,
     "killByPass": {
-     "#": 52.6,
-     "+": 48.1,
-     "!": 40,
-     "-": 35.2,
-     "direct": 85.3
+     "#": 52.7,
+     "+": 48.3,
+     "!": 36.9,
+     "-": 34,
+     "direct": 85.4
     },
     "byBlockers": {
      "0": {
       "share": 1.9,
-      "killPct": 79.4,
+      "killPct": 79.3,
       "stuffPct": 0,
-      "errPct": 7.3
+      "errPct": 7.9
      },
      "1": {
-      "share": 22.1,
-      "killPct": 55.8,
-      "stuffPct": 4.1,
-      "errPct": 9.5
+      "share": 21.1,
+      "killPct": 56,
+      "stuffPct": 3.7,
+      "errPct": 10.4
      },
      "2": {
-      "share": 57.5,
-      "killPct": 42.1,
-      "stuffPct": 8.3,
-      "errPct": 10.2
+      "share": 57.9,
+      "killPct": 40.8,
+      "stuffPct": 8.9,
+      "errPct": 10
      },
      "3": {
-      "share": 18.5,
-      "killPct": 30,
-      "stuffPct": 13.6,
-      "errPct": 9.3
+      "share": 19.1,
+      "killPct": 29.3,
+      "stuffPct": 13,
+      "errPct": 8.5
      }
     },
     "byTempo": {
      "1": {
-      "share": 18.9,
-      "att": 82361,
-      "killPct": 56.2,
-      "errPct": 10.1,
-      "blockedPct": 2.2,
-      "eff": 0.439
+      "share": 18,
+      "att": 78915,
+      "killPct": 55.1,
+      "errPct": 11.1,
+      "blockedPct": 2.5,
+      "eff": 0.415
      },
      "2": {
-      "share": 8.9,
-      "att": 38878,
-      "killPct": 53.7,
-      "errPct": 9.5,
-      "blockedPct": 4.6,
-      "eff": 0.396
+      "share": 11.9,
+      "att": 52009,
+      "killPct": 51.2,
+      "errPct": 9.9,
+      "blockedPct": 6.1,
+      "eff": 0.352
      },
      "3": {
-      "share": 72.2,
-      "att": 315451,
-      "killPct": 39,
-      "errPct": 9.8,
-      "blockedPct": 10.2,
-      "eff": 0.191
+      "share": 70.1,
+      "att": 307568,
+      "killPct": 37.9,
+      "errPct": 9.4,
+      "blockedPct": 10.3,
+      "eff": 0.182
      }
     },
     "sideoutByTempo": {
      "1": {
-      "att": 52244,
-      "killPct": 54.9,
-      "errPct": 10.4,
-      "blockedPct": 2.3,
-      "eff": 0.422
+      "att": 50034,
+      "killPct": 54.6,
+      "errPct": 12.4,
+      "blockedPct": 2.5,
+      "eff": 0.397
      },
      "2": {
-      "att": 24696,
-      "killPct": 53.9,
-      "errPct": 9.5,
-      "blockedPct": 4.7,
-      "eff": 0.398
+      "att": 30517,
+      "killPct": 54,
+      "errPct": 11.8,
+      "blockedPct": 5,
+      "eff": 0.372
      },
      "3": {
-      "att": 174871,
-      "killPct": 40.1,
-      "errPct": 9.6,
-      "blockedPct": 9.9,
-      "eff": 0.205
+      "att": 168866,
+      "killPct": 41.7,
+      "errPct": 12,
+      "blockedPct": 8.6,
+      "eff": 0.211
      }
     },
     "byPosition": {
      "WS": {
-      "share": 54.2,
-      "att": 236772,
-      "killPct": 40.4,
-      "errPct": 9.6,
-      "blockedPct": 9.8,
-      "eff": 0.209
+      "share": 54.9,
+      "att": 240618,
+      "killPct": 39.6,
+      "errPct": 9.3,
+      "blockedPct": 9.9,
+      "eff": 0.204
      },
      "OP": {
-      "share": 27.3,
-      "att": 119342,
-      "killPct": 41.9,
-      "errPct": 9.8,
-      "blockedPct": 9,
-      "eff": 0.231
+      "share": 27.5,
+      "att": 120742,
+      "killPct": 40.9,
+      "errPct": 9.7,
+      "blockedPct": 9.2,
+      "eff": 0.221
      },
      "MB": {
-      "share": 16.8,
-      "att": 73149,
-      "killPct": 56.8,
-      "errPct": 11.1,
-      "blockedPct": 2,
-      "eff": 0.437
+      "share": 16,
+      "att": 70207,
+      "killPct": 55.4,
+      "errPct": 12.1,
+      "blockedPct": 2.5,
+      "eff": 0.407
      },
      "S": {
-      "share": 1.7,
-      "att": 7427,
-      "killPct": 43,
-      "errPct": 1.9,
-      "blockedPct": 4.1,
-      "eff": 0.37
+      "share": 1.6,
+      "att": 6925,
+      "killPct": 44.4,
+      "errPct": 3.2,
+      "blockedPct": 2.9,
+      "eff": 0.383
      }
     },
     "quick": {
-     "att": 73149,
-     "killPct": 56.8,
-     "errPct": 11.1,
-     "blockedPct": 2,
-     "eff": 0.437
+     "att": 70207,
+     "killPct": 55.4,
+     "errPct": 12.1,
+     "blockedPct": 2.5,
+     "eff": 0.407
     },
     "pin": {
-     "att": 326657,
-     "killPct": 39.8,
-     "errPct": 9.8,
+     "att": 324325,
+     "killPct": 38.9,
+     "errPct": 9.4,
      "blockedPct": 9.9,
-     "eff": 0.202
+     "eff": 0.196
     },
     "shots": {
-     "power": 50,
-     "angle": 20.7,
-     "tool": 21.5,
-     "tip": 6.1,
-     "dump": 1.7
+     "power": 49.7,
+     "angle": 21,
+     "tool": 21.6,
+     "tip": 6.2,
+     "dump": 1.6
     }
    },
    "blockersFaced": {
     "quick#": [
      7.5,
-     58.6,
-     33.9,
+     49,
+     43.5,
      0
     ],
     "fastPin": [
-     3.8,
-     33.3,
-     52.4,
-     10.5
+     4.1,
+     38.2,
+     47.9,
+     9.8
     ],
     "pipe": [
-     2,
-     26.3,
-     60.4,
-     11.3
+     2.1,
+     30,
+     56.5,
+     11.4
     ],
     "pin!": [
      0,
-     12.1,
-     71.7,
-     16.3
+     12,
+     70,
+     18
     ],
     "high-": [
      0,
      2.8,
-     64.1,
-     33.1
+     61,
+     36.2
     ]
    },
-   "middleHeldPct": 51,
-   "quickSetShareWhenLive": 37.3,
+   "middleHeldPct": 51.5,
+   "quickSetShareWhenLive": 36.1,
    "setQuality": {
-    "poorPct": 10.7,
-    "okPct": 62.1,
-    "perfectPct": 26,
+    "poorPct": 10.8,
+    "okPct": 62.2,
+    "perfectPct": 25.8,
     "errorPct": 1.2,
-    "emergencyPct": 15.6
+    "emergencyPct": 14.9
    },
    "options": {
-    "avgThreats": 2.315,
-    "avgRoutes": 3.403,
+    "avgThreats": 2.361,
+    "avgRoutes": 3.457,
     "byPass": {
-     "#": 3.308,
-     "+": 3.22,
-     "!": 2.175,
-     "-": 1.049
+     "#": 3.321,
+     "+": 3.232,
+     "!": 2.159,
+     "-": 1.045
     }
    },
    "rally": {
-    "avgContacts": 5.611,
-    "avgNetCrossings": 2.273,
-    "noAttackPct": 21.2,
-    "endOnFirstAttackPct": 49.7,
-    "secondAttackPct": 29.1,
-    "fourPlusAttacksPct": 4.5
+    "avgContacts": 5.811,
+    "avgNetCrossings": 2.294,
+    "noAttackPct": 21.6,
+    "endOnFirstAttackPct": 51.6,
+    "secondAttackPct": 26.9,
+    "fourPlusAttacksPct": 5.6
    },
    "perTeamPerSet": {
-    "stuffs": 2.365,
-    "aces": 2.124,
-    "serveErrors": 2.52,
-    "digs": 10.422,
-    "attacks": 28.928,
-    "subs": 0.55,
-    "timeouts": 0.893
+    "stuffs": 2.458,
+    "aces": 2.132,
+    "serveErrors": 2.591,
+    "digs": 10.462,
+    "attacks": 29.237,
+    "subs": 0.577,
+    "timeouts": 0.859
    },
    "sets": {
-    "meanLoserScore": 20.293,
-    "deucePct": 13.8
+    "meanLoserScore": 20.325,
+    "deucePct": 13.5
    },
    "pointsByReason": {
-    "kill": 55.3,
-    "reception_error": 4.4,
-    "attack_error": 12.4,
-    "serve_error": 11.1,
-    "stuff_block": 10.4,
+    "kill": 54.5,
+    "serve_error": 11.4,
+    "stuff_block": 10.8,
+    "attack_error": 12.5,
     "ace": 4.9,
+    "reception_error": 4.4,
     "ball_handling": 1.5
    }
   },
   "scorecard": [
    {
     "name": "serve error %",
-    "value": 11.1,
+    "value": 11.4,
     "lo": 10,
     "hi": 14,
     "ok": true
@@ -296,7 +296,7 @@
    },
    {
     "name": "poor - %",
-    "value": 15.7,
+    "value": 15.5,
     "lo": 15,
     "hi": 18,
     "ok": true
@@ -317,70 +317,70 @@
    },
    {
     "name": "perfect # %",
-    "value": 16,
+    "value": 15.8,
     "lo": 15,
     "hi": 20,
     "ok": true
    },
    {
     "name": "sideout %",
-    "value": 58.3,
+    "value": 59.1,
     "lo": 55,
     "hi": 60,
     "ok": true
    },
    {
     "name": "first-ball sideout % (first-attack kill / in-play reception)",
-    "value": 40.9,
+    "value": 42.1,
     "lo": 33,
     "hi": 45,
     "ok": true
    },
    {
     "name": "points on own serve %",
-    "value": 41.7,
+    "value": 40.9,
     "lo": 33,
     "hi": 45,
     "ok": true
    },
    {
     "name": "sideout on # %",
-    "value": 68.4,
+    "value": 69.1,
     "lo": 64,
     "hi": 70,
     "ok": true
    },
    {
     "name": "sideout on + %",
-    "value": 64.9,
+    "value": 65.3,
     "lo": 64,
     "hi": 70,
     "ok": true
    },
    {
     "name": "sideout on ! %",
-    "value": 58.1,
+    "value": 58.7,
     "lo": 57,
     "hi": 63,
     "ok": true
    },
    {
     "name": "sideout on - %",
-    "value": 52.6,
+    "value": 54.8,
     "lo": 50,
     "hi": 56,
     "ok": true
    },
    {
     "name": "sideout on / %",
-    "value": 29.6,
+    "value": 29,
     "lo": 28,
     "hi": 38,
     "ok": true
    },
    {
     "name": "kill %",
-    "value": 43.6,
+    "value": 42.5,
     "lo": 38,
     "hi": 44,
     "ok": true
@@ -394,778 +394,189 @@
    },
    {
     "name": "blocked %",
-    "value": 8.2,
+    "value": 8.4,
     "lo": 7,
     "hi": 9,
     "ok": true
    },
    {
     "name": "continue %",
-    "value": 38.4,
+    "value": 39.3,
     "lo": 30,
     "hi": 40,
     "ok": true
    },
    {
     "name": "hitting efficiency",
-    "value": 0.256,
+    "value": 0.244,
     "lo": 0.18,
     "hi": 0.26,
     "ok": true
    },
    {
     "name": "kill % in system (#/+)",
-    "value": 50.5,
+    "value": 50.8,
     "lo": 50,
     "hi": 55,
     "ok": true
    },
    {
     "name": "kill % off -",
-    "value": 35.2,
+    "value": 34,
     "lo": 33,
     "hi": 39,
     "ok": true
    },
    {
     "name": "sideout kill % 1st tempo",
-    "value": 54.9,
+    "value": 54.6,
     "lo": 52,
     "hi": 55,
     "ok": true
    },
    {
     "name": "sideout kill % 2nd tempo",
-    "value": 53.9,
+    "value": 54,
     "lo": 50,
     "hi": 55,
     "ok": true
    },
    {
     "name": "sideout kill % high ball",
-    "value": 40.1,
+    "value": 41.7,
     "lo": 36,
     "hi": 42,
     "ok": true
    },
    {
     "name": "kill % vs 0 blockers",
-    "value": 79.4,
+    "value": 79.3,
     "lo": 75,
     "hi": 80,
     "ok": true
    },
    {
     "name": "kill % vs 1",
-    "value": 55.8,
+    "value": 56,
     "lo": 55,
     "hi": 60,
     "ok": true
    },
    {
     "name": "kill % vs 2",
-    "value": 42.1,
+    "value": 40.8,
     "lo": 40,
     "hi": 45,
     "ok": true
    },
    {
     "name": "kill % vs 3",
-    "value": 30,
-    "lo": 28,
-    "hi": 33,
-    "ok": true
-   },
-   {
-    "name": "stuff % vs 1",
-    "value": 4.1,
-    "lo": 3.5,
-    "hi": 6.5,
-    "ok": true
-   },
-   {
-    "name": "stuff % vs 2",
-    "value": 8.3,
-    "lo": 8,
-    "hi": 12,
-    "ok": true
-   },
-   {
-    "name": "stuff % vs 3",
-    "value": 13.6,
-    "lo": 12,
-    "hi": 18,
-    "ok": true
-   },
-   {
-    "name": "middle held/delayed % (quick live, set elsewhere)",
-    "value": 51,
-    "lo": 50,
-    "hi": 100,
-    "ok": true
-   },
-   {
-    "name": "quick share of sets when live %",
-    "value": 37.3,
-    "lo": 25,
-    "hi": 40,
-    "ok": true
-   },
-   {
-    "name": "contacts per rally",
-    "value": 5.611,
-    "lo": 5.5,
-    "hi": 7,
-    "ok": true
-   },
-   {
-    "name": "net crossings per rally",
-    "value": 2.273,
-    "lo": 1.5,
-    "hi": 2.5,
-    "ok": true
-   },
-   {
-    "name": "rallies ending on first attack %",
-    "value": 49.7,
-    "lo": 44,
-    "hi": 56,
-    "ok": true
-   },
-   {
-    "name": "rallies with a second attack %",
-    "value": 29.1,
-    "lo": 25,
-    "hi": 35,
-    "ok": true
-   },
-   {
-    "name": "rallies with 4+ attacks %",
-    "value": 4.5,
-    "lo": 5,
-    "hi": 12,
-    "ok": false
-   },
-   {
-    "name": "stuffs per team per set",
-    "value": 2.365,
-    "lo": 1.5,
-    "hi": 2.5,
-    "ok": true
-   },
-   {
-    "name": "aces per team per set",
-    "value": 2.124,
-    "lo": 1.5,
-    "hi": 2.5,
-    "ok": true
-   },
-   {
-    "name": "serve errors per team per set",
-    "value": 2.52,
-    "lo": 2.5,
-    "hi": 4,
-    "ok": true
-   },
-   {
-    "name": "digs per team per set",
-    "value": 10.422,
-    "lo": 9,
-    "hi": 12,
-    "ok": true
-   },
-   {
-    "name": "mean loser score (sets to 25)",
-    "value": 20.293,
-    "lo": 19,
-    "hi": 21.5,
-    "ok": true
-   },
-   {
-    "name": "sets past 24-24 %",
-    "value": 13.8,
-    "lo": 10,
-    "hi": 18,
-    "ok": true
-   }
-  ]
- },
- "independentTeams": {
-  "winPctA": 48.9,
-  "metrics": {
-   "serve": {
-    "errorPct": 11.1,
-    "acePct": 9.3,
-    "overpassPct": 4.6,
-    "poorPct": 15.6,
-    "mediumPct": 20.3,
-    "goodPct": 22.9,
-    "perfectPct": 16.1,
-    "byType": {
-     "float": {
-      "share": 22.7,
-      "acePct": 4.7,
-      "errorPct": 2.9,
-      "breakPointPct": 39.5
-     },
-     "jump-float": {
-      "share": 54,
-      "acePct": 8.9,
-      "errorPct": 10.9,
-      "breakPointPct": 41.5
-     },
-     "jump": {
-      "share": 23.3,
-      "acePct": 14.7,
-      "errorPct": 19.2,
-      "breakPointPct": 43.9
-     }
-    }
-   },
-   "sideoutPct": 58.4,
-   "pointsOnOwnServePct": 41.6,
-   "firstBallSideoutPct": 40.9,
-   "firstBallSideoutInclServeErrorsPct": 43.6,
-   "sideoutByPass": {
-    "#": 68.6,
-    "+": 64.8,
-    "!": 58.2,
-    "-": 52.4,
-    "/": 29.9,
-    "=": 0
-   },
-   "attack": {
-    "killPct": 43.5,
-    "errorPct": 9.9,
-    "blockedPct": 8.1,
-    "continuePct": 38.5,
-    "eff": 0.255,
-    "killInSystemPct": 50.4,
-    "killByPass": {
-     "#": 52.5,
-     "+": 47.9,
-     "!": 40.2,
-     "-": 35,
-     "direct": 85.5
-    },
-    "byBlockers": {
-     "0": {
-      "share": 1.9,
-      "killPct": 78.5,
-      "stuffPct": 0,
-      "errPct": 7.6
-     },
-     "1": {
-      "share": 21.8,
-      "killPct": 55.9,
-      "stuffPct": 4,
-      "errPct": 9.5
-     },
-     "2": {
-      "share": 57.7,
-      "killPct": 42,
-      "stuffPct": 8.2,
-      "errPct": 10.3
-     },
-     "3": {
-      "share": 18.6,
-      "killPct": 30,
-      "stuffPct": 13.3,
-      "errPct": 9.4
-     }
-    },
-    "byTempo": {
-     "1": {
-      "share": 18.9,
-      "att": 81063,
-      "killPct": 56,
-      "errPct": 10.2,
-      "blockedPct": 2.2,
-      "eff": 0.437
-     },
-     "2": {
-      "share": 8.8,
-      "att": 37821,
-      "killPct": 53.1,
-      "errPct": 10,
-      "blockedPct": 4.6,
-      "eff": 0.385
-     },
-     "3": {
-      "share": 72.3,
-      "att": 310463,
-      "killPct": 39.1,
-      "errPct": 9.8,
-      "blockedPct": 10,
-      "eff": 0.192
-     }
-    },
-    "sideoutByTempo": {
-     "1": {
-      "att": 51397,
-      "killPct": 54.9,
-      "errPct": 10.6,
-      "blockedPct": 2.3,
-      "eff": 0.42
-     },
-     "2": {
-      "att": 23886,
-      "killPct": 53.2,
-      "errPct": 10.1,
-      "blockedPct": 4.7,
-      "eff": 0.384
-     },
-     "3": {
-      "att": 172107,
-      "killPct": 40.1,
-      "errPct": 9.6,
-      "blockedPct": 9.7,
-      "eff": 0.208
-     }
-    },
-    "byPosition": {
-     "WS": {
-      "share": 54.7,
-      "att": 234680,
-      "killPct": 40.1,
-      "errPct": 9.7,
-      "blockedPct": 9.6,
-      "eff": 0.208
-     },
-     "OP": {
-      "share": 26.8,
-      "att": 115269,
-      "killPct": 42.1,
-      "errPct": 9.9,
-      "blockedPct": 9,
-      "eff": 0.232
-     },
-     "MB": {
-      "share": 16.9,
-      "att": 72358,
-      "killPct": 56.6,
-      "errPct": 11.2,
-      "blockedPct": 2.1,
-      "eff": 0.433
-     },
-     "S": {
-      "share": 1.6,
-      "att": 7040,
-      "killPct": 43.2,
-      "errPct": 1.9,
-      "blockedPct": 3.8,
-      "eff": 0.375
-     }
-    },
-    "quick": {
-     "att": 72358,
-     "killPct": 56.6,
-     "errPct": 11.2,
-     "blockedPct": 2.1,
-     "eff": 0.433
-    },
-    "pin": {
-     "att": 321417,
-     "killPct": 39.8,
-     "errPct": 9.8,
-     "blockedPct": 9.7,
-     "eff": 0.203
-    },
-    "shots": {
-     "power": 49.8,
-     "angle": 20.8,
-     "tool": 21.6,
-     "tip": 6.2,
-     "dump": 1.6
-    }
-   },
-   "blockersFaced": {
-    "quick#": [
-     7.4,
-     58.3,
-     34.3,
-     0
-    ],
-    "fastPin": [
-     3.6,
-     32.8,
-     53.2,
-     10.4
-    ],
-    "pipe": [
-     1.9,
-     26.1,
-     60.4,
-     11.6
-    ],
-    "pin!": [
-     0,
-     11.9,
-     71.9,
-     16.2
-    ],
-    "high-": [
-     0,
-     2.8,
-     64,
-     33.2
-    ]
-   },
-   "middleHeldPct": 50.4,
-   "quickSetShareWhenLive": 37.4,
-   "setQuality": {
-    "poorPct": 10.7,
-    "okPct": 62.2,
-    "perfectPct": 26,
-    "errorPct": 1.2,
-    "emergencyPct": 15.6
-   },
-   "options": {
-    "avgThreats": 2.313,
-    "avgRoutes": 3.396,
-    "byPass": {
-     "#": 3.303,
-     "+": 3.212,
-     "!": 2.17,
-     "-": 1.052
-    }
-   },
-   "rally": {
-    "avgContacts": 5.617,
-    "avgNetCrossings": 2.274,
-    "noAttackPct": 21.2,
-    "endOnFirstAttackPct": 49.5,
-    "secondAttackPct": 29.3,
-    "fourPlusAttacksPct": 4.5
-   },
-   "perTeamPerSet": {
-    "stuffs": 2.342,
-    "aces": 2.121,
-    "serveErrors": 2.519,
-    "digs": 10.478,
-    "attacks": 28.975,
-    "subs": 0.537,
-    "timeouts": 0.888
-   },
-   "sets": {
-    "meanLoserScore": 20.263,
-    "deucePct": 13.5
-   },
-   "pointsByReason": {
-    "stuff_block": 10.3,
-    "kill": 55.3,
-    "reception_error": 4.3,
-    "attack_error": 12.6,
-    "ace": 5,
-    "ball_handling": 1.5,
-    "serve_error": 11.1
-   }
-  },
-  "scorecard": [
-   {
-    "name": "serve error %",
-    "value": 11.1,
-    "lo": 10,
-    "hi": 14,
-    "ok": true
-   },
-   {
-    "name": "ace %",
-    "value": 9.3,
-    "lo": 7,
-    "hi": 10,
-    "ok": true
-   },
-   {
-    "name": "overpass / %",
-    "value": 4.6,
-    "lo": 4,
-    "hi": 5,
-    "ok": true
-   },
-   {
-    "name": "poor - %",
-    "value": 15.6,
-    "lo": 15,
-    "hi": 18,
-    "ok": true
-   },
-   {
-    "name": "medium ! %",
-    "value": 20.3,
-    "lo": 18,
-    "hi": 22,
-    "ok": true
-   },
-   {
-    "name": "good + %",
-    "value": 22.9,
-    "lo": 22,
-    "hi": 25,
-    "ok": true
-   },
-   {
-    "name": "perfect # %",
-    "value": 16.1,
-    "lo": 15,
-    "hi": 20,
-    "ok": true
-   },
-   {
-    "name": "sideout %",
-    "value": 58.4,
-    "lo": 55,
-    "hi": 60,
-    "ok": true
-   },
-   {
-    "name": "first-ball sideout % (first-attack kill / in-play reception)",
-    "value": 40.9,
-    "lo": 33,
-    "hi": 45,
-    "ok": true
-   },
-   {
-    "name": "points on own serve %",
-    "value": 41.6,
-    "lo": 33,
-    "hi": 45,
-    "ok": true
-   },
-   {
-    "name": "sideout on # %",
-    "value": 68.6,
-    "lo": 64,
-    "hi": 70,
-    "ok": true
-   },
-   {
-    "name": "sideout on + %",
-    "value": 64.8,
-    "lo": 64,
-    "hi": 70,
-    "ok": true
-   },
-   {
-    "name": "sideout on ! %",
-    "value": 58.2,
-    "lo": 57,
-    "hi": 63,
-    "ok": true
-   },
-   {
-    "name": "sideout on - %",
-    "value": 52.4,
-    "lo": 50,
-    "hi": 56,
-    "ok": true
-   },
-   {
-    "name": "sideout on / %",
-    "value": 29.9,
-    "lo": 28,
-    "hi": 38,
-    "ok": true
-   },
-   {
-    "name": "kill %",
-    "value": 43.5,
-    "lo": 38,
-    "hi": 44,
-    "ok": true
-   },
-   {
-    "name": "attack error %",
-    "value": 9.9,
-    "lo": 9,
-    "hi": 12,
-    "ok": true
-   },
-   {
-    "name": "blocked %",
-    "value": 8.1,
-    "lo": 7,
-    "hi": 9,
-    "ok": true
-   },
-   {
-    "name": "continue %",
-    "value": 38.5,
-    "lo": 30,
-    "hi": 40,
-    "ok": true
-   },
-   {
-    "name": "hitting efficiency",
-    "value": 0.255,
-    "lo": 0.18,
-    "hi": 0.26,
-    "ok": true
-   },
-   {
-    "name": "kill % in system (#/+)",
-    "value": 50.4,
-    "lo": 50,
-    "hi": 55,
-    "ok": true
-   },
-   {
-    "name": "kill % off -",
-    "value": 35,
-    "lo": 33,
-    "hi": 39,
-    "ok": true
-   },
-   {
-    "name": "sideout kill % 1st tempo",
-    "value": 54.9,
-    "lo": 52,
-    "hi": 55,
-    "ok": true
-   },
-   {
-    "name": "sideout kill % 2nd tempo",
-    "value": 53.2,
-    "lo": 50,
-    "hi": 55,
-    "ok": true
-   },
-   {
-    "name": "sideout kill % high ball",
-    "value": 40.1,
-    "lo": 36,
-    "hi": 42,
-    "ok": true
-   },
-   {
-    "name": "kill % vs 0 blockers",
-    "value": 78.5,
-    "lo": 75,
-    "hi": 80,
-    "ok": true
-   },
-   {
-    "name": "kill % vs 1",
-    "value": 55.9,
-    "lo": 55,
-    "hi": 60,
-    "ok": true
-   },
-   {
-    "name": "kill % vs 2",
-    "value": 42,
-    "lo": 40,
-    "hi": 45,
-    "ok": true
-   },
-   {
-    "name": "kill % vs 3",
-    "value": 30,
-    "lo": 28,
-    "hi": 33,
-    "ok": true
-   },
-   {
-    "name": "stuff % vs 1",
-    "value": 4,
-    "lo": 3.5,
-    "hi": 6.5,
-    "ok": true
-   },
-   {
-    "name": "stuff % vs 2",
-    "value": 8.2,
-    "lo": 8,
-    "hi": 12,
-    "ok": true
-   },
-   {
-    "name": "stuff % vs 3",
-    "value": 13.3,
-    "lo": 12,
-    "hi": 18,
-    "ok": true
-   },
-   {
-    "name": "middle held/delayed % (quick live, set elsewhere)",
-    "value": 50.4,
-    "lo": 50,
-    "hi": 100,
-    "ok": true
-   },
-   {
-    "name": "quick share of sets when live %",
-    "value": 37.4,
-    "lo": 25,
-    "hi": 40,
-    "ok": true
-   },
-   {
-    "name": "contacts per rally",
-    "value": 5.617,
-    "lo": 5.5,
-    "hi": 7,
-    "ok": true
-   },
-   {
-    "name": "net crossings per rally",
-    "value": 2.274,
-    "lo": 1.5,
-    "hi": 2.5,
-    "ok": true
-   },
-   {
-    "name": "rallies ending on first attack %",
-    "value": 49.5,
-    "lo": 44,
-    "hi": 56,
-    "ok": true
-   },
-   {
-    "name": "rallies with a second attack %",
     "value": 29.3,
+    "lo": 28,
+    "hi": 33,
+    "ok": true
+   },
+   {
+    "name": "stuff % vs 1",
+    "value": 3.7,
+    "lo": 3.5,
+    "hi": 6.5,
+    "ok": true
+   },
+   {
+    "name": "stuff % vs 2",
+    "value": 8.9,
+    "lo": 8,
+    "hi": 12,
+    "ok": true
+   },
+   {
+    "name": "stuff % vs 3",
+    "value": 13,
+    "lo": 12,
+    "hi": 18,
+    "ok": true
+   },
+   {
+    "name": "middle held/delayed % (quick live, set elsewhere)",
+    "value": 51.5,
+    "lo": 50,
+    "hi": 100,
+    "ok": true
+   },
+   {
+    "name": "quick share of sets when live %",
+    "value": 36.1,
+    "lo": 25,
+    "hi": 40,
+    "ok": true
+   },
+   {
+    "name": "contacts per rally",
+    "value": 5.811,
+    "lo": 5.5,
+    "hi": 7,
+    "ok": true
+   },
+   {
+    "name": "net crossings per rally",
+    "value": 2.294,
+    "lo": 1.5,
+    "hi": 2.5,
+    "ok": true
+   },
+   {
+    "name": "rallies ending on first attack %",
+    "value": 51.6,
+    "lo": 44,
+    "hi": 56,
+    "ok": true
+   },
+   {
+    "name": "rallies with a second attack %",
+    "value": 26.9,
     "lo": 25,
     "hi": 35,
     "ok": true
    },
    {
     "name": "rallies with 4+ attacks %",
-    "value": 4.5,
+    "value": 5.6,
     "lo": 5,
     "hi": 12,
-    "ok": false
+    "ok": true
    },
    {
     "name": "stuffs per team per set",
-    "value": 2.342,
+    "value": 2.458,
     "lo": 1.5,
     "hi": 2.5,
     "ok": true
    },
    {
     "name": "aces per team per set",
-    "value": 2.121,
+    "value": 2.132,
     "lo": 1.5,
     "hi": 2.5,
     "ok": true
    },
    {
     "name": "serve errors per team per set",
-    "value": 2.519,
+    "value": 2.591,
     "lo": 2.5,
     "hi": 4,
     "ok": true
    },
    {
     "name": "digs per team per set",
-    "value": 10.478,
+    "value": 10.462,
     "lo": 9,
     "hi": 12,
     "ok": true
    },
    {
     "name": "mean loser score (sets to 25)",
-    "value": 20.263,
+    "value": 20.325,
     "lo": 19,
     "hi": 21.5,
     "ok": true
@@ -1179,24 +590,613 @@
    }
   ]
  },
+ "independentTeams": {
+  "winPctA": 49.5,
+  "metrics": {
+   "serve": {
+    "errorPct": 11.2,
+    "acePct": 9.4,
+    "overpassPct": 4.8,
+    "poorPct": 15.6,
+    "mediumPct": 20.2,
+    "goodPct": 23,
+    "perfectPct": 15.8,
+    "byType": {
+     "float": {
+      "share": 22.6,
+      "acePct": 4.8,
+      "errorPct": 3.8,
+      "breakPointPct": 38.6
+     },
+     "jump-float": {
+      "share": 54.1,
+      "acePct": 9,
+      "errorPct": 10.9,
+      "breakPointPct": 41
+     },
+     "jump": {
+      "share": 23.3,
+      "acePct": 14.6,
+      "errorPct": 19.1,
+      "breakPointPct": 43.4
+     }
+    }
+   },
+   "sideoutPct": 59,
+   "pointsOnOwnServePct": 41,
+   "firstBallSideoutPct": 42,
+   "firstBallSideoutInclServeErrorsPct": 44.6,
+   "sideoutByPass": {
+    "#": 69,
+    "+": 65.3,
+    "!": 58.9,
+    "-": 54.3,
+    "/": 29.4,
+    "=": 0
+   },
+   "attack": {
+    "killPct": 42.6,
+    "errorPct": 9.7,
+    "blockedPct": 8.4,
+    "continuePct": 39.3,
+    "eff": 0.245,
+    "killInSystemPct": 50.8,
+    "killByPass": {
+     "#": 52.8,
+     "+": 48.3,
+     "!": 37.1,
+     "-": 33.8,
+     "direct": 86.3
+    },
+    "byBlockers": {
+     "0": {
+      "share": 1.9,
+      "killPct": 78,
+      "stuffPct": 0,
+      "errPct": 8.6
+     },
+     "1": {
+      "share": 20.9,
+      "killPct": 56.3,
+      "stuffPct": 3.6,
+      "errPct": 10.4
+     },
+     "2": {
+      "share": 58,
+      "killPct": 40.9,
+      "stuffPct": 8.8,
+      "errPct": 9.9
+     },
+     "3": {
+      "share": 19.2,
+      "killPct": 29.3,
+      "stuffPct": 13.3,
+      "errPct": 8.7
+     }
+    },
+    "byTempo": {
+     "1": {
+      "share": 18.1,
+      "att": 79291,
+      "killPct": 54.9,
+      "errPct": 11.2,
+      "blockedPct": 2.5,
+      "eff": 0.412
+     },
+     "2": {
+      "share": 12,
+      "att": 52432,
+      "killPct": 51,
+      "errPct": 9.9,
+      "blockedPct": 6,
+      "eff": 0.351
+     },
+     "3": {
+      "share": 69.9,
+      "att": 306149,
+      "killPct": 38,
+      "errPct": 9.3,
+      "blockedPct": 10.4,
+      "eff": 0.183
+     }
+    },
+    "sideoutByTempo": {
+     "1": {
+      "att": 50408,
+      "killPct": 54.4,
+      "errPct": 12.6,
+      "blockedPct": 2.5,
+      "eff": 0.394
+     },
+     "2": {
+      "att": 30312,
+      "killPct": 53.9,
+      "errPct": 11.8,
+      "blockedPct": 5,
+      "eff": 0.371
+     },
+     "3": {
+      "att": 168337,
+      "killPct": 41.7,
+      "errPct": 11.9,
+      "blockedPct": 8.6,
+      "eff": 0.213
+     }
+    },
+    "byPosition": {
+     "WS": {
+      "share": 55.2,
+      "att": 241835,
+      "killPct": 39.5,
+      "errPct": 9.2,
+      "blockedPct": 9.9,
+      "eff": 0.204
+     },
+     "OP": {
+      "share": 27.1,
+      "att": 118503,
+      "killPct": 41.3,
+      "errPct": 9.6,
+      "blockedPct": 9.3,
+      "eff": 0.224
+     },
+     "MB": {
+      "share": 16.1,
+      "att": 70552,
+      "killPct": 55.3,
+      "errPct": 12.2,
+      "blockedPct": 2.5,
+      "eff": 0.406
+     },
+     "S": {
+      "share": 1.6,
+      "att": 6982,
+      "killPct": 43.3,
+      "errPct": 3.5,
+      "blockedPct": 3,
+      "eff": 0.368
+     }
+    },
+    "quick": {
+     "att": 70552,
+     "killPct": 55.3,
+     "errPct": 12.2,
+     "blockedPct": 2.5,
+     "eff": 0.406
+    },
+    "pin": {
+     "att": 322996,
+     "killPct": 39,
+     "errPct": 9.3,
+     "blockedPct": 10,
+     "eff": 0.196
+    },
+    "shots": {
+     "power": 49.7,
+     "angle": 20.8,
+     "tool": 21.7,
+     "tip": 6.2,
+     "dump": 1.6
+    }
+   },
+   "blockersFaced": {
+    "quick#": [
+     7.2,
+     48.4,
+     44.4,
+     0
+    ],
+    "fastPin": [
+     3.9,
+     38.1,
+     47.9,
+     10.1
+    ],
+    "pipe": [
+     2,
+     29.3,
+     56.8,
+     11.9
+    ],
+    "pin!": [
+     0,
+     12,
+     69.8,
+     18.2
+    ],
+    "high-": [
+     0,
+     2.7,
+     61,
+     36.4
+    ]
+   },
+   "middleHeldPct": 51.1,
+   "quickSetShareWhenLive": 36.2,
+   "setQuality": {
+    "poorPct": 10.8,
+    "okPct": 62.2,
+    "perfectPct": 25.8,
+    "errorPct": 1.2,
+    "emergencyPct": 14.9
+   },
+   "options": {
+    "avgThreats": 2.357,
+    "avgRoutes": 3.448,
+    "byPass": {
+     "#": 3.316,
+     "+": 3.225,
+     "!": 2.152,
+     "-": 1.046
+    }
+   },
+   "rally": {
+    "avgContacts": 5.819,
+    "avgNetCrossings": 2.299,
+    "noAttackPct": 21.4,
+    "endOnFirstAttackPct": 51.6,
+    "secondAttackPct": 27,
+    "fourPlusAttacksPct": 5.6
+   },
+   "perTeamPerSet": {
+    "stuffs": 2.471,
+    "aces": 2.136,
+    "serveErrors": 2.559,
+    "digs": 10.488,
+    "attacks": 29.309,
+    "subs": 0.578,
+    "timeouts": 0.854
+   },
+   "sets": {
+    "meanLoserScore": 20.348,
+    "deucePct": 13.8
+   },
+   "pointsByReason": {
+    "kill": 54.7,
+    "serve_error": 11.2,
+    "attack_error": 12.5,
+    "stuff_block": 10.8,
+    "ace": 4.9,
+    "ball_handling": 1.5,
+    "reception_error": 4.4
+   }
+  },
+  "scorecard": [
+   {
+    "name": "serve error %",
+    "value": 11.2,
+    "lo": 10,
+    "hi": 14,
+    "ok": true
+   },
+   {
+    "name": "ace %",
+    "value": 9.4,
+    "lo": 7,
+    "hi": 10,
+    "ok": true
+   },
+   {
+    "name": "overpass / %",
+    "value": 4.8,
+    "lo": 4,
+    "hi": 5,
+    "ok": true
+   },
+   {
+    "name": "poor - %",
+    "value": 15.6,
+    "lo": 15,
+    "hi": 18,
+    "ok": true
+   },
+   {
+    "name": "medium ! %",
+    "value": 20.2,
+    "lo": 18,
+    "hi": 22,
+    "ok": true
+   },
+   {
+    "name": "good + %",
+    "value": 23,
+    "lo": 22,
+    "hi": 25,
+    "ok": true
+   },
+   {
+    "name": "perfect # %",
+    "value": 15.8,
+    "lo": 15,
+    "hi": 20,
+    "ok": true
+   },
+   {
+    "name": "sideout %",
+    "value": 59,
+    "lo": 55,
+    "hi": 60,
+    "ok": true
+   },
+   {
+    "name": "first-ball sideout % (first-attack kill / in-play reception)",
+    "value": 42,
+    "lo": 33,
+    "hi": 45,
+    "ok": true
+   },
+   {
+    "name": "points on own serve %",
+    "value": 41,
+    "lo": 33,
+    "hi": 45,
+    "ok": true
+   },
+   {
+    "name": "sideout on # %",
+    "value": 69,
+    "lo": 64,
+    "hi": 70,
+    "ok": true
+   },
+   {
+    "name": "sideout on + %",
+    "value": 65.3,
+    "lo": 64,
+    "hi": 70,
+    "ok": true
+   },
+   {
+    "name": "sideout on ! %",
+    "value": 58.9,
+    "lo": 57,
+    "hi": 63,
+    "ok": true
+   },
+   {
+    "name": "sideout on - %",
+    "value": 54.3,
+    "lo": 50,
+    "hi": 56,
+    "ok": true
+   },
+   {
+    "name": "sideout on / %",
+    "value": 29.4,
+    "lo": 28,
+    "hi": 38,
+    "ok": true
+   },
+   {
+    "name": "kill %",
+    "value": 42.6,
+    "lo": 38,
+    "hi": 44,
+    "ok": true
+   },
+   {
+    "name": "attack error %",
+    "value": 9.7,
+    "lo": 9,
+    "hi": 12,
+    "ok": true
+   },
+   {
+    "name": "blocked %",
+    "value": 8.4,
+    "lo": 7,
+    "hi": 9,
+    "ok": true
+   },
+   {
+    "name": "continue %",
+    "value": 39.3,
+    "lo": 30,
+    "hi": 40,
+    "ok": true
+   },
+   {
+    "name": "hitting efficiency",
+    "value": 0.245,
+    "lo": 0.18,
+    "hi": 0.26,
+    "ok": true
+   },
+   {
+    "name": "kill % in system (#/+)",
+    "value": 50.8,
+    "lo": 50,
+    "hi": 55,
+    "ok": true
+   },
+   {
+    "name": "kill % off -",
+    "value": 33.8,
+    "lo": 33,
+    "hi": 39,
+    "ok": true
+   },
+   {
+    "name": "sideout kill % 1st tempo",
+    "value": 54.4,
+    "lo": 52,
+    "hi": 55,
+    "ok": true
+   },
+   {
+    "name": "sideout kill % 2nd tempo",
+    "value": 53.9,
+    "lo": 50,
+    "hi": 55,
+    "ok": true
+   },
+   {
+    "name": "sideout kill % high ball",
+    "value": 41.7,
+    "lo": 36,
+    "hi": 42,
+    "ok": true
+   },
+   {
+    "name": "kill % vs 0 blockers",
+    "value": 78,
+    "lo": 75,
+    "hi": 80,
+    "ok": true
+   },
+   {
+    "name": "kill % vs 1",
+    "value": 56.3,
+    "lo": 55,
+    "hi": 60,
+    "ok": true
+   },
+   {
+    "name": "kill % vs 2",
+    "value": 40.9,
+    "lo": 40,
+    "hi": 45,
+    "ok": true
+   },
+   {
+    "name": "kill % vs 3",
+    "value": 29.3,
+    "lo": 28,
+    "hi": 33,
+    "ok": true
+   },
+   {
+    "name": "stuff % vs 1",
+    "value": 3.6,
+    "lo": 3.5,
+    "hi": 6.5,
+    "ok": true
+   },
+   {
+    "name": "stuff % vs 2",
+    "value": 8.8,
+    "lo": 8,
+    "hi": 12,
+    "ok": true
+   },
+   {
+    "name": "stuff % vs 3",
+    "value": 13.3,
+    "lo": 12,
+    "hi": 18,
+    "ok": true
+   },
+   {
+    "name": "middle held/delayed % (quick live, set elsewhere)",
+    "value": 51.1,
+    "lo": 50,
+    "hi": 100,
+    "ok": true
+   },
+   {
+    "name": "quick share of sets when live %",
+    "value": 36.2,
+    "lo": 25,
+    "hi": 40,
+    "ok": true
+   },
+   {
+    "name": "contacts per rally",
+    "value": 5.819,
+    "lo": 5.5,
+    "hi": 7,
+    "ok": true
+   },
+   {
+    "name": "net crossings per rally",
+    "value": 2.299,
+    "lo": 1.5,
+    "hi": 2.5,
+    "ok": true
+   },
+   {
+    "name": "rallies ending on first attack %",
+    "value": 51.6,
+    "lo": 44,
+    "hi": 56,
+    "ok": true
+   },
+   {
+    "name": "rallies with a second attack %",
+    "value": 27,
+    "lo": 25,
+    "hi": 35,
+    "ok": true
+   },
+   {
+    "name": "rallies with 4+ attacks %",
+    "value": 5.6,
+    "lo": 5,
+    "hi": 12,
+    "ok": true
+   },
+   {
+    "name": "stuffs per team per set",
+    "value": 2.471,
+    "lo": 1.5,
+    "hi": 2.5,
+    "ok": true
+   },
+   {
+    "name": "aces per team per set",
+    "value": 2.136,
+    "lo": 1.5,
+    "hi": 2.5,
+    "ok": true
+   },
+   {
+    "name": "serve errors per team per set",
+    "value": 2.559,
+    "lo": 2.5,
+    "hi": 4,
+    "ok": true
+   },
+   {
+    "name": "digs per team per set",
+    "value": 10.488,
+    "lo": 9,
+    "hi": 12,
+    "ok": true
+   },
+   {
+    "name": "mean loser score (sets to 25)",
+    "value": 20.348,
+    "lo": 19,
+    "hi": 21.5,
+    "ok": true
+   },
+   {
+    "name": "sets past 24-24 %",
+    "value": 13.8,
+    "lo": 10,
+    "hi": 18,
+    "ok": true
+   }
+  ]
+ },
  "sensitivity": {
   "+0.25": {
-   "matchWinPct": 73.8,
-   "pointSharePct": 52.58,
-   "sideoutStrong": 61.3,
-   "sideoutWeak": 55.4
+   "matchWinPct": 74,
+   "pointSharePct": 52.42,
+   "sideoutStrong": 61.9,
+   "sideoutWeak": 56.3
   },
   "+0.5": {
-   "matchWinPct": 90.3,
-   "pointSharePct": 55,
-   "sideoutStrong": 64,
-   "sideoutWeak": 52.6
+   "matchWinPct": 89.3,
+   "pointSharePct": 54.89,
+   "sideoutStrong": 64.6,
+   "sideoutWeak": 53.3
   },
   "+1": {
-   "matchWinPct": 99.4,
-   "pointSharePct": 59.95,
-   "sideoutStrong": 69.3,
-   "sideoutWeak": 46.6
+   "matchWinPct": 99.6,
+   "pointSharePct": 59.67,
+   "sideoutStrong": 69.9,
+   "sideoutWeak": 47.6
   }
  }
 }

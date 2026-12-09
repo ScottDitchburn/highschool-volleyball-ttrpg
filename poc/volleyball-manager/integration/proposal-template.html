@@ -491,6 +491,7 @@ $('#showcase').onclick = () => {
   $('#weakTune').textContent = miss.length ? `${miss.length} realism target${miss.length > 1 ? 's are' : ' is'} still missed after the tuning pass (${miss.map(s => s.name).join('; ')}). Section 1 has the numbers.` : 'Ability values were converted to d20 points and rounded to tidy steps, which moved some of them by up to a fifth; they are due a pricing pass in any case.';
   const row = s => ({ cells: [s.name, s.value, `${s.lo} to ${s.hi}`, s.ok ? 'hit' : (s.value < s.lo ? 'low' : 'high')], cls: s.ok ? '' : 'miss' });
   table('#calMiss', ['Missed target', '#Prototype', '#Target', 'Result'], miss.map(row));
+  $('#calMiss').parentElement.hidden = !miss.length;
   table('#calib', ['Measure (evenly matched teams)', '#Prototype', '#Target', 'Result'], C.scorecard.map(row));
 
   table('#diceTable', ['Dice', '#A stat point, as a share of the die\'s spread', '#Team with +0.25 on every stat wins', '#+0.5', '#Realism targets hit', '#Best / worst school in the league'],
@@ -552,7 +553,7 @@ const PHASES = [
   ['Phase 0', 'Rules sign-off', 'Mostly decisions. Unblocks everything else.', [
     ['Review the ability effects table and mark each as keep, change or drop', 'M'], ['Re-price or re-scale abilities from the measured win-rate values', 'M'], ['Rule on Bully and the other flavour abilities in manager mode', 'S']]],
   ['Phase 1', 'Engine into the codebase', 'Playable result: a hidden developer page that runs and replays a match.', [
-    ['Port the prototype engine to typed modules under its own folder, pure and seeded', 'L'], ['Turn the realism targets into an automated regression suite', 'M'], ['Compact the event log (indexed players, no duplicated rolls) and version it', 'M'], ['Run matches in a web worker; match history component (short rows, expandable detail with sliders) and box score', 'L'], ['Fix the known gaps: long rallies, setter and shot decision quality, setter handling errors on skill', 'L']]],
+    ['Port the prototype engine to typed modules under its own folder, pure and seeded', 'L'], ['Turn the realism targets into an automated regression suite', 'M'], ['Compact the event log (indexed players, no duplicated rolls) and version it', 'M'], ['Run matches in a web worker; match history component (short rows, expandable detail with sliders) and box score', 'L'], ['Fix the known gaps: setter and shot decision quality, setter handling errors on skill', 'L']]],
   ['Phase 2', 'Found a school', 'Playable result: a signed-in player creates a school and a full squad.', [
     ['Profile-menu entry and route, gated on sign-in', 'S'], ['School and coach naming; cloud tables for schools and students with owner-only access', 'M'], ['Generate the 15-seed intake; student cards with per-position ratings', 'M'], ['Port the auto-builder; "auto-build all" and per-student position picker with the reasons shown', 'L'], ['Tweak or hand-build a student in the existing wizard in seeded mode, then confirm and lock', 'L'], ['Fit the builder\'s value tables (including how much height a middle should buy) to engine results', 'M']]],
   ['Phase 3', 'Squad and practice matches', 'Playable result: set a line-up and play unlimited practice matches.', [
