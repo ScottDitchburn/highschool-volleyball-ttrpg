@@ -575,17 +575,16 @@ $('#decMade').innerHTML = [
   ['Shield', 'Shield stays penalty-only, with no bonus of its own against target serving.', 'It is a tool for squads with a passer to hide, not a free pick.'],
   ['Match history', 'One row per touch with only the outcome; expand for the dice, totals, what it was contested against and a slider for the margin.', 'The same view is used on this page.'],
   ['Scale and tuning', 'Every band, modifier and ability value is stored in real d20 points, rounded to tidy steps, and tuned against the realism targets.', 'Replaces the first tuning, which was stored on a 2d12 scale and converted at run time.'],
-  ['Calendar', 'League matches run on real Tuesdays, Thursdays and Saturdays, at one fixed kick-off in UTC+8.', 'The kick-off time itself is still to be set.'],
+  ['Calendar', 'League matches run on real Tuesdays, Thursdays and Saturdays, at 20:00 in UTC+8.', 'One fixed evening kick-off, the same on all three days.'],
   ['League shape', 'One division of ten for the experiment, with computer-run schools filling empty places.', 'Promotion and several divisions can follow once one division works.'],
   ['Coach control', 'League matches are hands-off: the saved line-up and plans play.', 'It is what makes a central run fair and simple. If a deadline is missed, the last saved line-up plays.'],
   ['Practice matches', 'Practice matches earn no Ability Points.', 'They exist for testing line-ups and plans; AP comes from league matches only.'],
   ['Bully', 'Bully is not legal in manager mode.', 'A coach would only use it to drain a bench player so that a starter gains.'],
+  ['Squad rules', 'One school per account, and all fifteen students are available for every match.', 'No match-day twelve to pick; the coach chooses starters, libero and bench from the full squad.'],
 ].map(card).join('');
 $('#dec').innerHTML = [
   ['Ability mechanics', 'The rules give most abilities a name and a cost but no effect. Are the prototype\'s effects what you intended?', 'Recommend reviewing the table in "How a rally works" line by line; then abilities get re-scaled so a top tier is worth about the same as its AP cost in stat training.'],
   ['Result colours', 'In the match history, green and red are from the point of view of the player on the row. Should they instead always be from your school\'s point of view?', 'Recommend the player on the row; it reads the same for any match, including ones your school is not in.'],
-  ['Kick-off time', 'League matches run on real Tuesdays, Thursdays and Saturdays in UTC+8. At what time of day?', 'Recommend one fixed evening kick-off, the same on all three days.'],
-  ['Squad rules', 'One school per account? All fifteen students dress for a match, or a match-day twelve?', 'Recommend one school per account and all fifteen available.'],
 ].map(card).join('');
 
 renderStep(); renderMatchChrome(); renderHistory();
