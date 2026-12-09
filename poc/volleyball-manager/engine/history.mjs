@@ -22,7 +22,7 @@ const FIXED = {
   'height: less ground to cover': 'Tall middle: closes faster', 'route variety': 'Variety of set options', 'poor set': 'Poor set', 'perfect set': 'Perfect set',
   'out of system': 'Off a poor pass', 'back-row attack': 'Back-row attack', 'passed first': 'Took the first contact', 'overpass on top of the net': 'Overpass sitting on the net',
   'block base': 'Block base', 'height at the net': 'Tall blocker against a quick', 'tall middle closing': 'Tall middle joining the block', 'late close': 'Last blocker late',
-  'well formed': 'Block well set', 'soft block touch': 'Slowed by the block', deflected: 'Deflected by the block', 'open net': 'No block up', 'long rally': 'Long rally',
+  'well formed': 'Block well set', 'soft block touch': 'Slowed by the block', deflected: 'Deflected by the block', 'open net': 'No block up', 'long rally': 'Long rally', 'transition swing': 'Counter-attack off a dig: less pace',
   'dig base': 'Dig base', 'block channels the hit': 'Block funnels the hit', 'stuff depth': 'How hard it was stuffed', 'guess: right': 'Guess Blocking: guessed right',
   'guess: wrong': 'Guess Blocking: guessed wrong', spin: 'Flexibility: spin', 'midair rotation': 'Flexibility: midair rotation', aura: 'Aura (ability)', antagonize: 'Antagonized (ability)', 'tip shot': 'Tip: soft ball', 'dump shot': 'Dump: soft ball', 'fast tempo': 'Fast-tempo tactic', 'high tempo': 'High-ball tactic',
 };

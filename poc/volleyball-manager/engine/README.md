@@ -170,6 +170,8 @@ ralliesNoAttack, ralliesEndFirstAttack, rallies2plus, rallies4plus, longestRally
    clean past. A stuff can be covered (Dig against `cover.dc` plus how hard it was stuffed).
 6. **Dig.** The attack total plus heat modifiers (open net, tempo, Power, block touch) against a Dig check
    (`dig.bands`): kill, overdig, or a dug ball graded poor to perfect, which becomes the pass for the next attack.
+   A counter-attack off a dig or a block cover is swung from a scramble (`transition`): it carries less pace
+   (`transition.heat`) and is a more controlled swing (`transition.errorLine` lowers the hitting-error line).
 7. **Computer-run plans.** A team with `ai: true` re-picks each plan at the start of every set when
    `plans.ai.vary` is on: its house plan (the `tactics` given) with weight `houseWeight`, each alternative
    with `altWeight`. After losing a set, each plan is instead, with chance `reactChance`, the counter to the

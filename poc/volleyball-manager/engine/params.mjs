@@ -20,7 +20,7 @@ export const PARAMS = {
   // Fault lines: a serve faults when kept d20 + Serve is at or under the line (risk.fault and
   // targetFault move it).
   serve: {
-    float: { power: 0, faultLine: 6.5 },
+    float: { power: 0, faultLine: 7 },
     risk: { safe: { power: -1, fault: -1.5 }, normal: { power: 0, fault: 0 }, aggressive: { power: 1.25, fault: 1.5 } },
     timeoutIce: -1.5,
     otherReceiverChance: 0.15, // share of serves that find someone outside the 3 primary passers
@@ -49,7 +49,7 @@ export const PARAMS = {
 
   setAI: {
     spikeWeight: 1.8,
-    tempoValue: { 0: 1.2, 1: 1.6, 2: 1, 3: 0 },
+    tempoValue: { 0: 1.2, 1: 1.6, 2: 1.4, 3: 0 },
     backRow: -0.8,
     dump: -3.0,
     temp: 1.6,
@@ -71,7 +71,7 @@ export const PARAMS = {
 
   read: {
     // blockers = number of thresholds the read margin (read - disguise) reaches
-    bands: { 0: [-17.5, -1, 99], 1: [-18.5, -4.5, 99], 2: [-20, -9, 6], 3: [-99, -10, 6] },
+    bands: { 0: [-17.5, -1, 99], 1: [-18.5, -6.5, 99], 2: [-20, -8, 6], 3: [-99, -10, 5.5] },
     lateBand: 5, // margin within this of the last threshold reached -> the last blocker is late
     wellFormedAt: 6.5, // margin this far past the last threshold reached -> well-formed block
     scheme: {
@@ -82,11 +82,11 @@ export const PARAMS = {
   },
 
   attack: {
-    setQuality: { poor: -3.5, ok: 0, perfect: 1.5 },
+    setQuality: { poor: -4, ok: 0, perfect: 2 },
     // hitting error when kept d20 + Spike is at or under the line for the set quality
-    errorLine: { poor: 10, ok: 10.5, perfect: 8 },
+    errorLine: { poor: 8, ok: 11.5, perfect: 8.5 },
     overpassErrorLine: 6.5,
-    poorPass: -0.5,
+    poorPass: 0,
     reachPer10cm: 0.4,
     reachMin: -1.25,
     reachMax: 1.75,
@@ -146,31 +146,35 @@ export const PARAMS = {
 
   block: {
     base: -1,
-    blockers: { 1: -0.5, 2: 0.5, 3: 4 }, // bonus by number of blockers (lead blocker = best Block among them)
-    tempo: { 0: -5.5, 1: -4, 2: -2, 3: 0 },
+    blockers: { 1: -0.5, 2: 1, 3: 4 }, // bonus by number of blockers (lead blocker = best Block among them)
+    tempo: { 0: -5.5, 1: -4, 2: -1.5, 3: 0 },
     late: -2.5,
     wellFormed: 1.5,
     // margin = attack total - block total
     stuffAt: -6, // <= stuff
     softAt: -3, // <= soft touch
-    cleanAt: 2.5, // >= clean past; between softAt and cleanAt = deflection / tool zone
+    cleanAt: 5, // >= clean past; between softAt and cleanAt = deflection / tool zone
     softHeat: -6,
     deflectHeat: -1.5,
   },
 
-  cover: { dc: 23.5, perfectAt: 6.5 },
+  // Counter-attacks off a dig or a block cover are swung from a scramble: less pace for the
+  // defence to handle (heat) and a more controlled swing (errorLine shift).
+  transition: { heat: -2.25, errorLine: -2.5 },
+
+  cover: { dc: 22.5, perfectAt: 6.5 },
 
   dig: {
-    base: 0.5,
+    base: 0,
     openNet: 3,
     tempoHeat: { 0: 3, 1: 2, 2: 2.5, 3: 0 }, // faster sets give the defence less time
-    channel: { 1: 0, 2: 1.75, 3: 3 }, // dig bonus by number of blockers: the block funnels the hit
+    channel: { 1: -0.25, 2: 2, 3: 3.25 }, // dig bonus by number of blockers: the block funnels the hit
     powerWeight: 0.5, // heat gets powerWeight * (Power - 2.5),
     speedWeight: 0.25, // dig gets speedWeight * (Speed - 2.5),
     rallyHeatFrom: 10,
     rallyHeatPer: 1.75,
     // margin = heat - dig total
-    bands: { kill: -0.75, over: -1.25, poorFar: -3.5, poor: -7, medium: -11.5, good: -13.5 },
+    bands: { kill: -0.5, over: -1.25, poorFar: -3.5, poor: -5.5, medium: -13, good: -14.5 },
     weights: { Li: 1.6, WS: 1.0, OP: 0.9, MB: 0.8, S: 0.5, frontOff: 0.35, frontOffTip: 1.2 },
   },
 

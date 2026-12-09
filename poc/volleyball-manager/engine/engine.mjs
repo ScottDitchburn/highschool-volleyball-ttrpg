@@ -967,6 +967,7 @@ class Sim {
     const P = this.P, AB = this.AB, A = P.attack, Sh = P.shots;
     const att = opt.pr, blockers = ctx.blockers, n = blockers.length, q = ctx.q, pass = ctx.pass;
     const shot = this.chooseShot(att, n, q, opt);
+    const transition = pass.kind === 'dig' || pass.kind === 'cover';
     const dump = shot === 'dump';
     const mods = [];
     M(mods, `${q} set`, A.setQuality[q]);
@@ -1035,6 +1036,7 @@ class Sim {
     const ahead = `${att.label} ${dump ? 'dumps' : shot === 'tip' ? 'tips' : shot === 'tool' ? 'swings for the hands' : shot === 'angle' ? 'cuts the angle' : 'swings'} (${opt.route}, ${n} up): ${rollText(roll)}`;
     let errAt = dump ? A.errorLine.ok + Sh.dump.errorLine : A.errorLine[q] + (shot === 'tip' ? Sh.tip.errorLine : shot === 'angle' && !att.ab['hitting-angles'] ? Sh.angle.errorLine : 0);
     if (opt.route === 'overpass') errAt = A.overpassErrorLine;
+    else if (transition && !dump) errAt += P.transition.errorLine;
     if (this.lowRoll(roll, errAt, true)) {
       for (const b of buckets) b.err++;
       att.box.attErrors++;
@@ -1139,6 +1141,7 @@ class Sim {
     if (shot !== 'tip' && !dump) M(heatMods, 'Power', Dg.powerWeight * (att.s.Power - 2.5));
     if (n === 0) M(heatMods, 'open net', Dg.openNet);
     if (!dump && shot !== 'tip' && opt.route !== 'overpass') M(heatMods, opt.tempo <= 1 ? 'quick tempo' : '2nd tempo', Dg.tempoHeat[opt.tempo] || 0);
+    if (transition) M(heatMods, 'transition swing', P.transition.heat);
     if (rs.crossings > Dg.rallyHeatFrom) M(heatMods, 'long rally', (rs.crossings - Dg.rallyHeatFrom) * Dg.rallyHeatPer);
     let heat = roll.total;
     for (const h of heatMods) heat += h.value;

@@ -18,7 +18,7 @@ const KNOBS = [
   ['block.blockers.1', 0.5], ['block.blockers.2', 0.5], ['block.blockers.3', 0.5], ['block.stuffAt', 0.5], ['block.softAt', 0.5], ['block.cleanAt', 0.5], ['block.tempo.1', 0.5], ['block.tempo.2', 0.5],
   ['read.bands.1.1', 0.5], ['read.bands.2.1', 0.5], ['read.bands.2.2', 0.5], ['read.bands.3.1', 0.5], ['read.bands.3.2', 0.5],
   ['setAI.tempoValue.1', 0.2], ['setAI.tempoValue.2', 0.2],
-  ['attack.errorLine.poor', 0.5], ['attack.errorLine.ok', 0.5], ['attack.errorLine.perfect', 0.5], ['attack.setQuality.poor', 0.5], ['attack.setQuality.perfect', 0.5],
+  ['attack.errorLine.poor', 0.5], ['attack.errorLine.ok', 0.5], ['attack.errorLine.perfect', 0.5], ['attack.setQuality.poor', 0.5], ['attack.setQuality.perfect', 0.5], ['attack.poorPass', 0.25], ['transition.heat', 0.25], ['transition.errorLine', 0.25],
   ['set.baseDC', 0.5], ['set.perfectAt', 0.5], ['cover.dc', 0.5],
   ['receive.shank', 0.25], ['receive.over', 0.25], ['receive.poor', 0.25], ['receive.medium', 0.25], ['receive.good', 0.25],
   ['serve.float.faultLine', 0.5],
