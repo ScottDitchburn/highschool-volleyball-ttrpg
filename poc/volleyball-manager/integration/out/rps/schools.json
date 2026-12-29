@@ -1,0 +1,36 @@
+{
+ "offencePlan": {
+  "quick": {
+   "commit": 47.4,
+   "spread": 69,
+   "bunch": 56.4
+  },
+  "wide": {
+   "commit": 56.5,
+   "spread": 50.1,
+   "bunch": 61
+  },
+  "combo": {
+   "commit": 63.5,
+   "spread": 53.3,
+   "bunch": 50
+  }
+ },
+ "servePlan": {
+  "power": {
+   "deep": 44.4,
+   "forward": 55.1,
+   "shield": 63.6
+  },
+  "short": {
+   "deep": 55.5,
+   "forward": 42.7,
+   "shield": 49.6
+  },
+  "target": {
+   "deep": 48.7,
+   "forward": 60,
+   "shield": 50.3
+  }
+ }
+}

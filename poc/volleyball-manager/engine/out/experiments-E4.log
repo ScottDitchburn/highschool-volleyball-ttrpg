@@ -1,0 +1,37 @@
+
+== E4 ability value (max tier on one starter vs not owned) ==
+(control: identical teams)         win  50.2%  (+0.2)   point share 50.03%
+jump-serve 5 on OP                 win  53.7%  (+3.7)   point share 50.37%
+jump-serve 5 on WS                 win  52.5%  (+2.5)   point share 50.27%
+jump-float-serve 5 on S            win  52.9%  (+2.9)   point share 50.33%
+read-block 5 on MB                 win  53.2%  (+3.2)   point share 50.3%
+guess-blocking 1 on MB             win  49.5%  (-0.5)   point share 49.97%
+double-jump 3 on MB                win  50.9%  (+0.9)   point share 50.07%
+swing-block 1 on MB                win  53.9%  (+3.9)   point share 50.39%
+route-running-mb 4 on MB           win  55.1%  (+5.1)   point share 50.48%
+route-running-ws 4 on WS           win  56.4%  (+6.4)   point share 50.62%
+backrow-attack 2 on WS             win  53.1%  (+3.1)   point share 50.27%
+backrow-attack 2 on OP             win    53%  (+3)   point share 50.29%
+setting-form 3 on S                win  52.2%  (+2.2)   point share 50.2%
+athletic-setting 5 on S            win  59.9%  (+9.9)   point share 50.99%
+emergency-setting 4 on Li          win  52.9%  (+2.9)   point share 50.27%
+playcalling 3 on S                 win  53.3%  (+3.3)   point share 50.27%
+setter-dumps 5 on S                win  52.2%  (+2.2)   point share 50.14%
+tooling-the-block 5 on WS          win  57.5%  (+7.5)   point share 50.76%
+hitting-angles 4 on WS             win  55.8%  (+5.8)   point share 50.57%
+block-breaker 5 on OP              win  58.3%  (+8.3)   point share 50.74%
+out-of-system-hitting 4 on WS      win    55%  (+5)   point share 50.47%
+hustle 4 on Li                     win  56.6%  (+6.6)   point share 50.66%
+block-follow 4 on Li               win  55.7%  (+5.7)   point share 50.5%
+form-reading 1 on Li               win  53.1%  (+3.1)   point share 50.29%
+overhand-pass 1 on Li              win  51.2%  (+1.2)   point share 50.11%
+mental-fortitude 5 on WS           win  53.7%  (+3.7)   point share 50.21%
+captain-reliability 5 on S         win    59%  (+9)   point share 50.49%
+left-handed 1 on OP                win  54.1%  (+4.1)   point share 50.42%
+yardstick: +0.5 Spike on WS        win  52.9%  (+2.9)   point share 50.25%
+yardstick: +0.5 Set on S           win  51.8%  (+1.8)   point share 50.16%
+yardstick: +0.5 Pass on Li         win  50.5%  (+0.5)   point share 50.09%
+yardstick: +0.5 Block on MB        win  52.2%  (+2.2)   point share 50.22%
+yardstick: +0.25 all stats, 1 WS   win  52.5%  (+2.5)   point share 50.28%
+
+wrote out/experiments.json in 470.1s

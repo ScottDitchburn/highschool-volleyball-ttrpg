@@ -1,0 +1,34 @@
+{
+ "blockD": {
+  "blockScheme": {
+   "opp quick-heavy": {
+    "read": 52.3,
+    "commit": 53.6,
+    "stack": 53,
+    "best": "commit",
+    "spread": 1.3
+   },
+   "opp pin-heavy": {
+    "read": 54.6,
+    "commit": 54.6,
+    "stack": 57.4,
+    "best": "stack",
+    "spread": 2.8
+   },
+   "opp one big ace": {
+    "read": 45.1,
+    "commit": 46,
+    "stack": 51,
+    "best": "stack",
+    "spread": 5.9
+   },
+   "opp full combination": {
+    "read": 35.2,
+    "commit": 37.2,
+    "stack": 37.8,
+    "best": "stack",
+    "spread": 2.6
+   }
+  }
+ }
+}

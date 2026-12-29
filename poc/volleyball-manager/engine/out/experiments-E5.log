@@ -1,0 +1,22 @@
+
+== E5 tactics ==
+serveRisk safe       vs quick-heavy win 49.5% pts 49.98% ace 5.8 err 7.3 BP 40.2
+serveRisk normal     vs quick-heavy win 53.2% pts 50.24% ace 8 err 12.2 BP 40.8
+serveRisk aggressive vs quick-heavy win 53.1% pts 50.34% ace 10.6 err 18.3 BP 41
+blockScheme read     vs quick-heavy win 53.2% pts 50.24% oppKill 43 (quick 52.9 pin 38.8) oppBlocked 7.7 oppSO 59.2
+blockScheme commit   vs quick-heavy win 50% pts 50% oppKill 43.4 (quick 49.8 pin 40.6) oppBlocked 7.2 oppSO 59.5
+blockScheme stack    vs quick-heavy win 50.7% pts 50.1% oppKill 43.3 (quick 54.5 pin 38.6) oppBlocked 7.9 oppSO 59.5
+serveRisk safe       vs pin-heavy   win 56% pts 50.48% ace 5.8 err 7.2 BP 41.2
+serveRisk normal     vs pin-heavy   win 54.1% pts 50.46% ace 7.9 err 12.1 BP 41.3
+serveRisk aggressive vs pin-heavy   win 55.2% pts 50.44% ace 10.6 err 18.1 BP 41.3
+blockScheme read     vs pin-heavy   win 54.1% pts 50.46% oppKill 41.9 (quick 54.6 pin 38.9) oppBlocked 9.5 oppSO 58.7
+blockScheme commit   vs pin-heavy   win 48.8% pts 49.9% oppKill 43 (quick 51.5 pin 40.3) oppBlocked 8.7 oppSO 59.6
+blockScheme stack    vs pin-heavy   win 53.1% pts 50.41% oppKill 42 (quick 55.5 pin 38.5) oppBlocked 9.5 oppSO 58.7
+serveTarget weakest  win 51.7% pts 50.11% ace 8 BP 40.5
+serveTarget ace      win 51.2% pts 50.13% ace 8.5 BP 40.9
+serveTarget zone     win 50.8% pts 50.01% ace 7.8 BP 40.5
+tempo fast     win 46.6% pts 49.73% kill 42.8 SO 59.1
+tempo balanced win 51.7% pts 50.11% kill 43.5 SO 59.8
+tempo high     win 51.6% pts 50.13% kill 43.6 SO 59.7
+
+wrote out/experiments.json in 121.6s

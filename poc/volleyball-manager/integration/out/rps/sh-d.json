@@ -1,0 +1,101 @@
+{
+ "label": "sh-d",
+ "n": 2500,
+ "params": {
+  "plans": {
+   "shield": {
+    "penalty": 0.1,
+    "targetHit": 0
+   }
+  }
+ },
+ "results": {
+  "serveVsReceive": {
+   "typical squads": {
+    "power": {
+     "deep": 44.2,
+     "forward": 49.1,
+     "shield": 54.5
+    },
+    "short": {
+     "deep": 54.1,
+     "forward": 41.4,
+     "shield": 46.4
+    },
+    "target": {
+     "deep": 48.8,
+     "forward": 56.3,
+     "shield": 46.8
+    }
+   },
+   "A has strong servers": {
+    "power": {
+     "deep": 51.2,
+     "forward": 56.2,
+     "shield": 61.2
+    },
+    "short": {
+     "deep": 60.7,
+     "forward": 47,
+     "shield": 50.8
+    },
+    "target": {
+     "deep": 58.4,
+     "forward": 64.6,
+     "shield": 55.9
+    }
+   },
+   "B has one weak passer": {
+    "power": {
+     "deep": 46.5,
+     "forward": 51.5,
+     "shield": 54
+    },
+    "short": {
+     "deep": 56.7,
+     "forward": 44,
+     "shield": 47.4
+    },
+    "target": {
+     "deep": 55.4,
+     "forward": 60.4,
+     "shield": 49
+    }
+   },
+   "B has a slightly weak passer": {
+    "power": {
+     "deep": 45.6,
+     "forward": 52.8,
+     "shield": 54
+    },
+    "short": {
+     "deep": 55.3,
+     "forward": 43.2,
+     "shield": 47.8
+    },
+    "target": {
+     "deep": 53,
+     "forward": 57.2,
+     "shield": 48.1
+    }
+   },
+   "B has a liability passer": {
+    "power": {
+     "deep": 46.3,
+     "forward": 51.9,
+     "shield": 54.4
+    },
+    "short": {
+     "deep": 57.7,
+     "forward": 45.8,
+     "shield": 47
+    },
+    "target": {
+     "deep": 57.8,
+     "forward": 62.8,
+     "shield": 49.1
+    }
+   }
+  }
+ }
+}

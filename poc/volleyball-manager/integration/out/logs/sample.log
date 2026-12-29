@@ -1,0 +1,16 @@
+31-29, 25-20
+momentum       up
+libero_swap    libero_in | libero_out
+serve          in | fault
+receive        good | perfect | poor | medium | ace | shank | overpass
+set            ok | perfect | dump | poor
+block_read     3_blockers | 2_blockers | 1_blockers | 0_blockers
+attack         in | error
+block          stuff | deflection | clean | tool | soft_touch
+cover          not_covered | covered
+dig            kill | medium | poor | perfect | overdig
+rotation       rotate
+freeball       freeball
+substitution   pinch server | pinch server returns
+plans          plans
+timeout        timeout

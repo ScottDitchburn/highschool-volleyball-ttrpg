@@ -1,0 +1,1020 @@
+{
+ "n": 12000,
+ "note": "Win and point share are for the side that owns the ability (or the stat bump). SE of win% is about 50/sqrt(n).",
+ "rows": [
+  {
+   "order": 0,
+   "label": "control",
+   "winDelta": -0.07,
+   "pointShareDelta": -0.011
+  },
+  {
+   "order": 1,
+   "id": "jump-serve",
+   "pos": "WS",
+   "tier": 1,
+   "label": "jump-serve 1 on WS",
+   "winDelta": 1.98,
+   "pointShareDelta": 0.191
+  },
+  {
+   "order": 2,
+   "id": "jump-serve",
+   "pos": "WS",
+   "tier": 2,
+   "label": "jump-serve 2 on WS",
+   "winDelta": 2.38,
+   "pointShareDelta": 0.226
+  },
+  {
+   "order": 3,
+   "id": "jump-serve",
+   "pos": "WS",
+   "tier": 3,
+   "label": "jump-serve 3 on WS",
+   "winDelta": 3.54,
+   "pointShareDelta": 0.328
+  },
+  {
+   "order": 4,
+   "id": "jump-serve",
+   "pos": "WS",
+   "tier": 4,
+   "label": "jump-serve 4 on WS",
+   "winDelta": 5.05,
+   "pointShareDelta": 0.499
+  },
+  {
+   "order": 5,
+   "id": "jump-serve",
+   "pos": "WS",
+   "tier": 5,
+   "label": "jump-serve 5 on WS",
+   "winDelta": 6.13,
+   "pointShareDelta": 0.592
+  },
+  {
+   "order": 6,
+   "id": "jump-float-serve",
+   "pos": "S",
+   "tier": 1,
+   "label": "jump-float-serve 1 on S",
+   "winDelta": 1.14,
+   "pointShareDelta": 0.066
+  },
+  {
+   "order": 7,
+   "id": "jump-float-serve",
+   "pos": "S",
+   "tier": 2,
+   "label": "jump-float-serve 2 on S",
+   "winDelta": 1.99,
+   "pointShareDelta": 0.154
+  },
+  {
+   "order": 8,
+   "id": "jump-float-serve",
+   "pos": "S",
+   "tier": 3,
+   "label": "jump-float-serve 3 on S",
+   "winDelta": 2.98
+  },
+  {
+   "order": 9,
+   "id": "jump-float-serve",
+   "pos": "S",
+   "tier": 4,
+   "label": "jump-float-serve 4 on S",
+   "winDelta": 3.66
+  },
+  {
+   "order": 10,
+   "id": "jump-float-serve",
+   "pos": "S",
+   "tier": 5,
+   "label": "jump-float-serve 5 on S",
+   "winDelta": 4.71
+  },
+  {
+   "order": 11,
+   "id": "read-block",
+   "pos": "MB",
+   "tier": 1,
+   "label": "read-block 1 on MB",
+   "winDelta": 0.64,
+   "pointShareDelta": 0.061
+  },
+  {
+   "order": 12,
+   "id": "read-block",
+   "pos": "MB",
+   "tier": 2,
+   "label": "read-block 2 on MB",
+   "winDelta": 2.37,
+   "pointShareDelta": 0.228
+  },
+  {
+   "order": 13,
+   "id": "read-block",
+   "pos": "MB",
+   "tier": 3,
+   "label": "read-block 3 on MB",
+   "winDelta": 3.5,
+   "pointShareDelta": 0.348
+  },
+  {
+   "order": 14,
+   "id": "read-block",
+   "pos": "MB",
+   "tier": 4,
+   "label": "read-block 4 on MB",
+   "winDelta": 5.5,
+   "pointShareDelta": 0.543
+  },
+  {
+   "order": 15,
+   "id": "read-block",
+   "pos": "MB",
+   "tier": 5,
+   "label": "read-block 5 on MB",
+   "winDelta": 8.49,
+   "pointShareDelta": 0.797
+  },
+  {
+   "order": 16,
+   "id": "guess-blocking",
+   "pos": "MB",
+   "tier": 1,
+   "label": "guess-blocking 1 on MB",
+   "winDelta": 2.62,
+   "pointShareDelta": 0.239
+  },
+  {
+   "order": 17,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 1,
+   "label": "double-jump 1 on MB",
+   "winDelta": 2.79,
+   "pointShareDelta": 0.281
+  },
+  {
+   "order": 18,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 2,
+   "label": "double-jump 2 on MB",
+   "winDelta": 3.61,
+   "pointShareDelta": 0.367
+  },
+  {
+   "order": 19,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 3,
+   "label": "double-jump 3 on MB",
+   "winDelta": 3.61,
+   "pointShareDelta": 0.367
+  },
+  {
+   "order": 20,
+   "id": "swing-block",
+   "pos": "MB",
+   "tier": 1,
+   "label": "swing-block 1 on MB",
+   "winDelta": 1.45,
+   "pointShareDelta": 0.137
+  },
+  {
+   "order": 21,
+   "id": "route-running-mb",
+   "pos": "MB",
+   "tier": 1,
+   "label": "route-running-mb 1 on MB",
+   "winDelta": 1.75,
+   "pointShareDelta": 0.142
+  },
+  {
+   "order": 22,
+   "id": "route-running-mb",
+   "pos": "MB",
+   "tier": 2,
+   "label": "route-running-mb 2 on MB",
+   "winDelta": 2.38,
+   "pointShareDelta": 0.211
+  },
+  {
+   "order": 23,
+   "id": "route-running-mb",
+   "pos": "MB",
+   "tier": 3,
+   "label": "route-running-mb 3 on MB",
+   "winDelta": 3.56,
+   "pointShareDelta": 0.331
+  },
+  {
+   "order": 24,
+   "id": "route-running-mb",
+   "pos": "MB",
+   "tier": 4,
+   "label": "route-running-mb 4 on MB",
+   "winDelta": 4.36,
+   "pointShareDelta": 0.389
+  },
+  {
+   "order": 25,
+   "id": "route-running-ws",
+   "pos": "WS",
+   "tier": 1,
+   "label": "route-running-ws 1 on WS",
+   "winDelta": 2.07,
+   "pointShareDelta": 0.179
+  },
+  {
+   "order": 26,
+   "id": "route-running-ws",
+   "pos": "WS",
+   "tier": 2,
+   "label": "route-running-ws 2 on WS",
+   "winDelta": 3.36,
+   "pointShareDelta": 0.284
+  },
+  {
+   "order": 27,
+   "id": "route-running-ws",
+   "pos": "WS",
+   "tier": 3,
+   "label": "route-running-ws 3 on WS",
+   "winDelta": 4.71,
+   "pointShareDelta": 0.454
+  },
+  {
+   "order": 28,
+   "id": "route-running-ws",
+   "pos": "WS",
+   "tier": 4,
+   "label": "route-running-ws 4 on WS",
+   "winDelta": 7.75,
+   "pointShareDelta": 0.817
+  },
+  {
+   "order": 29,
+   "id": "backrow-attack",
+   "pos": "WS",
+   "tier": 1,
+   "label": "backrow-attack 1 on WS",
+   "winDelta": 3.04,
+   "pointShareDelta": 0.312
+  },
+  {
+   "order": 30,
+   "id": "backrow-attack",
+   "pos": "WS",
+   "tier": 2,
+   "label": "backrow-attack 2 on WS",
+   "winDelta": 4.37,
+   "pointShareDelta": 0.433
+  },
+  {
+   "order": 31,
+   "id": "setting-form",
+   "pos": "S",
+   "tier": 1,
+   "label": "setting-form 1 on S",
+   "winDelta": 1.59
+  },
+  {
+   "order": 32,
+   "id": "setting-form",
+   "pos": "S",
+   "tier": 2,
+   "label": "setting-form 2 on S",
+   "winDelta": 2.21,
+   "pointShareDelta": 0.22
+  },
+  {
+   "order": 33,
+   "id": "setting-form",
+   "pos": "S",
+   "tier": 3,
+   "label": "setting-form 3 on S",
+   "winDelta": 2.81,
+   "pointShareDelta": 0.293
+  },
+  {
+   "order": 34,
+   "id": "athletic-setting",
+   "pos": "S",
+   "tier": 1,
+   "label": "athletic-setting 1 on S",
+   "winDelta": 1.76,
+   "pointShareDelta": 0.146
+  },
+  {
+   "order": 35,
+   "id": "athletic-setting",
+   "pos": "S",
+   "tier": 2,
+   "label": "athletic-setting 2 on S",
+   "winDelta": 3.51,
+   "pointShareDelta": 0.278
+  },
+  {
+   "order": 36,
+   "id": "athletic-setting",
+   "pos": "S",
+   "tier": 3,
+   "label": "athletic-setting 3 on S",
+   "winDelta": 4.2,
+   "pointShareDelta": 0.382
+  },
+  {
+   "order": 37,
+   "id": "athletic-setting",
+   "pos": "S",
+   "tier": 4,
+   "label": "athletic-setting 4 on S",
+   "winDelta": 5.32,
+   "pointShareDelta": 0.507
+  },
+  {
+   "order": 38,
+   "id": "athletic-setting",
+   "pos": "S",
+   "tier": 5,
+   "label": "athletic-setting 5 on S",
+   "winDelta": 6.29,
+   "pointShareDelta": 0.622
+  },
+  {
+   "order": 39,
+   "id": "emergency-setting",
+   "pos": "Li",
+   "tier": 1,
+   "label": "emergency-setting 1 on Li",
+   "winDelta": 1.64
+  },
+  {
+   "order": 40,
+   "id": "emergency-setting",
+   "pos": "Li",
+   "tier": 2,
+   "label": "emergency-setting 2 on Li",
+   "winDelta": 2.03,
+   "pointShareDelta": 0.163
+  },
+  {
+   "order": 41,
+   "id": "emergency-setting",
+   "pos": "Li",
+   "tier": 3,
+   "label": "emergency-setting 3 on Li",
+   "winDelta": 3.26
+  },
+  {
+   "order": 42,
+   "id": "emergency-setting",
+   "pos": "Li",
+   "tier": 4,
+   "label": "emergency-setting 4 on Li",
+   "winDelta": 5.42,
+   "pointShareDelta": 0.488
+  },
+  {
+   "order": 43,
+   "id": "playcalling",
+   "pos": "S",
+   "tier": 1,
+   "label": "playcalling 1 on S",
+   "winDelta": 1.19,
+   "pointShareDelta": 0.13
+  },
+  {
+   "order": 44,
+   "id": "playcalling",
+   "pos": "S",
+   "tier": 2,
+   "label": "playcalling 2 on S",
+   "winDelta": 2.35,
+   "pointShareDelta": 0.257
+  },
+  {
+   "order": 45,
+   "id": "playcalling",
+   "pos": "S",
+   "tier": 3,
+   "label": "playcalling 3 on S",
+   "winDelta": 3.39,
+   "pointShareDelta": 0.376
+  },
+  {
+   "order": 46,
+   "id": "setter-dumps",
+   "pos": "S",
+   "tier": 1,
+   "label": "setter-dumps 1 on S",
+   "winDelta": 1.52,
+   "pointShareDelta": 0.143
+  },
+  {
+   "order": 47,
+   "id": "setter-dumps",
+   "pos": "S",
+   "tier": 2,
+   "label": "setter-dumps 2 on S",
+   "winDelta": 2.05,
+   "pointShareDelta": 0.202
+  },
+  {
+   "order": 48,
+   "id": "setter-dumps",
+   "pos": "S",
+   "tier": 3,
+   "label": "setter-dumps 3 on S",
+   "winDelta": 3.32,
+   "pointShareDelta": 0.311
+  },
+  {
+   "order": 49,
+   "id": "setter-dumps",
+   "pos": "S",
+   "tier": 4,
+   "label": "setter-dumps 4 on S",
+   "winDelta": 5.52,
+   "pointShareDelta": 0.504
+  },
+  {
+   "order": 50,
+   "id": "setter-dumps",
+   "pos": "S",
+   "tier": 5,
+   "label": "setter-dumps 5 on S",
+   "winDelta": 6.57,
+   "pointShareDelta": 0.654
+  },
+  {
+   "order": 51,
+   "id": "tooling-the-block",
+   "pos": "WS",
+   "tier": 1,
+   "label": "tooling-the-block 1 on WS",
+   "winDelta": 2.47,
+   "pointShareDelta": 0.241
+  },
+  {
+   "order": 52,
+   "id": "tooling-the-block",
+   "pos": "WS",
+   "tier": 2,
+   "label": "tooling-the-block 2 on WS",
+   "winDelta": 3.46,
+   "pointShareDelta": 0.353
+  },
+  {
+   "order": 53,
+   "id": "tooling-the-block",
+   "pos": "WS",
+   "tier": 3,
+   "label": "tooling-the-block 3 on WS",
+   "winDelta": 4.88,
+   "pointShareDelta": 0.512
+  },
+  {
+   "order": 54,
+   "id": "tooling-the-block",
+   "pos": "WS",
+   "tier": 4,
+   "label": "tooling-the-block 4 on WS",
+   "winDelta": 6.77,
+   "pointShareDelta": 0.684
+  },
+  {
+   "order": 55,
+   "id": "tooling-the-block",
+   "pos": "WS",
+   "tier": 5,
+   "label": "tooling-the-block 5 on WS",
+   "winDelta": 8.34,
+   "pointShareDelta": 0.86
+  },
+  {
+   "order": 56,
+   "id": "hitting-angles",
+   "pos": "WS",
+   "tier": 1,
+   "label": "hitting-angles 1 on WS",
+   "winDelta": 0.82,
+   "pointShareDelta": 0.039
+  },
+  {
+   "order": 57,
+   "id": "hitting-angles",
+   "pos": "WS",
+   "tier": 2,
+   "label": "hitting-angles 2 on WS",
+   "winDelta": 1.87,
+   "pointShareDelta": 0.217
+  },
+  {
+   "order": 58,
+   "id": "hitting-angles",
+   "pos": "WS",
+   "tier": 3,
+   "label": "hitting-angles 3 on WS",
+   "winDelta": 3.37,
+   "pointShareDelta": 0.298
+  },
+  {
+   "order": 59,
+   "id": "hitting-angles",
+   "pos": "WS",
+   "tier": 4,
+   "label": "hitting-angles 4 on WS",
+   "winDelta": 4.98,
+   "pointShareDelta": 0.436
+  },
+  {
+   "order": 60,
+   "id": "block-breaker",
+   "pos": "OP",
+   "tier": 1,
+   "label": "block-breaker 1 on OP",
+   "winDelta": 0.36,
+   "pointShareDelta": 0.021
+  },
+  {
+   "order": 61,
+   "id": "block-breaker",
+   "pos": "OP",
+   "tier": 2,
+   "label": "block-breaker 2 on OP",
+   "winDelta": 0.72,
+   "pointShareDelta": 0.071
+  },
+  {
+   "order": 62,
+   "id": "block-breaker",
+   "pos": "OP",
+   "tier": 3,
+   "label": "block-breaker 3 on OP",
+   "winDelta": 3.19,
+   "pointShareDelta": 0.288
+  },
+  {
+   "order": 63,
+   "id": "block-breaker",
+   "pos": "OP",
+   "tier": 4,
+   "label": "block-breaker 4 on OP",
+   "winDelta": 4.58,
+   "pointShareDelta": 0.456
+  },
+  {
+   "order": 64,
+   "id": "block-breaker",
+   "pos": "OP",
+   "tier": 5,
+   "label": "block-breaker 5 on OP",
+   "winDelta": 6.25,
+   "pointShareDelta": 0.645
+  },
+  {
+   "order": 65,
+   "id": "out-of-system-hitting",
+   "pos": "WS",
+   "tier": 1,
+   "label": "out-of-system-hitting 1 on WS",
+   "winDelta": 0.79,
+   "pointShareDelta": 0.094
+  },
+  {
+   "order": 66,
+   "id": "out-of-system-hitting",
+   "pos": "WS",
+   "tier": 2,
+   "label": "out-of-system-hitting 2 on WS",
+   "winDelta": 1.73,
+   "pointShareDelta": 0.176
+  },
+  {
+   "order": 67,
+   "id": "out-of-system-hitting",
+   "pos": "WS",
+   "tier": 3,
+   "label": "out-of-system-hitting 3 on WS",
+   "winDelta": 3.21,
+   "pointShareDelta": 0.286
+  },
+  {
+   "order": 68,
+   "id": "out-of-system-hitting",
+   "pos": "WS",
+   "tier": 4,
+   "label": "out-of-system-hitting 4 on WS",
+   "winDelta": 3.83,
+   "pointShareDelta": 0.364
+  },
+  {
+   "order": 69,
+   "id": "hustle",
+   "pos": "Li",
+   "tier": 1,
+   "label": "hustle 1 on Li",
+   "winDelta": 0.73,
+   "pointShareDelta": 0.084
+  },
+  {
+   "order": 70,
+   "id": "hustle",
+   "pos": "Li",
+   "tier": 2,
+   "label": "hustle 2 on Li",
+   "winDelta": 2.98,
+   "pointShareDelta": 0.256
+  },
+  {
+   "order": 71,
+   "id": "hustle",
+   "pos": "Li",
+   "tier": 3,
+   "label": "hustle 3 on Li",
+   "winDelta": 3.47,
+   "pointShareDelta": 0.37
+  },
+  {
+   "order": 72,
+   "id": "hustle",
+   "pos": "Li",
+   "tier": 4,
+   "label": "hustle 4 on Li",
+   "winDelta": 4.86,
+   "pointShareDelta": 0.471
+  },
+  {
+   "order": 73,
+   "id": "block-follow",
+   "pos": "Li",
+   "tier": 1,
+   "label": "block-follow 1 on Li",
+   "winDelta": 1.3,
+   "pointShareDelta": 0.107
+  },
+  {
+   "order": 74,
+   "id": "block-follow",
+   "pos": "Li",
+   "tier": 2,
+   "label": "block-follow 2 on Li",
+   "winDelta": 2.17,
+   "pointShareDelta": 0.223
+  },
+  {
+   "order": 75,
+   "id": "block-follow",
+   "pos": "Li",
+   "tier": 3,
+   "label": "block-follow 3 on Li",
+   "winDelta": 3.23,
+   "pointShareDelta": 0.334
+  },
+  {
+   "order": 76,
+   "id": "block-follow",
+   "pos": "Li",
+   "tier": 4,
+   "label": "block-follow 4 on Li",
+   "winDelta": 4.95,
+   "pointShareDelta": 0.472
+  },
+  {
+   "order": 77,
+   "id": "form-reading",
+   "pos": "Li",
+   "tier": 1,
+   "label": "form-reading 1 on Li",
+   "winDelta": 2.47,
+   "pointShareDelta": 0.249
+  },
+  {
+   "order": 78,
+   "id": "overhand-pass",
+   "pos": "Li",
+   "tier": 1,
+   "label": "overhand-pass 1 on Li",
+   "winDelta": 0.72,
+   "pointShareDelta": 0.061
+  },
+  {
+   "order": 79,
+   "id": "mental-fortitude",
+   "pos": "WS",
+   "tier": 1,
+   "label": "mental-fortitude 1 on WS",
+   "winDelta": 0.8,
+   "pointShareDelta": 0.044
+  },
+  {
+   "order": 80,
+   "id": "mental-fortitude",
+   "pos": "WS",
+   "tier": 2,
+   "label": "mental-fortitude 2 on WS",
+   "winDelta": 1.88,
+   "pointShareDelta": 0.096
+  },
+  {
+   "order": 81,
+   "id": "mental-fortitude",
+   "pos": "WS",
+   "tier": 3,
+   "label": "mental-fortitude 3 on WS",
+   "winDelta": 3.04,
+   "pointShareDelta": 0.159
+  },
+  {
+   "order": 82,
+   "id": "mental-fortitude",
+   "pos": "WS",
+   "tier": 4,
+   "label": "mental-fortitude 4 on WS",
+   "winDelta": 3.77,
+   "pointShareDelta": 0.203
+  },
+  {
+   "order": 83,
+   "id": "mental-fortitude",
+   "pos": "WS",
+   "tier": 5,
+   "label": "mental-fortitude 5 on WS",
+   "winDelta": 4.79,
+   "pointShareDelta": 0.254
+  },
+  {
+   "order": 84,
+   "id": "captain-reliability",
+   "pos": "S",
+   "tier": 1,
+   "label": "captain-reliability 1 on S",
+   "winDelta": 1.18,
+   "pointShareDelta": 0.104
+  },
+  {
+   "order": 85,
+   "id": "captain-reliability",
+   "pos": "S",
+   "tier": 2,
+   "label": "captain-reliability 2 on S",
+   "winDelta": 2.94,
+   "pointShareDelta": 0.312
+  },
+  {
+   "order": 86,
+   "id": "captain-reliability",
+   "pos": "S",
+   "tier": 3,
+   "label": "captain-reliability 3 on S",
+   "winDelta": 6.93,
+   "pointShareDelta": 0.507
+  },
+  {
+   "order": 87,
+   "id": "captain-reliability",
+   "pos": "S",
+   "tier": 4,
+   "label": "captain-reliability 4 on S",
+   "winDelta": 9.48,
+   "pointShareDelta": 0.759
+  },
+  {
+   "order": 88,
+   "id": "captain-reliability",
+   "pos": "S",
+   "tier": 5,
+   "label": "captain-reliability 5 on S",
+   "winDelta": 13.63,
+   "pointShareDelta": 0.936
+  },
+  {
+   "order": 89,
+   "id": "left-handed",
+   "pos": "OP",
+   "tier": 1,
+   "label": "left-handed 1 on OP",
+   "winDelta": 1.8,
+   "pointShareDelta": 0.161
+  },
+  {
+   "order": 90,
+   "id": "momentum-player",
+   "pos": "WS",
+   "tier": 1,
+   "label": "momentum-player 1 on WS",
+   "winDelta": 1.24,
+   "pointShareDelta": 0.096
+  },
+  {
+   "order": 91,
+   "id": "antagonize",
+   "pos": "MB",
+   "tier": 1,
+   "label": "antagonize 1 on MB",
+   "winDelta": 2.4,
+   "pointShareDelta": 0.193
+  },
+  {
+   "order": 92,
+   "id": "aura",
+   "pos": "MB",
+   "tier": 1,
+   "label": "aura 1 on MB",
+   "winDelta": 1.33,
+   "pointShareDelta": 0.111
+  },
+  {
+   "order": 93,
+   "id": "aura",
+   "pos": "MB",
+   "tier": 2,
+   "label": "aura 2 on MB",
+   "winDelta": 1.34,
+   "pointShareDelta": 0.118
+  },
+  {
+   "order": 94,
+   "id": "aura",
+   "pos": "MB",
+   "tier": 3,
+   "label": "aura 3 on MB",
+   "winDelta": 1.96,
+   "pointShareDelta": 0.177
+  },
+  {
+   "order": 95,
+   "id": "aura",
+   "pos": "MB",
+   "tier": 4,
+   "label": "aura 4 on MB",
+   "winDelta": 3.88,
+   "pointShareDelta": 0.364
+  },
+  {
+   "order": 96,
+   "id": "teammate-chemistry",
+   "pos": "S+WS",
+   "tier": 1,
+   "label": "teammate-chemistry pair S+WS",
+   "winDelta": 1.68,
+   "pointShareDelta": 0.146
+  },
+  {
+   "order": 97,
+   "id": "standing-block",
+   "pos": "MB",
+   "tier": 1,
+   "label": "standing-block on MB vs double-jump 3",
+   "winDelta": 1.06,
+   "pointShareDelta": 0.118
+  },
+  {
+   "order": 98,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 1,
+   "variant": "vs back-row quicks",
+   "label": "double-jump 1 on MB vs bic wings",
+   "winDelta": 1.53,
+   "pointShareDelta": 0.186
+  },
+  {
+   "order": 99,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 2,
+   "variant": "vs back-row quicks",
+   "label": "double-jump 2 on MB vs bic wings",
+   "winDelta": 3.52,
+   "pointShareDelta": 0.362
+  },
+  {
+   "order": 100,
+   "id": "double-jump",
+   "pos": "MB",
+   "tier": 3,
+   "variant": "vs back-row quicks",
+   "label": "double-jump 3 on MB vs bic wings",
+   "winDelta": 3.98,
+   "pointShareDelta": 0.39
+  },
+  {
+   "order": 101,
+   "id": "flexibility",
+   "pos": "WS",
+   "tier": 1,
+   "option": "spin",
+   "label": "flexibility spin on WS",
+   "winDelta": 2.76,
+   "pointShareDelta": 0.249
+  },
+  {
+   "order": 102,
+   "id": "flexibility",
+   "pos": "WS",
+   "tier": 1,
+   "option": "midair-rotation",
+   "label": "flexibility midair-rotation on WS",
+   "winDelta": 2.65,
+   "pointShareDelta": 0.226
+  },
+  {
+   "order": 103,
+   "id": "flexibility",
+   "pos": "WS",
+   "tier": 1,
+   "option": "midair-rotation",
+   "variant": "halve reach advantage",
+   "label": "flexibility rotation (alt: half reach deficit) on WS",
+   "params": {
+    "abilities": {
+     "flexibility": {
+      "rotation": 0,
+      "rotationReachShare": 0.5
+     }
+    }
+   },
+   "winDelta": 0.05,
+   "pointShareDelta": -0.006
+  },
+  {
+   "order": 104,
+   "stat": "Spike",
+   "pos": "WS",
+   "label": "+0.25 Spike on WS",
+   "winDelta": 1.53,
+   "pointShareDelta": 0.161
+  },
+  {
+   "order": 105,
+   "stat": "Spike",
+   "pos": "OP",
+   "label": "+0.25 Spike on OP",
+   "winDelta": 1.59,
+   "pointShareDelta": 0.177
+  },
+  {
+   "order": 106,
+   "stat": "Spike",
+   "pos": "MB",
+   "label": "+0.25 Spike on MB",
+   "winDelta": 0.8,
+   "pointShareDelta": 0.122
+  },
+  {
+   "order": 107,
+   "stat": "Serve",
+   "pos": "WS",
+   "label": "+0.25 Serve on WS",
+   "winDelta": 0.6,
+   "pointShareDelta": 0.062
+  },
+  {
+   "order": 108,
+   "stat": "Set",
+   "pos": "S",
+   "label": "+0.25 Set on S",
+   "winDelta": 2.28,
+   "pointShareDelta": 0.207
+  },
+  {
+   "order": 109,
+   "stat": "Pass",
+   "pos": "Li",
+   "label": "+0.25 Pass on Li",
+   "winDelta": 0.02,
+   "pointShareDelta": 0.021
+  },
+  {
+   "order": 110,
+   "stat": "Pass",
+   "pos": "WS",
+   "label": "+0.25 Pass on WS",
+   "winDelta": 0.92,
+   "pointShareDelta": 0.064
+  },
+  {
+   "order": 111,
+   "stat": "Dig",
+   "pos": "Li",
+   "label": "+0.25 Dig on Li",
+   "winDelta": 1.12,
+   "pointShareDelta": 0.096
+  },
+  {
+   "order": 112,
+   "stat": "Block",
+   "pos": "MB",
+   "label": "+0.25 Block on MB",
+   "winDelta": 1.19,
+   "pointShareDelta": 0.112
+  }
+ ]
+}

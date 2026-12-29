@@ -1,0 +1,1839 @@
+Your School vs Tsukikage Academy  (best of 3, seed "fixture-w1-tue-121", engine 0.1.0, K=undefined)
+Result: Your School win 2-1  (27-25, 26-28, 27-25)
+Roll notation: kept d20 + stat + modifiers = total. Margins are from the point of view named in the line.
+
+================ SET 1 (to 25) ================
+
+[0-0] rally 1 - Tsukikage Academy serving
+   plans        Tsukikage Academy game plan for set 1: offence wide -> quick.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #3 Hoshishiro Shuhei jump-floats at #1 Utanuma Minato: 14+2.75+2.25 = 19.
+   receive      #1 Utanuma Minato receives: 16+2-0.75 = 17.25 vs 19 -> serve margin +1.75: medium pass (!).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (5 routes, 3 threats live): 15+3.5 = 18.5 vs DC 11 -> +7.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 18+2.63+3.5-1.5-3.75 = 18.88 vs disguise 20+3.5+2.5+1.5+3.5+1 = 32 (#6 Amagawa Toma) -> -13.12: single block (#9 Kuwasato Ryota), well formed [time-lag].
+   attack       #2 Tsujigawa Jiro cuts the angle (high-outside, 1 up): 5+3.25-0.25+2.25 = 10.25 - hit out.
+   => point Tsukikage Academy (attack_error), 0-1  [2 net crossings, 4 contacts]
+
+[0-1] rally 2 - Tsukikage Academy serving
+   serve        #3 Hoshishiro Shuhei jump-floats at #1 Utanuma Minato: 8+2.75+2.25 = 13.
+   receive      #1 Utanuma Minato receives: 5+2-0.75 = 6.25 vs 13 -> serve margin +6.75: poor pass (-).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (2 routes, 1 threats live): 17+3.5 = 20.5 vs DC 11 -> +9.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 13+2.63+3.5-1.5-3.75 = 13.88 vs disguise 5+3.5-4+1 = 5.5 (#6 Amagawa Toma) -> +8.38: triple block (#9 Kuwasato Ryota, #2 Sugezuka Minato, #7 Amano Yahiko), closing late.
+   attack       #2 Tsujigawa Jiro swings for the hands (high-outside, 3 up): 19+3.25+0.5-0.25+0.25 = 22.75.
+   block        #9 Kuwasato Ryota +2 block: 17+3.25-1+4-2.5 = 20.75 vs 22.75 -> attack margin +2: tooled off the hands and out - point Your School.
+   => point Your School (kill), 1-1  [2 net crossings, 5 contacts]
+
+[1-1] rally 3 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 16+3+3.75 = 22.75.
+   receive      #7 Amano Yahiko receives: 17+2.75 = 19.75 vs 22.75 -> serve margin +3: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (9 routes, 4 threats live): 16+3.5 = 19.5 vs DC 9.5 -> +10: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 9+3+1.25 = 13.25 vs disguise 10+3.25+5+2+1.75+1.5 = 23.5 (#3 Hoshishiro Shuhei) -> -10.25: single block (#1 Utanuma Minato), well formed [time-lag].
+   attack       #7 Amano Yahiko swings (high-outside, 1 up): 9+3.75-0.5+0.5 = 12.75.
+   block        #1 Utanuma Minato blocks: 20+2.75-1-0.5+1.5 = 22.75 vs 12.75 -> attack margin -10: STUFFED.
+   cover        #8 Umezawa Shuhei cannot cover: 9+4+1.5+0.75 = 15.25 vs DC 26.5 -> -11.25. Point Your School.
+   => point Your School (stuff_block), 2-1  [2 net crossings, 5 contacts]
+
+[2-1] rally 4 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 14+3+3.75 = 20.75.
+   receive      #7 Amano Yahiko receives: 15+2.75 = 17.75 vs 20.75 -> serve margin +3: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets pipe to #1 Amazawa Riku (4 routes, 3 threats live): 10+3.5 = 13.5 vs DC 12.5 -> +1: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 18+3+1.25+0.75 = 23 vs disguise 14+3.25+2.5+0.75+3.5+1.5+1.5 = 27 (#3 Hoshishiro Shuhei) -> -4: double block (#5 Yokozuka Mitsuru, #1 Utanuma Minato), closing late [time-lag].
+   attack       #1 Amazawa Riku swings for the hands (pipe, 2 up): 18+3+0.5+0.5 = 22.
+   block        #5 Yokozuka Mitsuru +1 block: 18+4-1+1-1.5-2.5 = 18 vs 22 -> attack margin +4: tooled off the hands and out - point Tsukikage Academy.
+   => point Tsukikage Academy (kill), 2-2  [2 net crossings, 5 contacts]
+
+[2-2] rally 5 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #3 Yokomiya Ukyo: 16+2.5+2 = 20.5.
+   receive      #3 Yokomiya Ukyo receives: 3+3+1-0.75 = 6.25 vs 20.5 -> serve margin +14.25: clean ace.
+   => point Tsukikage Academy (ace), 2-3  [1 net crossings, 2 contacts]
+
+[2-3] rally 6 - Tsukikage Academy serving
+   serve        #7 Amano Yahiko jump-floats at #10 Kuwagaki Isao: 18+2.5+2 = 22.5.
+   receive      #10 Kuwagaki Isao receives: 16+4+1-0.75 = 20.25 vs 22.5 -> serve margin +2.25: medium pass (!).
+   set          #6 Amagawa Toma sets go to #3 Yokomiya Ukyo (6 routes, 3 threats live): 18+3.5 = 21.5 vs DC 12.5 -> +9: ok set.
+   block_read   #2 Sugezuka Minato reads: 13+2.63+3.5+1.25-1.5-3.75 = 15.13 vs disguise 14+3.5+2.5+2+3.5+1+1.5 = 28 (#6 Amagawa Toma) -> -12.87: single block (#9 Kuwasato Ryota), well formed [time-lag].
+   attack       #3 Yokomiya Ukyo swings (go, 1 up): 15+3+0.25-0.75 = 17.5.
+   block        #9 Kuwasato Ryota blocks: 17+3.25-1-0.5-1.5+1.5 = 18.75 vs 17.5 -> attack margin -1.25: deflected off the block.
+   dig          #8 Umezawa Shuhei digs: 15+4+0.25+0.75+0.75-0.25 = 20.5 vs heat 18.75 -> attack margin -1.75: dug, poor (-), far off the net.
+   set          #7 Amano Yahiko emergency-sets high-outside to #1 Amazawa Riku (2 routes, 1 threats live): 14+2.25 = 16.25 vs DC 11 -> +5.25: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 18+3+1.25 = 22.25 vs disguise 19+2.63-4 = 17.63 (#7 Amano Yahiko) -> +4.62: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), well formed.
+   attack       #1 Amazawa Riku cuts the angle (high-outside, 2 up): 19+3+2.5 = 24.5.
+   block        #5 Yokozuka Mitsuru +1 block: 8+4-1+1+1.5 = 13.5 vs 24.5 -> attack margin +11: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 11+3.75+0.25+0.5+2 = 17.5 vs heat 20.75 -> attack margin +3.25: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 2-4  [3 net crossings, 8 contacts]
+
+[2-4] rally 7 - Tsukikage Academy serving
+   serve        #7 Amano Yahiko jump-floats at #2 Tsujigawa Jiro: 14+2.5+2 = 18.5.
+   receive      #2 Tsujigawa Jiro receives: 18+2.75+1-0.75+0.25 = 21.25 vs 18.5 -> serve margin -2.75: good pass (+).
+   set          #6 Amagawa Toma sets cut-in to #3 Yokomiya Ukyo (9 routes, 3 threats live): 15+3.5+0.25 = 18.75 vs DC 11 -> +7.75: ok set.
+   block_read   #2 Sugezuka Minato reads: 6+2.63+3.5+1.25 = 13.38 vs disguise 9+3.5+2.5+2+1.75+1+1.5+0.25 = 21.5 (#6 Amagawa Toma) -> -8.12: double block (#2 Sugezuka Minato, #9 Kuwasato Ryota), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo cuts the angle (cut-in, 2 up): 18+3+0.25-0.75+2.5+0.25 = 23.25.
+   block        #2 Sugezuka Minato +1 block: 12+3.25-1+1-1.5-2.5+1.5 = 12.75 vs 23.25 -> attack margin +10.5: clean past the block.
+   dig          #8 Umezawa Shuhei digs: 13+4+0.25+0.75+0.75+2 = 20.75 vs heat 24.5 -> attack margin +3.75: KILL for #3 Yokomiya Ukyo.
+   => point Your School (kill), 3-4  [2 net crossings, 4 contacts]
+
+[3-4] rally 8 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   serve        #5 Yokozuka Mitsuru jump-floats at #7 Amano Yahiko: 11+2.75+2 = 15.75.
+   receive      #7 Amano Yahiko receives: 4+2.75+1 = 7.75 vs 15.75 -> serve margin +8: poor pass (-), far off the net.
+   set          #8 Umezawa Shuhei emergency-sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 4+2.5 = 6.5 vs DC 12 -> -5.5: poor set.
+   freeball     Tsukikage Academy: the set drifts off - only a free ball over; free ball to Your School.
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (10 routes, 4 threats live): 7+3.5 = 10.5 vs DC 8 -> +2.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 20+2.63+3.5-1.5-3.75 = 20.88 vs disguise 12+3.5+5+2+3.5+1 = 27 (#6 Amagawa Toma) -> -6.12: triple block (#1 Amazawa Riku, #2 Sugezuka Minato, #9 Kuwasato Ryota), closing late [time-lag].
+   attack       #1 Utanuma Minato cuts the angle (high-right, 3 up): 12+3.5+0.25+1.25+2.25 = 19.25.
+   block        #2 Sugezuka Minato +2 block: 4+3.25-1+4-2.5 = 7.75 vs 19.25 -> attack margin +11.5: clean past the block.
+   dig          #3 Hoshishiro Shuhei digs: 16+2.5+3.25 = 21.75 vs heat 18.25 -> attack margin -3.5: dug, poor (-), far off the net.
+   set          #8 Umezawa Shuhei emergency-sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 20+2.5 = 22.5 vs DC 12 -> +10.5: perfect set.
+   block_read   #11 Akioka Isamu reads: 18+2.75+1.25 = 22 vs disguise 14+2.75-4+1 = 13.75 (#8 Umezawa Shuhei) -> +8.25: triple block (#3 Yokomiya Ukyo, #11 Akioka Isamu, #1 Utanuma Minato), closing late.
+   attack       #9 Kuwasato Ryota swings (high-right, 3 up): 14+3.5+2+0.5+1.75+1 = 22.75.
+   block        #11 Akioka Isamu +2 block: 17+3.5-1+4-2.5 = 21 vs 22.75 -> attack margin +1.75: deflected off the block.
+   dig          #2 Tsujigawa Jiro digs: 12+2.5+3.25 = 17.75 vs heat 19.5 -> attack margin +1.75: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 3-5  [4 net crossings, 11 contacts]
+
+[3-5] rally 9 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats at #10 Kuwagaki Isao: 10+2.5+2 = 14.5.
+   receive      #10 Kuwagaki Isao receives: 18+4+1-0.75 = 22.25 vs 14.5 -> serve margin -7.75: perfect pass (#).
+   set          #6 Amagawa Toma sets B to #11 Akioka Isamu (10 routes, 4 threats live): 9+3.5 = 12.5 vs DC 10.5 -> +2: ok set.
+   block_read   #13 Tachigawa Isao reads: 7+3.25+1.25+2.5 = 14 vs disguise 13+3.5+5+2+3.5+1+3.5 = 31.5 (#6 Amagawa Toma) -> -17.5: single block (#13 Tachigawa Isao), closing late [time-lag].
+   attack       #11 Akioka Isamu swings (B, 1 up): 5+3.5+0.25+0.5 = 9.25 - hit out.
+   => point Tsukikage Academy (attack_error), 3-6  [2 net crossings, 4 contacts]
+
+[3-6] rally 10 - Tsukikage Academy serving
+   serve        #2 Sugezuka Minato jump-floats at #2 Tsujigawa Jiro: 14+2.5+2 = 18.5.
+   receive      #2 Tsujigawa Jiro receives: 10+2.75+1-0.75 = 13 vs 18.5 -> serve margin +5.5: poor pass (-).
+   set          #6 Amagawa Toma sets high-outside to #3 Yokomiya Ukyo (2 routes, 1 threats live): 19+3.5 = 22.5 vs DC 11 -> +11.5: perfect set.
+   block_read   #13 Tachigawa Isao reads: 15+3.25+1.25-1.5-3.75 = 14.25 vs disguise 14+3.5-4+1+1 = 15.5 (#6 Amagawa Toma) -> -1.25: double block (#9 Kuwasato Ryota, #13 Tachigawa Isao), well formed.
+   attack       #3 Yokomiya Ukyo swings for the hands (high-outside, 2 up): 12+3+2-1+0.5 = 16.5.
+   block        #13 Tachigawa Isao +1 block: 13+3.75-1+1+1.5 = 18.25 vs 16.5 -> attack margin -1.75: tooled off the hands and out - point Your School.
+   => point Your School (kill), 4-6  [2 net crossings, 5 contacts]
+
+[4-6] rally 11 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #1 Utanuma Minato jump-serves at #1 Amazawa Riku: 16+3+3.5+0.5 = 23.
+   receive      #1 Amazawa Riku receives: 7+2.75 = 9.75 vs 23 -> serve margin +13.25: shanked out of play, ace.
+   => point Your School (reception_error), 5-6  [1 net crossings, 2 contacts]
+
+[5-6] rally 12 - Your School serving
+   serve        #1 Utanuma Minato jump-serves at #9 Kuwasato Ryota: 10+3+3.5+0.5 = 17.
+   receive      #9 Kuwasato Ryota receives: 18+1.5 = 19.5 vs 17 -> serve margin -2.5: good pass (+).
+   set          #3 Hoshishiro Shuhei sets high-outside to #1 Amazawa Riku (9 routes, 4 threats live): 18+3.5 = 21.5 vs DC 8 -> +13.5: perfect set.
+   block_read   #11 Akioka Isamu reads: 14+2.75+1.25 = 18 vs disguise 20+3.25+5+2+3.5+1.5+1 = 36.25 (#3 Hoshishiro Shuhei) -> -18.25: single block (#6 Amagawa Toma), well formed [time-lag].
+   attack       #1 Amazawa Riku cuts the angle (high-outside, 1 up): 13+3+2+1.25+2.5 = 21.75.
+   block        #6 Amagawa Toma blocks: 17+1.5-1-0.5+1.5 = 18.5 vs 21.75 -> attack margin +3.25: deflected off the block.
+   dig          #3 Yokomiya Ukyo digs: 17+2.75-0.25 = 19.5 vs heat 18.75 -> attack margin -0.75: dug straight back over - free ball for Tsukikage Academy.
+   set          #3 Hoshishiro Shuhei sets A to #13 Tachigawa Isao (10 routes, 4 threats live): 15+3.5 = 18.5 vs DC 9.5 -> +9: ok set.
+   block_read   #11 Akioka Isamu reads: 17+2.75+1.25+1.5+10 = 32.5 vs disguise 18+3.25+5+2+3.5+1.5+3.5 = 36.75 (#3 Hoshishiro Shuhei) -> -4.25: double block (#11 Akioka Isamu, #3 Yokomiya Ukyo), closing late [time-lag].
+   attack       #13 Tachigawa Isao swings (A, 2 up): 18+3.5+0.25+1 = 22.75.
+   block        #11 Akioka Isamu +1 block: 18+3.5-1+1-4+1.5-2.5 = 16.5 vs 22.75 -> attack margin +6.25: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 7+3.75+0.25+0.5+2 = 13.5 vs heat 25 -> attack margin +11.5: KILL for #13 Tachigawa Isao.
+   => point Tsukikage Academy (kill), 5-7  [4 net crossings, 9 contacts]
+
+[5-7] rally 13 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #9 Kuwasato Ryota to serve.
+   serve        #9 Kuwasato Ryota floats at #2 Tsujigawa Jiro: 15+2.25 = 17.25.
+   receive      #2 Tsujigawa Jiro receives: 17+2.75+1-0.75 = 20 vs 17.25 -> serve margin -2.75: good pass (+).
+   set          #6 Amagawa Toma sets B to #11 Akioka Isamu (8 routes, 4 threats live): 20+3.5 = 23.5 vs DC 14.5 -> +9: ok set.
+   block_read   #13 Tachigawa Isao reads: 20+3.25+1.25+2.5 = 27 vs disguise 13+3.5+5+2+1.75+1+3.5 = 29.75 (#6 Amagawa Toma) -> -2.75: double block (#13 Tachigawa Isao, #3 Hoshishiro Shuhei), closing late [time-lag].
+   attack       #11 Akioka Isamu swings (B, 2 up): 12+3.5+0.25+0.5 = 16.25.
+   block        #13 Tachigawa Isao +1 block: 12+3.75-1+1-4+2.5-2.5 = 11.75 vs 16.25 -> attack margin +4.5: deflected off the block.
+   dig          #8 Umezawa Shuhei digs: 17+4+0.25+0.75+0.75+2 = 24.75 vs heat 16.75 -> attack margin -8: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets pipe to #7 Amano Yahiko (5 routes, 3 threats live): 14+3.5 = 17.5 vs DC 12.5 -> +5: ok set.
+   block_read   #11 Akioka Isamu reads: 11+2.75+1.25+0.75 = 15.75 vs disguise 14+3.25+2.5+1.5+3.5+1.5+1.5 = 27.75 (#3 Hoshishiro Shuhei) -> -12: single block (#11 Akioka Isamu), well formed [time-lag].
+   attack       #7 Amano Yahiko swings for the hands (pipe, 1 up): 9+3.75+1.25+0.25 = 14.25.
+   block        #11 Akioka Isamu blocks: 13+3.5-1-0.5-1.5+1.5 = 15 vs 14.25 -> attack margin -0.75: tooled off the hands and out - point Tsukikage Academy.
+   => point Tsukikage Academy (kill), 5-8  [3 net crossings, 9 contacts]
+
+[5-8] rally 14 - Tsukikage Academy serving
+   serve        #9 Kuwasato Ryota floats at #1 Utanuma Minato: 9+2.25 = 11.25.
+   receive      #1 Utanuma Minato receives: 8+2-0.75 = 9.25 vs 11.25 -> serve margin +2: medium pass (!).
+   set          #6 Amagawa Toma sets go to #3 Yokomiya Ukyo (9 routes, 4 threats live): 18+3.5 = 21.5 vs DC 11 -> +10.5: perfect set.
+   block_read   #13 Tachigawa Isao reads: 14+3.25+1.25+1.25-1.5-3.75 = 14.5 vs disguise 11+3.5+5+2+1.75+1+1.5+1 = 26.75 (#6 Amagawa Toma) -> -12.25: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo cuts the angle (go, 2 up): 20+3+2+0.25+0.5+2.5 = 28.25.
+   block        #13 Tachigawa Isao +1 block: 16+3.75-1+1-1.5-2.5+1.5 = 17.25 vs 28.25 -> attack margin +11: clean past the block.
+   dig          #7 Amano Yahiko digs: 12+2.5+2 = 16.5 vs heat 29.5 -> attack margin +13: KILL for #3 Yokomiya Ukyo.
+   => point Your School (kill), 6-8  [2 net crossings, 4 contacts]
+
+[6-8] rally 15 - Your School serving
+   rotation     Your School side out and rotate; #3 Yokomiya Ukyo to serve.
+   serve        #3 Yokomiya Ukyo jump-serves at #1 Amazawa Riku: 13+3+3.75+0.25 = 20.
+   receive      #1 Amazawa Riku receives: 20+2.75 = 22.75 vs 20 -> serve margin -2.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets B to #13 Tachigawa Isao (8 routes, 5 threats live): 11+3.5 = 14.5 vs DC 11.5 -> +3: ok set.
+   block_read   #11 Akioka Isamu reads: 20+2.75+1.25+1.5+10 = 35.5 vs disguise 14+3.25+6.5+2+3.5+1.5+3.5 = 34.25 (#3 Hoshishiro Shuhei) -> +1.25: double block (#11 Akioka Isamu, #2 Tsujigawa Jiro), well formed [time-lag].
+   attack       #13 Tachigawa Isao swings (B, 2 up): 20+3.5+0.25+1 = 24.75.
+   block        #11 Akioka Isamu +1 block: 18+3.5-1+1-4+1.5+1.5 = 20.5 vs 24.75 -> attack margin +4.25: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 15+3.75+0.25+0.5+2 = 21.5 vs heat 25.5 -> attack margin +4: KILL for #13 Tachigawa Isao.
+   => point Tsukikage Academy (kill), 6-9  [2 net crossings, 5 contacts]
+
+[6-9] rally 16 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #1 Amazawa Riku to serve.
+   serve        #1 Amazawa Riku jump-floats at #2 Tsujigawa Jiro: 12+2.75+2.5 = 17.25.
+   receive      #2 Tsujigawa Jiro receives: 13+2.75+1-0.75 = 16 vs 17.25 -> serve margin +1.25: good pass (+).
+   set          #6 Amagawa Toma sets C to #11 Akioka Isamu (8 routes, 5 threats live): 16+3.5 = 19.5 vs DC 14.5 -> +5: ok set.
+   block_read   #13 Tachigawa Isao reads: 7+3.25+1.25+2.5 = 14 vs disguise 12+3.5+6.5+2+1.75+1+3.5 = 30.25 (#6 Amagawa Toma) -> -16.25: single block (#13 Tachigawa Isao), closing late [time-lag].
+   attack       #11 Akioka Isamu swings (C, 1 up): 13+3.5+0.25+0.5 = 17.25.
+   block        #13 Tachigawa Isao blocks: 12+3.75-1-0.5-4+2.5-2.5 = 10.25 vs 17.25 -> attack margin +7: clean past the block.
+   dig          #1 Amazawa Riku digs: 20+2.25-0.25 = 22 vs heat 19.25 -> attack margin -2.75: dug, poor (-), far off the net.
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (1 routes, 1 threats live): 19+3.5 = 22.5 vs DC 12 -> +10.5: perfect set.
+   block_read   #11 Akioka Isamu reads: 17+2.75+1.25 = 21 vs disguise 15+3.25-4+1.5+1 = 16.75 (#3 Hoshishiro Shuhei) -> +4.25: double block (#6 Amagawa Toma, #11 Akioka Isamu), well formed.
+   attack       #7 Amano Yahiko cuts the angle (high-outside, 2 up): 19+3.75+2+0.5+1.75+1.75 = 28.75.
+   block        #11 Akioka Isamu +1 block: 15+3.5-1+1+1.5 = 20 vs 28.75 -> attack margin +8.75: clean past the block.
+   dig          #2 Tsujigawa Jiro digs: 13+2.5+2 = 17.5 vs heat 25.5 -> attack margin +8: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 6-10  [3 net crossings, 7 contacts]
+
+[6-10] rally 17 - Tsukikage Academy serving
+   serve        #1 Amazawa Riku jump-floats at #3 Yokomiya Ukyo: 11+2.75+2.5 = 16.25.
+   receive      #3 Yokomiya Ukyo receives: 16+3+1-0.75 = 19.25 vs 16.25 -> serve margin -3: good pass (+).
+   set          #6 Amagawa Toma sets B to #11 Akioka Isamu (8 routes, 4 threats live): 20+3.5 = 23.5 vs DC 14.5 -> +9: ok set.
+   block_read   #13 Tachigawa Isao reads: 19+3.25+1.25+2.5 = 26 vs disguise 19+3.5+5+2+1.75+1+3.5 = 35.75 (#6 Amagawa Toma) -> -9.75: single block (#13 Tachigawa Isao), well formed [time-lag].
+   attack       #11 Akioka Isamu swings for the hands (B, 1 up): 8+3.5+0.25+0.5-0.75 = 11.5 - hit into the net.
+   => point Tsukikage Academy (attack_error), 6-11  [2 net crossings, 4 contacts]
+
+[6-11] rally 18 - Tsukikage Academy serving
+   serve        #1 Amazawa Riku jump-floats at #11 Akioka Isamu: 13+2.75+2.5 = 18.25.
+   receive      #11 Akioka Isamu receives: 9+2-0.75 = 10.25 vs 18.25 -> serve margin +8: poor pass (-), far off the net.
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (1 routes, 1 threats live): 16+3.5 = 19.5 vs DC 12 -> +7.5: ok set.
+   block_read   #13 Tachigawa Isao reads: 12+3.25+1.25-1.5-3.75 = 11.25 vs disguise 14+3.5-4+1 = 14.5 (#6 Amagawa Toma) -> -3.25: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), well formed.
+   attack       #2 Tsujigawa Jiro swings (high-outside, 2 up): 10+3.25+0.5+1.25 = 15.
+   block        #13 Tachigawa Isao +1 block: 16+3.75-1+1+1.5 = 21.25 vs 15 -> attack margin -6.25: STUFFED.
+   cover        #10 Kuwagaki Isao cannot cover: 15+3.75+1.5+0.5 = 20.75 vs DC 22.75 -> -2. Point Tsukikage Academy.
+   => point Tsukikage Academy (stuff_block), 6-12  [2 net crossings, 5 contacts]
+
+[6-12] rally 19 - Tsukikage Academy serving
+   timeout      Your School call a timeout after a 3-point serving run (score 6-12).
+   serve        #1 Amazawa Riku jump-floats at #10 Kuwagaki Isao: 16+2.75+2.5-1.5 = 19.75.
+   receive      #10 Kuwagaki Isao receives: 13+4+1-0.75 = 17.25 vs 19.75 -> serve margin +2.5: medium pass (!).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (5 routes, 3 threats live): 18+3.5 = 21.5 vs DC 11 -> +10.5: perfect set.
+   block_read   #13 Tachigawa Isao reads: 11+3.25+1.25-1.5-3.75 = 10.25 vs disguise 20+3.5+2.5+1.5+3.5+1+1 = 33 (#6 Amagawa Toma) -> -22.75: single block (#3 Hoshishiro Shuhei), well formed [time-lag].
+   attack       #2 Tsujigawa Jiro swings (high-outside, 1 up): 19+3.25+2+1.25 = 25.5.
+   block        #3 Hoshishiro Shuhei blocks: 15+2.5-1-0.5+1.5 = 17.5 vs 25.5 -> attack margin +8: clean past the block.
+   dig          #1 Amazawa Riku digs: 7+2.25-0.25 = 9 vs heat 25.5 -> attack margin +16.5: KILL for #2 Tsujigawa Jiro.
+   => point Your School (kill), 7-12  [2 net crossings, 4 contacts]
+
+[7-12] rally 20 - Your School serving
+   rotation     Your School side out and rotate; #11 Akioka Isamu to serve.
+   libero_swap  Your School: #5 Yokozuka Mitsuru returns for libero #10 Kuwagaki Isao.
+   serve        #11 Akioka Isamu jump-floats at #9 Kuwasato Ryota: 15+2.5+2 = 19.5.
+   receive      #9 Kuwasato Ryota receives: 19+1.5 = 20.5 vs 19.5 -> serve margin -1: good pass (+).
+   set          #3 Hoshishiro Shuhei sets A to #13 Tachigawa Isao (8 routes, 4 threats live): 7+3.5 = 10.5 vs DC 13.5 -> -3: poor set.
+   block_read   #5 Yokozuka Mitsuru reads: 18+3+1.25+1.5+10 = 33.75 vs disguise 13+3.25+5+2+1.75+1.5+3.5-3.5 = 26.5 (#3 Hoshishiro Shuhei) -> +7.25: double block (#5 Yokozuka Mitsuru, #2 Tsujigawa Jiro), well formed [time-lag].
+   attack       #13 Tachigawa Isao swings for the hands (A, 2 up): 12+3.5-4+0.25+0.75-0.75 = 11.75.
+   block        #5 Yokozuka Mitsuru +1 block: 17+4-1+1-4+1.5+1.5 = 20 vs 11.75 -> attack margin -8.25: STUFFED.
+   cover        #8 Umezawa Shuhei cannot cover: 8+4+1.5+0.75 = 14.25 vs DC 24.75 -> -10.5. Point Your School.
+   => point Your School (stuff_block), 8-12  [2 net crossings, 5 contacts]
+
+[8-12] rally 21 - Your School serving
+   serve        #11 Akioka Isamu jump-floats at #9 Kuwasato Ryota: 12+2.5+2 = 16.5.
+   receive      #9 Kuwasato Ryota receives: 15+1.5 = 16.5 vs 16.5 -> serve margin +0: good pass (+).
+   set          #3 Hoshishiro Shuhei sets C to #13 Tachigawa Isao (8 routes, 4 threats live): 18+3.5 = 21.5 vs DC 11.5 -> +10: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25+1.5+10 = 30.75 vs disguise 10+3.25+5+2+3.5+1.5+3.5 = 28.75 (#3 Hoshishiro Shuhei) -> +2: double block (#5 Yokozuka Mitsuru, #2 Tsujigawa Jiro), well formed [time-lag].
+   attack       #13 Tachigawa Isao swings (C, 2 up): 14+3.5+0.25+0.75 = 18.5.
+   block        #5 Yokozuka Mitsuru +1 block: 15+4-1+1-4+1.5+1.5 = 18 vs 18.5 -> attack margin +0.5: deflected off the block.
+   dig          #1 Utanuma Minato digs: 20+2.5+2 = 24.5 vs heat 19.25 -> attack margin -5.25: dug, poor (-).
+   set          #6 Amagawa Toma sets go to #2 Tsujigawa Jiro (4 routes, 2 threats live): 16+3.5 = 19.5 vs DC 13.5 -> +6: ok set.
+   block_read   #13 Tachigawa Isao reads: 17+3.25+1.25+1.25-1.5-3.75 = 17.5 vs disguise 15+3.5-1+1.5+3.5+1+1.5 = 25 (#6 Amagawa Toma) -> -7.5: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings for the hands (go, 2 up): 18+3.25+0.5+0.25+1.25+0.25 = 23.5.
+   block        #13 Tachigawa Isao +1 block: 20+3.75-1+1-1.5-2.5 = 19.75 vs 23.5 -> attack margin +3.75: tooled off the hands and out - point Your School.
+   => point Your School (kill), 9-12  [3 net crossings, 9 contacts]
+
+[9-12] rally 22 - Your School serving
+   serve        #11 Akioka Isamu jump-floats at #13 Tachigawa Isao: 11+2.5+2 = 15.5.
+   receive      #13 Tachigawa Isao receives: 12+2+0.25 = 14.25 vs 15.5 -> serve margin +1.25: good pass (+).
+   set          #3 Hoshishiro Shuhei sets D to #9 Kuwasato Ryota (6 routes, 4 threats live): 18+3.5+0.25 = 21.75 vs DC 10 -> +11.75: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 17+3+1.25+0.75 = 22 vs disguise 17+3.25+5+1.5+1.75+1.5+1.5+1+0.25 = 32.75 (#3 Hoshishiro Shuhei) -> -10.75: single block (#2 Tsujigawa Jiro), well formed [time-lag].
+   attack       #9 Kuwasato Ryota swings (D, 1 up): 17+3.5+2-0.75+1.75+0.25 = 23.75.
+   block        #2 Tsujigawa Jiro blocks: 20+2-1-0.5-1.5+1.5 = 20.5 vs 23.75 -> attack margin +3.25: deflected off the block.
+   dig          #3 Yokomiya Ukyo digs: 11+2.75-0.25 = 13.5 vs heat 25.25 -> attack margin +11.75: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 9-13  [2 net crossings, 5 contacts]
+
+[9-13] rally 23 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #13 Tachigawa Isao to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   libero_swap  Tsukikage Academy: #2 Sugezuka Minato returns for libero #8 Umezawa Shuhei.
+   serve        #13 Tachigawa Isao floats at #5 Yokozuka Mitsuru: 15+2.75 = 17.75.
+   receive      #5 Yokozuka Mitsuru receives: 17+2.75-0.75 = 19 vs 17.75 -> serve margin -1.25: good pass (+).
+   set          #6 Amagawa Toma sets go to #2 Tsujigawa Jiro (7 routes, 4 threats live): 14+3.5 = 17.5 vs DC 10 -> +7.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 5+2.63+3.5+1.25-1.5-3.75 = 7.13 vs disguise 15+3.5+5+2+1.75+1+1.5 = 29.75 (#6 Amagawa Toma) -> -22.62: nobody up [time-lag].
+   attack       #2 Tsujigawa Jiro swings (go, 0 up): 5+3.25+0.25 = 8.5 - hit into the net.
+   => point Tsukikage Academy (attack_error), 9-14  [2 net crossings, 4 contacts]
+
+[9-14] rally 24 - Tsukikage Academy serving
+   serve        #13 Tachigawa Isao floats at #3 Yokomiya Ukyo: 17+2.75 = 19.75.
+   receive      #3 Yokomiya Ukyo receives: 16+3+1-0.75 = 19.25 vs 19.75 -> serve margin +0.5: good pass (+).
+   set          #6 Amagawa Toma sets cut-in to #2 Tsujigawa Jiro (9 routes, 4 threats live): 18+3.5 = 21.5 vs DC 10.5 -> +11: perfect set.
+   block_read   #2 Sugezuka Minato reads: 7+2.63+3.5+1.25 = 14.38 vs disguise 3+3.5+5+2+3.5+1+1.5+1 = 20.5 (#6 Amagawa Toma) -> -6.12: triple block (#2 Sugezuka Minato, #3 Hoshishiro Shuhei, #7 Amano Yahiko), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings (cut-in, 3 up): 14+3.25+2+0.25 = 19.5.
+   block        #2 Sugezuka Minato +2 block: 20+3.25-1+4-1.5-2.5 = 22.25 vs 19.5 -> attack margin -2.75: deflected off the block.
+   dig          #1 Amazawa Riku digs: 15+2.25+3.25 = 20.5 vs heat 20.5 -> attack margin +0: KILL for #2 Tsujigawa Jiro.
+   => point Your School (kill), 10-14  [2 net crossings, 5 contacts]
+
+[10-14] rally 25 - Your School serving
+   rotation     Your School side out and rotate; #6 Amagawa Toma to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #6 Amagawa Toma jump-floats at #7 Amano Yahiko: 18+2.75+2.25 = 23.
+   receive      #7 Amano Yahiko receives: 8+2.75+1 = 11.75 vs 23 -> serve margin +11.25: shanked out of play, ace.
+   => point Your School (reception_error), 11-14  [1 net crossings, 2 contacts]
+
+[11-14] rally 26 - Your School serving
+   serve        #6 Amagawa Toma jump-floats at #8 Umezawa Shuhei: 16+2.75+2.25 = 21.
+   receive      #8 Umezawa Shuhei receives: 9+3.25+1 = 13.25 vs 21 -> serve margin +7.75: poor pass (-), far off the net.
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (1 routes, 1 threats live): 4+3.5 = 7.5 vs DC 12 -> -4.5: poor set.
+   block_read   #5 Yokozuka Mitsuru reads: 14+3+1.25 = 18.25 vs disguise 18+3.25-4+1.5-3.5 = 15.25 (#3 Hoshishiro Shuhei) -> +3: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), well formed.
+   attack       #7 Amano Yahiko swings for the hands (high-outside, 2 up): 15+3.75-4+0.5+0.5+0.25 = 16.
+   block        #5 Yokozuka Mitsuru +1 block: 5+4-1+1+1.5 = 10.5 vs 16 -> attack margin +5.5: clean past the block.
+   dig          #6 Amagawa Toma digs: 16+2.5+2 = 20.5 vs heat 14 -> attack margin -6.5: dug, medium (!).
+   set          #10 Kuwagaki Isao emergency-sets high-outside to #2 Tsujigawa Jiro (2 routes, 1 threats live): 20+2.75 = 22.75 vs DC 11 -> +11.75: perfect set.
+   block_read   #2 Sugezuka Minato reads: 9+2.63+3.5-1.5-3.75 = 9.88 vs disguise 10+2.75-4+1 = 9.75 (#10 Kuwagaki Isao) -> +0.13: double block (#3 Hoshishiro Shuhei, #2 Sugezuka Minato), well formed.
+   attack       #2 Tsujigawa Jiro swings for the hands (high-outside, 2 up): 17+3.25+2+1.25+0.25 = 23.75.
+   block        #2 Sugezuka Minato +1 block: 17+3.25-1+1+1.5 = 21.75 vs 23.75 -> attack margin +2: tooled off the hands and out - point Your School.
+   => point Your School (kill), 12-14  [3 net crossings, 8 contacts]
+
+[12-14] rally 27 - Your School serving
+   serve        #6 Amagawa Toma jump-floats at #7 Amano Yahiko: 9+2.75+2.25 = 14.
+   receive      #7 Amano Yahiko receives: 19+2.75+1+0.25 = 23 vs 14 -> serve margin -9: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets B to #2 Sugezuka Minato (9 routes, 5 threats live): 10+3.5+0.25 = 13.75 vs DC 10.5 -> +3.25: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 4+3+1.25+1.5+10 = 19.75 vs disguise 17+3.25+6.5+2+3.5+1.5+3.5+0.25 = 37.5 (#3 Hoshishiro Shuhei) -> -17.75: single block (#5 Yokozuka Mitsuru), closing late [time-lag].
+   attack       #2 Sugezuka Minato swings (B, 1 up): 16+2.25+0.5+1.5+0.25 = 20.5.
+   block        #5 Yokozuka Mitsuru blocks: 11+4-1-0.5-4+1.5-2.5 = 8.5 vs 20.5 -> attack margin +12: clean past the block.
+   dig          #3 Yokomiya Ukyo digs: 12+2.75-0.25 = 14.5 vs heat 22.25 -> attack margin +7.75: KILL for #2 Sugezuka Minato.
+   => point Tsukikage Academy (kill), 12-15  [2 net crossings, 4 contacts]
+
+[12-15] rally 28 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #3 Hoshishiro Shuhei to serve.
+   serve        #3 Hoshishiro Shuhei jump-floats at #2 Tsujigawa Jiro: 19+2.75+2.25 = 24.
+   receive      #2 Tsujigawa Jiro receives: 14+2.75+1-0.75 = 17 vs 24 -> serve margin +7: poor pass (-).
+   set          #6 Amagawa Toma sets fast-right to #1 Utanuma Minato (4 routes, 3 threats live): 14+3.5 = 17.5 vs DC 14.5 -> +3: ok set.
+   block_read   #2 Sugezuka Minato reads: 18+2.63+3.5+1.25-1.5-3.75 = 20.13 vs disguise 14+3.5+2.5+0.75+3.5+1+1.5 = 26.75 (#6 Amagawa Toma) -> -6.62: double block (#7 Amano Yahiko, #2 Sugezuka Minato), closing late [time-lag].
+   attack       #1 Utanuma Minato swings (fast-right, 2 up): 12+3.5+0.75+0.25+0.25+1+2 = 19.75.
+   block        #2 Sugezuka Minato +1 block: 13+3.25-1+1-1.5-2.5 = 12.25 vs 19.75 -> attack margin +7.5: clean past the block.
+   dig          #8 Umezawa Shuhei digs: 20+4+0.25+0.75+0.75+2 = 27.75 vs heat 22.75 -> attack margin -5: dug, poor (-).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 15+3.5 = 18.5 vs DC 12 -> +6.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 4+3+1.25 = 8.25 vs disguise 17+3.25-4+1.5 = 17.75 (#3 Hoshishiro Shuhei) -> -9.5: double block (#2 Tsujigawa Jiro, #5 Yokozuka Mitsuru), closing late.
+   attack       #9 Kuwasato Ryota swings for the hands (high-right, 2 up): 15+3.5+0.5+1.5-0.75 = 19.75.
+   block        #5 Yokozuka Mitsuru +1 block: 15+4-1+1-2.5 = 16.5 vs 19.75 -> attack margin +3.25: tooled off the hands and out - point Tsukikage Academy.
+   => point Tsukikage Academy (kill), 12-16  [3 net crossings, 8 contacts]
+
+[12-16] rally 29 - Tsukikage Academy serving
+   serve        #3 Hoshishiro Shuhei jump-floats at #2 Tsujigawa Jiro: 15+2.75+2.25 = 20.
+   receive      #2 Tsujigawa Jiro receives: 19+2.75+1-0.75 = 22 vs 20 -> serve margin -2: good pass (+).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (9 routes, 4 threats live): 20+3.5 = 23.5 vs DC 9.5 -> +14: perfect set.
+   block_read   #2 Sugezuka Minato reads: 10+2.63+3.5-1.5-3.75 = 10.88 vs disguise 20+3.5+5+2+1.75+1+1 = 34.25 (#6 Amagawa Toma) -> -23.37: double block (#7 Amano Yahiko, #2 Sugezuka Minato), closing late [time-lag].
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 20+3.5+2+0.25+0.75+2 = 28.5.
+   block        #2 Sugezuka Minato +1 block: 10+3.25-1+1-2.5+1.5 = 12.25 vs 28.5 -> attack margin +16.25: clean past the block.
+   dig          #8 Umezawa Shuhei digs: 20+4+0.25+0.75+0.75+2 = 27.75 vs heat 29 -> attack margin +1.25: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 13-16  [2 net crossings, 4 contacts]
+
+[13-16] rally 30 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves at #8 Umezawa Shuhei: 15+3+3.75 = 21.75.
+   receive      #8 Umezawa Shuhei receives: 19+3.25 = 22.25 vs 21.75 -> serve margin -0.5: good pass (+).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (10 routes, 4 threats live): 18+3.5 = 21.5 vs DC 9 -> +12.5: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25 = 19.25 vs disguise 17+3.25+5+2+3.5+1.5+1 = 33.25 (#3 Hoshishiro Shuhei) -> -14: single block (#3 Yokomiya Ukyo), well formed [time-lag].
+   attack       #9 Kuwasato Ryota swings (high-right, 1 up): 3+3.5+2+1.75 = 10.25 - hit out.
+   => point Your School (attack_error), 14-16  [2 net crossings, 4 contacts]
+
+[14-16] rally 31 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 16+3+3.75 = 22.75.
+   receive      #7 Amano Yahiko receives: 11+2.75 = 13.75 vs 22.75 -> serve margin +9: poor pass (-), far off the net.
+   set          #8 Umezawa Shuhei emergency-sets high-outside to #7 Amano Yahiko (2 routes, 1 threats live): 6+2.5 = 8.5 vs DC 11 -> -2.5: poor set.
+   freeball     Tsukikage Academy: the set drifts off - only a free ball over; free ball to Your School.
+   set          #6 Amagawa Toma sets go to #3 Yokomiya Ukyo (11 routes, 4 threats live): 14+3.5 = 17.5 vs DC 8.5 -> +9: ok set.
+   block_read   #2 Sugezuka Minato reads: 7+2.63+3.5+1.25-1.5-3.75 = 9.13 vs disguise 17+3.5+5+2+3.5+1+1.5 = 33.5 (#6 Amagawa Toma) -> -24.37: single block (#2 Sugezuka Minato), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo swings for the hands (go, 1 up): 9+3+0.25-0.75+0.5 = 12.
+   block        #2 Sugezuka Minato blocks: 20+3.25-1-0.5-1.5-2.5 = 17.75 vs 12 -> attack margin -5.75: soft touch, slowed down for the defence.
+   dig          #8 Umezawa Shuhei digs: 15+4+0.25+0.75-0.25 = 19.75 vs heat 6.25 -> attack margin -13.5: dug, good (+).
+   set          #3 Hoshishiro Shuhei sets A to #2 Sugezuka Minato (10 routes, 4 threats live): 9+3.5 = 12.5 vs DC 10.5 -> +2: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 10+3+1.25+1.5+10 = 25.75 vs disguise 20+3.25+5+2+3.5+1.5+3.5 = 38.75 (#3 Hoshishiro Shuhei) -> -13: single block (#5 Yokozuka Mitsuru) [time-lag].
+   attack       #2 Sugezuka Minato swings (A, 1 up): 16+2.25+0.5+1.5 = 20.25.
+   block        #5 Yokozuka Mitsuru blocks: 19+4-1-0.5-4+1.5 = 19 vs 20.25 -> attack margin +1.25: deflected off the block.
+   dig          #2 Tsujigawa Jiro digs: 14+2.5-0.25 = 16.25 vs heat 18.25 -> attack margin +2: KILL for #2 Sugezuka Minato.
+   => point Tsukikage Academy (kill), 14-17  [4 net crossings, 12 contacts]
+
+[14-17] rally 32 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #1 Utanuma Minato: 15+2.5+2 = 19.5.
+   receive      #1 Utanuma Minato receives: 20+2-0.75 = 21.25 vs 19.5 -> serve margin -1.75: good pass (+).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (10 routes, 4 threats live): 10+3.5 = 13.5 vs DC 9 -> +4.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 16+2.63+3.5-1.5-3.75 = 16.88 vs disguise 20+3.5+5+2+3.5+1 = 35 (#6 Amagawa Toma) -> -18.12: double block (#1 Amazawa Riku, #2 Sugezuka Minato), closing late [time-lag].
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 19+3.5-0.5+0.25+1.25+2 = 25.5.
+   block        #2 Sugezuka Minato +1 block: 4+3.25-1+1-2.5+1.5 = 6.25 vs 25.5 -> attack margin +19.25: clean past the block.
+   dig          #9 Kuwasato Ryota digs: 19+2+2 = 23 vs heat 26 -> attack margin +3: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 15-17  [2 net crossings, 4 contacts]
+
+[15-17] rally 33 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   serve        #5 Yokozuka Mitsuru jump-floats at #1 Amazawa Riku: 12+2.75+2 = 16.75.
+   receive      #1 Amazawa Riku receives: 18+2.75+1 = 21.75 vs 16.75 -> serve margin -5: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets A to #2 Sugezuka Minato (9 routes, 4 threats live): 9+3.5 = 12.5 vs DC 9.5 -> +3: ok set.
+   block_read   #11 Akioka Isamu reads: 8+2.75+1.25+1.5+10 = 23.5 vs disguise 7+3.25+5+2+3.5+1.5+3.5 = 25.75 (#3 Hoshishiro Shuhei) -> -2.25: double block (#11 Akioka Isamu, #1 Utanuma Minato), closing late [time-lag].
+   attack       #2 Sugezuka Minato swings (A, 2 up): 9+2.25+0.5+1.75 = 13.5 - hit out.
+   => point Your School (attack_error), 16-17  [2 net crossings, 4 contacts]
+
+[16-17] rally 34 - Your School serving
+   serve        #5 Yokozuka Mitsuru jump-floats at #1 Amazawa Riku: 20+2.75+2 = 24.75.
+   receive      #1 Amazawa Riku receives: 6+2.75+1 = 9.75 vs 24.75 -> serve margin +15: clean ace.
+   => point Your School (ace), 17-17  [1 net crossings, 2 contacts]
+
+[17-17] rally 35 - Your School serving
+   serve        #5 Yokozuka Mitsuru jump-floats at #8 Umezawa Shuhei: 14+2.75+2 = 18.75.
+   receive      #8 Umezawa Shuhei receives: 16+3.25+1+0.25 = 20.5 vs 18.75 -> serve margin -1.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets C to #2 Sugezuka Minato (11 routes, 4 threats live): 19+3.5+0.25 = 22.75 vs DC 14.5 -> +8.25: ok set.
+   block_read   #11 Akioka Isamu reads: 16+2.75+1.25+1.5+10 = 31.5 vs disguise 16+3.25+5+2+1.75+1.5+3.5+0.25 = 33.25 (#3 Hoshishiro Shuhei) -> -1.75: double block (#11 Akioka Isamu, #1 Utanuma Minato), closing late [time-lag].
+   attack       #2 Sugezuka Minato swings for the hands (C, 2 up): 7+2.25+0.5+1.75-0.75+0.25 = 11 - hit out.
+   => point Your School (attack_error), 18-17  [2 net crossings, 4 contacts]
+
+[18-17] rally 36 - Your School serving
+   timeout      Tsukikage Academy call a timeout after a 3-point serving run (score 18-17).
+   serve        #5 Yokozuka Mitsuru jump-floats at #7 Amano Yahiko: 11+2.75+2-1.5 = 14.25.
+   receive      #7 Amano Yahiko receives: 12+2.75+1+0.25 = 16 vs 14.25 -> serve margin -1.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets go to #1 Amazawa Riku (9 routes, 3 threats live): 12+3.5+0.25 = 15.75 vs DC 9.5 -> +6.25: ok set.
+   block_read   #11 Akioka Isamu reads: 20+2.75+1.25+0.75 = 24.75 vs disguise 6+3.25+2.5+2+3.5+1.5+1.5+0.25 = 20.5 (#3 Hoshishiro Shuhei) -> +4.25: double block (#1 Utanuma Minato, #11 Akioka Isamu), well formed [time-lag].
+   attack       #1 Amazawa Riku swings (go, 2 up): 17+3+0.25+0.25+0.25 = 20.75.
+   block        #11 Akioka Isamu +1 block: 4+3.5-1+1-1.5+1.5 = 7.5 vs 20.75 -> attack margin +13.25: clean past the block.
+   dig          #2 Tsujigawa Jiro digs: 17+2.5+2 = 21.5 vs heat 23.25 -> attack margin +1.75: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 18-18  [2 net crossings, 4 contacts]
+
+[18-18] rally 37 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats: 6+2.5+2 = 10.5 - serve error.
+   => point Your School (serve_error), 19-18  [0 net crossings, 1 contacts]
+
+[19-18] rally 38 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #1 Utanuma Minato jump-serves at #1 Amazawa Riku: 17+3+3.5+0.5 = 24.
+   receive      #1 Amazawa Riku receives: 14+2.75 = 16.75 vs 24 -> serve margin +7.25: poor pass (-).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 17+3.5 = 20.5 vs DC 12 -> +8.5: ok set.
+   block_read   #11 Akioka Isamu reads: 15+2.75+1.25 = 19 vs disguise 3+3.25-4+1.5 = 3.75 (#3 Hoshishiro Shuhei) -> +15.25: triple block (#3 Yokomiya Ukyo, #11 Akioka Isamu, #6 Amagawa Toma), well formed.
+   attack       #9 Kuwasato Ryota swings (high-right, 3 up): 20+3.5+0.5+1.75 = 25.75.
+   block        #11 Akioka Isamu +2 block: 13+3.5-1+4+1.5 = 21 vs 25.75 -> attack margin +4.75: deflected off the block.
+   dig          #1 Utanuma Minato digs: 19+2.5+3.25 = 24.75 vs heat 24.75 -> attack margin +0: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 19-19  [2 net crossings, 5 contacts]
+
+[19-19] rally 39 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #9 Kuwasato Ryota to serve.
+   serve        #9 Kuwasato Ryota floats at #2 Tsujigawa Jiro: 9+2.25 = 11.25.
+   receive      #2 Tsujigawa Jiro receives: 13+2.75+1-0.75 = 16 vs 11.25 -> serve margin -4.75: perfect pass (#).
+   set          #6 Amagawa Toma sets cut-in to #3 Yokomiya Ukyo (8 routes, 4 threats live): 10+3.5 = 13.5 vs DC 9.5 -> +4: ok set.
+   block_read   #13 Tachigawa Isao reads: 20+3.25+1.25+1.25 = 25.75 vs disguise 10+3.5+5+2+3.5+1+1.5 = 26.5 (#6 Amagawa Toma) -> -0.75: triple block (#13 Tachigawa Isao, #3 Hoshishiro Shuhei, #1 Amazawa Riku), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo cuts the angle (cut-in, 3 up): 15+3+0.25-0.25+2.5 = 20.5.
+   block        #13 Tachigawa Isao +2 block: 8+3.75-1+4-1.5-2.5+1.5 = 12.25 vs 20.5 -> attack margin +8.25: clean past the block.
+   dig          #9 Kuwasato Ryota digs: 6+2+3.25 = 11.25 vs heat 21.75 -> attack margin +10.5: KILL for #3 Yokomiya Ukyo.
+   => point Your School (kill), 20-19  [2 net crossings, 4 contacts]
+
+[20-19] rally 40 - Your School serving
+   rotation     Your School side out and rotate; #3 Yokomiya Ukyo to serve.
+   serve        #3 Yokomiya Ukyo jump-serves at #1 Amazawa Riku: 9+3+3.75+0.25+0.5 = 16.5.
+   receive      #1 Amazawa Riku receives: 17+2.75+1 = 20.75 vs 16.5 -> serve margin -4.25: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets B to #13 Tachigawa Isao (8 routes, 5 threats live): 8+3.5 = 11.5 vs DC 10.5 -> +1: ok set.
+   block_read   #11 Akioka Isamu reads: 11+2.75+1.25+1.5+10+0.25 = 26.75 vs disguise 13+3.25+6.5+2+3.5+1.5+3.5 = 33.25 (#3 Hoshishiro Shuhei) -> -6.5: double block (#11 Akioka Isamu, #2 Tsujigawa Jiro), closing late [time-lag].
+   attack       #13 Tachigawa Isao cuts the angle (B, 2 up): 17+3.5+0.25+1+1.5 = 23.25.
+   block        #11 Akioka Isamu +1 block: 16+3.5-1+1-4+1.5-2.5+0.25 = 14.75 vs 23.25 -> attack margin +8.5: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 20+3.75+0.25+0.5+2+0.5 = 27 vs heat 24 -> attack margin -3: dug, poor (-), far off the net.
+   set          #3 Yokomiya Ukyo emergency-sets high-outside to #2 Tsujigawa Jiro (1 routes, 1 threats live): 9+2.25+0.5 = 11.75 vs DC 11 -> +0.75: ok set.
+   block_read   #13 Tachigawa Isao reads: 15+3.25+1.25-1.5-3.75 = 14.25 vs disguise 16+2.63-4+0.5 = 15.13 (#3 Yokomiya Ukyo) -> -0.88: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), well formed.
+   attack       #2 Tsujigawa Jiro swings (high-outside, 2 up): 11+3.25+0.5+1.25 = 16.
+   block        #13 Tachigawa Isao +1 block: 11+3.75-1+1+1.5 = 16.25 vs 16 -> attack margin -0.25: deflected off the block.
+   dig          #7 Amano Yahiko digs: 16+2.5+2 = 20.5 vs heat 12.25 -> attack margin -8.25: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets cut-in to #1 Amazawa Riku (4 routes, 2 threats live): 19+3.5 = 22.5 vs DC 13.5 -> +9: ok set.
+   block_read   #11 Akioka Isamu reads: 15+2.75+1.25+0.75+0.25 = 20 vs disguise 7+3.25-1+1.5+1.5+1.5 = 13.75 (#3 Hoshishiro Shuhei) -> +6.25: triple block (#11 Akioka Isamu, #2 Tsujigawa Jiro, #6 Amagawa Toma), closing late.
+   attack       #1 Amazawa Riku swings (cut-in, 3 up): 17+3+0.25+0.75+1 = 22.
+   block        #11 Akioka Isamu +2 block: 19+3.5-1+4-1.5-2.5+0.25 = 21.75 vs 22 -> attack margin +0.25: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 3+3.75+0.25+0.5+3.25+0.5 = 11.25 vs heat 20.75 -> attack margin +9.5: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 20-20  [4 net crossings, 12 contacts]
+
+[20-20] rally 41 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #1 Amazawa Riku to serve.
+   serve        #1 Amazawa Riku jump-floats at #3 Yokomiya Ukyo: 16+2.75+2.5+1 = 22.25.
+   receive      #3 Yokomiya Ukyo receives: 17+3+1-0.75+0.5 = 20.75 vs 22.25 -> serve margin +1.5: good pass (+).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (8 routes, 4 threats live): 20+3.5+0.25 = 23.75 vs DC 8.5 -> +15.25: perfect set.
+   block_read   #13 Tachigawa Isao reads: 20+3.25+1.25-1.5-3.75 = 19.25 vs disguise 19+3.5+5+2+1.75+1+1+0.25 = 33.5 (#6 Amagawa Toma) -> -14.25: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings for the hands (high-outside, 2 up): 3+3.25+2+1.25+0.25 = 9.75 - hit out.
+   => point Tsukikage Academy (attack_error), 20-21  [2 net crossings, 4 contacts]
+
+[20-21] rally 42 - Tsukikage Academy serving
+   serve        #1 Amazawa Riku jump-floats at #10 Kuwagaki Isao: 19+2.75+2.5+1 = 25.25.
+   receive      #10 Kuwagaki Isao receives: 16+4+1-0.75+0.5 = 20.75 vs 25.25 -> serve margin +4.5: medium pass (!).
+   set          #6 Amagawa Toma sets cut-in to #2 Tsujigawa Jiro (5 routes, 3 threats live): 14+3.5+0.25 = 17.75 vs DC 13.5 -> +4.25: ok set.
+   block_read   #13 Tachigawa Isao reads: 12+3.25+1.25+1.25 = 17.75 vs disguise 9+3.5+2.5+1.5+3.5+1+1.5+0.25 = 22.75 (#6 Amagawa Toma) -> -5: double block (#13 Tachigawa Isao, #3 Hoshishiro Shuhei), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings (cut-in, 2 up): 16+3.25+0.25+0.5 = 20.
+   block        #13 Tachigawa Isao +1 block: 20+3.75-1+1-1.5-2.5 = 19.75 vs 20 -> attack margin +0.25: deflected off the block.
+   dig          #7 Amano Yahiko digs: 12+2.5+2 = 16.5 vs heat 21 -> attack margin +4.5: KILL for #2 Tsujigawa Jiro.
+   => point Your School (kill), 21-21  [2 net crossings, 5 contacts]
+
+[21-21] rally 43 - Your School serving
+   rotation     Your School side out and rotate; #11 Akioka Isamu to serve.
+   substitution Your School substitution (pinch server): #4 Amaoka Taiga in for #11 Akioka Isamu.
+   libero_swap  Your School: #5 Yokozuka Mitsuru returns for libero #10 Kuwagaki Isao.
+   serve        #4 Amaoka Taiga jump-serves at #1 Amazawa Riku: 13+3+3.75 = 19.75.
+   receive      #1 Amazawa Riku receives: 16+2.75+1 = 19.75 vs 19.75 -> serve margin +0: good pass (+).
+   set          #3 Hoshishiro Shuhei sets B to #13 Tachigawa Isao (7 routes, 4 threats live): 19+3.5 = 22.5 vs DC 14.5 -> +8: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 12+3+1.25+1.5+10+0.25 = 28 vs disguise 17+3.25+5+2+1.75+1.5+3.5 = 34 (#3 Hoshishiro Shuhei) -> -6: double block (#5 Yokozuka Mitsuru, #2 Tsujigawa Jiro), closing late [time-lag].
+   attack       #13 Tachigawa Isao cuts the angle (B, 2 up): 20+3.5+0.25+0.75+1.5 = 26.
+   block        #5 Yokozuka Mitsuru +1 block: 11+4-1+1-4+1.5-2.5+0.25 = 10.25 vs 26 -> attack margin +15.75: clean past the block.
+   dig          #1 Utanuma Minato digs: 10+2.5+2+0.5 = 15 vs heat 26.75 -> attack margin +11.75: KILL for #13 Tachigawa Isao.
+   => point Tsukikage Academy (kill), 21-22  [2 net crossings, 4 contacts]
+
+[21-22] rally 44 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #13 Tachigawa Isao to serve.
+   substitution Your School substitution (pinch server returns): #11 Akioka Isamu in for #4 Amaoka Taiga.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   libero_swap  Tsukikage Academy: #2 Sugezuka Minato returns for libero #8 Umezawa Shuhei.
+   serve        #13 Tachigawa Isao floats at #3 Yokomiya Ukyo: 13+2.75 = 15.75.
+   receive      #3 Yokomiya Ukyo receives: 17+3+1-0.75+0.5 = 20.75 vs 15.75 -> serve margin -5: perfect pass (#).
+   set          #6 Amagawa Toma sets A to #5 Yokozuka Mitsuru (9 routes, 4 threats live): 10+3.5+0.25 = 13.75 vs DC 9.5 -> +4.25: ok set.
+   block_read   #2 Sugezuka Minato reads: 13+2.63+3.5+2.5 = 21.63 vs disguise 13+3.5+5+2+3.5+1+3.5+0.25 = 31.75 (#6 Amagawa Toma) -> -10.12: single block (#2 Sugezuka Minato), well formed [time-lag].
+   attack       #5 Yokozuka Mitsuru swings (A, 1 up): 15+3.5+0.5+0.25+0.25 = 19.5.
+   block        #2 Sugezuka Minato blocks: 14+3.25-1-0.5-4+2.5+1.5 = 15.75 vs 19.5 -> attack margin +3.75: deflected off the block.
+   dig          #1 Amazawa Riku digs: 6+2.25-0.25+1 = 9 vs heat 20.5 -> attack margin +11.5: KILL for #5 Yokozuka Mitsuru.
+   => point Your School (kill), 22-22  [2 net crossings, 5 contacts]
+
+[22-22] rally 45 - Your School serving
+   rotation     Your School side out and rotate; #6 Amagawa Toma to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #6 Amagawa Toma jump-floats at #7 Amano Yahiko: 12+2.75+2.25+0.25 = 17.25.
+   receive      #7 Amano Yahiko receives: 18+2.75+1 = 21.75 vs 17.25 -> serve margin -4.5: perfect pass (#).
+   set          #3 Hoshishiro Shuhei has 9 routes live (5 threats) and goes for the dump on two.
+   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25+1.5+0.25 = 21 vs disguise 8+3.25+6.5+2+3.5+1.5+3.5 = 28.25 (#3 Hoshishiro Shuhei) -> -7.25: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #3 Hoshishiro Shuhei dumps (dump, 1 up): 17+3.5+1 = 21.5.
+   block        #5 Yokozuka Mitsuru blocks: 11+4-1-0.5-4+1.5+1.5+0.25 = 12.75 vs 21.5 -> attack margin +8.75: clean past the block.
+   dig          #2 Tsujigawa Jiro digs: 1+2.5-0.25 = 3.25 vs heat 19 -> attack margin +15.75: KILL for #3 Hoshishiro Shuhei.
+   => point Tsukikage Academy (kill), 22-23  [2 net crossings, 4 contacts]
+
+[22-23] rally 46 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #3 Hoshishiro Shuhei to serve.
+   serve        #3 Hoshishiro Shuhei jump-floats at #3 Yokomiya Ukyo: 16+2.75+2.25 = 21.
+   receive      #3 Yokomiya Ukyo receives: 11+3+1-0.75+0.5 = 14.75 vs 21 -> serve margin +6.25: poor pass (-).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 17+3.5+0.25 = 20.75 vs DC 12 -> +8.75: ok set.
+   block_read   #2 Sugezuka Minato reads: 17+2.63+3.5-1.5-3.75 = 17.88 vs disguise 13+3.5-4+1+0.25 = 13.75 (#6 Amagawa Toma) -> +4.13: double block (#7 Amano Yahiko, #2 Sugezuka Minato), well formed.
+   attack       #1 Utanuma Minato swings for the hands (high-right, 2 up): 20+3.5+0.75+0.25+0.75-0.75+0.5 = 25.
+   block        #2 Sugezuka Minato +1 block: 7+3.25-1+1+1.5 = 11.75 vs 25 -> attack margin +13.25: clean past the block.
+   dig          #3 Hoshishiro Shuhei digs: 9+2.5+2 = 13.5 vs heat 23 -> attack margin +9.5: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 23-23  [2 net crossings, 4 contacts]
+
+[23-23] rally 47 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves: 5+3+3.75 = 11.75 - serve error.
+   => point Tsukikage Academy (serve_error), 23-24  [0 net crossings, 1 contacts]
+
+[23-24] rally 48 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #10 Kuwagaki Isao: 13+2.5+2 = 17.5.
+   receive      #10 Kuwagaki Isao receives: 9+4+1-0.75+0.5 = 13.75 vs 17.5 -> serve margin +3.75: medium pass (!).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (6 routes, 3 threats live): 19+3.5+0.25 = 22.75 vs DC 12 -> +10.75: perfect set.
+   block_read   #2 Sugezuka Minato reads: 9+2.63+3.5-1.5-3.75 = 9.88 vs disguise 10+3.5+2.5+2+3.5+1+1+0.25 = 23.75 (#6 Amagawa Toma) -> -13.87: single block (#1 Amazawa Riku), well formed [time-lag].
+   attack       #1 Utanuma Minato swings (high-right, 1 up): 10+3.5+2+0.25+1.25+0.5 = 17.5.
+   block        #1 Amazawa Riku blocks: 20+2-1-0.5+1.5+1 = 23 vs 17.5 -> attack margin -5.5: soft touch, slowed down for the defence.
+   dig          #7 Amano Yahiko digs: 8+2.5-0.25 = 10.25 vs heat 12 -> attack margin +1.75: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 24-24  [2 net crossings, 5 contacts]
+
+[24-24] rally 49 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   serve        #5 Yokozuka Mitsuru jump-floats at #7 Amano Yahiko: 14+2.75+2+0.25 = 19.
+   receive      #7 Amano Yahiko receives: 9+2.75+1 = 12.75 vs 19 -> serve margin +6.25: poor pass (-).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 7+3.5 = 10.5 vs DC 12 -> -1.5: poor set.
+   block_read   #11 Akioka Isamu reads: 16+2.75+1.25+0.25 = 20.25 vs disguise 2+3.25-4+1.5-3.5 = -0.75 (#3 Hoshishiro Shuhei) -> +21: triple block (#3 Yokomiya Ukyo, #11 Akioka Isamu, #1 Utanuma Minato), well formed.
+   attack       #9 Kuwasato Ryota cuts the angle (high-right, 3 up): 9+3.5-4+0.5+1.75+2.25 = 13.
+   block        #11 Akioka Isamu +2 block: 18+3.5-1+4+1.5+0.25 = 26.25 vs 13 -> attack margin -13.25: STUFFED.
+   cover        #8 Umezawa Shuhei cannot cover: 8+4+1.5+0.75 = 14.25 vs DC 29.75 -> -15.5. Point Your School.
+   => point Your School (stuff_block), 25-24  [2 net crossings, 5 contacts]
+
+[25-24] rally 50 - Your School serving
+   serve        #5 Yokozuka Mitsuru jump-floats: 5+2.75+2+0.25 = 10 - serve error.
+   => point Tsukikage Academy (serve_error), 25-25  [0 net crossings, 1 contacts]
+
+[25-25] rally 51 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats at #2 Tsujigawa Jiro: 15+2.5+2 = 19.5.
+   receive      #2 Tsujigawa Jiro receives: 10+2.75+1-0.75 = 13 vs 19.5 -> serve margin +6.5: poor pass (-).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 18+3.5+0.25 = 21.75 vs DC 12 -> +9.75: ok set.
+   block_read   #13 Tachigawa Isao reads: 10+3.25+1.25-1.5-3.75 = 9.25 vs disguise 12+3.5-4+1+0.25 = 12.75 (#6 Amagawa Toma) -> -3.5: double block (#1 Amazawa Riku, #13 Tachigawa Isao), well formed.
+   attack       #1 Utanuma Minato cuts the angle (high-right, 2 up): 19+3.5+0.75+0.25+1.25+2.25+0.5 = 27.5.
+   block        #13 Tachigawa Isao +1 block: 8+3.75-1+1+1.5 = 13.25 vs 27.5 -> attack margin +14.25: clean past the block.
+   dig          #3 Hoshishiro Shuhei digs: 13+2.5+2 = 17.5 vs heat 26.5 -> attack margin +9: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 26-25  [2 net crossings, 4 contacts]
+
+[26-25] rally 52 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #1 Utanuma Minato jump-serves at #1 Amazawa Riku: 15+3+3.5+0.5+0.5 = 22.5.
+   receive      #1 Amazawa Riku receives: 8+2.75+1 = 11.75 vs 22.5 -> serve margin +10.75: overpass (/) - free ball for Your School.
+   set          #6 Amagawa Toma has 10 routes live (5 threats) and goes for the dump on two.
+   block_read   #13 Tachigawa Isao reads: 14+3.25+1.25+2.5 = 21 vs disguise 8+3.5+6.5+2+3.5+1+3.5+0.25 = 28.25 (#6 Amagawa Toma) -> -7.25: single block (#13 Tachigawa Isao), well formed [time-lag].
+   attack       #6 Amagawa Toma dumps (dump, 1 up): 18+3.5+1+0.25 = 22.75.
+   block        #13 Tachigawa Isao blocks: 8+3.75-1-0.5-4+2.5+1.5 = 10.25 vs 22.75 -> attack margin +12.5: clean past the block.
+   dig          #9 Kuwasato Ryota digs: 14+2-0.25 = 15.75 vs heat 20.25 -> attack margin +4.5: KILL for #6 Amagawa Toma.
+   => point Your School (kill), 27-25  [3 net crossings, 5 contacts]
+
+SET 1 to Your School: 27-25
+
+================ SET 2 (to 25) ================
+
+[0-0] rally 1 - Your School serving
+   plans        Tsukikage Academy game plan for set 2: offence quick -> combo (answers their commit).
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #6 Amagawa Toma jump-floats at #7 Amano Yahiko: 11+2.75+2.25 = 16.
+   receive      #7 Amano Yahiko receives: 16+2.75+1 = 19.75 vs 16 -> serve margin -3.75: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets bic to #1 Amazawa Riku (9 routes, 4 threats live): 5+3.5 = 8.5 vs DC 10.5 -> -2: poor set.
+   block_read   #5 Yokozuka Mitsuru reads: 14+3+1.25+1.5-1-7.5 = 11.25 vs disguise 16+3.25+5+2+3.5+1.5+3.5-3.5 = 31.25 (#3 Hoshishiro Shuhei) -> -20: nobody up [time-lag].
+   attack       #1 Amazawa Riku swings (bic, 0 up): 14+3-4 = 13.
+   dig          #3 Yokomiya Ukyo digs: 18+2.75 = 20.75 vs heat 18 -> attack margin -2.75: dug, poor (-), far off the net.
+   set          #10 Kuwagaki Isao emergency-sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 7+2.75 = 9.75 vs DC 12 -> -2.25: poor set.
+   freeball     Your School: the set drifts off - only a free ball over; free ball to Tsukikage Academy.
+   set          #3 Hoshishiro Shuhei sets A to #2 Sugezuka Minato (10 routes, 4 threats live): 2+3.5 = 5.5 vs DC 9.5: ball-handling error (kept die 2).
+   => point Your School (ball_handling), 1-0  [3 net crossings, 9 contacts]
+
+[1-0] rally 2 - Your School serving
+   serve        #6 Amagawa Toma jump-floats at #7 Amano Yahiko: 15+2.75+2.25 = 20.
+   receive      #7 Amano Yahiko receives: 17+2.75+1 = 20.75 vs 20 -> serve margin -0.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (9 routes, 4 threats live): 19+3.5 = 22.5 vs DC 8.5 -> +14: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 14+3+1.25 = 18.25 vs disguise 12+3.25+5+2+1.75+1.5+1 = 26.5 (#3 Hoshishiro Shuhei) -> -8.25: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), closing late [time-lag].
+   attack       #7 Amano Yahiko swings (high-outside, 2 up): 14+3.75+2-0.5+0.5+1 = 20.75.
+   block        #5 Yokozuka Mitsuru +1 block: 17+4-1+1-2.5 = 18.5 vs 20.75 -> attack margin +2.25: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 9+3.75+0.25+0.5+2 = 15.5 vs heat 19.75 -> attack margin +4.25: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 1-1  [2 net crossings, 5 contacts]
+
+[1-1] rally 3 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #3 Yokomiya Ukyo: 18+2.5+2 = 22.5.
+   receive      #3 Yokomiya Ukyo receives: 18+3+1-0.75 = 21.25 vs 22.5 -> serve margin +1.25: good pass (+).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (9 routes, 3 threats live): 19+3.5 = 22.5 vs DC 9 -> +13.5: perfect set.
+   block_read   #2 Sugezuka Minato reads: 15+2.63+3.5-1.5-3.75 = 15.88 vs disguise 16+3.5+2.5+2+3.5+1+1 = 29.5 (#6 Amagawa Toma) -> -13.62: double block (#1 Amazawa Riku, #2 Sugezuka Minato), closing late [time-lag].
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 14+3.5+2+0.25+1.25+2 = 23.
+   block        #2 Sugezuka Minato +1 block: 19+3.25-1+1-2.5+1.5 = 21.25 vs 23 -> attack margin +1.75: deflected off the block.
+   dig          #8 Umezawa Shuhei digs: 20+4+0.25+0.75+0.75+2 = 27.75 vs heat 22 -> attack margin -5.75: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets pipe to #7 Amano Yahiko (11 routes, 4 threats live): 15+3.5 = 18.5 vs DC 11 -> +7.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25+0.75-1-7.5 = 11.5 vs disguise 5+3.25+5+2+1.75+1.5+1.5 = 20 (#3 Hoshishiro Shuhei) -> -8.5: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #7 Amano Yahiko swings (pipe, 1 up): 14+3.75+1 = 18.75.
+   block        #5 Yokozuka Mitsuru blocks: 16+4-1-0.5-1.5+1.5 = 18.5 vs 18.75 -> attack margin +0.25: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 12+3.75+0.25+0.5-0.25 = 16.25 vs heat 18 -> attack margin +1.75: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 1-2  [3 net crossings, 9 contacts]
+
+[1-2] rally 4 - Tsukikage Academy serving
+   serve        #7 Amano Yahiko jump-floats at #2 Tsujigawa Jiro: 17+2.5+2 = 21.5.
+   receive      #2 Tsujigawa Jiro receives: 18+2.75+1-0.75 = 21 vs 21.5 -> serve margin +0.5: good pass (+).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (9 routes, 4 threats live): 16+3.5 = 19.5 vs DC 8.5 -> +11: perfect set.
+   block_read   #2 Sugezuka Minato reads: 18+2.63+3.5-1.5-3.75 = 18.88 vs disguise 6+3.5+5+2+1.75+1+1 = 20.25 (#6 Amagawa Toma) -> -1.37: triple block (#9 Kuwasato Ryota, #2 Sugezuka Minato, #1 Amazawa Riku), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings (high-outside, 3 up): 10+3.25+2-0.5-0.25 = 14.5.
+   block        #9 Kuwasato Ryota +2 block: 12+3.25-1+4-2.5+1.5 = 17.25 vs 14.5 -> attack margin -2.75: deflected off the block.
+   dig          #7 Amano Yahiko digs: 17+2.5+3.25 = 22.75 vs heat 13 -> attack margin -9.75: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets cut-in to #1 Amazawa Riku (9 routes, 3 threats live): 16+3.5 = 19.5 vs DC 12 -> +7.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 17+3+1.25+0.75-1-7.5 = 13.5 vs disguise 13+3.25+2.5+2+1.75+1.5+1.5 = 25.5 (#3 Hoshishiro Shuhei) -> -12: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #1 Amazawa Riku swings for the hands (cut-in, 1 up): 15+3+0.25+0.5+0.5 = 19.25.
+   block        #5 Yokozuka Mitsuru blocks: 1+4-1-0.5-1.5+1.5 = 3.5 vs 19.25 -> attack margin +15.75: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 5+3.75+0.25+0.5-0.25 = 9.25 vs heat 17 -> attack margin +7.75: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 1-3  [3 net crossings, 8 contacts]
+
+[1-3] rally 5 - Tsukikage Academy serving
+   serve        #7 Amano Yahiko jump-floats at #2 Tsujigawa Jiro: 19+2.5+2 = 23.5.
+   receive      #2 Tsujigawa Jiro receives: 15+2.75+1-0.75+0.25 = 18.25 vs 23.5 -> serve margin +5.25: medium pass (!).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (4 routes, 3 threats live): 13+3.5+0.25 = 16.75 vs DC 11 -> +5.75: ok set.
+   block_read   #2 Sugezuka Minato reads: 14+2.63+3.5-1.5-3.75 = 14.88 vs disguise 19+3.5+2.5+0.75+3.5+1+0.25 = 30.5 (#6 Amagawa Toma) -> -15.62: single block (#9 Kuwasato Ryota), well formed [time-lag].
+   attack       #2 Tsujigawa Jiro swings for the hands (high-outside, 1 up): 12+3.25-0.5-0.25+0.25+0.25 = 15.
+   block        #9 Kuwasato Ryota blocks: 16+3.25-1-0.5+1.5 = 19.25 vs 15 -> attack margin -4.25: soft touch, slowed down for the defence.
+   dig          #1 Amazawa Riku digs: 13+2.25-0.25 = 15 vs heat 6.5 -> attack margin -8.5: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets pipe to #7 Amano Yahiko (4 routes, 3 threats live): 11+3.5 = 14.5 vs DC 12.5 -> +2: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 18+3+1.25+0.75-1-7.5+0.25 = 14.75 vs disguise 11+3.25+2.5+0.75+3.5+1.5+1.5 = 24 (#3 Hoshishiro Shuhei) -> -9.25: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #7 Amano Yahiko swings (pipe, 1 up): 18+3.75+1 = 22.75.
+   block        #5 Yokozuka Mitsuru blocks: 10+4-1-0.5-1.5+1.5+0.25 = 12.75 vs 22.75 -> attack margin +10: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 13+3.75+0.25+0.5-0.25+0.25 = 17.5 vs heat 23.5 -> attack margin +6: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 1-4  [3 net crossings, 8 contacts]
+
+[1-4] rally 6 - Tsukikage Academy serving
+   timeout      Your School call a timeout after a 3-point serving run (score 1-4).
+   serve        #7 Amano Yahiko jump-floats at #3 Yokomiya Ukyo: 11+2.5+2-1.5 = 14.
+   receive      #3 Yokomiya Ukyo receives: 7+3+1-0.75+0.25 = 10.5 vs 14 -> serve margin +3.5: medium pass (!).
+   set          #6 Amagawa Toma sets C to #5 Yokozuka Mitsuru (9 routes, 3 threats live): 12+3.5+0.25 = 15.75 vs DC 15.5 -> +0.25: ok set.
+   block_read   #2 Sugezuka Minato reads: 9+2.63+3.5+2.5 = 17.63 vs disguise 19+3.5+2.5+2+1.75+1+3.5+0.25 = 33.5 (#6 Amagawa Toma) -> -15.87: single block (#2 Sugezuka Minato), closing late [time-lag].
+   attack       #5 Yokozuka Mitsuru swings for the hands (C, 1 up): 8+3.5+0.5+0.25+0.25+0.25 = 12.75 - hit into the net.
+   => point Tsukikage Academy (attack_error), 1-5  [2 net crossings, 4 contacts]
+
+[1-5] rally 7 - Tsukikage Academy serving
+   serve        #7 Amano Yahiko jump-floats at #2 Tsujigawa Jiro: 13+2.5+2 = 17.5.
+   receive      #2 Tsujigawa Jiro receives: 18+2.75+1-0.75+0.25 = 21.25 vs 17.5 -> serve margin -3.75: perfect pass (#).
+   set          #6 Amagawa Toma sets C to #5 Yokozuka Mitsuru (9 routes, 4 threats live): 18+3.5+0.25 = 21.75 vs DC 10.5 -> +11.25: perfect set.
+   block_read   #2 Sugezuka Minato reads: 13+2.63+3.5+2.5 = 21.63 vs disguise 20+3.5+5+2+3.5+1+3.5+1+0.25 = 39.75 (#6 Amagawa Toma) -> -18.12: single block (#2 Sugezuka Minato), closing late [time-lag].
+   attack       #5 Yokozuka Mitsuru swings (C, 1 up): 7+3.5+2+0.5+0.25+1+0.25 = 14.5.
+   block        #2 Sugezuka Minato blocks: 10+3.25-1-0.5-4+2.5-2.5 = 7.75 vs 14.5 -> attack margin +6.75: clean past the block.
+   dig          #8 Umezawa Shuhei digs: 19+4+0.25+0.75+0.75-0.25 = 24.5 vs heat 17 -> attack margin -7.5: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets pipe to #7 Amano Yahiko (11 routes, 4 threats live): 10+3.5 = 13.5 vs DC 11 -> +2.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 10+3+1.25+0.75-1-7.5+0.25 = 6.75 vs disguise 14+3.25+5+2+1.75+1.5+1.5 = 29 (#3 Hoshishiro Shuhei) -> -22.25: nobody up [time-lag].
+   attack       #7 Amano Yahiko swings (pipe, 0 up): 11+3.75 = 14.75.
+   dig          #3 Yokomiya Ukyo digs: 6+2.75+0.25 = 9 vs heat 18.5 -> attack margin +9.5: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 1-6  [3 net crossings, 7 contacts]
+
+[1-6] rally 8 - Tsukikage Academy serving
+   serve        #7 Amano Yahiko jump-floats at #10 Kuwagaki Isao: 10+2.5+2 = 14.5.
+   receive      #10 Kuwagaki Isao receives: 19+4+1-0.75+0.25 = 23.5 vs 14.5 -> serve margin -9: perfect pass (#).
+   set          #6 Amagawa Toma sets C to #5 Yokozuka Mitsuru (11 routes, 4 threats live): 17+3.5+0.25 = 20.75 vs DC 10.5 -> +10.25: ok set.
+   block_read   #2 Sugezuka Minato reads: 12+2.63+3.5+2.5 = 20.63 vs disguise 10+3.5+5+2+3.5+1+3.5+0.25 = 28.75 (#6 Amagawa Toma) -> -8.12: single block (#2 Sugezuka Minato), well formed [time-lag].
+   attack       #5 Yokozuka Mitsuru swings (C, 1 up): 19+3.5+0.5+0.25+0.25 = 23.5.
+   block        #2 Sugezuka Minato blocks: 14+3.25-1-0.5-4+2.5+1.5 = 15.75 vs 23.5 -> attack margin +7.75: clean past the block.
+   dig          #8 Umezawa Shuhei digs: 6+4+0.25+0.75+0.75-0.25 = 11.5 vs heat 26 -> attack margin +14.5: KILL for #5 Yokozuka Mitsuru.
+   => point Your School (kill), 2-6  [2 net crossings, 4 contacts]
+
+[2-6] rally 9 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves at #9 Kuwasato Ryota: 19+3+3.75 = 25.75.
+   receive      #9 Kuwasato Ryota receives: 16+1.5 = 17.5 vs 25.75 -> serve margin +8.25: poor pass (-), far off the net.
+   set          #3 Hoshishiro Shuhei sets high-outside to #1 Amazawa Riku (2 routes, 1 threats live): 12+3.5 = 15.5 vs DC 12 -> +3.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 11+3+1.25 = 15.25 vs disguise 16+3.25-4+1.5 = 16.75 (#3 Hoshishiro Shuhei) -> -1.5: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), well formed.
+   attack       #1 Amazawa Riku swings (high-outside, 2 up): 9+3 = 12.
+   block        #5 Yokozuka Mitsuru +1 block: 18+4-1+1+1.5 = 23.5 vs 12 -> attack margin -11.5: STUFFED.
+   cover        #8 Umezawa Shuhei cannot cover: 14+4+1.5+0.75 = 20.25 vs DC 28 -> -7.75. Point Your School.
+   => point Your School (stuff_block), 3-6  [2 net crossings, 5 contacts]
+
+[3-6] rally 10 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #8 Umezawa Shuhei: 20+3+3.75 = 26.75.
+   receive      #8 Umezawa Shuhei receives: 10+3.25 = 13.25 vs 26.75 -> serve margin +13.5: clean ace.
+   => point Your School (ace), 4-6  [1 net crossings, 2 contacts]
+
+[4-6] rally 11 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 15+3+3.75 = 21.75.
+   receive      #7 Amano Yahiko receives: 16+2.75+0.25 = 19 vs 21.75 -> serve margin +2.75: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (5 routes, 2 threats live): 6+3.5+0.25 = 9.75 vs DC 12 -> -2.25: poor set.
+   block_read   #5 Yokozuka Mitsuru reads: 19+3+1.25 = 23.25 vs disguise 14+3.25-1+2+3.5+1.5-3.5+0.25 = 20 (#3 Hoshishiro Shuhei) -> +3.25: double block (#3 Yokomiya Ukyo, #5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #9 Kuwasato Ryota swings (high-right, 2 up): 9+3.5-4+0.5+1.75+0.25 = 11.
+   block        #5 Yokozuka Mitsuru +1 block: 8+4-1+1+1.5 = 13.5 vs 11 -> attack margin -2.5: deflected off the block.
+   dig          #2 Tsujigawa Jiro digs: 11+2.5+2 = 15.5 vs heat 10 -> attack margin -5.5: dug, poor (-).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (5 routes, 2 threats live): 13+3.5 = 16.5 vs DC 13 -> +3.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 19+2.63+3.5-1.5-3.75+0.25 = 20.13 vs disguise 10+3.5-1+2+3.5+1 = 19 (#6 Amagawa Toma) -> +1.13: double block (#1 Amazawa Riku, #2 Sugezuka Minato), well formed [time-lag].
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 3+3.5+0.75+0.25+1.25 = 8.75 - hit out.
+   => point Tsukikage Academy (attack_error), 4-7  [3 net crossings, 8 contacts]
+
+[4-7] rally 12 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats at #2 Tsujigawa Jiro: 19+2.5+2 = 23.5.
+   receive      #2 Tsujigawa Jiro receives: 7+2.75+1-0.75 = 10 vs 23.5 -> serve margin +13.5: clean ace.
+   => point Tsukikage Academy (ace), 4-8  [1 net crossings, 2 contacts]
+
+[4-8] rally 13 - Tsukikage Academy serving
+   serve        #2 Sugezuka Minato jump-floats: 5+2.5+2 = 9.5 - serve error.
+   => point Your School (serve_error), 5-8  [0 net crossings, 1 contacts]
+
+[5-8] rally 14 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #5 Yokozuka Mitsuru jump-floats at #7 Amano Yahiko: 19+2.75+2 = 23.75.
+   receive      #7 Amano Yahiko receives: 18+2.75+1 = 21.75 vs 23.75 -> serve margin +2: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets cut-in to #1 Amazawa Riku (8 routes, 3 threats live): 7+3.5 = 10.5 vs DC 12 -> -1.5: poor set.
+   block_read   #11 Akioka Isamu reads: 13+2.75+1.25+0.75-1-7.5 = 9.25 vs disguise 19+3.25+2.5+2+1.75+1.5+1.5-3.5 = 28 (#3 Hoshishiro Shuhei) -> -18.75: single block (#11 Akioka Isamu), closing late [time-lag].
+   attack       #1 Amazawa Riku swings (cut-in, 1 up): 12+3-4+0.25+0.75 = 12.
+   block        #11 Akioka Isamu blocks: 16+3.5-1-0.5-1.5-2.5 = 14 vs 12 -> attack margin -2: deflected off the block.
+   dig          #5 Yokozuka Mitsuru digs: 18+2+0.25-0.25 = 20 vs heat 13 -> attack margin -7: dug, medium (!).
+   set          #6 Amagawa Toma sets fast-right to #1 Utanuma Minato (10 routes, 4 threats live): 7+3.5 = 10.5 vs DC 12 -> -1.5: poor set.
+   block_read   #13 Tachigawa Isao reads: 8+3.25+1.25+1.25-1.5-3.75 = 8.5 vs disguise 15+3.5+5+2+1.75+1+1.5-3.5 = 26.25 (#6 Amagawa Toma) -> -17.75: double block (#1 Amazawa Riku, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #1 Utanuma Minato tips (fast-right, 2 up): 18+3.5-4+0.75+0.25+0.25 = 18.75.
+   dig          #7 Amano Yahiko digs: 9+2.5 = 11.5 vs heat 8 -> attack margin -3.5: dug, poor (-), far off the net.
+   set          #8 Umezawa Shuhei emergency-sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 8+2.5 = 10.5 vs DC 12 -> -1.5: poor set.
+   freeball     Tsukikage Academy: the set drifts off - only a free ball over; free ball to Your School.
+   set          #6 Amagawa Toma sets B to #11 Akioka Isamu (10 routes, 4 threats live): 12+3.5 = 15.5 vs DC 10.5 -> +5: ok set.
+   block_read   #13 Tachigawa Isao reads: 16+3.25+1.25+2.5 = 23 vs disguise 16+3.5+5+2+3.5+1+3.5 = 34.5 (#6 Amagawa Toma) -> -11.5: single block (#13 Tachigawa Isao), well formed [time-lag].
+   attack       #11 Akioka Isamu cuts the angle (B, 1 up): 2+3.5+0.25+0.5+1.75 = 8 - hit into the net.
+   => point Tsukikage Academy (attack_error), 5-9  [5 net crossings, 14 contacts]
+
+[5-9] rally 15 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #9 Kuwasato Ryota to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   serve        #9 Kuwasato Ryota floats at #3 Yokomiya Ukyo: 15+2.25 = 17.25.
+   receive      #3 Yokomiya Ukyo receives: 18+3+1-0.75 = 21.25 vs 17.25 -> serve margin -4: perfect pass (#).
+   set          #6 Amagawa Toma sets B to #11 Akioka Isamu (8 routes, 4 threats live): 3+3.5 = 6.5 vs DC 10.5 -> -4: poor set.
+   block_read   #13 Tachigawa Isao reads: 20+3.25+1.25+2.5 = 27 vs disguise 20+3.5+5+2+3.5+1+3.5-3.5 = 35 (#6 Amagawa Toma) -> -8: single block (#13 Tachigawa Isao), well formed [time-lag].
+   attack       #11 Akioka Isamu swings (B, 1 up): 14+3.5-4+0.25+0.5 = 14.25.
+   block        #13 Tachigawa Isao blocks: 17+3.75-1-0.5-4+2.5+1.5 = 19.25 vs 14.25 -> attack margin -5: soft touch, slowed down for the defence.
+   dig          #1 Amazawa Riku digs: 12+2.25-0.25 = 14 vs heat 10.25 -> attack margin -3.75: dug, poor (-).
+   set          #3 Hoshishiro Shuhei sets D to #9 Kuwasato Ryota (3 routes, 3 threats live): 7+3.5 = 10.5 vs DC 13.5 -> -3: poor set.
+   block_read   #11 Akioka Isamu reads: 19+2.75+1.25-1-7.5 = 14.5 vs disguise 7+3.25+2.5+1.5-3.5 = 10.75 (#3 Hoshishiro Shuhei) -> +3.75: double block (#3 Yokomiya Ukyo, #11 Akioka Isamu), well formed.
+   attack       #9 Kuwasato Ryota swings (D, 2 up): 6+3.5-4+0.5-0.75+1.75 = 7.
+   block        #11 Akioka Isamu +1 block: 19+3.5-1+1+1.5 = 24 vs 7 -> attack margin -17: STUFFED.
+   cover        #8 Umezawa Shuhei cannot cover: 19+4+1.5+0.75 = 25.25 vs DC 33.5 -> -8.25. Point Your School.
+   => point Your School (stuff_block), 6-9  [3 net crossings, 9 contacts]
+
+[6-9] rally 16 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   serve        #1 Utanuma Minato jump-serves at #8 Umezawa Shuhei: 13+3+3.5+0.5 = 20.
+   receive      #8 Umezawa Shuhei receives: 20+3.25 = 23.25 vs 20 -> serve margin -3.25: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets B to #13 Tachigawa Isao (10 routes, 5 threats live): 14+3.5 = 17.5 vs DC 10.5 -> +7: ok set.
+   block_read   #11 Akioka Isamu reads: 20+2.75+1.25+1.5 = 25.5 vs disguise 13+3.25+6.5+2+3.5+1.5+3.5 = 33.25 (#3 Hoshishiro Shuhei) -> -7.75: single block (#11 Akioka Isamu), well formed [time-lag].
+   attack       #13 Tachigawa Isao cuts the angle (B, 1 up): 12+3.5+0.25+1+1.5 = 18.25.
+   block        #11 Akioka Isamu blocks: 7+3.5-1-0.5-4+1.5+1.5 = 8 vs 18.25 -> attack margin +10.25: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 14+3.75+0.25+0.5-0.25 = 18.25 vs heat 19 -> attack margin +0.75: KILL for #13 Tachigawa Isao.
+   => point Tsukikage Academy (kill), 6-10  [2 net crossings, 4 contacts]
+
+[6-10] rally 17 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #1 Amazawa Riku to serve.
+   serve        #1 Amazawa Riku jump-floats at #10 Kuwagaki Isao: 18+2.75+2.5 = 23.25.
+   receive      #10 Kuwagaki Isao receives: 16+4+1-0.75 = 20.25 vs 23.25 -> serve margin +3: medium pass (!).
+   set          #6 Amagawa Toma sets high-outside to #3 Yokomiya Ukyo (5 routes, 3 threats live): 15+3.5 = 18.5 vs DC 11 -> +7.5: ok set.
+   block_read   #13 Tachigawa Isao reads: 10+3.25+1.25-1.5-3.75 = 9.25 vs disguise 4+3.5+2.5+1.5+3.5+1 = 16 (#6 Amagawa Toma) -> -6.75: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo swings for the hands (high-outside, 2 up): 10+3+0.5+0.5 = 14.
+   block        #13 Tachigawa Isao +1 block: 10+3.75-1+1-2.5 = 11.25 vs 14 -> attack margin +2.75: tooled off the hands and out - point Your School.
+   => point Your School (kill), 7-10  [2 net crossings, 5 contacts]
+
+[7-10] rally 18 - Your School serving
+   rotation     Your School side out and rotate; #3 Yokomiya Ukyo to serve.
+   serve        #3 Yokomiya Ukyo jump-serves at #1 Amazawa Riku: 14+3+3.75+0.25 = 21.
+   receive      #1 Amazawa Riku receives: 16+2.75 = 18.75 vs 21 -> serve margin +2.25: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets B to #13 Tachigawa Isao (7 routes, 4 threats live): 18+3.5 = 21.5 vs DC 15.5 -> +6: ok set.
+   block_read   #11 Akioka Isamu reads: 14+2.75+1.25+1.5 = 19.5 vs disguise 19+3.25+5+2+1.75+1.5+3.5 = 36 (#3 Hoshishiro Shuhei) -> -16.5: single block (#11 Akioka Isamu), closing late [time-lag].
+   attack       #13 Tachigawa Isao swings (B, 1 up): 12+3.5+0.25+1 = 16.75.
+   block        #11 Akioka Isamu blocks: 12+3.5-1-0.5-4+1.5-2.5 = 9 vs 16.75 -> attack margin +7.75: clean past the block.
+   dig          #3 Yokomiya Ukyo digs: 18+2.75-0.25 = 20.5 vs heat 19 -> attack margin -1.5: dug, poor (-), far off the net.
+   set          #10 Kuwagaki Isao emergency-sets high-outside to #2 Tsujigawa Jiro (1 routes, 1 threats live): 13+2.75 = 15.75 vs DC 11 -> +4.75: ok set.
+   block_read   #13 Tachigawa Isao reads: 17+3.25+1.25-1.5-3.75 = 16.25 vs disguise 8+2.75-4 = 6.75 (#10 Kuwagaki Isao) -> +9.5: triple block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao, #7 Amano Yahiko), closing late.
+   attack       #2 Tsujigawa Jiro swings (high-outside, 3 up): 16+3.25+0.5+1.25 = 21.
+   block        #13 Tachigawa Isao +2 block: 3+3.75-1+4-2.5 = 7.25 vs 21 -> attack margin +13.75: clean past the block.
+   dig          #9 Kuwasato Ryota digs: 18+2+3.25 = 23.25 vs heat 18.75 -> attack margin -4.5: dug, poor (-).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (1 routes, 1 threats live): 19+3.5 = 22.5 vs DC 11 -> +11.5: perfect set.
+   block_read   #11 Akioka Isamu reads: 15+2.75+1.25 = 19 vs disguise 19+3.25-4+1.5+1 = 20.75 (#3 Hoshishiro Shuhei) -> -1.75: double block (#6 Amagawa Toma, #11 Akioka Isamu), well formed.
+   attack       #7 Amano Yahiko swings (high-outside, 2 up): 16+3.75+2+0.5+1.75 = 24.
+   block        #11 Akioka Isamu +1 block: 20+3.5-1+1+1.5 = 25 vs 24 -> attack margin -1: deflected off the block.
+   dig          #3 Yokomiya Ukyo digs: 9+2.75+2 = 13.75 vs heat 20.75 -> attack margin +7: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 7-11  [4 net crossings, 11 contacts]
+
+[7-11] rally 19 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #13 Tachigawa Isao to serve.
+   libero_swap  Tsukikage Academy: #2 Sugezuka Minato returns for libero #8 Umezawa Shuhei.
+   serve        #13 Tachigawa Isao floats: 3+2.75 = 5.75 - serve error.
+   => point Your School (serve_error), 8-11  [0 net crossings, 1 contacts]
+
+[8-11] rally 20 - Your School serving
+   rotation     Your School side out and rotate; #11 Akioka Isamu to serve.
+   libero_swap  Your School: #5 Yokozuka Mitsuru returns for libero #10 Kuwagaki Isao.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #11 Akioka Isamu jump-floats: 6+2.5+2 = 10.5 - serve error.
+   => point Tsukikage Academy (serve_error), 8-12  [0 net crossings, 1 contacts]
+
+[8-12] rally 21 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #3 Hoshishiro Shuhei to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   serve        #3 Hoshishiro Shuhei jump-floats at #3 Yokomiya Ukyo: 14+2.75+2.25 = 19.
+   receive      #3 Yokomiya Ukyo receives: 18+3+1-0.75 = 21.25 vs 19 -> serve margin -2.25: good pass (+).
+   set          #6 Amagawa Toma sets cut-in to #2 Tsujigawa Jiro (9 routes, 4 threats live): 20+3.5 = 23.5 vs DC 11 -> +12.5: perfect set.
+   block_read   #2 Sugezuka Minato reads: 15+2.63+3.5+1.25 = 22.38 vs disguise 10+3.5+5+2+1.75+1+1.5+1 = 25.75 (#6 Amagawa Toma) -> -3.37: triple block (#2 Sugezuka Minato, #9 Kuwasato Ryota, #7 Amano Yahiko), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings for the hands (cut-in, 3 up): 15+3.25+2+0.25+0.25 = 20.75.
+   block        #2 Sugezuka Minato +2 block: 20+3.25-1+4-1.5-2.5 = 22.25 vs 20.75 -> attack margin -1.5: tooled off the hands and out - point Your School.
+   => point Your School (kill), 9-12  [2 net crossings, 5 contacts]
+
+[9-12] rally 22 - Your School serving
+   rotation     Your School side out and rotate; #6 Amagawa Toma to serve.
+   serve        #6 Amagawa Toma jump-floats at #7 Amano Yahiko: 14+2.75+2.25 = 19.
+   receive      #7 Amano Yahiko receives: 18+2.75+1 = 21.75 vs 19 -> serve margin -2.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets bic to #1 Amazawa Riku (9 routes, 4 threats live): 20+3.5 = 23.5 vs DC 11.5 -> +12: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 4+3+1.25+1.5-1-7.5 = 1.25 vs disguise 5+3.25+5+2+3.5+1.5+3.5+1 = 24.75 (#3 Hoshishiro Shuhei) -> -23.5: nobody up [time-lag].
+   attack       #1 Amazawa Riku swings (bic, 0 up): 17+3+2 = 22.
+   dig          #3 Yokomiya Ukyo digs: 17+2.75 = 19.75 vs heat 27 -> attack margin +7.25: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 9-13  [2 net crossings, 4 contacts]
+
+[9-13] rally 23 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #2 Tsujigawa Jiro: 16+2.5+2 = 20.5.
+   receive      #2 Tsujigawa Jiro receives: 12+2.75+1-0.75 = 15 vs 20.5 -> serve margin +5.5: poor pass (-).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 8+3.5 = 11.5 vs DC 12 -> -0.5: poor set.
+   block_read   #2 Sugezuka Minato reads: 6+2.63+3.5-1.5-3.75 = 6.88 vs disguise 15+3.5-4+1-3.5 = 12 (#6 Amagawa Toma) -> -5.12: double block (#1 Amazawa Riku, #2 Sugezuka Minato), closing late.
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 15+3.5-4+0.75+0.25+1.25+2 = 18.75.
+   block        #2 Sugezuka Minato +1 block: 13+3.25-1+1-2.5 = 13.75 vs 18.75 -> attack margin +5: clean past the block.
+   dig          #7 Amano Yahiko digs: 13+2.5+2 = 17.5 vs heat 19.25 -> attack margin +1.75: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 10-13  [2 net crossings, 4 contacts]
+
+[10-13] rally 24 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves at #8 Umezawa Shuhei: 19+3+3.75 = 25.75.
+   receive      #8 Umezawa Shuhei receives: 11+3.25 = 14.25 vs 25.75 -> serve margin +11.5: shanked out of play, ace.
+   => point Your School (reception_error), 11-13  [1 net crossings, 2 contacts]
+
+[11-13] rally 25 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 18+3+3.75 = 24.75.
+   receive      #7 Amano Yahiko receives: 15+2.75 = 17.75 vs 24.75 -> serve margin +7: poor pass (-).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 12+3.5 = 15.5 vs DC 12 -> +3.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 8+3+1.25 = 12.25 vs disguise 20+3.25-4+1.5 = 20.75 (#3 Hoshishiro Shuhei) -> -8.5: double block (#3 Yokomiya Ukyo, #5 Yokozuka Mitsuru), closing late.
+   attack       #9 Kuwasato Ryota swings (high-right, 2 up): 14+3.5+0.5+1.75+1 = 20.75.
+   block        #5 Yokozuka Mitsuru +1 block: 11+4-1+1-2.5 = 12.5 vs 20.75 -> attack margin +8.25: clean past the block.
+   dig          #2 Tsujigawa Jiro digs: 18+2.5+2 = 22.5 vs heat 21.25 -> attack margin -1.25: dug straight back over - free ball for Tsukikage Academy.
+   set          #3 Hoshishiro Shuhei sets pipe to #7 Amano Yahiko (11 routes, 4 threats live): 19+3.5 = 22.5 vs DC 8.5 -> +14: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 20+3+1.25+0.75-1-7.5 = 16.5 vs disguise 11+3.25+5+2+3.5+1.5+1.5+1 = 28.75 (#3 Hoshishiro Shuhei) -> -12.25: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #7 Amano Yahiko swings (pipe, 1 up): 19+3.75+2+1 = 25.75.
+   block        #5 Yokozuka Mitsuru blocks: 19+4-1-0.5-1.5+1.5 = 21.5 vs 25.75 -> attack margin +4.25: deflected off the block.
+   dig          #3 Yokomiya Ukyo digs: 20+2.75-0.25 = 22.5 vs heat 27.25 -> attack margin +4.75: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 11-14  [4 net crossings, 9 contacts]
+
+[11-14] rally 26 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats at #10 Kuwagaki Isao: 18+2.5+2 = 22.5.
+   receive      #10 Kuwagaki Isao receives: 14+4+1-0.75 = 18.25 vs 22.5 -> serve margin +4.25: medium pass (!).
+   set          #6 Amagawa Toma sets cut-in to #3 Yokomiya Ukyo (6 routes, 3 threats live): 13+3.5 = 16.5 vs DC 13.5 -> +3: ok set.
+   block_read   #13 Tachigawa Isao reads: 16+3.25+1.25+1.25 = 21.75 vs disguise 14+3.5+2.5+2+3.5+1+1.5 = 28 (#6 Amagawa Toma) -> -6.25: double block (#13 Tachigawa Isao, #9 Kuwasato Ryota), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo cuts the angle (cut-in, 2 up): 8+3+0.25-0.25+2.5 = 13.5 - hit into the net.
+   => point Tsukikage Academy (attack_error), 11-15  [2 net crossings, 4 contacts]
+
+[11-15] rally 27 - Tsukikage Academy serving
+   serve        #2 Sugezuka Minato jump-floats at #2 Tsujigawa Jiro: 12+2.5+2 = 16.5.
+   receive      #2 Tsujigawa Jiro receives: 16+2.75+1-0.75 = 19 vs 16.5 -> serve margin -2.5: good pass (+).
+   set          #6 Amagawa Toma sets high-outside to #3 Yokomiya Ukyo (9 routes, 3 threats live): 12+3.5 = 15.5 vs DC 8.5 -> +7: ok set.
+   block_read   #13 Tachigawa Isao reads: 19+3.25+1.25-1.5-3.75 = 18.25 vs disguise 20+3.5+2.5+2+1.75+1 = 30.75 (#6 Amagawa Toma) -> -12.5: double block (#9 Kuwasato Ryota, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo cuts the angle (high-outside, 2 up): 13+3-1+2.5 = 17.5.
+   block        #13 Tachigawa Isao +1 block: 6+3.75-1+1-2.5+1.5 = 8.75 vs 17.5 -> attack margin +8.75: clean past the block.
+   dig          #7 Amano Yahiko digs: 19+2.5+2 = 23.5 vs heat 16.25 -> attack margin -7.25: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets go to #1 Amazawa Riku (5 routes, 2 threats live): 11+3.5 = 14.5 vs DC 12.5 -> +2: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 6+3+1.25+0.75 = 11 vs disguise 16+3.25-1+2+3.5+1.5+1.5 = 26.75 (#3 Hoshishiro Shuhei) -> -15.75: single block (#1 Utanuma Minato), closing late [time-lag].
+   attack       #1 Amazawa Riku cuts the angle (go, 1 up): 7+3+0.25+0.25+2.5 = 13.
+   block        #1 Utanuma Minato blocks: 14+2.75-1-0.5-1.5-2.5 = 11.25 vs 13 -> attack margin +1.75: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 10+3.75+0.25+0.5-0.25 = 14.25 vs heat 10.25 -> attack margin -4: dug, poor (-).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 16+3.5 = 19.5 vs DC 12 -> +7.5: ok set.
+   block_read   #13 Tachigawa Isao reads: 11+3.25+1.25-1.5-3.75 = 10.25 vs disguise 4+3.5-4+1 = 4.5 (#6 Amagawa Toma) -> +5.75: triple block (#1 Amazawa Riku, #13 Tachigawa Isao, #9 Kuwasato Ryota), closing late.
+   attack       #1 Utanuma Minato tips (high-right, 3 up): 5+3.5+0.75+0.25 = 9.5.
+   dig          #2 Sugezuka Minato digs: 20+2 = 22 vs heat -1.25 -> attack margin -23.25: dug, perfect (#).
+   set          #3 Hoshishiro Shuhei sets cut-in to #1 Amazawa Riku (10 routes, 4 threats live): 20+3.5 = 23.5 vs DC 9.5 -> +14: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 6+3+1.25+0.75-1-7.5 = 2.5 vs disguise 5+3.25+5+2+3.5+1.5+1.5+1 = 22.75 (#3 Hoshishiro Shuhei) -> -20.25: nobody up [time-lag].
+   attack       #1 Amazawa Riku swings (cut-in, 0 up): 6+3+2+0.25 = 11.25.
+   dig          #10 Kuwagaki Isao digs: 18+3.75+0.25+0.5 = 22.5 vs heat 14.5 -> attack margin -8: dug, medium (!).
+   set          #6 Amagawa Toma sets fast-right to #1 Utanuma Minato (11 routes, 4 threats live): 15+3.5+0.25+0.5 = 19.25 vs DC 12 -> +7.25: ok set.
+   block_read   #13 Tachigawa Isao reads: 12+3.25+1.25+1.25-1.5-3.75 = 12.5 vs disguise 14+3.5+5+2+1.75+1+1.5+0.25+0.5 = 29.5 (#6 Amagawa Toma) -> -17: double block (#1 Amazawa Riku, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #1 Utanuma Minato swings (fast-right, 2 up): 12+3.5+0.25+0.25+1.25+2+0.5+0.5 = 20.25.
+   block        #13 Tachigawa Isao +1 block: 19+3.75-1+1-1.5-2.5 = 18.75 vs 20.25 -> attack margin +1.5: deflected off the block.
+   dig          #2 Sugezuka Minato digs: 20+2+2 = 24 vs heat 19.5 -> attack margin -4.5: dug, poor (-).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 16+3.5 = 19.5 vs DC 12 -> +7.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 17+3+1.25+0.25+0.5 = 22 vs disguise 13+3.25-4+1.5 = 13.75 (#3 Hoshishiro Shuhei) -> +8.25: triple block (#3 Yokomiya Ukyo, #5 Yokozuka Mitsuru, #1 Utanuma Minato), closing late.
+   attack       #9 Kuwasato Ryota swings for the hands (high-right, 3 up): 13+3.5+0.5+1.75-0.75 = 18.
+   block        #5 Yokozuka Mitsuru +2 block: 12+4-1+4-2.5+0.25+0.5 = 17.25 vs 18 -> attack margin +0.75: tooled off the hands and out - point Tsukikage Academy.
+   => point Tsukikage Academy (kill), 11-16  [7 net crossings, 22 contacts]
+
+[11-16] rally 28 - Tsukikage Academy serving
+   serve        #2 Sugezuka Minato jump-floats at #10 Kuwagaki Isao: 17+2.5+2 = 21.5.
+   receive      #10 Kuwagaki Isao receives: 12+4+1-0.75+0.25 = 16.5 vs 21.5 -> serve margin +5: medium pass (!).
+   set          #6 Amagawa Toma sets slide to #5 Yokozuka Mitsuru (11 routes, 4 threats live): 15+3.5+0.25 = 18.75 vs DC 15.5 -> +3.25: ok set.
+   block_read   #13 Tachigawa Isao reads: 13+3.25+1.25+2.5 = 20 vs disguise 12+3.5+5+2+1.75+1+3.5+0.25 = 29 (#6 Amagawa Toma) -> -9: single block (#1 Amazawa Riku), well formed [time-lag].
+   attack       #5 Yokozuka Mitsuru tips (slide, 1 up): 17+3.5+0.5+0.25 = 21.25.
+   dig          #7 Amano Yahiko digs: 14+2.5 = 16.5 vs heat 12.75 -> attack margin -3.75: dug, poor (-).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 19+3.5 = 22.5 vs DC 12 -> +10.5: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 2+3+1.25+0.25 = 6.5 vs disguise 15+3.25-4+1.5+1 = 16.75 (#3 Hoshishiro Shuhei) -> -10.25: single block (#3 Yokomiya Ukyo), well formed.
+   attack       #9 Kuwasato Ryota swings (high-right, 1 up): 5+3.5+2+0.5+1.75 = 12.75.
+   block        #3 Yokomiya Ukyo blocks: 20+2.5-1-0.5+1.5+0.25 = 22.75 vs 12.75 -> attack margin -10: STUFFED.
+   cover        #3 Hoshishiro Shuhei cannot cover: 3+2.5 = 5.5 vs DC 26.5 -> -21. Point Your School.
+   => point Your School (stuff_block), 12-16  [3 net crossings, 8 contacts]
+
+[12-16] rally 29 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #5 Yokozuka Mitsuru jump-floats at #13 Tachigawa Isao: 15+2.75+2 = 19.75.
+   receive      #13 Tachigawa Isao receives: 16+2 = 18 vs 19.75 -> serve margin +1.75: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (6 routes, 3 threats live): 5+3.5 = 8.5 vs DC 12 -> -3.5: poor set.
+   block_read   #11 Akioka Isamu reads: 16+2.75+1.25 = 20 vs disguise 19+3.25+2.5+2+3.5+1.5-3.5 = 28.25 (#3 Hoshishiro Shuhei) -> -8.25: double block (#3 Yokomiya Ukyo, #11 Akioka Isamu), closing late [time-lag].
+   attack       #9 Kuwasato Ryota swings (high-right, 2 up): 20+3.5-4+0.5+1.75+1 = 22.75.
+   block        #11 Akioka Isamu +1 block: 11+3.5-1+1-2.5 = 12 vs 22.75 -> attack margin +10.75: clean past the block.
+   dig          #2 Tsujigawa Jiro digs: 19+2.5+2 = 23.5 vs heat 23.25 -> attack margin -0.25: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 12-17  [2 net crossings, 4 contacts]
+
+[12-17] rally 30 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #9 Kuwasato Ryota to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   serve        #9 Kuwasato Ryota floats at #2 Tsujigawa Jiro: 10+2.25 = 12.25.
+   receive      #2 Tsujigawa Jiro receives: 19+2.75+1-0.75 = 22 vs 12.25 -> serve margin -9.75: perfect pass (#).
+   set          #6 Amagawa Toma sets A to #11 Akioka Isamu (8 routes, 3 threats live): 6+3.5 = 9.5 vs DC 9.5 -> +0: ok set.
+   block_read   #13 Tachigawa Isao reads: 4+3.25+1.25+2.5 = 11 vs disguise 15+3.5+2.5+2+3.5+1+3.5 = 31 (#6 Amagawa Toma) -> -20: nobody up [time-lag].
+   attack       #11 Akioka Isamu swings (A, 0 up): 11+3.5+0.25 = 14.75.
+   dig          #13 Tachigawa Isao digs: 15+1.75+0.25 = 17 vs heat 19.75 -> attack margin +2.75: KILL for #11 Akioka Isamu.
+   => point Your School (kill), 13-17  [2 net crossings, 4 contacts]
+
+[13-17] rally 31 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   serve        #1 Utanuma Minato jump-serves: 5+3+3.5+0.5 = 12 - serve error.
+   => point Tsukikage Academy (serve_error), 13-18  [0 net crossings, 1 contacts]
+
+[13-18] rally 32 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #1 Amazawa Riku to serve.
+   serve        #1 Amazawa Riku jump-floats: 5+2.75+2.5 = 10.25 - serve error.
+   => point Your School (serve_error), 14-18  [0 net crossings, 1 contacts]
+
+[14-18] rally 33 - Your School serving
+   rotation     Your School side out and rotate; #3 Yokomiya Ukyo to serve.
+   serve        #3 Yokomiya Ukyo jump-serves at #1 Amazawa Riku: 19+3+3.75+0.25 = 26.
+   receive      #1 Amazawa Riku receives: 16+2.75 = 18.75 vs 26 -> serve margin +7.25: poor pass (-).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (1 routes, 1 threats live): 10+3.5 = 13.5 vs DC 11 -> +2.5: ok set.
+   block_read   #11 Akioka Isamu reads: 7+2.75+1.25 = 11 vs disguise 17+3.25-4+1.5 = 17.75 (#3 Hoshishiro Shuhei) -> -6.75: double block (#6 Amagawa Toma, #11 Akioka Isamu), closing late.
+   attack       #7 Amano Yahiko swings (high-outside, 2 up): 15+3.75+0.5+1.75+1 = 22.
+   block        #11 Akioka Isamu +1 block: 15+3.5-1+1-2.5 = 16 vs 22 -> attack margin +6: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 17+3.75+0.25+0.5+2 = 23.5 vs heat 22.5 -> attack margin -1: dug straight back over - free ball for Tsukikage Academy.
+   set          #3 Hoshishiro Shuhei sets D to #9 Kuwasato Ryota (9 routes, 5 threats live): 8+3.5 = 11.5 vs DC 8.5 -> +3: ok set.
+   block_read   #11 Akioka Isamu reads: 6+2.75+1.25+0.75-1-7.5 = 2.25 vs disguise 16+3.25+6.5+2+3.5+1.5+1.5 = 34.25 (#3 Hoshishiro Shuhei) -> -32: nobody up [time-lag].
+   attack       #9 Kuwasato Ryota swings (D, 0 up): 14+3.5-0.75 = 16.75.
+   dig          #10 Kuwagaki Isao digs: 17+3.75+0.25+0.5 = 21.5 vs heat 22.75 -> attack margin +1.25: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 14-19  [4 net crossings, 8 contacts]
+
+[14-19] rally 34 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #13 Tachigawa Isao to serve.
+   libero_swap  Tsukikage Academy: #2 Sugezuka Minato returns for libero #8 Umezawa Shuhei.
+   serve        #13 Tachigawa Isao floats at #3 Yokomiya Ukyo: 18+2.75 = 20.75.
+   receive      #3 Yokomiya Ukyo receives: 19+3+1-0.75 = 22.25 vs 20.75 -> serve margin -1.5: good pass (+).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (8 routes, 4 threats live): 17+3.5 = 20.5 vs DC 8.5 -> +12: perfect set.
+   block_read   #2 Sugezuka Minato reads: 10+2.63+3.5-1.5-3.75 = 10.88 vs disguise 6+3.5+5+2+1.75+1+1 = 20.25 (#6 Amagawa Toma) -> -9.37: triple block (#3 Hoshishiro Shuhei, #2 Sugezuka Minato, #7 Amano Yahiko), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings for the hands (high-outside, 3 up): 18+3.25+2+1.25+0.25 = 24.75.
+   block        #2 Sugezuka Minato +2 block: 8+3.25-1+4-2.5 = 11.75 vs 24.75 -> attack margin +13: clean past the block.
+   dig          #1 Amazawa Riku digs: 11+2.25+3.25 = 16.5 vs heat 22.25 -> attack margin +5.75: KILL for #2 Tsujigawa Jiro.
+   => point Your School (kill), 15-19  [2 net crossings, 4 contacts]
+
+[15-19] rally 35 - Your School serving
+   rotation     Your School side out and rotate; #11 Akioka Isamu to serve.
+   libero_swap  Your School: #5 Yokozuka Mitsuru returns for libero #10 Kuwagaki Isao.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #11 Akioka Isamu jump-floats: 5+2.5+2 = 9.5 - serve error.
+   => point Tsukikage Academy (serve_error), 15-20  [0 net crossings, 1 contacts]
+
+[15-20] rally 36 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #3 Hoshishiro Shuhei to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   serve        #3 Hoshishiro Shuhei jump-floats at #2 Tsujigawa Jiro: 9+2.75+2.25 = 14.
+   receive      #2 Tsujigawa Jiro receives: 9+2.75+1-0.75 = 12 vs 14 -> serve margin +2: medium pass (!).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (9 routes, 5 threats live): 7+3.5 = 10.5 vs DC 9.5 -> +1: ok set.
+   block_read   #2 Sugezuka Minato reads: 18+2.63+3.5-1.5-3.75 = 18.88 vs disguise 2+3.5+6.5+2+1.75+1 = 16.75 (#6 Amagawa Toma) -> +2.13: triple block (#9 Kuwasato Ryota, #2 Sugezuka Minato, #7 Amano Yahiko), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro tips (high-outside, 3 up): 15+3.25-0.5 = 17.75.
+   dig          #3 Hoshishiro Shuhei digs: 13+2.5 = 15.5 vs heat 9.25 -> attack margin -6.25: dug, medium (!).
+   set          #8 Umezawa Shuhei emergency-sets high-outside to #7 Amano Yahiko (2 routes, 1 threats live): 3+2.5 = 5.5 vs DC 11: ball-handling error (kept die 3).
+   => point Your School (ball_handling), 16-20  [2 net crossings, 6 contacts]
+
+[16-20] rally 37 - Your School serving
+   rotation     Your School side out and rotate; #6 Amagawa Toma to serve.
+   serve        #6 Amagawa Toma jump-floats at #9 Kuwasato Ryota: 19+2.75+2.25 = 24.
+   receive      #9 Kuwasato Ryota receives: 18+1.5 = 19.5 vs 24 -> serve margin +4.5: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets pipe to #1 Amazawa Riku (4 routes, 3 threats live): 12+3.5 = 15.5 vs DC 12.5 -> +3: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25+0.75-1-7.5 = 11.5 vs disguise 8+3.25+2.5+0.75+3.5+1.5+1.5 = 21 (#3 Hoshishiro Shuhei) -> -9.5: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #1 Amazawa Riku swings (pipe, 1 up): 12+3+0.5 = 15.5.
+   block        #5 Yokozuka Mitsuru blocks: 13+4-1-0.5-1.5+1.5 = 15.5 vs 15.5 -> attack margin +0: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 19+3.75+0.25+0.5-0.25 = 23.25 vs heat 16.5 -> attack margin -6.75: dug, medium (!).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (6 routes, 3 threats live): 5+3.5 = 8.5 vs DC 12 -> -3.5: poor set.
+   block_read   #2 Sugezuka Minato reads: 20+2.63+3.5-1.5-3.75 = 20.88 vs disguise 14+3.5+2.5+2+3.5+1-3.5 = 23 (#6 Amagawa Toma) -> -2.12: double block (#7 Amano Yahiko, #2 Sugezuka Minato), well formed [time-lag].
+   attack       #1 Utanuma Minato tips (high-right, 2 up): 14+3.5-4+0.75+0.25 = 14.5.
+   dig          #8 Umezawa Shuhei digs: 20+4+0.25+0.75 = 25 vs heat 3.75 -> attack margin -21.25: dug, perfect (#).
+   set          #3 Hoshishiro Shuhei sets B to #2 Sugezuka Minato (10 routes, 4 threats live): 16+3.5 = 19.5 vs DC 10.5 -> +9: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 14+3+1.25+1.5 = 19.75 vs disguise 9+3.25+5+2+3.5+1.5+3.5 = 27.75 (#3 Hoshishiro Shuhei) -> -8: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #2 Sugezuka Minato swings (B, 1 up): 18+2.25+0.5+1.5 = 22.25.
+   block        #5 Yokozuka Mitsuru blocks: 14+4-1-0.5-4+1.5+1.5 = 15.5 vs 22.25 -> attack margin +6.75: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 14+3.75+0.25+0.5-0.25 = 18.25 vs heat 21.75 -> attack margin +3.5: KILL for #2 Sugezuka Minato.
+   => point Tsukikage Academy (kill), 16-21  [4 net crossings, 11 contacts]
+
+[16-21] rally 38 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #2 Tsujigawa Jiro: 15+2.5+2 = 19.5.
+   receive      #2 Tsujigawa Jiro receives: 16+2.75+1-0.75-0.25 = 18.75 vs 19.5 -> serve margin +0.75: good pass (+).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (9 routes, 4 threats live): 9+3.5 = 12.5 vs DC 9 -> +3.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 12+2.63+3.5-1.5-3.75 = 12.88 vs disguise 11+3.5+5+2+3.5+1 = 26 (#6 Amagawa Toma) -> -13.12: double block (#1 Amazawa Riku, #2 Sugezuka Minato), closing late [time-lag].
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 12+3.5+0.25+1.25+2 = 19.
+   block        #2 Sugezuka Minato +1 block: 16+3.25-1+1-2.5+1.5 = 18.25 vs 19 -> attack margin +0.75: deflected off the block.
+   dig          #3 Hoshishiro Shuhei digs: 18+2.5+2 = 22.5 vs heat 18 -> attack margin -4.5: dug, poor (-).
+   set          #8 Umezawa Shuhei emergency-sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 18+2.5 = 20.5 vs DC 12 -> +8.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 10+3+1.25 = 14.25 vs disguise 13+2.75-4 = 11.75 (#8 Umezawa Shuhei) -> +2.5: double block (#2 Tsujigawa Jiro, #5 Yokozuka Mitsuru), well formed.
+   attack       #9 Kuwasato Ryota cuts the angle (high-right, 2 up): 3+3.5+0.5+1.5+2.25 = 10.75 - hit into the net.
+   => point Your School (attack_error), 17-21  [3 net crossings, 8 contacts]
+
+[17-21] rally 39 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 15+3+3.75-0.25 = 21.5.
+   receive      #7 Amano Yahiko receives: 5+2.75 = 7.75 vs 21.5 -> serve margin +13.75: clean ace.
+   => point Your School (ace), 18-21  [1 net crossings, 2 contacts]
+
+[18-21] rally 40 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 14+3+3.75-0.25 = 20.5.
+   receive      #7 Amano Yahiko receives: 20+2.75 = 22.75 vs 20.5 -> serve margin -2.25: good pass (+).
+   set          #3 Hoshishiro Shuhei sets B to #2 Sugezuka Minato (9 routes, 3 threats live): 17+3.5 = 20.5 vs DC 11.5 -> +9: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25+1.5+0.25 = 21 vs disguise 14+3.25+2.5+2+3.5+1.5+3.5 = 30.25 (#3 Hoshishiro Shuhei) -> -9.25: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #2 Sugezuka Minato swings (B, 1 up): 4+2.25+0.5+1.5 = 8.25 - hit into the net.
+   => point Your School (attack_error), 19-21  [2 net crossings, 4 contacts]
+
+[19-21] rally 41 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 15+3+3.75-0.25 = 21.5.
+   receive      #7 Amano Yahiko receives: 9+2.75+0.25 = 12 vs 21.5 -> serve margin +9.5: overpass (/) - free ball for Your School.
+   set          #6 Amagawa Toma sets C to #5 Yokozuka Mitsuru (11 routes, 4 threats live): 5+3.5+0.25 = 8.75 vs DC 10.5 -> -1.75: poor set.
+   block_read   #2 Sugezuka Minato reads: 19+2.63+3.5+2.5+0.25 = 27.88 vs disguise 20+3.5+5+2+3.5+1+3.5-3.5+0.25 = 35.25 (#6 Amagawa Toma) -> -7.37: single block (#2 Sugezuka Minato), well formed [time-lag].
+   attack       #5 Yokozuka Mitsuru cuts the angle (C, 1 up): 15+3.5-4+0.5+0.25+1.75+0.25 = 17.25.
+   block        #2 Sugezuka Minato blocks: 14+3.25-1-0.5-4+2.5+1.5+0.25 = 16 vs 17.25 -> attack margin +1.25: deflected off the block.
+   dig          #8 Umezawa Shuhei digs: 11+4+0.25+0.75+0.75-0.25+0.25 = 16.75 vs heat 16.75 -> attack margin +0: KILL for #5 Yokozuka Mitsuru.
+   => point Your School (kill), 20-21  [3 net crossings, 6 contacts]
+
+[20-21] rally 42 - Your School serving
+   timeout      Tsukikage Academy call a timeout after a 3-point serving run (score 20-21).
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 13+3+3.75-1.5-0.25 = 18.
+   receive      #7 Amano Yahiko receives: 12+2.75+0.25 = 15 vs 18 -> serve margin +3: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (5 routes, 2 threats live): 14+3.5+0.25 = 17.75 vs DC 12 -> +5.75: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 14+3+1.25+0.25 = 18.5 vs disguise 12+3.25-1+2+3.5+1.5+0.25 = 21.5 (#3 Hoshishiro Shuhei) -> -3: double block (#3 Yokomiya Ukyo, #5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #9 Kuwasato Ryota swings for the hands (high-right, 2 up): 10+3.5+1.75-0.75+0.25 = 14.75.
+   block        #5 Yokozuka Mitsuru +1 block: 15+4-1+1+1.5+0.25 = 20.75 vs 14.75 -> attack margin -6: STUFFED.
+   cover        #8 Umezawa Shuhei cannot cover: 13+4+1.5+0.75+0.25 = 19.5 vs DC 22.5 -> -3. Point Your School.
+   => point Your School (stuff_block), 21-21  [2 net crossings, 5 contacts]
+
+[21-21] rally 43 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves: 5+3+3.75-0.25 = 11.5 - serve error.
+   => point Tsukikage Academy (serve_error), 21-22  [0 net crossings, 1 contacts]
+
+[21-22] rally 44 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats at #3 Yokomiya Ukyo: 9+2.5+2-0.25 = 13.25.
+   receive      #3 Yokomiya Ukyo receives: 14+3+1-0.75+0.5 = 17.75 vs 13.25 -> serve margin -4.5: perfect pass (#).
+   set          #6 Amagawa Toma sets slide to #5 Yokozuka Mitsuru (9 routes, 4 threats live): 11+3.5+0.25 = 14.75 vs DC 10.5 -> +4.25: ok set.
+   block_read   #13 Tachigawa Isao reads: 19+3.25+1.25+2.5 = 26 vs disguise 20+3.5+5+2+3.5+1+3.5+0.25 = 38.75 (#6 Amagawa Toma) -> -12.75: single block (#1 Amazawa Riku) [time-lag].
+   attack       #5 Yokozuka Mitsuru swings (slide, 1 up): 18+3.5+0.5+1.75+1+0.25 = 25.
+   block        #1 Amazawa Riku blocks: 20+2-1-0.5-4-0.25+1 = 17.25 vs 25 -> attack margin +7.75: clean past the block.
+   dig          #9 Kuwasato Ryota digs: 14+2-0.25 = 15.75 vs heat 27.5 -> attack margin +11.75: KILL for #5 Yokozuka Mitsuru.
+   => point Your School (kill), 22-22  [2 net crossings, 4 contacts]
+
+[22-22] rally 45 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #5 Yokozuka Mitsuru jump-floats at #1 Amazawa Riku: 8+2.75+2+0.25 = 13.
+   receive      #1 Amazawa Riku receives: 9+2.75+1+1 = 13.75 vs 13 -> serve margin -0.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets C to #13 Tachigawa Isao (8 routes, 4 threats live): 19+3.5 = 22.5 vs DC 14.5 -> +8: ok set.
+   block_read   #11 Akioka Isamu reads: 17+2.75+1.25+1.5+0.25 = 22.75 vs disguise 16+3.25+5+2+1.75+1.5+3.5 = 33 (#3 Hoshishiro Shuhei) -> -10.25: single block (#11 Akioka Isamu), well formed [time-lag].
+   attack       #13 Tachigawa Isao cuts the angle (C, 1 up): 6+3.5+0.25+1+1.5 = 12.25 - hit into the net.
+   => point Your School (attack_error), 23-22  [2 net crossings, 4 contacts]
+
+[23-22] rally 46 - Your School serving
+   serve        #5 Yokozuka Mitsuru jump-floats at #8 Umezawa Shuhei: 9+2.75+2+0.25 = 14.
+   receive      #8 Umezawa Shuhei receives: 18+3.25+1 = 22.25 vs 14 -> serve margin -8.25: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets cut-in to #1 Amazawa Riku (10 routes, 4 threats live): 14+3.5 = 17.5 vs DC 9.5 -> +8: ok set.
+   block_read   #11 Akioka Isamu reads: 16+2.75+1.25+0.75-1-7.5+0.25 = 12.5 vs disguise 13+3.25+5+2+3.5+1.5+1.5 = 29.75 (#3 Hoshishiro Shuhei) -> -17.25: single block (#11 Akioka Isamu), closing late [time-lag].
+   attack       #1 Amazawa Riku swings for the hands (cut-in, 1 up): 12+3+0.25+0.75+0.5+1 = 17.5.
+   block        #11 Akioka Isamu blocks: 13+3.5-1-0.5-1.5-2.5+0.25 = 11.25 vs 17.5 -> attack margin +6.25: clean past the block.
+   dig          #2 Tsujigawa Jiro digs: 7+2.5-0.25-0.25 = 9 vs heat 17.5 -> attack margin +8.5: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 23-23  [2 net crossings, 4 contacts]
+
+[23-23] rally 47 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #9 Kuwasato Ryota to serve.
+   substitution Tsukikage Academy substitution (pinch server): #11 Otonuma Jun in for #9 Kuwasato Ryota.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   serve        #11 Otonuma Jun jump-floats at #10 Kuwagaki Isao: 18+2.75+2 = 22.75.
+   receive      #10 Kuwagaki Isao receives: 17+4+1-0.75+0.5 = 21.75 vs 22.75 -> serve margin +1: good pass (+).
+   set          #6 Amagawa Toma sets go to #3 Yokomiya Ukyo (10 routes, 4 threats live): 15+3.5+0.25 = 18.75 vs DC 10 -> +8.75: ok set.
+   block_read   #13 Tachigawa Isao reads: 11+3.25+1.25+1.25-1.5-3.75 = 11.5 vs disguise 17+3.5+5+2+1.75+1+1.5+0.25 = 32 (#6 Amagawa Toma) -> -20.5: single block (#13 Tachigawa Isao), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo cuts the angle (go, 1 up): 17+3+0.25-0.25+2.5+0.5 = 23.
+   block        #13 Tachigawa Isao blocks: 14+3.75-1-0.5-1.5-2.5 = 12.25 vs 23 -> attack margin +10.75: clean past the block.
+   dig          #7 Amano Yahiko digs: 7+2.5-0.25 = 9.25 vs heat 24.25 -> attack margin +15: KILL for #3 Yokomiya Ukyo.
+   => point Your School (kill), 24-23  [2 net crossings, 4 contacts]
+
+[24-23] rally 48 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   substitution Tsukikage Academy substitution (pinch server returns): #9 Kuwasato Ryota in for #11 Otonuma Jun.
+   serve        #1 Utanuma Minato jump-serves: 4+3+3.5+0.5+0.5 = 11.5 - serve error.
+   => point Tsukikage Academy (serve_error), 24-24  [0 net crossings, 1 contacts]
+
+[24-24] rally 49 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #1 Amazawa Riku to serve.
+   serve        #1 Amazawa Riku jump-floats at #2 Tsujigawa Jiro: 20+2.75+2.5+1 = 26.25.
+   receive      #2 Tsujigawa Jiro receives: 14+2.75+1-0.75-0.25 = 16.75 vs 26.25 -> serve margin +9.5: overpass (/) - free ball for Tsukikage Academy.
+   set          #3 Hoshishiro Shuhei sets C to #13 Tachigawa Isao (9 routes, 5 threats live): 15+3.5 = 18.5 vs DC 10.5 -> +8: ok set.
+   block_read   #11 Akioka Isamu reads: 15+2.75+1.25+1.5+0.25 = 20.75 vs disguise 20+3.25+6.5+2+3.5+1.5+3.5 = 40.25 (#3 Hoshishiro Shuhei) -> -19.5: nobody up [time-lag].
+   attack       #13 Tachigawa Isao swings (C, 0 up): 13+3.5+0.25 = 16.75.
+   dig          #2 Tsujigawa Jiro digs: 12+2.5-0.25 = 14.25 vs heat 22 -> attack margin +7.75: KILL for #13 Tachigawa Isao.
+   => point Tsukikage Academy (kill), 24-25  [3 net crossings, 5 contacts]
+
+[24-25] rally 50 - Tsukikage Academy serving
+   serve        #1 Amazawa Riku jump-floats at #3 Yokomiya Ukyo: 14+2.75+2.5+1 = 20.25.
+   receive      #3 Yokomiya Ukyo receives: 16+3+1-0.75+0.5 = 19.75 vs 20.25 -> serve margin +0.5: good pass (+).
+   set          #6 Amagawa Toma sets pipe to #2 Tsujigawa Jiro (8 routes, 5 threats live): 5+3.5+0.25 = 8.75 vs DC 9.5 -> -0.75: poor set.
+   block_read   #13 Tachigawa Isao reads: 11+3.25+1.25+1.25 = 16.75 vs disguise 16+3.5+6.5+2+3.5+1+1.5-3.5+0.25 = 30.75 (#6 Amagawa Toma) -> -14: double block (#13 Tachigawa Isao, #3 Hoshishiro Shuhei), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro cuts the angle (pipe, 2 up): 19+3.25-4+0.5+0.5+2.25-0.25 = 21.25.
+   block        #13 Tachigawa Isao +1 block: 20+3.75-1+1-1.5-2.5 = 19.75 vs 21.25 -> attack margin +1.5: deflected off the block.
+   dig          #9 Kuwasato Ryota digs: 15+2+2 = 19 vs heat 20.75 -> attack margin +1.75: KILL for #2 Tsujigawa Jiro.
+   => point Your School (kill), 25-25  [2 net crossings, 5 contacts]
+
+[25-25] rally 51 - Your School serving
+   rotation     Your School side out and rotate; #3 Yokomiya Ukyo to serve.
+   serve        #3 Yokomiya Ukyo jump-serves at #8 Umezawa Shuhei: 15+3+3.75+0.25+0.5 = 22.5.
+   receive      #8 Umezawa Shuhei receives: 19+3.25 = 22.25 vs 22.5 -> serve margin +0.25: good pass (+).
+   set          #3 Hoshishiro Shuhei sets D to #9 Kuwasato Ryota (9 routes, 5 threats live): 18+3.5 = 21.5 vs DC 9.5 -> +12: perfect set.
+   block_read   #11 Akioka Isamu reads: 11+2.75+1.25+0.75-1-7.5+0.25 = 7.5 vs disguise 11+3.25+6.5+2+3.5+1.5+1.5+1 = 30.25 (#3 Hoshishiro Shuhei) -> -22.75: nobody up [time-lag].
+   attack       #9 Kuwasato Ryota swings (D, 0 up): 11+3.5+2-0.75 = 15.75.
+   dig          #10 Kuwagaki Isao digs: 12+3.75+0.25+0.5+0.5 = 17 vs heat 21.75 -> attack margin +4.75: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 25-26  [2 net crossings, 4 contacts]
+
+[25-26] rally 52 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #13 Tachigawa Isao to serve.
+   libero_swap  Tsukikage Academy: #2 Sugezuka Minato returns for libero #8 Umezawa Shuhei.
+   serve        #13 Tachigawa Isao floats at #3 Yokomiya Ukyo: 8+2.75 = 10.75.
+   receive      #3 Yokomiya Ukyo receives: 18+3+1-0.75+0.5 = 21.75 vs 10.75 -> serve margin -11: perfect pass (#).
+   set          #6 Amagawa Toma has 8 routes live (4 threats) and goes for the dump on two.
+   block_read   #2 Sugezuka Minato reads: 20+2.63+3.5+2.5-0.25 = 28.38 vs disguise 13+3.5+5+2+3.5+1+3.5+0.25 = 31.75 (#6 Amagawa Toma) -> -3.37: single block (#2 Sugezuka Minato), closing late [time-lag].
+   attack       #6 Amagawa Toma dumps (dump, 1 up): 14+3.5+1+0.25 = 18.75.
+   block        #2 Sugezuka Minato blocks: 13+3.25-1-0.5-4+2.5-2.5-0.25 = 10.5 vs 18.75 -> attack margin +8.25: clean past the block.
+   dig          #7 Amano Yahiko digs: 14+2.5-0.25-0.25 = 16 vs heat 16.25 -> attack margin +0.25: KILL for #6 Amagawa Toma.
+   => point Your School (kill), 26-26  [2 net crossings, 4 contacts]
+
+[26-26] rally 53 - Your School serving
+   rotation     Your School side out and rotate; #11 Akioka Isamu to serve.
+   substitution Your School substitution (pinch server): #4 Amaoka Taiga in for #11 Akioka Isamu.
+   libero_swap  Your School: #5 Yokozuka Mitsuru returns for libero #10 Kuwagaki Isao.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #4 Amaoka Taiga jump-serves at #8 Umezawa Shuhei: 17+3+3.75 = 23.75.
+   receive      #8 Umezawa Shuhei receives: 19+3.25 = 22.25 vs 23.75 -> serve margin +1.5: good pass (+).
+   set          #3 Hoshishiro Shuhei sets pipe to #1 Amazawa Riku (10 routes, 5 threats live): 13+3.5 = 16.5 vs DC 9.5 -> +7: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 14+3+1.25+0.75-1-7.5+0.25 = 10.75 vs disguise 20+3.25+6.5+2+3.5+1.5+1.5 = 38.25 (#3 Hoshishiro Shuhei) -> -27.5: nobody up [time-lag].
+   attack       #1 Amazawa Riku swings (pipe, 0 up): 14+3+1 = 18.
+   dig          #1 Utanuma Minato digs: 12+2.5+0.5 = 15 vs heat 23.5 -> attack margin +8.5: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 26-27  [2 net crossings, 4 contacts]
+
+[26-27] rally 54 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #3 Hoshishiro Shuhei to serve.
+   substitution Your School substitution (pinch server returns): #11 Akioka Isamu in for #4 Amaoka Taiga.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   serve        #3 Hoshishiro Shuhei jump-floats at #10 Kuwagaki Isao: 13+2.75+2.25 = 18.
+   receive      #10 Kuwagaki Isao receives: 9+4+1-0.75+0.5 = 13.75 vs 18 -> serve margin +4.25: medium pass (!).
+   set          #6 Amagawa Toma sets go to #2 Tsujigawa Jiro (5 routes, 3 threats live): 14+3.5+0.25 = 17.75 vs DC 12.5 -> +5.25: ok set.
+   block_read   #2 Sugezuka Minato reads: 4+2.63+3.5+1.25-1.5-3.75-0.25 = 5.88 vs disguise 13+3.5+2.5+1.5+3.5+1+1.5+0.25 = 26.75 (#6 Amagawa Toma) -> -20.87: nobody up [time-lag].
+   attack       #2 Tsujigawa Jiro swings (go, 0 up): 8+3.25+0.25-0.25 = 11.25 - hit into the net.
+   => point Tsukikage Academy (attack_error), 26-28  [2 net crossings, 4 contacts]
+
+SET 2 to Tsukikage Academy: 26-28
+
+================ SET 3 (to 25) ================
+
+[0-0] rally 1 - Tsukikage Academy serving
+   plans        Tsukikage Academy game plan for set 3: offence combo -> wide.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #3 Hoshishiro Shuhei jump-floats at #10 Kuwagaki Isao: 12+2.75+2.25 = 17.
+   receive      #10 Kuwagaki Isao receives: 19+4+1-0.75 = 23.25 vs 17 -> serve margin -6.25: perfect pass (#).
+   set          #6 Amagawa Toma sets C to #5 Yokozuka Mitsuru (11 routes, 4 threats live): 7+3.5 = 10.5 vs DC 10.5 -> +0: ok set.
+   block_read   #2 Sugezuka Minato reads: 19+2.63+3.5+2.5 = 27.63 vs disguise 14+3.5+5+2+3.5+1+3.5 = 32.5 (#6 Amagawa Toma) -> -4.87: double block (#2 Sugezuka Minato, #9 Kuwasato Ryota), closing late [time-lag].
+   attack       #5 Yokozuka Mitsuru swings for the hands (C, 2 up): 14+3.5+0.5+0.25+0.25 = 18.5.
+   block        #2 Sugezuka Minato +1 block: 4+3.25-1+1-4+2.5-2.5 = 3.25 vs 18.5 -> attack margin +15.25: clean past the block.
+   dig          #7 Amano Yahiko digs: 16+2.5+2 = 20.5 vs heat 18.5 -> attack margin -2: dug, poor (-), far off the net.
+   set          #8 Umezawa Shuhei emergency-sets high-outside to #7 Amano Yahiko (2 routes, 1 threats live): 18+2.5 = 20.5 vs DC 11 -> +9.5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 17+3+1.25-1.5 = 19.75 vs disguise 9+2.75-4 = 7.75 (#8 Umezawa Shuhei) -> +12: triple block (#1 Utanuma Minato, #5 Yokozuka Mitsuru, #2 Tsujigawa Jiro), well formed.
+   attack       #7 Amano Yahiko swings for the hands (high-outside, 3 up): 17+3.75+0.5-0.5+0.5+0.25 = 21.5.
+   block        #5 Yokozuka Mitsuru +2 block: 16+4-1+4+1.5 = 24.5 vs 21.5 -> attack margin -3: tooled off the hands and out - point Tsukikage Academy.
+   => point Tsukikage Academy (kill), 0-1  [3 net crossings, 8 contacts]
+
+[0-1] rally 2 - Tsukikage Academy serving
+   serve        #3 Hoshishiro Shuhei jump-floats at #3 Yokomiya Ukyo: 18+2.75+2.25 = 23.
+   receive      #3 Yokomiya Ukyo receives: 20+3+1-0.75 = 23.25 vs 23 -> serve margin -0.25: good pass (+).
+   set          #6 Amagawa Toma sets A to #5 Yokozuka Mitsuru (9 routes, 3 threats live): 10+3.5 = 13.5 vs DC 10.5 -> +3: ok set.
+   block_read   #2 Sugezuka Minato reads: 16+2.63+3.5+2.5 = 24.63 vs disguise 4+3.5+2.5+2+3.5+1+3.5 = 20 (#6 Amagawa Toma) -> +4.63: double block (#2 Sugezuka Minato, #9 Kuwasato Ryota), well formed [time-lag].
+   attack       #5 Yokozuka Mitsuru cuts the angle (A, 2 up): 12+3.5+0.5+0.25+1.75 = 18.
+   block        #2 Sugezuka Minato +1 block: 7+3.25-1+1-4+2.5+1.5 = 10.25 vs 18 -> attack margin +7.75: clean past the block.
+   dig          #7 Amano Yahiko digs: 12+2.5+2 = 16.5 vs heat 19 -> attack margin +2.5: KILL for #5 Yokozuka Mitsuru.
+   => point Your School (kill), 1-1  [2 net crossings, 4 contacts]
+
+[1-1] rally 3 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves at #2 Sugezuka Minato: 13+3+3.75 = 19.75.
+   receive      #2 Sugezuka Minato receives: 17+2 = 19 vs 19.75 -> serve margin +0.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (6 routes, 3 threats live): 19+3.5 = 22.5 vs DC 8.5 -> +14: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 20+3+1.25-1.5 = 22.75 vs disguise 16+3.25+2.5+2+1.75+1.5+1 = 28 (#3 Hoshishiro Shuhei) -> -5.25: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), closing late [time-lag].
+   attack       #7 Amano Yahiko swings for the hands (high-outside, 2 up): 4+3.75+2+0.5+0.25 = 10.5 - hit out.
+   => point Your School (attack_error), 2-1  [2 net crossings, 4 contacts]
+
+[2-1] rally 4 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 11+3+3.75 = 17.75.
+   receive      #7 Amano Yahiko receives: 18+2.75 = 20.75 vs 17.75 -> serve margin -3: good pass (+).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (9 routes, 4 threats live): 16+3.5 = 19.5 vs DC 9 -> +10.5: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 19+3+1.25-1.5 = 21.75 vs disguise 20+3.25+5+2+3.5+1.5+1 = 36.25 (#3 Hoshishiro Shuhei) -> -14.5: single block (#3 Yokomiya Ukyo), well formed [time-lag].
+   attack       #9 Kuwasato Ryota cuts the angle (high-right, 1 up): 15+3.5+2+1.75+2.25 = 24.5.
+   block        #3 Yokomiya Ukyo blocks: 13+2.5-1-0.5+1.5 = 15.5 vs 24.5 -> attack margin +9: clean past the block.
+   dig          #2 Tsujigawa Jiro digs: 13+2.5-0.25 = 15.25 vs heat 23.5 -> attack margin +8.25: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 2-2  [2 net crossings, 4 contacts]
+
+[2-2] rally 5 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #10 Kuwagaki Isao: 9+2.5+2 = 13.5.
+   receive      #10 Kuwagaki Isao receives: 16+4+1-0.75 = 20.25 vs 13.5 -> serve margin -6.75: perfect pass (#).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (11 routes, 4 threats live): 11+3.5 = 14.5 vs DC 8 -> +6.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 7+2.63+3.5-1.5-3.75 = 7.88 vs disguise 20+3.5+5+2+3.5+1 = 35 (#6 Amagawa Toma) -> -27.12: double block (#1 Amazawa Riku, #2 Sugezuka Minato), closing late [time-lag].
+   attack       #1 Utanuma Minato cuts the angle (high-right, 2 up): 15+3.5+0.25+1.25+2.25 = 22.25.
+   block        #2 Sugezuka Minato +1 block: 9+3.25-1+1-2.5+1.5 = 11.25 vs 22.25 -> attack margin +11: clean past the block.
+   dig          #7 Amano Yahiko digs: 16+2.5+2 = 20.5 vs heat 21.25 -> attack margin +0.75: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 3-2  [2 net crossings, 4 contacts]
+
+[3-2] rally 6 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   serve        #5 Yokozuka Mitsuru jump-floats at #7 Amano Yahiko: 16+2.75+2 = 20.75.
+   receive      #7 Amano Yahiko receives: 3+2.75+1 = 6.75 vs 20.75 -> serve margin +14: clean ace.
+   => point Your School (ace), 4-2  [1 net crossings, 2 contacts]
+
+[4-2] rally 7 - Your School serving
+   serve        #5 Yokozuka Mitsuru jump-floats at #7 Amano Yahiko: 15+2.75+2 = 19.75.
+   receive      #7 Amano Yahiko receives: 20+2.75+1 = 23.75 vs 19.75 -> serve margin -4: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (9 routes, 3 threats live): 18+3.5 = 21.5 vs DC 8 -> +13.5: perfect set.
+   block_read   #11 Akioka Isamu reads: 11+2.75+1.25-1.5 = 13.5 vs disguise 13+3.25+2.5+2+3.5+1.5+1 = 26.75 (#3 Hoshishiro Shuhei) -> -13.25: single block (#3 Yokomiya Ukyo), well formed [time-lag].
+   attack       #9 Kuwasato Ryota swings (high-right, 1 up): 12+3.5+2+1.75 = 19.25.
+   block        #3 Yokomiya Ukyo blocks: 19+2.5-1-0.5+1.5 = 21.5 vs 19.25 -> attack margin -2.25: deflected off the block.
+   dig          #11 Akioka Isamu digs: 12+1.25-0.25 = 13 vs heat 18.25 -> attack margin +5.25: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 4-3  [2 net crossings, 5 contacts]
+
+[4-3] rally 8 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats at #10 Kuwagaki Isao: 20+2.5+2 = 24.5.
+   receive      #10 Kuwagaki Isao receives: 19+4+1-0.75 = 23.25 vs 24.5 -> serve margin +1.25: good pass (+).
+   set          #6 Amagawa Toma sets C to #11 Akioka Isamu (10 routes, 4 threats live): 20+3.5 = 23.5 vs DC 14.5 -> +9: ok set.
+   block_read   #13 Tachigawa Isao reads: 14+3.25+1.25+2.5 = 21 vs disguise 6+3.5+5+2+1.75+1+3.5 = 22.75 (#6 Amagawa Toma) -> -1.75: double block (#13 Tachigawa Isao, #9 Kuwasato Ryota), closing late [time-lag].
+   attack       #11 Akioka Isamu cuts the angle (C, 2 up): 6+3.5+0.25+0.5+1.75 = 12 - hit into the net.
+   => point Tsukikage Academy (attack_error), 4-4  [2 net crossings, 4 contacts]
+
+[4-4] rally 9 - Tsukikage Academy serving
+   serve        #2 Sugezuka Minato jump-floats at #10 Kuwagaki Isao: 20+2.5+2 = 24.5.
+   receive      #10 Kuwagaki Isao receives: 16+4+1-0.75 = 20.25 vs 24.5 -> serve margin +4.25: medium pass (!).
+   set          #6 Amagawa Toma sets go to #3 Yokomiya Ukyo (6 routes, 3 threats live): 20+3.5 = 23.5 vs DC 12.5 -> +11: perfect set.
+   block_read   #13 Tachigawa Isao reads: 13+3.25+1.25+1.25-1.5-3.75 = 13.5 vs disguise 19+3.5+2.5+2+3.5+1+1.5+1 = 34 (#6 Amagawa Toma) -> -20.5: nobody up [time-lag].
+   attack       #3 Yokomiya Ukyo swings (go, 0 up): 12+3+2+0.25 = 17.25.
+   dig          #3 Hoshishiro Shuhei digs: 15+2.5 = 17.5 vs heat 23 -> attack margin +5.5: KILL for #3 Yokomiya Ukyo.
+   => point Your School (kill), 5-4  [2 net crossings, 4 contacts]
+
+[5-4] rally 10 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #1 Utanuma Minato jump-serves: 5+3+3.5+0.5 = 12 - serve error.
+   => point Tsukikage Academy (serve_error), 5-5  [0 net crossings, 1 contacts]
+
+[5-5] rally 11 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #9 Kuwasato Ryota to serve.
+   serve        #9 Kuwasato Ryota floats at #1 Utanuma Minato: 18+2.25 = 20.25.
+   receive      #1 Utanuma Minato receives: 17+2-0.75 = 18.25 vs 20.25 -> serve margin +2: medium pass (!).
+   set          #6 Amagawa Toma sets bic to #2 Tsujigawa Jiro (9 routes, 4 threats live): 9+3.5 = 12.5 vs DC 15.5 -> -3: poor set.
+   block_read   #13 Tachigawa Isao reads: 15+3.25+1.25+2.5 = 22 vs disguise 6+3.5+5+2+1.75+1+3.5-3.5 = 19.25 (#6 Amagawa Toma) -> +2.75: double block (#13 Tachigawa Isao, #3 Hoshishiro Shuhei), well formed [time-lag].
+   attack       #2 Tsujigawa Jiro swings (bic, 2 up): 18+3.25-4+0.5-0.5 = 17.25.
+   block        #13 Tachigawa Isao +1 block: 17+3.75-1+1-4+2.5+1.5 = 20.75 vs 17.25 -> attack margin -3.5: soft touch, slowed down for the defence.
+   dig          #1 Amazawa Riku digs: 19+2.25+2 = 23.25 vs heat 13.25 -> attack margin -10: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets high-outside to #1 Amazawa Riku (3 routes, 3 threats live): 14+3.5 = 17.5 vs DC 11 -> +6.5: ok set.
+   block_read   #11 Akioka Isamu reads: 15+2.75+1.25-1.5 = 17.5 vs disguise 13+3.25+2.5+1.5 = 20.25 (#3 Hoshishiro Shuhei) -> -2.75: double block (#6 Amagawa Toma, #11 Akioka Isamu), well formed.
+   attack       #1 Amazawa Riku cuts the angle (high-outside, 2 up): 10+3-0.5+1.25+2.5 = 16.25.
+   block        #11 Akioka Isamu +1 block: 12+3.5-1+1+1.5 = 17 vs 16.25 -> attack margin -0.75: deflected off the block.
+   dig          #1 Utanuma Minato digs: 20+2.5+2 = 24.5 vs heat 11 -> attack margin -13.5: dug, good (+).
+   set          #6 Amagawa Toma sets C to #11 Akioka Isamu (9 routes, 4 threats live): 18+3.5 = 21.5 vs DC 14.5 -> +7: ok set.
+   block_read   #13 Tachigawa Isao reads: 16+3.25+1.25+2.5 = 23 vs disguise 16+3.5+5+2+1.75+1+3.5 = 32.75 (#6 Amagawa Toma) -> -9.75: single block (#13 Tachigawa Isao), well formed [time-lag].
+   attack       #11 Akioka Isamu cuts the angle (C, 1 up): 6+3.5+0.25+0.5+1.75 = 12.
+   block        #13 Tachigawa Isao blocks: 19+3.75-1-0.5-4+2.5+1.5 = 21.25 vs 12 -> attack margin -9.25: STUFFED.
+   cover        #10 Kuwagaki Isao cannot cover: 18+3.75+1.5+0.5 = 23.75 vs DC 25.75 -> -2. Point Tsukikage Academy.
+   => point Tsukikage Academy (stuff_block), 5-6  [4 net crossings, 13 contacts]
+
+[5-6] rally 12 - Tsukikage Academy serving
+   serve        #9 Kuwasato Ryota floats at #2 Tsujigawa Jiro: 20+2.25 = 22.25.
+   receive      #2 Tsujigawa Jiro receives: 5+2.75+1-0.75 = 8 vs 22.25 -> serve margin +14.25: clean ace.
+   => point Tsukikage Academy (ace), 5-7  [1 net crossings, 2 contacts]
+
+[5-7] rally 13 - Tsukikage Academy serving
+   serve        #9 Kuwasato Ryota floats at #2 Tsujigawa Jiro: 20+2.25 = 22.25.
+   receive      #2 Tsujigawa Jiro receives: 12+2.75+1-0.75 = 15 vs 22.25 -> serve margin +7.25: poor pass (-).
+   set          #6 Amagawa Toma sets high-outside to #3 Yokomiya Ukyo (1 routes, 1 threats live): 5+3.5 = 8.5 vs DC 11 -> -2.5: poor set.
+   block_read   #13 Tachigawa Isao reads: 20+3.25+1.25-1.5-3.75 = 19.25 vs disguise 9+3.5-4+1-3.5 = 6 (#6 Amagawa Toma) -> +13.25: triple block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao, #1 Amazawa Riku), well formed.
+   attack       #3 Yokomiya Ukyo swings for the hands (high-outside, 3 up): 20+3-4+0.5+0.5 = 20.
+   block        #13 Tachigawa Isao +2 block: 15+3.75-1+4+1.5 = 23.25 vs 20 -> attack margin -3.25: tooled off the hands and out - point Your School.
+   => point Your School (kill), 6-7  [2 net crossings, 5 contacts]
+
+[6-7] rally 14 - Your School serving
+   rotation     Your School side out and rotate; #3 Yokomiya Ukyo to serve.
+   serve        #3 Yokomiya Ukyo jump-serves at #8 Umezawa Shuhei: 20+3+3.75+0.25 = 27.
+   receive      #8 Umezawa Shuhei receives: 16+3.25 = 19.25 vs 27 -> serve margin +7.75: poor pass (-), far off the net.
+   set          #13 Tachigawa Isao emergency-sets high-outside to #1 Amazawa Riku (1 routes, 1 threats live): 15+2.25 = 17.25 vs DC 11 -> +6.25: ok set.
+   block_read   #11 Akioka Isamu reads: 19+2.75+1.25-1.5 = 21.5 vs disguise 9+2.63-4 = 7.63 (#13 Tachigawa Isao) -> +13.87: triple block (#6 Amagawa Toma, #11 Akioka Isamu, #2 Tsujigawa Jiro), well formed.
+   attack       #1 Amazawa Riku cuts the angle (high-outside, 3 up): 20+3+1.25+2.5 = 26.75.
+   block        #11 Akioka Isamu +2 block: 16+3.5-1+4+1.5 = 24 vs 26.75 -> attack margin +2.75: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 11+3.75+0.25+0.5+3.25 = 18.75 vs heat 23.75 -> attack margin +5: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 6-8  [2 net crossings, 5 contacts]
+
+[6-8] rally 15 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #1 Amazawa Riku to serve.
+   serve        #1 Amazawa Riku jump-floats at #3 Yokomiya Ukyo: 19+2.75+2.5 = 24.25.
+   receive      #3 Yokomiya Ukyo receives: 20+3+1-0.75 = 23.25 vs 24.25 -> serve margin +1: good pass (+).
+   set          #6 Amagawa Toma has 8 routes live (4 threats) and goes for the dump on two.
+   block_read   #13 Tachigawa Isao reads: 7+3.25+1.25+2.5 = 14 vs disguise 14+3.5+5+2+1.75+1+3.5 = 30.75 (#6 Amagawa Toma) -> -16.75: single block (#13 Tachigawa Isao), closing late [time-lag].
+   attack       #6 Amagawa Toma dumps (dump, 1 up): 10+3.5+1 = 14.5.
+   block        #13 Tachigawa Isao blocks: 12+3.75-1-0.5-4+2.5-2.5 = 10.25 vs 14.5 -> attack margin +4.25: deflected off the block.
+   dig          #9 Kuwasato Ryota digs: 17+2-0.25 = 18.75 vs heat 10.5 -> attack margin -8.25: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets go to #7 Amano Yahiko (3 routes, 2 threats live): 18+3.5 = 21.5 vs DC 12.5 -> +9: ok set.
+   block_read   #11 Akioka Isamu reads: 13+2.75+1.25+0.75-1.5 = 16.25 vs disguise 6+3.25-1+0.75+3.5+1.5+1.5 = 15.5 (#3 Hoshishiro Shuhei) -> +0.75: double block (#6 Amagawa Toma, #11 Akioka Isamu), well formed [time-lag].
+   attack       #7 Amano Yahiko swings for the hands (go, 2 up): 15+3.75+0.25+1.75+0.25 = 21.
+   block        #11 Akioka Isamu +1 block: 8+3.5-1+1-1.5+1.5 = 11.5 vs 21 -> attack margin +9.5: clean past the block.
+   dig          #3 Yokomiya Ukyo digs: 14+2.75+2 = 18.75 vs heat 19.25 -> attack margin +0.5: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 6-9  [3 net crossings, 8 contacts]
+
+[6-9] rally 16 - Tsukikage Academy serving
+   serve        #1 Amazawa Riku jump-floats at #3 Yokomiya Ukyo: 19+2.75+2.5 = 24.25.
+   receive      #3 Yokomiya Ukyo receives: 15+3+1-0.75 = 18.25 vs 24.25 -> serve margin +6: poor pass (-).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (1 routes, 1 threats live): 8+3.5 = 11.5 vs DC 11 -> +0.5: ok set.
+   block_read   #13 Tachigawa Isao reads: 8+3.25+1.25-1.5-3.75 = 7.25 vs disguise 3+3.5-4+1 = 3.5 (#6 Amagawa Toma) -> +3.75: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), well formed.
+   attack       #2 Tsujigawa Jiro swings for the hands (high-outside, 2 up): 13+3.25+0.5+1.25+0.25 = 18.25.
+   block        #13 Tachigawa Isao +1 block: 5+3.75-1+1+1.5 = 10.25 vs 18.25 -> attack margin +8: clean past the block.
+   dig          #1 Amazawa Riku digs: 12+2.25+2 = 16.25 vs heat 15.75 -> attack margin -0.5: KILL for #2 Tsujigawa Jiro.
+   => point Your School (kill), 7-9  [2 net crossings, 4 contacts]
+
+[7-9] rally 17 - Your School serving
+   rotation     Your School side out and rotate; #11 Akioka Isamu to serve.
+   libero_swap  Your School: #5 Yokozuka Mitsuru returns for libero #10 Kuwagaki Isao.
+   serve        #11 Akioka Isamu jump-floats at #1 Amazawa Riku: 18+2.5+2 = 22.5.
+   receive      #1 Amazawa Riku receives: 13+2.75+1 = 16.75 vs 22.5 -> serve margin +5.75: poor pass (-).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (1 routes, 1 threats live): 19+3.5 = 22.5 vs DC 11 -> +11.5: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 19+3+1.25-1.5 = 21.75 vs disguise 13+3.25-4+1.5+1 = 14.75 (#3 Hoshishiro Shuhei) -> +7: triple block (#6 Amagawa Toma, #5 Yokozuka Mitsuru, #2 Tsujigawa Jiro), closing late.
+   attack       #7 Amano Yahiko swings (high-outside, 3 up): 13+3.75+2+0.5+1.75+1 = 22.
+   block        #5 Yokozuka Mitsuru +2 block: 2+4-1+4-2.5 = 6.5 vs 22 -> attack margin +15.5: clean past the block.
+   dig          #3 Yokomiya Ukyo digs: 13+2.75+3.25 = 19 vs heat 22.5 -> attack margin +3.5: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 7-10  [2 net crossings, 4 contacts]
+
+[7-10] rally 18 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #13 Tachigawa Isao to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   libero_swap  Tsukikage Academy: #2 Sugezuka Minato returns for libero #8 Umezawa Shuhei.
+   serve        #13 Tachigawa Isao floats at #3 Yokomiya Ukyo: 11+2.75 = 13.75.
+   receive      #3 Yokomiya Ukyo receives: 17+3+1-0.75 = 20.25 vs 13.75 -> serve margin -6.5: perfect pass (#).
+   set          #6 Amagawa Toma sets C to #5 Yokozuka Mitsuru (9 routes, 4 threats live): 10+3.5 = 13.5 vs DC 10.5 -> +3: ok set.
+   block_read   #2 Sugezuka Minato reads: 11+2.63+3.5+2.5 = 19.63 vs disguise 7+3.5+5+2+3.5+1+3.5 = 25.5 (#6 Amagawa Toma) -> -5.87: double block (#2 Sugezuka Minato, #3 Hoshishiro Shuhei), closing late [time-lag].
+   attack       #5 Yokozuka Mitsuru swings (C, 2 up): 8+3.5+0.5+0.25+1 = 13.25 - hit into the net.
+   => point Tsukikage Academy (attack_error), 7-11  [2 net crossings, 4 contacts]
+
+[7-11] rally 19 - Tsukikage Academy serving
+   serve        #13 Tachigawa Isao floats at #2 Tsujigawa Jiro: 19+2.75 = 21.75.
+   receive      #2 Tsujigawa Jiro receives: 11+2.75+1-0.75 = 14 vs 21.75 -> serve margin +7.75: poor pass (-), far off the net.
+   set          #10 Kuwagaki Isao emergency-sets high-outside to #2 Tsujigawa Jiro (1 routes, 1 threats live): 16+2.75 = 18.75 vs DC 11 -> +7.75: ok set.
+   block_read   #2 Sugezuka Minato reads: 20+2.63+3.5-1.5-3.75 = 20.88 vs disguise 10+2.75-4 = 8.75 (#10 Kuwagaki Isao) -> +12.13: triple block (#3 Hoshishiro Shuhei, #2 Sugezuka Minato, #7 Amano Yahiko), well formed.
+   attack       #2 Tsujigawa Jiro cuts the angle (high-outside, 3 up): 18+3.25+0.5-0.5+1.25+2.25 = 24.75.
+   block        #2 Sugezuka Minato +2 block: 20+3.25-1+4+1.5 = 27.75 vs 24.75 -> attack margin -3: soft touch, slowed down for the defence.
+   dig          #13 Tachigawa Isao digs: 14+1.75+0.25+3.25 = 19.25 vs heat 17.25 -> attack margin -2: dug, poor (-), far off the net.
+   freeball     Tsukikage Academy: no attacker available; free ball to Your School.
+   set          #6 Amagawa Toma sets go to #2 Tsujigawa Jiro (11 routes, 5 threats live): 15+3.5 = 18.5 vs DC 8.5 -> +10: ok set.
+   block_read   #2 Sugezuka Minato reads: 13+2.63+3.5+1.25-1.5-3.75 = 15.13 vs disguise 14+3.5+6.5+2+3.5+1+1.5 = 32 (#6 Amagawa Toma) -> -16.87: double block (#3 Hoshishiro Shuhei, #2 Sugezuka Minato), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro cuts the angle (go, 2 up): 19+3.25+0.25+1+2.25 = 25.75.
+   block        #2 Sugezuka Minato +1 block: 19+3.25-1+1-1.5-2.5 = 18.25 vs 25.75 -> attack margin +7.5: clean past the block.
+   dig          #1 Amazawa Riku digs: 5+2.25+2 = 9.25 vs heat 26.75 -> attack margin +17.5: KILL for #2 Tsujigawa Jiro.
+   => point Your School (kill), 8-11  [4 net crossings, 10 contacts]
+
+[8-11] rally 20 - Your School serving
+   rotation     Your School side out and rotate; #6 Amagawa Toma to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #6 Amagawa Toma jump-floats at #7 Amano Yahiko: 8+2.75+2.25 = 13.
+   receive      #7 Amano Yahiko receives: 19+2.75+1 = 22.75 vs 13 -> serve margin -9.75: perfect pass (#).
+   set          #3 Hoshishiro Shuhei has 9 routes live (5 threats) and goes for the dump on two.
+   block_read   #5 Yokozuka Mitsuru reads: 20+3+1.25+1.5 = 25.75 vs disguise 17+3.25+6.5+2+3.5+1.5+3.5 = 37.25 (#3 Hoshishiro Shuhei) -> -11.5: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #3 Hoshishiro Shuhei dumps (dump, 1 up): 18+3.5+1 = 22.5.
+   block        #5 Yokozuka Mitsuru blocks: 14+4-1-0.5-4+1.5+1.5 = 15.5 vs 22.5 -> attack margin +7: clean past the block.
+   dig          #3 Yokomiya Ukyo digs: 16+2.75-0.25 = 18.5 vs heat 20 -> attack margin +1.5: KILL for #3 Hoshishiro Shuhei.
+   => point Tsukikage Academy (kill), 8-12  [2 net crossings, 4 contacts]
+
+[8-12] rally 21 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #3 Hoshishiro Shuhei to serve.
+   serve        #3 Hoshishiro Shuhei jump-floats at #10 Kuwagaki Isao: 13+2.75+2.25 = 18.
+   receive      #10 Kuwagaki Isao receives: 14+4+1-0.75 = 18.25 vs 18 -> serve margin -0.25: good pass (+).
+   set          #6 Amagawa Toma sets A to #5 Yokozuka Mitsuru (11 routes, 4 threats live): 18+3.5 = 21.5 vs DC 13.5 -> +8: ok set.
+   block_read   #2 Sugezuka Minato reads: 12+2.63+3.5+2.5 = 20.63 vs disguise 10+3.5+5+2+1.75+1+3.5 = 26.75 (#6 Amagawa Toma) -> -6.12: double block (#2 Sugezuka Minato, #9 Kuwasato Ryota), closing late [time-lag].
+   attack       #5 Yokozuka Mitsuru swings (A, 2 up): 12+3.5+0.5+0.25+1 = 17.25.
+   block        #2 Sugezuka Minato +1 block: 17+3.25-1+1-4+2.5-2.5 = 16.25 vs 17.25 -> attack margin +1: deflected off the block.
+   dig          #8 Umezawa Shuhei digs: 11+4+0.25+0.75+0.75+2 = 18.75 vs heat 18.25 -> attack margin -0.5: KILL for #5 Yokozuka Mitsuru.
+   => point Your School (kill), 9-12  [2 net crossings, 5 contacts]
+
+[9-12] rally 22 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 13+3+3.75 = 19.75.
+   receive      #7 Amano Yahiko receives: 19+2.75 = 21.75 vs 19.75 -> serve margin -2: good pass (+).
+   set          #3 Hoshishiro Shuhei sets bic to #1 Amazawa Riku (9 routes, 4 threats live): 20+3.5 = 23.5 vs DC 14.5 -> +9: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 9+3+1.25+1.5 = 14.75 vs disguise 3+3.25+5+2+1.75+1.5+3.5 = 20 (#3 Hoshishiro Shuhei) -> -5.25: double block (#5 Yokozuka Mitsuru, #1 Utanuma Minato), closing late [time-lag].
+   attack       #1 Amazawa Riku swings for the hands (bic, 2 up): 17+3+0.25+0.5 = 20.75.
+   block        #5 Yokozuka Mitsuru +1 block: 16+4-1+1-4+1.5-2.5 = 15 vs 20.75 -> attack margin +5.75: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 7+3.75+0.25+0.5+2 = 13.5 vs heat 20.25 -> attack margin +6.75: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 9-13  [2 net crossings, 4 contacts]
+
+[9-13] rally 23 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #10 Kuwagaki Isao: 18+2.5+2 = 22.5.
+   receive      #10 Kuwagaki Isao receives: 10+4+1-0.75 = 14.25 vs 22.5 -> serve margin +8.25: poor pass (-), far off the net.
+   set          #3 Yokomiya Ukyo emergency-sets high-right to #1 Utanuma Minato (1 routes, 1 threats live): 12+2.25 = 14.25 vs DC 12 -> +2.25: ok set.
+   block_read   #2 Sugezuka Minato reads: 20+2.63+3.5-1.5-3.75 = 20.88 vs disguise 15+2.63-4 = 13.63 (#3 Yokomiya Ukyo) -> +7.25: triple block (#1 Amazawa Riku, #2 Sugezuka Minato, #9 Kuwasato Ryota), closing late.
+   attack       #1 Utanuma Minato swings (high-right, 3 up): 6+3.5+0.75+0.25+1.25+2 = 13.75 - hit into the net.
+   => point Tsukikage Academy (attack_error), 9-14  [2 net crossings, 4 contacts]
+
+[9-14] rally 24 - Tsukikage Academy serving
+   serve        #7 Amano Yahiko jump-floats at #10 Kuwagaki Isao: 20+2.5+2 = 24.5.
+   receive      #10 Kuwagaki Isao receives: 13+4+1-0.75 = 17.25 vs 24.5 -> serve margin +7.25: poor pass (-).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 15+3.5 = 18.5 vs DC 12 -> +6.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 9+2.63+3.5-1.5-3.75 = 9.88 vs disguise 18+3.5-4+1 = 18.5 (#6 Amagawa Toma) -> -8.62: double block (#1 Amazawa Riku, #2 Sugezuka Minato), closing late.
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 15+3.5+0.75+0.25+1.25+2 = 22.75.
+   block        #2 Sugezuka Minato +1 block: 20+3.25-1+1-2.5 = 20.75 vs 22.75 -> attack margin +2: deflected off the block.
+   dig          #3 Hoshishiro Shuhei digs: 6+2.5+2 = 10.5 vs heat 21.75 -> attack margin +11.25: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 10-14  [2 net crossings, 5 contacts]
+
+[10-14] rally 25 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   serve        #5 Yokozuka Mitsuru jump-floats at #8 Umezawa Shuhei: 14+2.75+2 = 18.75.
+   receive      #8 Umezawa Shuhei receives: 20+3.25+1 = 24.25 vs 18.75 -> serve margin -5.5: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets bic to #7 Amano Yahiko (11 routes, 4 threats live): 14+3.5 = 17.5 vs DC 10.5 -> +7: ok set.
+   block_read   #11 Akioka Isamu reads: 17+2.75+1.25+1.5 = 22.5 vs disguise 18+3.25+5+2+3.5+1.5+3.5 = 36.75 (#3 Hoshishiro Shuhei) -> -14.25: single block (#11 Akioka Isamu), closing late [time-lag].
+   attack       #7 Amano Yahiko swings for the hands (bic, 1 up): 11+3.75+1+0.25 = 16.
+   block        #11 Akioka Isamu blocks: 16+3.5-1-0.5-4+1.5-2.5 = 13 vs 16 -> attack margin +3: tooled off the hands and out - point Tsukikage Academy.
+   => point Tsukikage Academy (kill), 10-15  [2 net crossings, 5 contacts]
+
+[10-15] rally 26 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats at #10 Kuwagaki Isao: 17+2.5+2 = 21.5.
+   receive      #10 Kuwagaki Isao receives: 11+4+1-0.75 = 15.25 vs 21.5 -> serve margin +6.25: poor pass (-).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 18+3.5 = 21.5 vs DC 12 -> +9.5: ok set.
+   block_read   #13 Tachigawa Isao reads: 7+3.25+1.25-1.5-3.75 = 6.25 vs disguise 18+3.5-4+1 = 18.5 (#6 Amagawa Toma) -> -12.25: single block (#1 Amazawa Riku), well formed.
+   attack       #1 Utanuma Minato swings for the hands (high-right, 1 up): 20+3.5+0.75+0.25+1.25-0.75 = 25.
+   block        #1 Amazawa Riku blocks: 19+2-1-0.5+1.5 = 21 vs 25 -> attack margin +4: tooled off the hands and out - point Your School.
+   => point Your School (kill), 11-15  [2 net crossings, 5 contacts]
+
+[11-15] rally 27 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #1 Utanuma Minato jump-serves at #1 Amazawa Riku: 18+3+3.5+0.5 = 25.
+   receive      #1 Amazawa Riku receives: 15+2.75 = 17.75 vs 25 -> serve margin +7.25: poor pass (-).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (2 routes, 1 threats live): 8+3.5 = 11.5 vs DC 12 -> -0.5: poor set.
+   block_read   #11 Akioka Isamu reads: 11+2.75+1.25-1.5 = 13.5 vs disguise 8+3.25-4+1.5-3.5 = 5.25 (#3 Hoshishiro Shuhei) -> +8.25: triple block (#3 Yokomiya Ukyo, #11 Akioka Isamu, #6 Amagawa Toma), closing late.
+   attack       #9 Kuwasato Ryota swings (high-right, 3 up): 11+3.5-4+0.5+1.75+1 = 13.75.
+   block        #11 Akioka Isamu +2 block: 14+3.5-1+4-2.5 = 18 vs 13.75 -> attack margin -4.25: soft touch, slowed down for the defence.
+   dig          #10 Kuwagaki Isao digs: 17+3.75+0.25+0.5+3.25 = 24.75 vs heat 8.25 -> attack margin -16.5: dug, perfect (#).
+   set          #6 Amagawa Toma sets D to #1 Utanuma Minato (10 routes, 5 threats live): 20+3.5 = 23.5 vs DC 8.5 -> +15: perfect set.
+   block_read   #13 Tachigawa Isao reads: 17+3.25+1.25+1.25 = 22.75 vs disguise 20+3.5+6.5+2+3.5+1+1.5+1 = 39 (#6 Amagawa Toma) -> -16.25: double block (#1 Amazawa Riku, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #1 Utanuma Minato swings (D, 2 up): 12+3.5+2+0.25+1.25+2 = 21.
+   block        #13 Tachigawa Isao +1 block: 15+3.75-1+1-1.5-2.5 = 14.75 vs 21 -> attack margin +6.25: clean past the block.
+   dig          #8 Umezawa Shuhei digs: 14+4+0.25+0.75+0.75+2 = 21.75 vs heat 21.75 -> attack margin +0: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 12-15  [3 net crossings, 8 contacts]
+
+[12-15] rally 28 - Your School serving
+   serve        #1 Utanuma Minato jump-serves at #8 Umezawa Shuhei: 17+3+3.5+0.5 = 24.
+   receive      #8 Umezawa Shuhei receives: 20+3.25 = 23.25 vs 24 -> serve margin +0.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets B to #13 Tachigawa Isao (10 routes, 4 threats live): 12+3.5 = 15.5 vs DC 11.5 -> +4: ok set.
+   block_read   #11 Akioka Isamu reads: 10+2.75+1.25+1.5 = 15.5 vs disguise 9+3.25+5+2+3.5+1.5+3.5 = 27.75 (#3 Hoshishiro Shuhei) -> -12.25: single block (#11 Akioka Isamu) [time-lag].
+   attack       #13 Tachigawa Isao cuts the angle (B, 1 up): 16+3.5+0.25+1+1.5 = 22.25.
+   block        #11 Akioka Isamu blocks: 16+3.5-1-0.5-4+1.5 = 15.5 vs 22.25 -> attack margin +6.75: clean past the block.
+   dig          #2 Tsujigawa Jiro digs: 19+2.5-0.25-0.25 = 21 vs heat 23 -> attack margin +2: KILL for #13 Tachigawa Isao.
+   => point Tsukikage Academy (kill), 12-16  [2 net crossings, 4 contacts]
+
+[12-16] rally 29 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #9 Kuwasato Ryota to serve.
+   serve        #9 Kuwasato Ryota floats at #3 Yokomiya Ukyo: 19+2.25 = 21.25.
+   receive      #3 Yokomiya Ukyo receives: 12+3+1-0.75 = 15.25 vs 21.25 -> serve margin +6: poor pass (-).
+   set          #6 Amagawa Toma sets high-outside to #3 Yokomiya Ukyo (1 routes, 1 threats live): 14+3.5 = 17.5 vs DC 11 -> +6.5: ok set.
+   block_read   #13 Tachigawa Isao reads: 14+3.25+1.25-1.5-3.75 = 13.25 vs disguise 14+3.5-4+1 = 14.5 (#6 Amagawa Toma) -> -1.25: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), well formed.
+   attack       #3 Yokomiya Ukyo swings (high-outside, 2 up): 19+3-0.5+0.5 = 22.
+   block        #13 Tachigawa Isao +1 block: 20+3.75-1+1+1.5 = 25.25 vs 22 -> attack margin -3.25: soft touch, slowed down for the defence.
+   dig          #7 Amano Yahiko digs: 19+2.5+2 = 23.5 vs heat 16.25 -> attack margin -7.25: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets go to #1 Amazawa Riku (4 routes, 2 threats live): 17+3.5 = 20.5 vs DC 12.5 -> +8: ok set.
+   block_read   #11 Akioka Isamu reads: 10+2.75+1.25+0.75-1.5 = 13.25 vs disguise 11+3.25-1+1.5+1.5+1.5 = 17.75 (#3 Hoshishiro Shuhei) -> -4.5: double block (#6 Amagawa Toma, #11 Akioka Isamu), closing late.
+   attack       #1 Amazawa Riku cuts the angle (go, 2 up): 12+3+0.25+1.25+2.5 = 19.
+   block        #11 Akioka Isamu +1 block: 16+3.5-1+1-1.5-2.5 = 15.5 vs 19 -> attack margin +3.5: deflected off the block.
+   dig          #1 Utanuma Minato digs: 12+2.5+2 = 16.5 vs heat 16.25 -> attack margin -0.25: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 12-17  [3 net crossings, 9 contacts]
+
+[12-17] rally 30 - Tsukikage Academy serving
+   serve        #9 Kuwasato Ryota floats at #3 Yokomiya Ukyo: 15+2.25 = 17.25.
+   receive      #3 Yokomiya Ukyo receives: 13+3+1-0.75 = 16.25 vs 17.25 -> serve margin +1: good pass (+).
+   set          #6 Amagawa Toma sets D to #1 Utanuma Minato (8 routes, 5 threats live): 16+3.5 = 19.5 vs DC 10 -> +9.5: ok set.
+   block_read   #13 Tachigawa Isao reads: 17+3.25+1.25+1.25 = 22.75 vs disguise 16+3.5+6.5+2+1.75+1+1.5 = 32.25 (#6 Amagawa Toma) -> -9.5: double block (#1 Amazawa Riku, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #1 Utanuma Minato cuts the angle (D, 2 up): 20+3.5+0.25+1.25+2.25 = 27.25.
+   block        #13 Tachigawa Isao +1 block: 19+3.75-1+1-1.5-2.5+1.5 = 20.25 vs 27.25 -> attack margin +7: clean past the block.
+   dig          #9 Kuwasato Ryota digs: 13+2+2 = 17 vs heat 28.75 -> attack margin +11.75: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 13-17  [2 net crossings, 4 contacts]
+
+[13-17] rally 31 - Your School serving
+   rotation     Your School side out and rotate; #3 Yokomiya Ukyo to serve.
+   serve        #3 Yokomiya Ukyo jump-serves at #1 Amazawa Riku: 12+3+3.75+0.25 = 19.
+   receive      #1 Amazawa Riku receives: 19+2.75 = 21.75 vs 19 -> serve margin -2.75: good pass (+).
+   set          #3 Hoshishiro Shuhei sets B to #13 Tachigawa Isao (8 routes, 5 threats live): 19+3.5 = 22.5 vs DC 11.5 -> +11: perfect set.
+   block_read   #11 Akioka Isamu reads: 2+2.75+1.25+1.5 = 7.5 vs disguise 16+3.25+6.5+2+3.5+1.5+3.5+1 = 37.25 (#3 Hoshishiro Shuhei) -> -29.75: nobody up [time-lag].
+   attack       #13 Tachigawa Isao swings (B, 0 up): 11+3.5+2+0.25 = 16.75.
+   dig          #1 Utanuma Minato digs: 12+2.5 = 14.5 vs heat 22 -> attack margin +7.5: KILL for #13 Tachigawa Isao.
+   => point Tsukikage Academy (kill), 13-18  [2 net crossings, 4 contacts]
+
+[13-18] rally 32 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #1 Amazawa Riku to serve.
+   serve        #1 Amazawa Riku jump-floats at #3 Yokomiya Ukyo: 16+2.75+2.5 = 21.25.
+   receive      #3 Yokomiya Ukyo receives: 14+3+1-0.75 = 17.25 vs 21.25 -> serve margin +4: medium pass (!).
+   set          #6 Amagawa Toma sets D to #1 Utanuma Minato (4 routes, 2 threats live): 16+3.5 = 19.5 vs DC 12.5 -> +7: ok set.
+   block_read   #13 Tachigawa Isao reads: 8+3.25+1.25 = 12.5 vs disguise 9+3.5-1+1.5+1 = 14 (#6 Amagawa Toma) -> -1.5: double block (#7 Amano Yahiko, #13 Tachigawa Isao), well formed.
+   attack       #1 Utanuma Minato swings for the hands (D, 2 up): 16+3.5+0.25+0.75-0.75 = 19.75.
+   block        #13 Tachigawa Isao +1 block: 11+3.75-1+1+1.5 = 16.25 vs 19.75 -> attack margin +3.5: tooled off the hands and out - point Your School.
+   => point Your School (kill), 14-18  [2 net crossings, 5 contacts]
+
+[14-18] rally 33 - Your School serving
+   rotation     Your School side out and rotate; #11 Akioka Isamu to serve.
+   libero_swap  Your School: #5 Yokozuka Mitsuru returns for libero #10 Kuwagaki Isao.
+   serve        #11 Akioka Isamu jump-floats at #7 Amano Yahiko: 12+2.5+2 = 16.5.
+   receive      #7 Amano Yahiko receives: 19+2.75+1 = 22.75 vs 16.5 -> serve margin -6.25: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets pipe to #1 Amazawa Riku (8 routes, 5 threats live): 10+3.5 = 13.5 vs DC 8.5 -> +5: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 8+3+1.25+0.75 = 13 vs disguise 20+3.25+6.5+2+3.5+1.5+1.5 = 38.25 (#3 Hoshishiro Shuhei) -> -25.25: nobody up [time-lag].
+   attack       #1 Amazawa Riku swings (pipe, 0 up): 19+3 = 22.
+   dig          #2 Tsujigawa Jiro digs: 8+2.5-0.25 = 10.25 vs heat 27.5 -> attack margin +17.25: KILL for #1 Amazawa Riku.
+   => point Tsukikage Academy (kill), 14-19  [2 net crossings, 4 contacts]
+
+[14-19] rally 34 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #13 Tachigawa Isao to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #11 Akioka Isamu.
+   libero_swap  Tsukikage Academy: #2 Sugezuka Minato returns for libero #8 Umezawa Shuhei.
+   serve        #13 Tachigawa Isao floats at #10 Kuwagaki Isao: 20+2.75 = 22.75.
+   receive      #10 Kuwagaki Isao receives: 14+4+1-0.75 = 18.25 vs 22.75 -> serve margin +4.5: medium pass (!).
+   set          #6 Amagawa Toma sets D to #1 Utanuma Minato (5 routes, 3 threats live): 5+3.5 = 8.5 vs DC 12.5 -> -4: poor set.
+   block_read   #2 Sugezuka Minato reads: 5+2.63+3.5 = 11.13 vs disguise 18+3.5+2.5+1.5+3.5+1-3.5 = 26.5 (#6 Amagawa Toma) -> -15.37: single block (#7 Amano Yahiko), well formed [time-lag].
+   attack       #1 Utanuma Minato swings (D, 1 up): 14+3.5-4+0.75+0.25+0.75 = 15.25.
+   block        #7 Amano Yahiko blocks: 10+2.25-1-0.5+1.5 = 12.25 vs 15.25 -> attack margin +3: deflected off the block.
+   dig          #13 Tachigawa Isao digs: 20+1.75+0.25-0.25 = 21.75 vs heat 14.25 -> attack margin -7.5: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets go to #7 Amano Yahiko (4 routes, 3 threats live): 18+3.5 = 21.5 vs DC 12.5 -> +9: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 20+3+1.25+0.75-1.5 = 23.5 vs disguise 20+3.25+2.5+0.75+3.5+1.5+1.5 = 33 (#3 Hoshishiro Shuhei) -> -9.5: single block (#6 Amagawa Toma), well formed [time-lag].
+   attack       #7 Amano Yahiko cuts the angle (go, 1 up): 13+3.75+0.25+1.75+1.75 = 20.5.
+   block        #6 Amagawa Toma blocks: 18+1.5-1-0.5-1.5+1.5 = 18 vs 20.5 -> attack margin +2.5: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 8+3.75+0.25+0.5-0.25 = 12.25 vs heat 18.25 -> attack margin +6: KILL for #7 Amano Yahiko.
+   => point Tsukikage Academy (kill), 14-20  [3 net crossings, 9 contacts]
+
+[14-20] rally 35 - Tsukikage Academy serving
+   serve        #13 Tachigawa Isao floats at #2 Tsujigawa Jiro: 11+2.75 = 13.75.
+   receive      #2 Tsujigawa Jiro receives: 7+2.75+1-0.75-0.25 = 9.75 vs 13.75 -> serve margin +4: medium pass (!).
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (3 routes, 3 threats live): 9+3.5 = 12.5 vs DC 11 -> +1.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 18+2.63+3.5-1.5-3.75 = 18.88 vs disguise 18+3.5+2.5+1 = 25 (#6 Amagawa Toma) -> -6.12: double block (#3 Hoshishiro Shuhei, #2 Sugezuka Minato), closing late.
+   attack       #2 Tsujigawa Jiro swings (high-outside, 2 up): 16+3.25-0.5+1.25-0.25 = 19.75.
+   block        #2 Sugezuka Minato +1 block: 18+3.25-1+1-2.5 = 18.75 vs 19.75 -> attack margin +1: deflected off the block.
+   dig          #9 Kuwasato Ryota digs: 15+2+2 = 19 vs heat 18.25 -> attack margin -0.75: dug straight back over - free ball for Your School.
+   set          #6 Amagawa Toma sets bic to #3 Yokomiya Ukyo (11 routes, 5 threats live): 17+3.5 = 20.5 vs DC 10.5 -> +10: ok set.
+   block_read   #2 Sugezuka Minato reads: 20+2.63+3.5+2.5 = 28.63 vs disguise 16+3.5+6.5+2+3.5+1+3.5 = 36 (#6 Amagawa Toma) -> -7.37: double block (#2 Sugezuka Minato, #3 Hoshishiro Shuhei), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo swings for the hands (bic, 2 up): 9+3-2+0.5 = 10.5.
+   block        #2 Sugezuka Minato +1 block: 10+3.25-1+1-4+2.5-2.5+1.5 = 10.75 vs 10.5 -> attack margin -0.25: tooled off the hands and out - point Your School.
+   => point Your School (kill), 15-20  [4 net crossings, 10 contacts]
+
+[15-20] rally 36 - Your School serving
+   rotation     Your School side out and rotate; #6 Amagawa Toma to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #13 Tachigawa Isao.
+   serve        #6 Amagawa Toma jump-floats at #8 Umezawa Shuhei: 18+2.75+2.25 = 23.
+   receive      #8 Umezawa Shuhei receives: 19+3.25+1 = 23.25 vs 23 -> serve margin -0.25: good pass (+).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (10 routes, 5 threats live): 18+3.5 = 21.5 vs DC 8.5 -> +13: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 15+3+1.25-1.5 = 17.75 vs disguise 20+3.25+6.5+2+1.75+1.5+1 = 36 (#3 Hoshishiro Shuhei) -> -18.25: single block (#1 Utanuma Minato), well formed [time-lag].
+   attack       #7 Amano Yahiko swings for the hands (high-outside, 1 up): 18+3.75+2+0.5+0.25-0.25 = 24.25.
+   block        #1 Utanuma Minato blocks: 19+2.75-1-0.5+1.5 = 21.75 vs 24.25 -> attack margin +2.5: tooled off the hands and out - point Tsukikage Academy.
+   => point Tsukikage Academy (kill), 15-21  [2 net crossings, 5 contacts]
+
+[15-21] rally 37 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #3 Hoshishiro Shuhei to serve.
+   serve        #3 Hoshishiro Shuhei jump-floats at #3 Yokomiya Ukyo: 14+2.75+2.25 = 19.
+   receive      #3 Yokomiya Ukyo receives: 15+3+1-0.75 = 18.25 vs 19 -> serve margin +0.75: good pass (+).
+   set          #6 Amagawa Toma sets go to #2 Tsujigawa Jiro (9 routes, 3 threats live): 16+3.5 = 19.5 vs DC 10 -> +9.5: ok set.
+   block_read   #2 Sugezuka Minato reads: 15+2.63+3.5+1.25-1.5-3.75 = 17.13 vs disguise 18+3.5+2.5+2+1.75+1+1.5 = 30.25 (#6 Amagawa Toma) -> -13.12: double block (#9 Kuwasato Ryota, #2 Sugezuka Minato), closing late [time-lag].
+   attack       #2 Tsujigawa Jiro swings for the hands (go, 2 up): 19+3.25+0.25-0.25+0.25-0.25 = 22.25.
+   block        #9 Kuwasato Ryota +1 block: 20+3.25-1+1-1.5-2.5+1.5 = 20.75 vs 22.25 -> attack margin +1.5: tooled off the hands and out - point Your School.
+   => point Your School (kill), 16-21  [2 net crossings, 5 contacts]
+
+[16-21] rally 38 - Your School serving
+   rotation     Your School side out and rotate; #2 Tsujigawa Jiro to serve.
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 19+3+3.75-0.25 = 25.5.
+   receive      #7 Amano Yahiko receives: 12+2.75-0.25 = 14.5 vs 25.5 -> serve margin +11: overpass (/), tight to the net.
+   attack       #5 Yokozuka Mitsuru swings (overpass, 0 up): 18+3.5+0.5+3.5 = 25.5.
+   dig          #1 Amazawa Riku digs: 19+2.25 = 21.25 vs heat 29 -> attack margin +7.75: KILL for #5 Yokozuka Mitsuru.
+   => point Your School (kill), 17-21  [3 net crossings, 3 contacts]
+
+[17-21] rally 39 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 10+3+3.75-0.25 = 16.5.
+   receive      #7 Amano Yahiko receives: 16+2.75-0.25 = 18.5 vs 16.5 -> serve margin -2: good pass (+).
+   set          #3 Hoshishiro Shuhei sets B to #2 Sugezuka Minato (9 routes, 4 threats live): 15+3.5 = 18.5 vs DC 14.5 -> +4: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 18+3+1.25+1.5 = 23.75 vs disguise 12+3.25+5+2+1.75+1.5+3.5 = 29 (#3 Hoshishiro Shuhei) -> -5.25: double block (#5 Yokozuka Mitsuru, #1 Utanuma Minato), closing late [time-lag].
+   attack       #2 Sugezuka Minato swings (B, 2 up): 10+2.25+0.5+1.5-0.25 = 14.
+   block        #5 Yokozuka Mitsuru +1 block: 18+4-1+1-4+1.5-2.5 = 17 vs 14 -> attack margin -3: soft touch, slowed down for the defence.
+   dig          #6 Amagawa Toma digs: 17+2.5+2 = 21.5 vs heat 9.75 -> attack margin -11.75: dug, medium (!).
+   set          #10 Kuwagaki Isao emergency-sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 8+2.75 = 10.75 vs DC 12 -> -1.25: poor set.
+   freeball     Your School: the set drifts off - only a free ball over; free ball to Tsukikage Academy.
+   set          #3 Hoshishiro Shuhei sets A to #2 Sugezuka Minato (10 routes, 4 threats live): 18+3.5 = 21.5 vs DC 9.5 -> +12: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 14+3+1.25+1.5 = 19.75 vs disguise 14+3.25+5+2+3.5+1.5+3.5+1 = 33.75 (#3 Hoshishiro Shuhei) -> -14: single block (#5 Yokozuka Mitsuru), closing late [time-lag].
+   attack       #2 Sugezuka Minato swings for the hands (A, 1 up): 4+2.25+2+0.5+1.5-0.75-0.25 = 9.25 - hit into the net.
+   => point Your School (attack_error), 18-21  [4 net crossings, 11 contacts]
+
+[18-21] rally 40 - Your School serving
+   serve        #2 Tsujigawa Jiro jump-serves at #1 Amazawa Riku: 14+3+3.75-0.25 = 20.5.
+   receive      #1 Amazawa Riku receives: 20+2.75+1+0.25 = 24 vs 20.5 -> serve margin -3.5: perfect pass (#).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (8 routes, 3 threats live): 20+3.5+0.25 = 23.75 vs DC 7 -> +16.75: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 12+3+1.25-1.5+0.25 = 15 vs disguise 10+3.25+2.5+2+3.5+1.5+1+0.25 = 24 (#3 Hoshishiro Shuhei) -> -9: double block (#1 Utanuma Minato, #5 Yokozuka Mitsuru), closing late [time-lag].
+   attack       #7 Amano Yahiko cuts the angle (high-outside, 2 up): 3+3.75+2+0.5+1.75-0.25+0.25 = 11 - hit out.
+   => point Your School (attack_error), 19-21  [2 net crossings, 4 contacts]
+
+[19-21] rally 41 - Your School serving
+   timeout      Tsukikage Academy call a timeout after a 3-point serving run (score 19-21).
+   serve        #2 Tsujigawa Jiro jump-serves at #7 Amano Yahiko: 19+3+3.75-1.5-0.25 = 24.
+   receive      #7 Amano Yahiko receives: 19+2.75-0.25+0.25 = 21.75 vs 24 -> serve margin +2.25: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets high-outside to #7 Amano Yahiko (4 routes, 3 threats live): 18+3.5+0.25 = 21.75 vs DC 11 -> +10.75: perfect set.
+   block_read   #5 Yokozuka Mitsuru reads: 6+3+1.25-1.5+0.25 = 9 vs disguise 19+3.25+2.5+0.75+3.5+1.5+1+0.25 = 31.75 (#3 Hoshishiro Shuhei) -> -22.75: single block (#1 Utanuma Minato), well formed [time-lag].
+   attack       #7 Amano Yahiko swings for the hands (high-outside, 1 up): 10+3.75+2-0.5+0.5+0.25-0.25+0.25 = 16.
+   block        #1 Utanuma Minato blocks: 12+2.75-1-0.5+1.5+0.5 = 15.25 vs 16 -> attack margin +0.75: tooled off the hands and out - point Tsukikage Academy.
+   => point Tsukikage Academy (kill), 19-22  [2 net crossings, 5 contacts]
+
+[19-22] rally 42 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #7 Amano Yahiko to serve.
+   serve        #7 Amano Yahiko jump-floats at #2 Tsujigawa Jiro: 13+2.5+2-0.25 = 17.25.
+   receive      #2 Tsujigawa Jiro receives: 20+2.75+1-0.75-0.25 = 22.75 vs 17.25 -> serve margin -5.5: perfect pass (#).
+   set          #6 Amagawa Toma sets C to #5 Yokozuka Mitsuru (9 routes, 3 threats live): 20+3.5+0.25 = 23.75 vs DC 10.5 -> +13.25: perfect set.
+   block_read   #2 Sugezuka Minato reads: 13+2.63+3.5+2.5-0.25 = 21.38 vs disguise 15+3.5+2.5+2+3.5+1+3.5+1+0.25 = 32.25 (#6 Amagawa Toma) -> -10.87: single block (#2 Sugezuka Minato), well formed [time-lag].
+   attack       #5 Yokozuka Mitsuru swings (C, 1 up): 13+3.5+2+0.5+0.25+0.25 = 19.5.
+   block        #2 Sugezuka Minato blocks: 6+3.25-1-0.5-4+2.5+1.5-0.25 = 7.5 vs 19.5 -> attack margin +12: clean past the block.
+   dig          #8 Umezawa Shuhei digs: 15+4+0.25+0.75+0.75-0.25 = 20.5 vs heat 22 -> attack margin +1.5: KILL for #5 Yokozuka Mitsuru.
+   => point Your School (kill), 20-22  [2 net crossings, 4 contacts]
+
+[20-22] rally 43 - Your School serving
+   rotation     Your School side out and rotate; #5 Yokozuka Mitsuru to serve.
+   libero_swap  Your School: #11 Akioka Isamu returns for libero #10 Kuwagaki Isao.
+   serve        #5 Yokozuka Mitsuru jump-floats at #7 Amano Yahiko: 12+2.75+2+0.25 = 17.
+   receive      #7 Amano Yahiko receives: 16+2.75+1-0.25 = 19.5 vs 17 -> serve margin -2.5: good pass (+).
+   set          #3 Hoshishiro Shuhei sets high-outside to #1 Amazawa Riku (9 routes, 3 threats live): 19+3.5 = 22.5 vs DC 8.5 -> +14: perfect set.
+   block_read   #11 Akioka Isamu reads: 19+2.75+1.25-1.5+0.25 = 21.75 vs disguise 14+3.25+2.5+2+1.75+1.5+1 = 26 (#3 Hoshishiro Shuhei) -> -4.25: double block (#1 Utanuma Minato, #11 Akioka Isamu) [time-lag].
+   attack       #1 Amazawa Riku swings (high-outside, 2 up): 11+3+2+1 = 17.
+   block        #11 Akioka Isamu +1 block: 19+3.5-1+1+0.25 = 22.75 vs 17 -> attack margin -5.75: soft touch, slowed down for the defence.
+   dig          #2 Tsujigawa Jiro digs: 16+2.5+2-0.25 = 20.25 vs heat 11 -> attack margin -9.25: dug, medium (!).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (5 routes, 2 threats live): 15+3.5+0.25 = 18.75 vs DC 12 -> +6.75: ok set.
+   block_read   #2 Sugezuka Minato reads: 13+2.63+3.5-1.5-3.75-0.25 = 13.63 vs disguise 9+3.5-1+2+3.5+1+0.25 = 18.25 (#6 Amagawa Toma) -> -4.62: double block (#1 Amazawa Riku, #2 Sugezuka Minato) [time-lag].
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 16+3.5+0.25+1.25+2+0.5 = 23.5.
+   block        #2 Sugezuka Minato +1 block: 8+3.25-1+1-0.25 = 11 vs 23.5 -> attack margin +12.5: clean past the block.
+   dig          #7 Amano Yahiko digs: 15+2.5+2-0.25 = 19.25 vs heat 21.75 -> attack margin +2.5: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 21-22  [3 net crossings, 8 contacts]
+
+[21-22] rally 44 - Your School serving
+   serve        #5 Yokozuka Mitsuru jump-floats at #7 Amano Yahiko: 15+2.75+2+0.25 = 20.
+   receive      #7 Amano Yahiko receives: 19+2.75+1-0.25 = 22.5 vs 20 -> serve margin -2.5: good pass (+).
+   set          #3 Hoshishiro Shuhei sets slide to #2 Sugezuka Minato (9 routes, 3 threats live): 18+3.5 = 21.5 vs DC 14.5 -> +7: ok set.
+   block_read   #11 Akioka Isamu reads: 16+2.75+1.25+1.5+0.25 = 21.75 vs disguise 20+3.25+2.5+2+1.75+1.5+3.5 = 34.5 (#3 Hoshishiro Shuhei) -> -12.75: single block (#3 Yokomiya Ukyo) [time-lag].
+   attack       #2 Sugezuka Minato swings (slide, 1 up): 18+2.25+0.5+3.5-0.25 = 24.
+   block        #3 Yokomiya Ukyo blocks: 17+2.5-1-0.5-4-1.75+0.5 = 12.75 vs 24 -> attack margin +11.25: clean past the block.
+   dig          #5 Yokozuka Mitsuru digs: 12+2+0.25-0.25+0.25 = 14.25 vs heat 25.75 -> attack margin +11.5: KILL for #2 Sugezuka Minato.
+   => point Tsukikage Academy (kill), 21-23  [2 net crossings, 4 contacts]
+
+[21-23] rally 45 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #2 Sugezuka Minato to serve.
+   libero_swap  Your School: libero #10 Kuwagaki Isao in for #5 Yokozuka Mitsuru.
+   libero_swap  Tsukikage Academy: #13 Tachigawa Isao returns for libero #8 Umezawa Shuhei.
+   serve        #2 Sugezuka Minato jump-floats at #10 Kuwagaki Isao: 14+2.5+2-0.25 = 18.25.
+   receive      #10 Kuwagaki Isao receives: 8+4+1-0.75+0.5 = 12.75 vs 18.25 -> serve margin +5.5: poor pass (-).
+   set          #6 Amagawa Toma sets high-right to #1 Utanuma Minato (2 routes, 1 threats live): 12+3.5+0.25 = 15.75 vs DC 12 -> +3.75: ok set.
+   block_read   #13 Tachigawa Isao reads: 10+3.25+1.25-1.5-3.75 = 9.25 vs disguise 18+3.5-4+1+0.25 = 18.75 (#6 Amagawa Toma) -> -9.5: double block (#1 Amazawa Riku, #13 Tachigawa Isao), closing late.
+   attack       #1 Utanuma Minato swings (high-right, 2 up): 18+3.5+0.75+0.25+1.25+2+0.5 = 26.25.
+   block        #13 Tachigawa Isao +1 block: 16+3.75-1+1-2.5 = 17.25 vs 26.25 -> attack margin +9: clean past the block.
+   dig          #2 Sugezuka Minato digs: 17+2+2-0.25 = 20.75 vs heat 26.75 -> attack margin +6: KILL for #1 Utanuma Minato.
+   => point Your School (kill), 22-23  [2 net crossings, 4 contacts]
+
+[22-23] rally 46 - Your School serving
+   rotation     Your School side out and rotate; #1 Utanuma Minato to serve.
+   libero_swap  Tsukikage Academy: libero #8 Umezawa Shuhei in for #2 Sugezuka Minato.
+   serve        #1 Utanuma Minato jump-serves at #8 Umezawa Shuhei: 17+3+3.5+0.5+0.5 = 24.5.
+   receive      #8 Umezawa Shuhei receives: 17+3.25 = 20.25 vs 24.5 -> serve margin +4.25: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (10 routes, 4 threats live): 11+3.5 = 14.5 vs DC 10.5 -> +4: ok set.
+   block_read   #11 Akioka Isamu reads: 9+2.75+1.25-1.5+0.25 = 11.75 vs disguise 14+3.25+5+2+1.75+1.5 = 27.5 (#3 Hoshishiro Shuhei) -> -15.75: single block (#3 Yokomiya Ukyo), well formed [time-lag].
+   attack       #9 Kuwasato Ryota swings (high-right, 1 up): 8+3.5+1.75 = 13.25 - hit into the net.
+   => point Your School (attack_error), 23-23  [2 net crossings, 4 contacts]
+
+[23-23] rally 47 - Your School serving
+   serve        #1 Utanuma Minato jump-serves at #1 Amazawa Riku: 19+3+3.5+0.5+0.5 = 26.5.
+   receive      #1 Amazawa Riku receives: 19+2.75+1 = 22.75 vs 26.5 -> serve margin +3.75: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets high-right to #9 Kuwasato Ryota (8 routes, 4 threats live): 14+3.5 = 17.5 vs DC 10.5 -> +7: ok set.
+   block_read   #11 Akioka Isamu reads: 12+2.75+1.25-1.5+0.25 = 14.75 vs disguise 15+3.25+5+2+1.75+1.5 = 28.5 (#3 Hoshishiro Shuhei) -> -13.75: single block (#3 Yokomiya Ukyo), well formed [time-lag].
+   attack       #9 Kuwasato Ryota swings (high-right, 1 up): 17+3.5+1.75 = 22.25.
+   block        #3 Yokomiya Ukyo blocks: 2+2.5-1-0.5+1.5+0.5 = 5 vs 22.25 -> attack margin +17.25: clean past the block.
+   dig          #6 Amagawa Toma digs: 12+2.5-0.25+0.25 = 14.5 vs heat 22.75 -> attack margin +8.25: KILL for #9 Kuwasato Ryota.
+   => point Tsukikage Academy (kill), 23-24  [2 net crossings, 4 contacts]
+
+[23-24] rally 48 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #9 Kuwasato Ryota to serve.
+   substitution Tsukikage Academy substitution (pinch server): #11 Otonuma Jun in for #9 Kuwasato Ryota.
+   serve        #11 Otonuma Jun jump-floats at #1 Utanuma Minato: 14+2.75+2 = 18.75.
+   receive      #1 Utanuma Minato receives: 17+2-0.75+0.5 = 18.75 vs 18.75 -> serve margin +0: good pass (+).
+   set          #6 Amagawa Toma sets A to #11 Akioka Isamu (9 routes, 4 threats live): 20+3.5+0.25 = 23.75 vs DC 13.5 -> +10.25: ok set.
+   block_read   #13 Tachigawa Isao reads: 17+3.25+1.25+2.5 = 24 vs disguise 17+3.5+5+2+1.75+1+3.5+0.25 = 34 (#6 Amagawa Toma) -> -10: single block (#13 Tachigawa Isao), well formed [time-lag].
+   attack       #11 Akioka Isamu swings (A, 1 up): 11+3.5+0.25+0.5+0.25 = 15.5.
+   block        #13 Tachigawa Isao blocks: 20+3.75-1-0.5-4+2.5+1.5 = 22.25 vs 15.5 -> attack margin -6.75: STUFFED.
+   cover        #10 Kuwagaki Isao covers the block: 18+3.75+1.5+0.5+0.5 = 24.25 vs DC 23.25 -> +1: ball stays alive (!).
+   set          #6 Amagawa Toma sets go to #3 Yokomiya Ukyo (10 routes, 5 threats live): 16+3.5+0.25 = 19.75 vs DC 11 -> +8.75: ok set.
+   block_read   #13 Tachigawa Isao reads: 19+3.25+1.25+1.25-1.5-3.75 = 19.5 vs disguise 14+3.5+6.5+2+1.75+1+1.5+0.25 = 30.5 (#6 Amagawa Toma) -> -11: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), closing late [time-lag].
+   attack       #3 Yokomiya Ukyo cuts the angle (go, 2 up): 20+3+0.25+0.5+2.5+0.5 = 26.75.
+   block        #13 Tachigawa Isao +1 block: 4+3.75-1+1-1.5-2.5+1.5 = 5.25 vs 26.75 -> attack margin +21.5: clean past the block.
+   dig          #1 Amazawa Riku digs: 13+2.25+2+1 = 18.25 vs heat 25.75 -> attack margin +7.5: KILL for #3 Yokomiya Ukyo.
+   => point Your School (kill), 24-24  [4 net crossings, 8 contacts]
+
+[24-24] rally 49 - Your School serving
+   rotation     Your School side out and rotate; #3 Yokomiya Ukyo to serve.
+   substitution Tsukikage Academy substitution (pinch server returns): #9 Kuwasato Ryota in for #11 Otonuma Jun.
+   serve        #3 Yokomiya Ukyo jump-serves at #9 Kuwasato Ryota: 12+3+3.75+0.25+0.5 = 19.5.
+   receive      #9 Kuwasato Ryota receives: 16+1.5 = 17.5 vs 19.5 -> serve margin +2: medium pass (!).
+   set          #3 Hoshishiro Shuhei sets pipe to #7 Amano Yahiko (4 routes, 2 threats live): 4+3.5-0.25 = 7.25 vs DC 12.5 -> -5.25: poor set.
+   block_read   #11 Akioka Isamu reads: 20+2.75+1.25+0.75+0.25 = 25 vs disguise 10+3.25-1+1.5+3.5+1.5+1.5-3.5-0.25 = 16.5 (#3 Hoshishiro Shuhei) -> +8.5: triple block (#11 Akioka Isamu, #2 Tsujigawa Jiro, #6 Amagawa Toma), closing late [time-lag].
+   attack       #7 Amano Yahiko swings (pipe, 3 up): 17+3.75-4+0.5+1.25+1-0.25 = 19.25.
+   block        #11 Akioka Isamu +2 block: 15+3.5-1+4-1.5-2.5+0.25 = 17.75 vs 19.25 -> attack margin +1.5: deflected off the block.
+   dig          #10 Kuwagaki Isao digs: 16+3.75+0.25+0.5+3.25+0.5 = 24.25 vs heat 20.75 -> attack margin -3.5: dug, poor (-), far off the net.
+   set          #6 Amagawa Toma sets high-outside to #2 Tsujigawa Jiro (1 routes, 1 threats live): 10+3.5+0.25 = 13.75 vs DC 12 -> +1.75: ok set.
+   block_read   #13 Tachigawa Isao reads: 11+3.25+1.25-1.5-3.75 = 10.25 vs disguise 15+3.5-4+1+0.25 = 15.75 (#6 Amagawa Toma) -> -5.5: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), closing late.
+   attack       #2 Tsujigawa Jiro cuts the angle (high-outside, 2 up): 10+3.25+0.5+1.25+2.25-0.5 = 16.75.
+   block        #13 Tachigawa Isao +1 block: 15+3.75-1+1-2.5 = 16.25 vs 16.75 -> attack margin +0.5: deflected off the block.
+   dig          #9 Kuwasato Ryota digs: 2+2+2 = 6 vs heat 11.5 -> attack margin +5.5: KILL for #2 Tsujigawa Jiro.
+   => point Your School (kill), 25-24  [3 net crossings, 9 contacts]
+
+[25-24] rally 50 - Your School serving
+   substitution Your School substitution (fatigue): #4 Amaoka Taiga in for #2 Tsujigawa Jiro.
+   serve        #3 Yokomiya Ukyo jump-serves: 4+3+3.75+0.25+0.5 = 11.5 - serve error.
+   => point Tsukikage Academy (serve_error), 25-25  [0 net crossings, 1 contacts]
+
+[25-25] rally 51 - Tsukikage Academy serving
+   rotation     Tsukikage Academy side out and rotate; #1 Amazawa Riku to serve.
+   serve        #1 Amazawa Riku jump-floats at #3 Yokomiya Ukyo: 14+2.75+2.5+1 = 20.25.
+   receive      #3 Yokomiya Ukyo receives: 8+3+1-0.75+0.5 = 11.75 vs 20.25 -> serve margin +8.5: poor pass (-), far off the net.
+   set          #10 Kuwagaki Isao emergency-sets high-outside to #4 Amaoka Taiga (1 routes, 1 threats live): 20+2.75+0.5 = 23.25 vs DC 11 -> +12.25: perfect set.
+   block_read   #13 Tachigawa Isao reads: 12+3.25+1.25-1.5-3.75 = 11.25 vs disguise 12+2.75-4+1+0.5 = 12.25 (#10 Kuwagaki Isao) -> -1: double block (#3 Hoshishiro Shuhei, #13 Tachigawa Isao), well formed.
+   attack       #4 Amaoka Taiga cuts the angle (high-outside, 2 up): 13+3+2+0.75+2.5 = 21.25.
+   block        #13 Tachigawa Isao +1 block: 14+3.75-1+1+1.5 = 19.25 vs 21.25 -> attack margin +2: deflected off the block.
+   dig          #8 Umezawa Shuhei digs: 20+4+0.25+0.75+0.75+2 = 27.75 vs heat 18.25 -> attack margin -9.5: dug, medium (!).
+   set          #3 Hoshishiro Shuhei sets A to #13 Tachigawa Isao (9 routes, 5 threats live): 17+3.5-0.25 = 20.25 vs DC 14.5 -> +5.75: ok set.
+   block_read   #11 Akioka Isamu reads: 10+2.75+1.25+1.5+0.25 = 15.75 vs disguise 6+3.25+6.5+2+1.75+1.5+3.5-0.25 = 24.25 (#3 Hoshishiro Shuhei) -> -8.5: single block (#11 Akioka Isamu), well formed [time-lag].
+   attack       #13 Tachigawa Isao swings (A, 1 up): 19+3.5+0.25+1 = 23.75.
+   block        #11 Akioka Isamu blocks: 7+3.5-1-0.5-4+1.5+1.5+0.25 = 8.25 vs 23.75 -> attack margin +15.5: clean past the block.
+   dig          #10 Kuwagaki Isao digs: 20+3.75+0.25+0.5-0.25+0.5 = 24.75 vs heat 23.75 -> attack margin -1: dug straight back over - free ball for Tsukikage Academy.
+   set          #3 Hoshishiro Shuhei sets D to #9 Kuwasato Ryota (9 routes, 5 threats live): 13+3.5-0.25 = 16.25 vs DC 8.5 -> +7.75: ok set.
+   block_read   #11 Akioka Isamu reads: 19+2.75+1.25+0.75+0.25 = 24 vs disguise 13+3.25+6.5+2+3.5+1.5+1.5-0.25 = 31 (#3 Hoshishiro Shuhei) -> -7: double block (#4 Amaoka Taiga, #11 Akioka Isamu), closing late [time-lag].
+   attack       #9 Kuwasato Ryota swings (D, 2 up): 2+3.5-0.75+1.75+1 = 7.5 - hit into the net.
+   => point Your School (attack_error), 26-25  [5 net crossings, 12 contacts]
+
+[26-25] rally 52 - Your School serving
+   rotation     Your School side out and rotate; #11 Akioka Isamu to serve.
+   libero_swap  Your School: #5 Yokozuka Mitsuru returns for libero #10 Kuwagaki Isao.
+   serve        #11 Akioka Isamu jump-floats at #7 Amano Yahiko: 19+2.5+2+0.25 = 23.75.
+   receive      #7 Amano Yahiko receives: 19+2.75+1-0.25 = 22.5 vs 23.75 -> serve margin +1.25: good pass (+).
+   set          #3 Hoshishiro Shuhei sets C to #13 Tachigawa Isao (8 routes, 5 threats live): 17+3.5-0.25 = 20.25 vs DC 11.5 -> +8.75: ok set.
+   block_read   #5 Yokozuka Mitsuru reads: 19+3+1.25+1.5+0.25 = 25 vs disguise 12+3.25+6.5+2+3.5+1.5+3.5-0.25 = 32 (#3 Hoshishiro Shuhei) -> -7: single block (#5 Yokozuka Mitsuru), well formed [time-lag].
+   attack       #13 Tachigawa Isao swings (C, 1 up): 4+3.5+0.25+0.75 = 8.5 - hit into the net.
+   => point Your School (attack_error), 27-25  [2 net crossings, 4 contacts]
+
+SET 3 to Your School: 27-25
+
+================ BOX SCORE ================
+
+Your School: 80 pts | sideout 62.03% | first-ball sideout 51.39% | kill 51.61% eff 0.35 | aces 7 serve errors 9 | stuffs 7 digs 15 | avg threats 3.07
+  kill% by pass {"#":61.9,"+":48,"!":41.67,"-":54.55,"direct":100}  by blockers {"0":60,"1":40.74,"2":58.33,"3":46.15}
+  #  name         pos  pts | srv ace err | rec  #  +  !  -  /  = | att  k  e  b   eff | ast | blk tch | dig
+   5 Yokozuka Mitsuru MB   13 |  16   2   1 |   1  0  1  0  0  0  0 |  13  8  2  0  0.460 |   0 |   3  12 |   1
+   3 Yokomiya Ukyo WS   11 |   9   0   1 |  23  5 11  2  4  0  1 |  15 10  1  0  0.600 |   0 |   1   1 |   2
+   4 Amaoka Taiga WS    0 |   2   0   0 |   0  0  0  0  0  0  0 |   1  0  0  0  0.000 |   0 |   0   0 |   0
+   6 Amagawa Toma S     3 |  10   1   0 |   0  0  0  0  0  0  0 |   3  2  0  0  0.670 |  44 |   0   2 |   2
+  10 Kuwagaki Isao Li    0 |   0   0   0 |  21  4  3 10  4  0  0 |   0  0  0  0      - |   1 |   0   0 |   6
+   1 Utanuma Minato OP   16 |  12   1   3 |   6  0  2  3  1  0  0 |  25 14  2  0  0.480 |   0 |   1   3 |   2
+  11 Akioka Isamu MB    3 |   8   0   2 |   1  0  0  0  1  0  0 |  10  1  4  1 -0.400 |   0 |   2  14 |   0
+   2 Tsujigawa Jiro WS   16 |  22   3   2 |  23  4  7  3  6  1  2 |  26 13  4  1  0.310 |   0 |   0   1 |   2
+
+Tsukikage Academy: 78 pts | sideout 60.76% | first-ball sideout 46.03% | kill 57.3% eff 0.36 | aces 3 serve errors 4 | stuffs 2 digs 28 | avg threats 3.13
+  kill% by pass {"#":65,"+":57.69,"!":54.17,"-":52.63,"direct":null}  by blockers {"0":80,"1":61.11,"2":42.42,"3":70}
+  #  name         pos  pts | srv ace err | rec  #  +  !  -  /  = | att  k  e  b   eff | ast | blk tch | dig
+   3 Hoshishiro Shuhei S     2 |  12   0   0 |   0  0  0  0  0  0  0 |   2  2  0  0  1.000 |  45 |   0   0 |   3
+  11 Otonuma Jun  WS    0 |   2   0   0 |   0  0  0  0  0  0  0 |   0  0  0  0      - |   0 |   0   0 |   0
+   2 Sugezuka Minato MB    5 |  14   1   2 |   1  0  1  0  0  0  0 |   9  4  4  0  0.000 |   0 |   0  13 |   2
+   9 Kuwasato Ryota OP   12 |  10   1   0 |   6  0  3  2  1  0  0 |  22 11  4  4  0.140 |   0 |   0   5 |   2
+   7 Amano Yahiko WS   16 |  17   1   0 |  31  6 10  6  4  2  3 |  21 15  2  1  0.570 |   1 |   0   1 |   7
+  13 Tachigawa Isao MB    9 |  10   0   1 |   2  0  1  1  0  0  0 |  14  7  2  1  0.290 |   1 |   2  17 |   2
+   1 Amazawa Riku WS   12 |  14   0   1 |  16  3  4  2  4  1  2 |  21 12  0  1  0.520 |   0 |   0   2 |   4
+   8 Umezawa Shuhei Li    0 |   0   0   0 |  14  3  6  1  2  0  2 |   0  0  0  0      - |   2 |   0   0 |   8
+
+Rallies 158, avg contacts 5.2, avg net crossings 2.17, longest rally 7 crossings.

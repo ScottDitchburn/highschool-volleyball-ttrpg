@@ -1,0 +1,62 @@
+{
+ "tempoG": {
+  "tempo": {
+   "even": {
+    "fast": 45.2,
+    "balanced": 46.8,
+    "high": 52.6,
+    "best": "high",
+    "spread": 7.4
+   },
+   "own passing strong": {
+    "fast": 51.1,
+    "balanced": 56,
+    "high": 55.3,
+    "best": "balanced",
+    "spread": 4.9
+   },
+   "own passing weak": {
+    "fast": 40.9,
+    "balanced": 43,
+    "high": 43.8,
+    "best": "high",
+    "spread": 2.9
+   },
+   "own setter strong": {
+    "fast": 51.2,
+    "balanced": 55,
+    "high": 53.8,
+    "best": "balanced",
+    "spread": 3.8
+   },
+   "own setter weak": {
+    "fast": 41.1,
+    "balanced": 43.3,
+    "high": 46.5,
+    "best": "high",
+    "spread": 5.4
+   },
+   "opp block strong": {
+    "fast": 38.2,
+    "balanced": 40.1,
+    "high": 41.7,
+    "best": "high",
+    "spread": 3.5
+   },
+   "opp middles sharp (IQ/Speed)": {
+    "fast": 46,
+    "balanced": 47.7,
+    "high": 49.5,
+    "best": "high",
+    "spread": 3.5
+   },
+   "own one big ace": {
+    "fast": 50.8,
+    "balanced": 53.3,
+    "high": 54.9,
+    "best": "high",
+    "spread": 4.1
+   }
+  }
+ }
+}

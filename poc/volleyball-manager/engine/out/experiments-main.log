@@ -1,0 +1,168 @@
+
+== E1 dice model ==
+kh2d12   win% +0.25/+0.5/+1: 67.2 82.5 97.7 | SO 59.5 ace 8 kill 43.5 deuce 13.2
+1d12     win% +0.25/+0.5/+1: 67.7 82.5 96.3 | SO 58.6 ace 7.9 kill 42.7 deuce 14.3
+2d12sum  win% +0.25/+0.5/+1: 66.4 81.9 96.9 | SO 59.1 ace 7.4 kill 42.6 deuce 14.1
+{
+ "kh2d12": {
+  "dieSD": 2.823,
+  "equivalentK": 0.5,
+  "upsetPct_gap0.25_rawK0.5": 44.5,
+  "upsetPct_gap0.25_equivK": 44.5,
+  "upsetPct_gap0.25_K1": 44.5,
+  "upsetPct_gap0.5_rawK0.5": 44.5,
+  "upsetPct_gap0.5_equivK": 44.5,
+  "upsetPct_gap0.5_K1": 44.5,
+  "upsetPct_gap1_rawK0.5": 44.5,
+  "upsetPct_gap1_equivK": 44.5,
+  "upsetPct_gap1_K1": 39.6,
+  "upsetPct_gap2_rawK0.5": 39.6,
+  "upsetPct_gap2_equivK": 39.6,
+  "upsetPct_gap2_K1": 30.6,
+  "statVarianceSharePct_rawK": 0.97,
+  "statVarianceSharePct_K1": 3.77
+ },
+ "1d12": {
+  "dieSD": 3.452,
+  "equivalentK": 0.611,
+  "upsetPct_gap0.25_rawK0.5": 45.8,
+  "upsetPct_gap0.25_equivK": 45.8,
+  "upsetPct_gap0.25_K1": 45.8,
+  "upsetPct_gap0.5_rawK0.5": 45.8,
+  "upsetPct_gap0.5_equivK": 45.8,
+  "upsetPct_gap0.5_K1": 45.8,
+  "upsetPct_gap1_rawK0.5": 45.8,
+  "upsetPct_gap1_equivK": 45.8,
+  "upsetPct_gap1_K1": 42,
+  "upsetPct_gap2_rawK0.5": 42,
+  "upsetPct_gap2_equivK": 38.2,
+  "upsetPct_gap2_K1": 34.7,
+  "statVarianceSharePct_rawK": 0.65,
+  "statVarianceSharePct_K1": 2.55
+ },
+ "2d12sum": {
+  "dieSD": 4.882,
+  "equivalentK": 0.865,
+  "upsetPct_gap0.25_rawK0.5": 47.2,
+  "upsetPct_gap0.25_equivK": 47.2,
+  "upsetPct_gap0.25_K1": 47.2,
+  "upsetPct_gap0.5_rawK0.5": 47.2,
+  "upsetPct_gap0.5_equivK": 47.2,
+  "upsetPct_gap0.5_K1": 47.2,
+  "upsetPct_gap1_rawK0.5": 47.2,
+  "upsetPct_gap1_equivK": 47.2,
+  "upsetPct_gap1_K1": 44.5,
+  "upsetPct_gap2_rawK0.5": 44.5,
+  "upsetPct_gap2_equivK": 41.7,
+  "upsetPct_gap2_K1": 39,
+  "statVarianceSharePct_rawK": 0.33,
+  "statVarianceSharePct_K1": 1.29
+ }
+}
+
+== E2 stat multiplier K ==
+K=0.35 win% +0.25/+0.5/+1: 63.5 74.6 91.5 | SO 59.6 ace 7.6 err 12.1 #15.6 kill 43.3 blk 8.1 loser 20.518 deuce 14.5
+K=0.5  win% +0.25/+0.5/+1: 66.9 84.5 97.1 | SO 59.5 ace 8 err 12 #15.3 kill 43.3 blk 8.4 loser 20.318 deuce 12.4
+K=0.75 win% +0.25/+0.5/+1: 75.4 93.1 99.5 | SO 59.2 ace 8.4 err 12.1 #14.8 kill 43.8 blk 8.5 loser 20.503 deuce 14.2
+K=1    win% +0.25/+0.5/+1: 81.5 97.3 99.9 | SO 58.4 ace 9.2 err 12.1 #14.1 kill 43.6 blk 8.8 loser 20.406 deuce 14.2
+K=2    win% +0.25/+0.5/+1: 96.1 100 100 | SO 56.4 ace 12.2 err 12.4 #12.2 kill 44.1 blk 10.1 loser 20.111 deuce 12.9
+K=3    win% +0.25/+0.5/+1: 98.9 100 100 | SO 53 ace 17 err 12.4 #10.8 kill 45 blk 11.2 loser 19.745 deuce 11.7
+K=4    win% +0.25/+0.5/+1: 99.5 100 100 | SO 49.5 ace 22.2 err 12.6 #9.4 kill 45.6 blk 12.2 loser 19.312 deuce 10.6
+
+== E3 option bonus / archetypes ==
+generated teams, deception ON                  winA 50% | A: thr 2.383 kill 43.5 SO 59.6 blk 1.791 {"0":2.4,"1":27.4,"2":58.9,"3":11.3} | B: thr 2.382 kill 43.3 SO 59.5 blk 1.796 {"0":2.3,"1":27.3,"2":58.9,"3":11.5}
+generated teams, deception OFF                 winA 50.4% | A: thr 2.381 kill 42.7 SO 59 blk 1.896 {"0":0.4,"1":18.9,"2":71.4,"3":9.3} | B: thr 2.378 kill 42.6 SO 59 blk 1.893 {"0":0.4,"1":19,"2":71.5,"3":9.1}
+full-combo (A) vs two-pin (B), deception ON    winA 78.8% | A: thr 2.647 kill 47.7 SO 63.3 blk 1.584 {"0":6,"1":38.5,"2":46.6,"3":8.9} | B: thr 1.867 kill 39.4 SO 55.6 blk 1.995 {"0":0.5,"1":15.1,"2":68.8,"3":15.6}
+full-combo (A) vs two-pin (B), deception OFF   winA 70.9% | A: thr 2.656 kill 45 SO 61.2 blk 1.869 {"0":0.5,"1":20.7,"2":70.2,"3":8.6} | B: thr 1.868 kill 40 SO 56.2 blk 1.931 {"0":0.4,"1":16.4,"2":73.2,"3":10.1}
+full-combo (A) vs full-combo (B)               winA 50.4% | A: thr 2.671 kill 47.8 SO 61.6 blk 1.579 {"0":6,"1":38.8,"2":46.5,"3":8.7} | B: thr 2.671 kill 47.8 SO 61.6 blk 1.577 {"0":6.1,"1":38.8,"2":46.4,"3":8.7}
+two-pin (A) vs two-pin (B)                     winA 52.5% | A: thr 1.856 kill 39.3 SO 57.7 blk 1.996 {"0":0.6,"1":14.9,"2":68.8,"3":15.7} | B: thr 1.855 kill 39.2 SO 57.4 blk 1.999 {"0":0.5,"1":15,"2":68.6,"3":15.9}
+
+== E4 ability value (max tier on one starter vs not owned) ==
+(control: identical teams)         win  48.2%  (-1.8)   point share 49.8%
+jump-serve 5 on OP                 win  52.6%  (+2.6)   point share 50.2%
+jump-serve 5 on WS                 win  52.8%  (+2.8)   point share 50.3%
+jump-float-serve 5 on S            win    54%  (+4)   point share 50.3%
+read-block 5 on MB                 win    52%  (+2)   point share 50.2%
+guess-blocking 1 on MB             win  49.5%  (-0.5)   point share 49.9%
+double-jump 3 on MB                win  51.2%  (+1.2)   point share 50%
+swing-block 1 on MB                win    53%  (+3)   point share 50.3%
+route-running-mb 4 on MB           win  54.5%  (+4.5)   point share 50.4%
+route-running-ws 4 on WS           win  55.6%  (+5.6)   point share 50.6%
+backrow-attack 2 on WS             win  53.8%  (+3.8)   point share 50.3%
+backrow-attack 2 on OP             win  53.2%  (+3.2)   point share 50.3%
+setting-form 3 on S                win  54.6%  (+4.6)   point share 50.4%
+athletic-setting 5 on S            win  61.2%  (+11.2)   point share 51.1%
+emergency-setting 4 on Li          win    52%  (+2)   point share 50.1%
+playcalling 3 on S                 win  53.6%  (+3.6)   point share 50.3%
+setter-dumps 5 on S                win  51.6%  (+1.6)   point share 50.1%
+tooling-the-block 5 on WS          win  57.5%  (+7.5)   point share 50.7%
+hitting-angles 4 on WS             win    56%  (+6)   point share 50.6%
+block-breaker 5 on OP              win  56.1%  (+6.1)   point share 50.6%
+out-of-system-hitting 4 on WS      win  54.8%  (+4.8)   point share 50.4%
+hustle 4 on Li                     win  56.8%  (+6.8)   point share 50.5%
+block-follow 4 on Li               win  53.6%  (+3.6)   point share 50.4%
+form-reading 1 on Li               win  53.3%  (+3.3)   point share 50.2%
+overhand-pass 1 on Li              win  50.4%  (+0.4)   point share 50%
+mental-fortitude 5 on WS           win  52.8%  (+2.8)   point share 50.1%
+captain-reliability 5 on S         win  57.4%  (+7.4)   point share 50.4%
+left-handed 1 on OP                win  54.2%  (+4.2)   point share 50.3%
+yardstick: +0.5 Spike on WS        win    52%  (+2)   point share 50.2%
+yardstick: +0.5 Set on S           win  53.2%  (+3.2)   point share 50.3%
+yardstick: +0.5 Pass on Li         win  48.9%  (-1.1)   point share 49.9%
+yardstick: +0.5 Block on MB        win  50.7%  (+0.7)   point share 50.1%
+yardstick: +0.25 all stats, 1 WS   win  53.4%  (+3.4)   point share 50.3%
+
+== E5 tactics ==
+serveRisk safe       vs quick-heavy win 49.5% pts 50% ace 5.8 err 7.3 BP 40.2
+serveRisk normal     vs quick-heavy win 53.2% pts 50.2% ace 8 err 12.2 BP 40.8
+serveRisk aggressive vs quick-heavy win 53.1% pts 50.3% ace 10.6 err 18.3 BP 41
+blockScheme read     vs quick-heavy win 53.2% pts 50.2% oppKill 43 (quick 52.9 pin 38.8) oppBlocked 7.7 oppSO 59.2
+blockScheme commit   vs quick-heavy win 48.8% pts 49.9% oppKill 43.6 (quick 50.5 pin 40.6) oppBlocked 7.2 oppSO 59.5
+blockScheme stack    vs quick-heavy win 56% pts 50.5% oppKill 42.7 (quick 54.2 pin 37.8) oppBlocked 8.2 oppSO 59
+serveRisk safe       vs pin-heavy   win 56% pts 50.5% ace 5.8 err 7.2 BP 41.2
+serveRisk normal     vs pin-heavy   win 54.1% pts 50.5% ace 7.9 err 12.1 BP 41.3
+serveRisk aggressive vs pin-heavy   win 55.2% pts 50.4% ace 10.6 err 18.1 BP 41.3
+blockScheme read     vs pin-heavy   win 54.1% pts 50.5% oppKill 41.9 (quick 54.6 pin 38.9) oppBlocked 9.5 oppSO 58.7
+blockScheme commit   vs pin-heavy   win 49.4% pts 49.9% oppKill 43.1 (quick 52.1 pin 40.3) oppBlocked 8.7 oppSO 59.6
+blockScheme stack    vs pin-heavy   win 57.7% pts 50.7% oppKill 41.6 (quick 54.9 pin 38.1) oppBlocked 9.8 oppSO 58.4
+serveTarget weakest  win 51.7% pts 50.1% ace 8 BP 40.5
+serveTarget ace      win 58.7% pts 50.8% ace 10 BP 42.2
+serveTarget zone     win 50.8% pts 50% ace 7.8 BP 40.5
+tempo fast     win 46.6% pts 49.7% kill 42.8 SO 59.1
+tempo balanced win 51.7% pts 50.1% kill 43.5 SO 59.8
+tempo high     win 51.6% pts 50.1% kill 43.6 SO 59.7
+
+== Serve profile (every server on team A forced to one serve type/tier; B is the unmodified clone) ==
+float       tier 0 ace 4.6 err 2.8 BP 40.1 match win 48.6
+jump-float  tier 1 ace 7 err 11 BP 40.2 match win 50.3
+jump-float  tier 2 ace 7.9 err 11 BP 40.9 match win 51.6
+jump-float  tier 3 ace 8.4 err 10.9 BP 41.7 match win 55.3
+jump-float  tier 4 ace 9 err 6.3 BP 43.8 match win 64.3
+jump-float  tier 5 ace 9.5 err 6.3 BP 44.3 match win 66.9
+jump        tier 1 ace 11.6 err 25 BP 39.5 match win 45.7
+jump        tier 2 ace 12.4 err 25.1 BP 40.2 match win 47.7
+jump        tier 3 ace 13.1 err 17.5 BP 43.6 match win 62.7
+jump        tier 4 ace 13.8 err 17.5 BP 44.2 match win 65.7
+jump        tier 5 ace 14.4 err 17.3 BP 44.8 match win 67.2
+
+== E6 sanity ==
+{
+ "deterministic": true,
+ "differentSeedDiffers": true,
+ "logFalseGivesSameResultAndBox": true,
+ "legalityMatches": 1000,
+ "bestOf5Matches": 200,
+ "rallies": 126762,
+ "events": 1127426,
+ "checksReconstructed": 1685890,
+ "violations": {},
+ "maxNetCrossings": 15,
+ "ralliesHittingTheCap": 0,
+ "maxSubsInASet": 6,
+ "maxTimeoutsInASet": 2,
+ "msPerBo3WithLog": 5.8,
+ "msPerBo3BoxOnly": 3.1,
+ "avgBo3LogKB": 642
+}
+
+wrote out/experiments.json in 1197.6s

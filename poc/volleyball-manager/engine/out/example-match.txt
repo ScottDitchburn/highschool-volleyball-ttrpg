@@ -1,0 +1,2111 @@
+Hoshizora High vs Minato Tech  (best of 3, seed "example-0-202", engine 0.1.0, K=undefined)
+Result: Minato Tech win 2-1  (27-29, 26-24, 30-32)
+Roll notation: kept d20 + stat + modifiers = total. Margins are from the point of view named in the line.
+
+================ SET 1 (to 25) ================
+
+[0-0] rally 1 - Hoshizora High serving
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #1 Inoue jump-floats at #7 Endo: 16+3+2.25 = 21.25.
+   receive      #7 Endo receives: 3+3.25+1 = 7.25 vs 21.25 -> serve margin +14: clean ace.
+   => point Hoshizora High (ace), 1-0  [1 net crossings, 2 contacts]
+
+[1-0] rally 2 - Hoshizora High serving
+   serve        #1 Inoue jump-floats at #5 Sakamoto: 13+3+2.25 = 18.25.
+   receive      #5 Sakamoto receives: 13+2.75 = 15.75 vs 18.25 -> serve margin +2.5: medium pass (!).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (2 routes, 2 threats live): 17+3 = 20 vs DC 12 -> +8: ok set.
+   block_read   #3 Hayashi reads: 11+2.88-1.5 = 12.38 vs disguise 18+3.25-1+0.5 = 20.75 (#1 Yamaguchi) -> -8.37: double block (#2 Mori, #3 Hayashi), closing late.
+   attack       #4 Yoshida swings (high-right, 2 up): 12+3.75+0.25+0.5 = 16.5.
+   block        #3 Hayashi +1 block: 9+3.5-1+1-2.5 = 10 vs 16.5 -> attack margin +6.5: clean past the block.
+   dig          #5 Tanaka digs: 16+2.5+0.25+0.75+2 = 21.5 vs heat 17 -> attack margin -4.5: dug, poor (-).
+   set          #1 Inoue sets high-outside to #2 Mori (2 routes, 1 threats live): 11+3.25 = 14.25 vs DC 11 -> +3.25: ok set.
+   block_read   #3 Yamada reads: 17+3.13+0.5-1.5 = 19.13 vs disguise 13+3.25-4 = 12.25 (#1 Inoue) -> +6.88: triple block (#4 Yoshida, #3 Yamada, #2 Takahashi), closing late.
+   attack       #2 Mori swings (high-outside, 3 up): 17+3.25+0.5 = 20.75.
+   block        #3 Yamada +2 block: 18+3.5-1+4-2.5 = 22 vs 20.75 -> attack margin -1.25: deflected off the block.
+   dig          #7 Endo digs: 13+3.5+0.25+0.75+3.25 = 20.75 vs heat 17.5 -> attack margin -3.25: dug, poor (-), far off the net.
+   set          #3 Yamada emergency-sets high-outside to #2 Takahashi (2 routes, 1 threats live): 13+2.25 = 15.25 vs DC 11 -> +4.25: ok set.
+   block_read   #3 Hayashi reads: 16+2.88-1.5 = 17.38 vs disguise 3+2.63-4 = 1.63 (#3 Yamada) -> +15.75: triple block (#4 Fujita, #3 Hayashi, #2 Mori), well formed.
+   attack       #2 Takahashi swings (high-outside, 3 up): 6+3.5+0.75+0.75 = 11.
+   block        #3 Hayashi +2 block: 19+3.5-1+4+1.5 = 27 vs 11 -> attack margin -16: STUFFED.
+   cover        #7 Endo cannot cover: 2+3.5+0.75 = 6.25 vs DC 32.5 -> -26.25. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 2-0  [4 net crossings, 12 contacts]
+
+[2-0] rally 3 - Hoshizora High serving
+   serve        #1 Inoue jump-floats at #5 Sakamoto: 8+3+2.25 = 13.25.
+   receive      #5 Sakamoto receives: 17+2.75 = 19.75 vs 13.25 -> serve margin -6.5: perfect pass (#).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (3 routes, 3 threats live): 14+3 = 17 vs DC 7 -> +10: ok set.
+   block_read   #3 Hayashi reads: 16+2.88-1.5 = 17.38 vs disguise 20+3.25+2.5+0.5 = 26.25 (#1 Yamaguchi) -> -8.87: double block (#4 Fujita, #3 Hayashi), closing late.
+   attack       #2 Takahashi swings for the hands (high-outside, 2 up): 15+3.5+0.75-0.75 = 18.5.
+   block        #3 Hayashi +1 block: 10+3.5-1+1-2.5 = 11 vs 18.5 -> attack margin +7.5: clean past the block.
+   dig          #7 Sato digs: 11+3.75+0.25+2 = 17 vs heat 16.5 -> attack margin -0.5: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 2-1  [2 net crossings, 4 contacts]
+
+[2-1] rally 4 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #5 Tanaka: 14+3 = 17.
+   receive      #5 Tanaka receives: 7+3 = 10 vs 17 -> serve margin +7: poor pass (-).
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 1 threats live): 11+3.25 = 14.25 vs DC 12 -> +2.25: ok set.
+   block_read   #3 Yamada reads: 16+3.13+0.5-1.5 = 18.13 vs disguise 7+3.25-4 = 6.25 (#1 Inoue) -> +11.88: triple block (#5 Sakamoto, #3 Yamada, #4 Yoshida).
+   attack       #4 Fujita cuts the angle (high-right, 3 up): 15+2.75+0.5+1.5 = 19.75.
+   block        #3 Yamada +2 block: 17+3.5-1+4 = 23.5 vs 19.75 -> attack margin -3.75: soft touch, slowed down for the defence.
+   dig          #7 Endo digs: 9+3.5+0.25+0.75+3.25 = 16.75 vs heat 12.75 -> attack margin -4: dug, poor (-).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (2 routes, 1 threats live): 20+3 = 23 vs DC 12 -> +11: perfect set.
+   block_read   #3 Hayashi reads: 9+2.88-1.5 = 10.38 vs disguise 19+3.25-4+0.5+1 = 19.75 (#1 Yamaguchi) -> -9.37: double block (#2 Mori, #3 Hayashi), closing late.
+   attack       #4 Yoshida swings for the hands (high-right, 2 up): 13+3.75+2+0.25-0.75 = 18.25.
+   block        #3 Hayashi +1 block: 9+3.5-1+1-2.5 = 10 vs 18.25 -> attack margin +8.25: clean past the block.
+   dig          #1 Inoue digs: 6+3+0.25+2 = 11.25 vs heat 14 -> attack margin +2.75: KILL for #4 Yoshida.
+   => point Minato Tech (kill), 2-2  [3 net crossings, 8 contacts]
+
+[2-2] rally 5 - Minato Tech serving
+   serve        #2 Takahashi floats at #2 Mori: 11+3 = 14.
+   receive      #2 Mori receives: 5+2.75 = 7.75 vs 14 -> serve margin +6.25: poor pass (-).
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 1 threats live): 8+3.25 = 11.25 vs DC 12 -> -0.75: poor set.
+   block_read   #3 Yamada reads: 20+3.13+0.5-1.5 = 22.13 vs disguise 8+3.25-4-3.5 = 3.75 (#1 Inoue) -> +18.38: triple block (#5 Sakamoto, #3 Yamada, #4 Yoshida), well formed.
+   attack       #4 Fujita swings (high-right, 3 up): 8+2.75-4+0.5 = 7.25.
+   block        #3 Yamada +2 block: 20+3.5-1+4+1.5 = 28 vs 7.25 -> attack margin -20.75: STUFFED.
+   cover        #3 Hayashi cannot cover: 16+1.75+0.75 = 18.5 vs DC 37.25 -> -18.75. Point Minato Tech.
+   => point Minato Tech (stuff_block), 2-3  [2 net crossings, 5 contacts]
+
+[2-3] rally 6 - Minato Tech serving
+   serve        #2 Takahashi floats at #2 Mori: 20+3 = 23.
+   receive      #2 Mori receives: 20+2.75 = 22.75 vs 23 -> serve margin +0.25: good pass (+).
+   set          #1 Inoue sets high-right to #4 Fujita (5 routes, 3 threats live): 16+3.25 = 19.25 vs DC 9.5 -> +9.75: ok set.
+   block_read   #3 Yamada reads: 16+3.13+0.5-1.5 = 18.13 vs disguise 6+3.25+2.5+1.5 = 13.25 (#1 Inoue) -> +4.88: double block (#5 Sakamoto, #3 Yamada), well formed.
+   attack       #4 Fujita swings (high-right, 2 up): 11+2.75+0.5 = 14.25.
+   block        #3 Yamada +1 block: 5+3.5-1+1+1.5 = 10 vs 14.25 -> attack margin +4.25: deflected off the block.
+   dig          #7 Endo digs: 20+3.5+0.25+0.75+2 = 26.5 vs heat 13.25 -> attack margin -13.25: dug, good (+).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (5 routes, 4 threats live): 2+3 = 5 vs DC 8.5: ball-handling error (kept die 2).
+   => point Hoshizora High (ball_handling), 3-3  [2 net crossings, 7 contacts]
+
+[3-3] rally 7 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats at #2 Takahashi: 20+3+2.25 = 25.25.
+   receive      #2 Takahashi receives: 18+3.5 = 21.5 vs 25.25 -> serve margin +3.75: medium pass (!).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (3 routes, 2 threats live): 17+3 = 20 vs DC 12 -> +8: ok set.
+   block_read   #3 Hayashi reads: 19+2.88-1.5 = 20.38 vs disguise 7+3.25-1+0.75+0.5 = 10.5 (#1 Yamaguchi) -> +9.88: triple block (#5 Tanaka, #3 Hayashi, #4 Fujita), closing late.
+   attack       #4 Yoshida swings (high-right, 3 up): 8+3.75+0.5+0.5 = 12.75.
+   block        #3 Hayashi +2 block: 9+3.5-1+4-2.5 = 13 vs 12.75 -> attack margin -0.25: deflected off the block.
+   dig          #7 Sato digs: 9+3.75+0.25+0.75+3.25 = 17 vs heat 11.75 -> attack margin -5.25: dug, poor (-).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 1 threats live): 14+3.25 = 17.25 vs DC 11 -> +6.25: ok set.
+   block_read   #3 Yamada reads: 14+3.13+0.5-1.5 = 16.13 vs disguise 11+3.25-4 = 10.25 (#1 Inoue) -> +5.88: triple block (#4 Yoshida, #3 Yamada, #5 Sakamoto), closing late.
+   attack       #5 Tanaka swings (high-outside, 3 up): 16+3+0.25 = 19.25.
+   block        #3 Yamada +2 block: 19+3.5-1+4-2.5 = 23 vs 19.25 -> attack margin -3.75: soft touch, slowed down for the defence.
+   dig          #7 Endo digs: 19+3.5+0.25+0.75+3.25 = 26.75 vs heat 11.25 -> attack margin -15.5: dug, perfect (#).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (5 routes, 4 threats live): 14+3 = 17 vs DC 8 -> +9: ok set.
+   block_read   #3 Hayashi reads: 20+2.88-1.5 = 21.38 vs disguise 9+3.25+5+0.75+2.5+0.5 = 21 (#1 Yamaguchi) -> +0.38: double block (#5 Tanaka, #3 Hayashi), well formed [tandem].
+   attack       #4 Yoshida swings for the hands (high-right, 2 up): 12+3.75+0.5-0.75 = 15.5.
+   block        #3 Hayashi +1 block: 19+3.5-1+1+1.5 = 24 vs 15.5 -> attack margin -8.5: STUFFED.
+   cover        #7 Endo cannot cover: 11+3.5+0.75 = 15.25 vs DC 25 -> -9.75. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 4-3  [4 net crossings, 13 contacts]
+
+[4-3] rally 8 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #2 Takahashi: 18+3+2.25 = 23.25.
+   receive      #2 Takahashi receives: 5+3.5 = 8.5 vs 23.25 -> serve margin +14.75: clean ace.
+   => point Hoshizora High (ace), 5-3  [1 net crossings, 2 contacts]
+
+[5-3] rally 9 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #3 Yamada: 17+3+2.25 = 22.25.
+   receive      #3 Yamada receives: 16+2 = 18 vs 22.25 -> serve margin +4.25: medium pass (!).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (4 routes, 3 threats live): 19+3 = 22 vs DC 12 -> +10: ok set.
+   block_read   #3 Hayashi reads: 12+2.88-1.5 = 13.38 vs disguise 17+3.25+2.5+0.75+2.5+0.5 = 26.5 (#1 Yamaguchi) -> -13.12: single block (#5 Tanaka), well formed [tandem].
+   attack       #4 Yoshida swings (high-right, 1 up): 11+3.75+0.5 = 15.25.
+   block        #5 Tanaka blocks: 19+2.75-1-0.5+1.5 = 21.75 vs 15.25 -> attack margin -6.5: STUFFED.
+   cover        #7 Endo cannot cover: 8+3.5+0.75 = 12.25 vs DC 23 -> -10.75. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 6-3  [2 net crossings, 5 contacts]
+
+[6-3] rally 10 - Hoshizora High serving
+   timeout      Minato Tech call a timeout after a 3-point serving run (score 6-3).
+   serve        #2 Mori jump-floats at #5 Sakamoto: 15+3+2.25-1.5 = 18.75.
+   receive      #5 Sakamoto receives: 12+2.75 = 14.75 vs 18.75 -> serve margin +4: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (3 routes, 3 threats live): 4+3 = 7 vs DC 11 -> -4: poor set.
+   block_read   #3 Hayashi reads: 3+2.88-1.5 = 4.38 vs disguise 19+3.25+2.5+0.5-3.5 = 21.75 (#1 Yamaguchi) -> -17.37: single block (#4 Fujita), well formed.
+   attack       #5 Sakamoto swings (high-outside, 1 up): 17+3.75-4-0.5+0.5 = 16.75.
+   block        #4 Fujita blocks: 17+2.75-1-0.5+1.5 = 19.75 vs 16.75 -> attack margin -3: soft touch, slowed down for the defence.
+   dig          #1 Inoue digs: 12+3+0.25-0.25 = 15 vs heat 11 -> attack margin -4: dug, poor (-).
+   set          #7 Sato emergency-sets high-outside to #5 Tanaka (2 routes, 1 threats live): 19+2.25 = 21.25 vs DC 11 -> +10.25: ok set.
+   block_read   #3 Yamada reads: 18+3.13+0.5-1.5 = 20.13 vs disguise 9+2.75-4 = 7.75 (#7 Sato) -> +12.38: triple block (#4 Yoshida, #3 Yamada, #5 Sakamoto), well formed.
+   attack       #5 Tanaka swings (high-outside, 3 up): 5+3+0.25 = 8.25 - hit into the net.
+   => point Minato Tech (attack_error), 6-4  [3 net crossings, 8 contacts]
+
+[6-4] rally 11 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #3 Yamada floats at #5 Tanaka: 6+2 = 8.
+   receive      #5 Tanaka receives: 9+3 = 12 vs 8 -> serve margin -4: perfect pass (#).
+   set          #1 Inoue sets high-outside to #5 Tanaka (5 routes, 3 threats live): 19+3.25 = 22.25 vs DC 7 -> +15.25: perfect set.
+   block_read   #6 Hashimoto reads: 19+2.75+2-1.5 = 22.25 vs disguise 17+3.25+2.5+1.5+1 = 25.25 (#1 Inoue) -> -3: double block (#4 Yoshida, #6 Hashimoto), well formed.
+   attack       #5 Tanaka cuts the angle (high-outside, 2 up): 17+3+2-0.5+0.25+1.5 = 23.25.
+   block        #6 Hashimoto +1 block: 18+3.5-1+1+1.5 = 23 vs 23.25 -> attack margin +0.25: deflected off the block.
+   dig          #1 Yamaguchi digs: 13+2.25+0.25+2 = 17.5 vs heat 20.5 -> attack margin +3: KILL for #5 Tanaka.
+   => point Hoshizora High (kill), 7-4  [2 net crossings, 5 contacts]
+
+[7-4] rally 12 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #3 Hayashi jump-floats at #5 Sakamoto: 14+2.25+2 = 18.25.
+   receive      #5 Sakamoto receives: 10+2.75 = 12.75 vs 18.25 -> serve margin +5.5: poor pass (-).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (2 routes, 1 threats live): 6+3 = 9 vs DC 12 -> -3: poor set.
+   block_read   #6 Ishikawa reads: 10+2.63+1.25-1.5 = 12.38 vs disguise 8+3.25-4+0.5-3.5 = 4.25 (#1 Yamaguchi) -> +8.13: triple block (#5 Tanaka, #6 Ishikawa, #4 Fujita), closing late.
+   attack       #4 Yoshida tips (high-right, 3 up): 13+3.75-4 = 12.75.
+   dig          #3 Hayashi digs: 7+1.75 = 8.75 vs heat 4.25 -> attack margin -4.5: dug, poor (-).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 1 threats live): 14+3.25 = 17.25 vs DC 11 -> +6.25: ok set.
+   block_read   #6 Hashimoto reads: 16+2.75+2-1.5 = 19.25 vs disguise 19+3.25-4 = 18.25 (#1 Inoue) -> +1: double block (#4 Yoshida, #6 Hashimoto), well formed.
+   attack       #5 Tanaka swings (high-outside, 2 up): 11+3+0.25 = 14.25.
+   block        #6 Hashimoto +1 block: 9+3.5-1+1+1.5 = 14 vs 14.25 -> attack margin +0.25: deflected off the block.
+   dig          #7 Endo digs: 11+3.5+0.25+0.75+2 = 17.5 vs heat 10.75 -> attack margin -6.75: dug, medium (!).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (4 routes, 3 threats live): 14+3 = 17 vs DC 12.5 -> +4.5: ok set.
+   block_read   #6 Ishikawa reads: 7+2.63+1.25+0.25-3 = 8.13 vs disguise 11+3.25+2.5+0.75+2.5+0.5+1.5 = 22 (#1 Yamaguchi) -> -13.87: single block (#6 Ishikawa) [tandem].
+   attack       #2 Takahashi cuts the angle (pipe, 1 up): 8+3.5-0.75+0.25+1.75 = 12.75.
+   block        #6 Ishikawa blocks: 6+3.5-1-0.5-1.5 = 6.5 vs 12.75 -> attack margin +6.25: clean past the block.
+   dig          #2 Mori digs: 20+3+0.25+0.75-0.25 = 23.75 vs heat 12 -> attack margin -11.75: dug, medium (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 17+3.25 = 20.25 vs DC 11 -> +9.25: ok set.
+   block_read   #6 Hashimoto reads: 15+2.75+2-1.5 = 18.25 vs disguise 15+3.25-1 = 17.25 (#1 Inoue) -> +1: double block (#4 Yoshida, #6 Hashimoto), well formed.
+   attack       #5 Tanaka swings for the hands (high-outside, 2 up): 17+3+0.25-0.75 = 19.5.
+   block        #6 Hashimoto +1 block: 4+3.5-1+1+1.5 = 9 vs 19.5 -> attack margin +10.5: clean past the block.
+   dig          #5 Sakamoto digs: 7+3+2 = 12 vs heat 15 -> attack margin +3: KILL for #5 Tanaka.
+   => point Hoshizora High (kill), 8-4  [5 net crossings, 14 contacts]
+
+[8-4] rally 13 - Hoshizora High serving
+   serve        #3 Hayashi jump-floats: 7+2.25+2 = 11.25 - serve error.
+   => point Minato Tech (serve_error), 8-5  [0 net crossings, 1 contacts]
+
+[8-5] rally 14 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   serve        #4 Yoshida jump-floats at #5 Tanaka: 20+3+2.25 = 25.25.
+   receive      #5 Tanaka receives: 14+3 = 17 vs 25.25 -> serve margin +8.25: poor pass (-), far off the net.
+   set          #7 Sato emergency-sets high-right to #4 Fujita (2 routes, 1 threats live): 15+2.25 = 17.25 vs DC 12 -> +5.25: ok set.
+   block_read   #6 Hashimoto reads: 8+2.75+2-1.5 = 11.25 vs disguise 20+2.75-4 = 18.75 (#7 Sato) -> -7.5: double block (#5 Sakamoto, #6 Hashimoto), closing late.
+   attack       #4 Fujita swings (high-right, 2 up): 13+2.75+0.5 = 16.25.
+   block        #6 Hashimoto +1 block: 19+3.5-1+1-2.5 = 20 vs 16.25 -> attack margin -3.75: soft touch, slowed down for the defence.
+   dig          #2 Takahashi digs: 17+3+2 = 22 vs heat 10.75 -> attack margin -11.25: dug, medium (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (3 routes, 2 threats live): 12+3 = 15 vs DC 11 -> +4: ok set.
+   block_read   #6 Ishikawa reads: 16+2.63+1.25-1.5 = 18.38 vs disguise 11+3.25-1+0.75+0.5 = 14.5 (#1 Yamaguchi) -> +3.88: double block (#4 Fujita, #6 Ishikawa), well formed.
+   attack       #5 Sakamoto swings (high-outside, 2 up): 16+3.75+0.5 = 20.25.
+   block        #6 Ishikawa +1 block: 13+3.5-1+1+1.5 = 18 vs 20.25 -> attack margin +2.25: deflected off the block.
+   dig          #2 Mori digs: 15+3+0.25+0.75+2 = 21 vs heat 16.75 -> attack margin -4.25: dug, poor (-).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 1 threats live): 20+3.25 = 23.25 vs DC 11 -> +12.25: perfect set.
+   block_read   #6 Hashimoto reads: 4+2.75+2-1.5 = 7.25 vs disguise 19+3.25-4+1 = 19.25 (#1 Inoue) -> -12: single block (#1 Yamaguchi), well formed.
+   attack       #5 Tanaka swings for the hands (high-outside, 1 up): 12+3+2+1-0.75 = 17.25.
+   block        #1 Yamaguchi blocks: 19+2-1-0.5+1.5 = 21 vs 17.25 -> attack margin -3.75: soft touch, slowed down for the defence.
+   dig          #2 Takahashi digs: 20+3-0.25 = 22.75 vs heat 6.75 -> attack margin -16: dug, perfect (#).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 3 threats live): 11+3 = 14 vs DC 7 -> +7: ok set.
+   block_read   #6 Ishikawa reads: 20+2.63+1.25-1.5-3 = 19.38 vs disguise 6+3.25+2.5+0.75+2.5+0.5 = 15.5 (#1 Yamaguchi) -> +3.88: double block (#4 Fujita, #6 Ishikawa), well formed [tandem].
+   attack       #5 Sakamoto swings (high-outside, 2 up): 12+3.75+0.5 = 16.25.
+   block        #6 Ishikawa +1 block: 19+3.5-1+1+1.5 = 24 vs 16.25 -> attack margin -7.75: STUFFED.
+   cover        #7 Endo cannot cover: 17+3.5+0.75 = 21.25 vs DC 24.25 -> -3. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 9-5  [5 net crossings, 17 contacts]
+
+[9-5] rally 15 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   serve        #4 Fujita jump-floats at #7 Endo: 18+2.75+2 = 22.75.
+   receive      #7 Endo receives: 8+3.25+1 = 12.25 vs 22.75 -> serve margin +10.5: overpass (/) - free ball for Hoshizora High.
+   set          #1 Inoue has 6 routes live (4 threats) and goes for the dump on two.
+   block_read   #6 Hashimoto reads: 20+2.75+2+1 = 25.75 vs disguise 20+3.25+5+1.5+2.5+3.5 = 35.75 (#1 Inoue) -> -10: single block (#6 Hashimoto), well formed [tandem].
+   attack       #1 Inoue dumps (dump, 1 up): 17+3.25+0.5 = 20.75.
+   block        #6 Hashimoto blocks: 15+3.5-1-0.5-4+1+1.5 = 15.5 vs 20.75 -> attack margin +5.25: clean past the block.
+   dig          #4 Yoshida digs: 6+2.5-0.25 = 8.25 vs heat 18.25 -> attack margin +10: KILL for #1 Inoue.
+   => point Hoshizora High (kill), 10-5  [3 net crossings, 5 contacts]
+
+[10-5] rally 16 - Hoshizora High serving
+   serve        #4 Fujita jump-floats at #7 Endo: 12+2.75+2 = 16.75.
+   receive      #7 Endo receives: 12+3.25+1 = 16.25 vs 16.75 -> serve margin +0.5: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (5 routes, 4 threats live): 18+3 = 21 vs DC 8.5 -> +12.5: perfect set.
+   block_read   #6 Ishikawa reads: 19+2.63+1.25-1.5-3 = 18.38 vs disguise 13+3.25+5+0.75+1.25+0.5+1 = 24.75 (#1 Yamaguchi) -> -6.37: double block (#1 Inoue, #6 Ishikawa), closing late [tandem].
+   attack       #5 Sakamoto swings for the hands (high-outside, 2 up): 13+3.75+2+1+0.25 = 20.
+   block        #6 Ishikawa +1 block: 7+3.5-1+1-2.5 = 8 vs 20 -> attack margin +12: clean past the block.
+   dig          #7 Sato digs: 14+3.75+0.25+2 = 20 vs heat 17.75 -> attack margin -2.25: dug, poor (-), far off the net.
+   freeball     Hoshizora High: no attacker available; free ball to Minato Tech.
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (5 routes, 4 threats live): 18+3 = 21 vs DC 8.5 -> +12.5: perfect set.
+   block_read   #6 Ishikawa reads: 11+2.63+1.25+0.25+6.5 = 21.63 vs disguise 20+3.25+5+0.75+2.5+0.5+1.5+1 = 34.5 (#1 Yamaguchi) -> -12.87: single block (#6 Ishikawa), well formed [tandem].
+   attack       #2 Takahashi swings (pipe, 1 up): 15+3.5+2-0.75+0.25 = 20.
+   block        #6 Ishikawa blocks: 10+3.5-1-0.5-1.5+1.5 = 12 vs 20 -> attack margin +8: clean past the block.
+   dig          #5 Tanaka digs: 11+2.5+0.25+0.75-0.25 = 14.25 vs heat 23 -> attack margin +8.75: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 10-6  [4 net crossings, 9 contacts]
+
+[10-6] rally 17 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #5 Sakamoto to serve.
+   serve        #5 Sakamoto jump-floats at #2 Mori: 12+2.75+2.25 = 17.
+   receive      #2 Mori receives: 14+2.75 = 16.75 vs 17 -> serve margin +0.25: good pass (+).
+   set          #1 Inoue sets A to #6 Ishikawa (6 routes, 4 threats live): 18+3.25 = 21.25 vs DC 13.5 -> +7.75: ok set.
+   block_read   #6 Hashimoto reads: 18+2.75+2+1 = 23.75 vs disguise 15+3.25+5+1.5+1.25+3.5 = 29.5 (#1 Inoue) -> -5.75: double block (#6 Hashimoto, #2 Takahashi), closing late [tandem].
+   attack       #6 Ishikawa swings for the hands (A, 2 up): 15+3+0.25+0.75-0.75 = 18.25.
+   block        #6 Hashimoto +1 block: 9+3.5-1+1-4+1-2.5 = 7 vs 18.25 -> attack margin +11.25: clean past the block.
+   dig          #4 Yoshida digs: 20+2.5+2 = 24.5 vs heat 18 -> attack margin -6.5: dug, medium (!).
+   set          #1 Yamaguchi sets pipe to #5 Sakamoto (2 routes, 2 threats live): 19+3 = 22 vs DC 12.5 -> +9.5: ok set.
+   block_read   #6 Ishikawa reads: 5+2.63+1.25+0.25 = 9.13 vs disguise 18+3.25-1+0.5+1.5 = 22.25 (#1 Yamaguchi) -> -13.12: single block (#6 Ishikawa), well formed.
+   attack       #5 Sakamoto swings (pipe, 1 up): 19+3.75-0.75 = 22.
+   block        #6 Ishikawa blocks: 13+3.5-1-0.5-1.5+1.5 = 15 vs 22 -> attack margin +7: clean past the block.
+   dig          #2 Mori digs: 18+3+0.25+0.75-0.25 = 21.75 vs heat 22.5 -> attack margin +0.75: KILL for #5 Sakamoto.
+   => point Minato Tech (kill), 10-7  [3 net crossings, 7 contacts]
+
+[10-7] rally 18 - Minato Tech serving
+   serve        #5 Sakamoto jump-floats at #2 Mori: 13+2.75+2.25 = 18.
+   receive      #2 Mori receives: 8+2.75 = 10.75 vs 18 -> serve margin +7.25: poor pass (-).
+   set          #1 Inoue sets high-outside to #5 Tanaka (1 routes, 1 threats live): 13+3.25 = 16.25 vs DC 11 -> +5.25: ok set.
+   block_read   #6 Hashimoto reads: 14+2.75+2-1.5 = 17.25 vs disguise 8+3.25-4 = 7.25 (#1 Inoue) -> +10: triple block (#1 Yamaguchi, #6 Hashimoto, #2 Takahashi), closing late.
+   attack       #5 Tanaka swings for the hands (high-outside, 3 up): 4+3+1-0.75 = 7.25 - hit into the net.
+   => point Minato Tech (attack_error), 10-8  [2 net crossings, 4 contacts]
+
+[10-8] rally 19 - Minato Tech serving
+   serve        #5 Sakamoto jump-floats at #2 Mori: 9+2.75+2.25 = 14.
+   receive      #2 Mori receives: 7+2.75 = 9.75 vs 14 -> serve margin +4.25: medium pass (!).
+   set          #1 Inoue sets D to #4 Fujita (2 routes, 2 threats live): 16+3.25 = 19.25 vs DC 12.5 -> +6.75: ok set.
+   block_read   #6 Hashimoto reads: 14+2.75+2 = 18.75 vs disguise 8+3.25-1 = 10.25 (#1 Inoue) -> +8.5: triple block (#2 Takahashi, #6 Hashimoto, #1 Yamaguchi), closing late.
+   attack       #4 Fujita swings (D, 3 up): 3+2.75+0.25 = 6 - hit into the net.
+   => point Minato Tech (attack_error), 10-9  [2 net crossings, 4 contacts]
+
+[10-9] rally 20 - Minato Tech serving
+   timeout      Hoshizora High call a timeout after a 3-point serving run (score 10-9).
+   serve        #5 Sakamoto jump-floats: 4+2.75+2.25-1.5 = 7.5 - serve error.
+   => point Hoshizora High (serve_error), 11-9  [0 net crossings, 1 contacts]
+
+[11-9] rally 21 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #5 Tanaka to serve.
+   serve        #5 Tanaka floats at #2 Takahashi: 9+3.25 = 12.25.
+   receive      #2 Takahashi receives: 20+3.5 = 23.5 vs 12.25 -> serve margin -11.25: perfect pass (#).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (4 routes, 4 threats live): 18+3 = 21 vs DC 7 -> +14: perfect set.
+   block_read   #6 Ishikawa reads: 7+2.63+1.25-1.5+6.5 = 15.88 vs disguise 19+3.25+5+2.5+0.5+1 = 31.25 (#1 Yamaguchi) -> -15.37: single block (#1 Inoue), well formed [tandem].
+   attack       #2 Takahashi swings for the hands (high-outside, 1 up): 15+3.5+2-0.5+1.25-0.75 = 20.5.
+   block        #1 Inoue blocks: 12+3-1-0.5+1.5 = 15 vs 20.5 -> attack margin +5.5: clean past the block.
+   dig          #7 Sato digs: 17+3.75+0.25-0.25 = 20.75 vs heat 18.5 -> attack margin -2.25: dug, poor (-), far off the net.
+   set          #1 Inoue sets high-outside to #2 Mori (1 routes, 1 threats live): 20+3.25 = 23.25 vs DC 12 -> +11.25: perfect set.
+   block_read   #6 Hashimoto reads: 16+2.75+2-1.5 = 19.25 vs disguise 11+3.25-4+1 = 11.25 (#1 Inoue) -> +8: triple block (#1 Yamaguchi, #6 Hashimoto, #2 Takahashi), closing late.
+   attack       #2 Mori swings for the hands (high-outside, 3 up): 4+3.25+2+1+0.25 = 10.5.
+   block        #6 Hashimoto +2 block: 8+3.5-1+4-2.5 = 12 vs 10.5 -> attack margin -1.5: tooled off the hands and out - point Hoshizora High.
+   => point Hoshizora High (kill), 12-9  [3 net crossings, 8 contacts]
+
+[12-9] rally 22 - Hoshizora High serving
+   serve        #5 Tanaka floats at #2 Takahashi: 12+3.25 = 15.25.
+   receive      #2 Takahashi receives: 17+3.5 = 20.5 vs 15.25 -> serve margin -5.25: perfect pass (#).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (4 routes, 4 threats live): 14+3 = 17 vs DC 7 -> +10: ok set.
+   block_read   #6 Ishikawa reads: 14+2.63+1.25-1.5+6.5 = 22.88 vs disguise 19+3.25+5+2.5+0.5 = 30.25 (#1 Yamaguchi) -> -7.37: double block (#1 Inoue, #6 Ishikawa), closing late [tandem].
+   attack       #2 Takahashi cuts the angle (high-outside, 2 up): 15+3.5-0.5+1.25+1.75 = 21.
+   block        #6 Ishikawa +1 block: 15+3.5-1+1-2.5 = 16 vs 21 -> attack margin +5: clean past the block.
+   dig          #4 Fujita digs: 5+2.5+2 = 9.5 vs heat 20 -> attack margin +10.5: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 12-10  [2 net crossings, 4 contacts]
+
+[12-10] rally 23 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #6 Hashimoto to serve.
+   libero_swap  Minato Tech: #3 Yamada returns for libero #7 Endo.
+   serve        #6 Hashimoto floats at #7 Sato: 13+2.25 = 15.25.
+   receive      #7 Sato receives: 8+3.75+1 = 12.75 vs 15.25 -> serve margin +2.5: medium pass (!).
+   set          #1 Inoue sets go to #2 Mori (3 routes, 2 threats live): 15+3.25 = 18.25 vs DC 12.5 -> +5.75: ok set.
+   block_read   #3 Yamada reads: 9+3.13+0.5+0.5-1.5 = 11.63 vs disguise 12+3.25-1+0.75+1.5 = 16.5 (#1 Inoue) -> -4.87: double block (#1 Yamaguchi, #3 Yamada), closing late.
+   attack       #2 Mori swings (go, 2 up): 13+3.25+1 = 17.25.
+   block        #3 Yamada +1 block: 13+3.5-1+1-1.5-2.5 = 12.5 vs 17.25 -> attack margin +4.75: deflected off the block.
+   dig          #4 Yoshida digs: 11+2.5+2 = 15.5 vs heat 18.75 -> attack margin +3.25: KILL for #2 Mori.
+   => point Hoshizora High (kill), 13-10  [2 net crossings, 5 contacts]
+
+[13-10] rally 24 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #6 Ishikawa to serve.
+   libero_swap  Hoshizora High: #3 Hayashi returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #6 Ishikawa jump-floats at #2 Takahashi: 18+2.5+2.25 = 22.75.
+   receive      #2 Takahashi receives: 5+3.5 = 8.5 vs 22.75 -> serve margin +14.25: clean ace.
+   => point Hoshizora High (ace), 14-10  [1 net crossings, 2 contacts]
+
+[14-10] rally 25 - Hoshizora High serving
+   serve        #6 Ishikawa jump-floats at #5 Sakamoto: 17+2.5+2.25 = 21.75.
+   receive      #5 Sakamoto receives: 10+2.75 = 12.75 vs 21.75 -> serve margin +9: poor pass (-), far off the net.
+   set          #7 Endo emergency-sets high-outside to #2 Takahashi (1 routes, 1 threats live): 18+2.75+1.5 = 22.25 vs DC 11 -> +11.25: perfect set.
+   block_read   #3 Hayashi reads: 20+2.88-1.5 = 21.38 vs disguise 8+2.88-4+1 = 7.88 (#7 Endo) -> +13.5: triple block (#1 Inoue, #3 Hayashi, #2 Mori), well formed.
+   attack       #2 Takahashi swings (high-outside, 3 up): 18+3.5+2+0.75+1.25 = 25.5.
+   block        #3 Hayashi +2 block: 14+3.5-1+4+1.5 = 22 vs 25.5 -> attack margin +3.5: deflected off the block.
+   dig          #4 Fujita digs: 16+2.5+3.25 = 21.75 vs heat 24.5 -> attack margin +2.75: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 14-11  [2 net crossings, 5 contacts]
+
+[14-11] rally 26 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #1 Yamaguchi to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   serve        #1 Yamaguchi jump-floats at #2 Mori: 12+2.5+2 = 16.5.
+   receive      #2 Mori receives: 20+2.75 = 22.75 vs 16.5 -> serve margin -6.25: perfect pass (#).
+   set          #1 Inoue sets high-outside to #2 Mori (6 routes, 4 threats live): 13+3.25 = 16.25 vs DC 7 -> +9.25: ok set.
+   block_read   #3 Yamada reads: 7+3.13+0.5-1.5 = 9.13 vs disguise 20+3.25+5+1.5+2.5 = 32.25 (#1 Inoue) -> -23.12: single block (#4 Yoshida), well formed [tandem].
+   attack       #2 Mori cuts the angle (high-outside, 1 up): 9+3.25-0.5+0.5+2.25 = 14.5.
+   block        #4 Yoshida blocks: 15+2.5-1-0.5+1.5 = 17.5 vs 14.5 -> attack margin -3: soft touch, slowed down for the defence.
+   dig          #1 Yamaguchi digs: 10+2.25+0.25-0.25 = 12.25 vs heat 7.5 -> attack margin -4.75: dug, poor (-).
+   set          #7 Endo emergency-sets high-right to #4 Yoshida (2 routes, 1 threats live): 11+2.75+1.5 = 15.25 vs DC 12 -> +3.25: ok set.
+   block_read   #3 Hayashi reads: 3+2.88-1.5 = 4.38 vs disguise 18+2.88-4 = 16.88 (#7 Endo) -> -12.5: single block (#2 Mori), well formed.
+   attack       #4 Yoshida swings (high-right, 1 up): 20+3.75+0.25 = 24.
+   block        #2 Mori blocks: 3+2.75-1-0.5+1.5 = 5.75 vs 24 -> attack margin +18.25: clean past the block.
+   dig          #5 Tanaka digs: 18+2.5+0.25+0.75-0.25 = 21.25 vs heat 22.25 -> attack margin +1: KILL for #4 Yoshida.
+   => point Minato Tech (kill), 14-12  [3 net crossings, 8 contacts]
+
+[14-12] rally 27 - Minato Tech serving
+   serve        #1 Yamaguchi jump-floats at #2 Mori: 15+2.5+2 = 19.5.
+   receive      #2 Mori receives: 11+2.75 = 13.75 vs 19.5 -> serve margin +5.75: poor pass (-).
+   set          #1 Inoue sets high-outside to #2 Mori (2 routes, 2 threats live): 5+3.25 = 8.25 vs DC 12 -> -3.75: poor set.
+   block_read   #3 Yamada reads: 14+3.13+0.5-1.5 = 16.13 vs disguise 8+3.25-1-3.5 = 6.75 (#1 Inoue) -> +9.38: triple block (#4 Yoshida, #3 Yamada, #2 Takahashi), closing late.
+   attack       #2 Mori cuts the angle (high-outside, 3 up): 20+3.25-4-0.5+0.5+2.25 = 21.5.
+   block        #3 Yamada +2 block: 10+3.5-1+4-2.5 = 14 vs 21.5 -> attack margin +7.5: clean past the block.
+   dig          #5 Sakamoto digs: 19+3+3.25 = 25.25 vs heat 20.5 -> attack margin -4.75: dug, poor (-).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (2 routes, 1 threats live): 17+3 = 20 vs DC 11 -> +9: ok set.
+   block_read   #3 Hayashi reads: 9+2.88-1.5 = 10.38 vs disguise 19+3.25-4+0.5 = 18.75 (#1 Yamaguchi) -> -8.37: double block (#1 Inoue, #3 Hayashi), closing late.
+   attack       #2 Takahashi cuts the angle (high-outside, 2 up): 9+3.5+0.75+1.25+1.75 = 16.25.
+   block        #3 Hayashi +1 block: 8+3.5-1+1-2.5 = 9 vs 16.25 -> attack margin +7.25: clean past the block.
+   dig          #4 Fujita digs: 14+2.5+2 = 18.5 vs heat 13 -> attack margin -5.5: dug, poor (-).
+   set          #1 Inoue sets high-outside to #2 Mori (1 routes, 1 threats live): 7+3.25 = 10.25 vs DC 11 -> -0.75: poor set.
+   block_read   #3 Yamada reads: 6+3.13+0.5-1.5 = 8.13 vs disguise 12+3.25-4-3.5 = 7.75 (#1 Inoue) -> +0.38: double block (#4 Yoshida, #3 Yamada), well formed.
+   attack       #2 Mori swings (high-outside, 2 up): 10+3.25-4+0.5 = 9.75.
+   block        #3 Yamada +1 block: 11+3.5-1+1+1.5 = 16 vs 9.75 -> attack margin -6.25: STUFFED.
+   cover        #3 Hayashi cannot cover: 16+1.75+0.75 = 18.5 vs DC 22.75 -> -4.25. Point Minato Tech.
+   => point Minato Tech (stuff_block), 14-13  [4 net crossings, 11 contacts]
+
+[14-13] rally 28 - Minato Tech serving
+   serve        #1 Yamaguchi jump-floats at #3 Hayashi: 10+2.5+2 = 14.5.
+   receive      #3 Hayashi receives: 11+2 = 13 vs 14.5 -> serve margin +1.5: good pass (+).
+   set          #1 Inoue sets high-outside to #2 Mori (4 routes, 3 threats live): 16+3.25 = 19.25 vs DC 8.5 -> +10.75: perfect set.
+   block_read   #3 Yamada reads: 12+3.13+0.5-1.5 = 14.13 vs disguise 11+3.25+2.5+0.75+1.25+1 = 19.75 (#1 Inoue) -> -5.62: double block (#4 Yoshida, #3 Yamada), closing late [tandem].
+   attack       #2 Mori cuts the angle (high-outside, 2 up): 17+3.25+2+0.5+2.25 = 25.
+   block        #3 Yamada +1 block: 12+3.5-1+1-2.5 = 13 vs 25 -> attack margin +12: clean past the block.
+   dig          #5 Sakamoto digs: 20+3+2 = 25 vs heat 24 -> attack margin -1: dug straight back over - free ball for Hoshizora High.
+   set          #1 Inoue has 7 routes live (4 threats) and goes for the dump on two.
+   block_read   #3 Yamada reads: 11+3.13+0.5+1.25 = 15.88 vs disguise 13+3.25+5+2+2.5+3.5 = 29.25 (#1 Inoue) -> -13.37: single block (#3 Yamada) [tandem].
+   attack       #1 Inoue dumps (dump, 1 up): 7+3.25+0.5 = 10.75.
+   block        #3 Yamada blocks: 7+3.5-1-0.5-4+1.25 = 6.25 vs 10.75 -> attack margin +4.5: deflected off the block.
+   dig          #4 Yoshida digs: 11+2.5-0.25 = 13.25 vs heat 6.75 -> attack margin -6.5: dug, medium (!).
+   set          #1 Yamaguchi sets pipe to #5 Sakamoto (3 routes, 3 threats live): 12+3 = 15 vs DC 12.5 -> +2.5: ok set.
+   block_read   #3 Hayashi reads: 15+2.88+0.75 = 18.63 vs disguise 9+3.25+2.5+0.5+1.5 = 16.75 (#1 Yamaguchi) -> +1.88: double block (#3 Hayashi, #1 Inoue), well formed.
+   attack       #5 Sakamoto swings (pipe, 2 up): 17+3.75-0.75-0.25 = 19.75.
+   block        #3 Hayashi +1 block: 15+3.5-1+1-1.5+1.5 = 18.5 vs 19.75 -> attack margin +1.25: deflected off the block.
+   dig          #4 Fujita digs: 5+2.5+2 = 9.5 vs heat 18.75 -> attack margin +9.25: KILL for #5 Sakamoto.
+   => point Minato Tech (kill), 14-14  [5 net crossings, 13 contacts]
+
+[14-14] rally 29 - Minato Tech serving
+   timeout      Hoshizora High call a timeout after a 3-point serving run (score 14-14).
+   serve        #1 Yamaguchi jump-floats at #2 Mori: 18+2.5+2-1.5 = 21.
+   receive      #2 Mori receives: 10+2.75 = 12.75 vs 21 -> serve margin +8.25: poor pass (-), far off the net.
+   set          #7 Sato emergency-sets high-outside to #2 Mori (1 routes, 1 threats live): 19+2.25 = 21.25 vs DC 11 -> +10.25: ok set.
+   block_read   #3 Yamada reads: 11+3.13+0.5-1.5 = 13.13 vs disguise 17+2.75-4 = 15.75 (#7 Sato) -> -2.62: double block (#4 Yoshida, #3 Yamada), well formed.
+   attack       #2 Mori swings (high-outside, 2 up): 16+3.25-0.5+0.5 = 19.25.
+   block        #3 Yamada +1 block: 7+3.5-1+1+1.5 = 12 vs 19.25 -> attack margin +7.25: clean past the block.
+   dig          #7 Endo digs: 15+3.5+0.25+0.75+2 = 21.5 vs heat 19.75 -> attack margin -1.75: dug, poor (-), far off the net.
+   set          #3 Yamada emergency-sets high-right to #4 Yoshida (2 routes, 1 threats live): 10+2.25 = 12.25 vs DC 12 -> +0.25: ok set.
+   block_read   #3 Hayashi reads: 16+2.88-1.5 = 17.38 vs disguise 15+2.63-4 = 13.63 (#3 Yamada) -> +3.75: double block (#2 Mori, #3 Hayashi), well formed.
+   attack       #4 Yoshida swings for the hands (high-right, 2 up): 8+3.75+0.25-0.75 = 11.25.
+   block        #3 Hayashi +1 block: 15+3.5-1+1+1.5 = 20 vs 11.25 -> attack margin -8.75: STUFFED.
+   cover        #7 Endo cannot cover: 5+3.5+0.75 = 9.25 vs DC 25.25 -> -16. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 15-14  [3 net crossings, 8 contacts]
+
+[15-14] rally 30 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #1 Inoue to serve.
+   serve        #1 Inoue jump-floats at #3 Yamada: 8+3+2.25 = 13.25.
+   receive      #3 Yamada receives: 17+2 = 19 vs 13.25 -> serve margin -5.75: perfect pass (#).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (3 routes, 3 threats live): 8+3 = 11 vs DC 7 -> +4: ok set.
+   block_read   #3 Hayashi reads: 15+2.88-1.5 = 16.38 vs disguise 20+3.25+2.5+0.5 = 26.25 (#1 Yamaguchi) -> -9.87: double block (#4 Fujita, #3 Hayashi), closing late.
+   attack       #2 Takahashi swings (high-outside, 2 up): 10+3.5+0.75 = 14.25.
+   block        #3 Hayashi +1 block: 12+3.5-1+1-2.5 = 13 vs 14.25 -> attack margin +1.25: deflected off the block.
+   dig          #7 Sato digs: 6+3.75+0.25+0.75+2 = 12.75 vs heat 13.25 -> attack margin +0.5: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 15-15  [2 net crossings, 5 contacts]
+
+[15-15] rally 31 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #7 Sato: 19+3 = 22.
+   receive      #7 Sato receives: 2+3.75+1 = 6.75 vs 22 -> serve margin +15.25: clean ace.
+   => point Minato Tech (ace), 15-16  [1 net crossings, 2 contacts]
+
+[15-16] rally 32 - Minato Tech serving
+   serve        #2 Takahashi floats at #2 Mori: 17+3 = 20.
+   receive      #2 Mori receives: 15+2.75 = 17.75 vs 20 -> serve margin +2.25: medium pass (!).
+   set          #1 Inoue sets high-outside to #2 Mori (2 routes, 2 threats live): 17+3.25 = 20.25 vs DC 11 -> +9.25: ok set.
+   block_read   #3 Yamada reads: 13+3.13+0.5-1.5 = 15.13 vs disguise 15+3.25-1 = 17.25 (#1 Inoue) -> -2.12: double block (#4 Yoshida, #3 Yamada), well formed.
+   attack       #2 Mori swings (high-outside, 2 up): 18+3.25-0.5+0.5 = 21.25.
+   block        #3 Yamada +1 block: 8+3.5-1+1+1.5 = 13 vs 21.25 -> attack margin +8.25: clean past the block.
+   dig          #7 Endo digs: 20+3.5+0.25+0.75+2 = 26.5 vs heat 21.75 -> attack margin -4.75: dug, poor (-).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (2 routes, 1 threats live): 16+3 = 19 vs DC 11 -> +8: ok set.
+   block_read   #3 Hayashi reads: 8+2.88-1.5 = 9.38 vs disguise 14+3.25-4+0.5 = 13.75 (#1 Yamaguchi) -> -4.37: double block (#4 Fujita, #3 Hayashi).
+   attack       #5 Sakamoto cuts the angle (high-outside, 2 up): 13+3.75+0.5+1.75 = 19.
+   block        #3 Hayashi +1 block: 13+3.5-1+1 = 16.5 vs 19 -> attack margin +2.5: deflected off the block.
+   dig          #1 Inoue digs: 16+3+0.25+2 = 21.25 vs heat 14 -> attack margin -7.25: dug, medium (!).
+   set          #7 Sato emergency-sets high-right to #4 Fujita (2 routes, 1 threats live): 15+2.25 = 17.25 vs DC 12 -> +5.25: ok set.
+   block_read   #3 Yamada reads: 8+3.13+0.5-1.5 = 10.13 vs disguise 14+2.75-4 = 12.75 (#7 Sato) -> -2.62: double block (#5 Sakamoto, #3 Yamada), well formed.
+   attack       #4 Fujita swings (high-right, 2 up): 16+2.75+0.5 = 19.25.
+   block        #3 Yamada +1 block: 5+3.5-1+1+1.5 = 10 vs 19.25 -> attack margin +9.25: clean past the block.
+   dig          #2 Takahashi digs: 10+3+2 = 15 vs heat 17.5 -> attack margin +2.5: KILL for #4 Fujita.
+   => point Hoshizora High (kill), 16-16  [4 net crossings, 11 contacts]
+
+[16-16] rally 33 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats: 5+3+2.25 = 10.25 - serve error.
+   => point Minato Tech (serve_error), 16-17  [0 net crossings, 1 contacts]
+
+[16-17] rally 34 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #3 Yamada floats: 4+2 = 6 - serve error.
+   => point Hoshizora High (serve_error), 17-17  [0 net crossings, 1 contacts]
+
+[17-17] rally 35 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #3 Hayashi jump-floats at #7 Endo: 16+2.25+2 = 20.25.
+   receive      #7 Endo receives: 11+3.25+1 = 15.25 vs 20.25 -> serve margin +5: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 3 threats live): 17+3 = 20 vs DC 11 -> +9: ok set.
+   block_read   #6 Ishikawa reads: 7+2.63+1.25-1.5+6.5 = 15.88 vs disguise 19+3.25+2.5+0.75+2.5+0.5 = 28.5 (#1 Yamaguchi) -> -12.62: single block (#4 Fujita), well formed [tandem].
+   attack       #5 Sakamoto swings (high-outside, 1 up): 13+3.75+0.5 = 17.25.
+   block        #4 Fujita blocks: 10+2.75-1-0.5+1.5 = 12.75 vs 17.25 -> attack margin +4.5: deflected off the block.
+   dig          #6 Ishikawa digs: 13+2-0.25 = 14.75 vs heat 16 -> attack margin +1.25: KILL for #5 Sakamoto.
+   => point Minato Tech (kill), 17-18  [2 net crossings, 5 contacts]
+
+[17-18] rally 36 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   serve        #4 Yoshida jump-floats at #2 Mori: 17+3+2.25 = 22.25.
+   receive      #2 Mori receives: 11+2.75 = 13.75 vs 22.25 -> serve margin +8.5: poor pass (-), far off the net.
+   set          #7 Sato emergency-sets high-outside to #5 Tanaka (2 routes, 1 threats live): 18+2.25 = 20.25 vs DC 11 -> +9.25: ok set.
+   block_read   #6 Hashimoto reads: 15+2.75+2-1.5 = 18.25 vs disguise 3+2.75-4 = 1.75 (#7 Sato) -> +16.5: triple block (#1 Yamaguchi, #6 Hashimoto, #5 Sakamoto), well formed.
+   attack       #5 Tanaka swings for the hands (high-outside, 3 up): 17+3+1-0.75 = 20.25.
+   block        #6 Hashimoto +2 block: 11+3.5-1+4+1.5 = 19 vs 20.25 -> attack margin +1.25: tooled off the hands and out - point Hoshizora High.
+   => point Hoshizora High (kill), 18-18  [2 net crossings, 5 contacts]
+
+[18-18] rally 37 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   serve        #4 Fujita jump-floats at #5 Sakamoto: 15+2.75+2 = 19.75.
+   receive      #5 Sakamoto receives: 19+2.75 = 21.75 vs 19.75 -> serve margin -2: good pass (+).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (4 routes, 4 threats live): 20+3 = 23 vs DC 10 -> +13: perfect set.
+   block_read   #6 Ishikawa reads: 19+2.63+1.25+0.25+6.5 = 29.63 vs disguise 7+3.25+5+1.25+0.5+1.5+1 = 19.5 (#1 Yamaguchi) -> +10.13: triple block (#6 Ishikawa, #1 Inoue, #5 Tanaka), closing late [tandem].
+   attack       #2 Takahashi swings (pipe, 3 up): 19+3.5+2-0.75+0.25 = 24.
+   block        #6 Ishikawa +2 block: 14+3.5-1+4-1.5-2.5 = 16.5 vs 24 -> attack margin +7.5: clean past the block.
+   dig          #7 Sato digs: 2+3.75+0.25+0.75+3.25 = 10 vs heat 27 -> attack margin +17: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 18-19  [2 net crossings, 4 contacts]
+
+[18-19] rally 38 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #5 Sakamoto to serve.
+   serve        #5 Sakamoto jump-floats at #2 Mori: 14+2.75+2.25 = 19.
+   receive      #2 Mori receives: 8+2.75 = 10.75 vs 19 -> serve margin +8.25: poor pass (-), far off the net.
+   set          #1 Inoue sets high-outside to #5 Tanaka (1 routes, 1 threats live): 18+3.25 = 21.25 vs DC 12 -> +9.25: ok set.
+   block_read   #6 Hashimoto reads: 8+2.75+2-1.5 = 11.25 vs disguise 17+3.25-4 = 16.25 (#1 Inoue) -> -5: double block (#1 Yamaguchi, #6 Hashimoto).
+   attack       #5 Tanaka swings for the hands (high-outside, 2 up): 9+3+1-0.75 = 12.25.
+   block        #6 Hashimoto +1 block: 20+3.5-1+1 = 23.5 vs 12.25 -> attack margin -11.25: STUFFED.
+   cover        #7 Sato cannot cover: 12+3.75 = 15.75 vs DC 27.75 -> -12. Point Minato Tech.
+   => point Minato Tech (stuff_block), 18-20  [2 net crossings, 5 contacts]
+
+[18-20] rally 39 - Minato Tech serving
+   serve        #5 Sakamoto jump-floats at #2 Mori: 19+2.75+2.25 = 24.
+   receive      #2 Mori receives: 19+2.75+0.5 = 22.25 vs 24 -> serve margin +1.75: medium pass (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 8+3.25+0.5 = 11.75 vs DC 11 -> +0.75: ok set.
+   block_read   #6 Hashimoto reads: 9+2.75+2-1.5 = 12.25 vs disguise 7+3.25-1+0.5 = 9.75 (#1 Inoue) -> +2.5: double block (#1 Yamaguchi, #6 Hashimoto), well formed.
+   attack       #5 Tanaka swings for the hands (high-outside, 2 up): 9+3+1-0.75 = 12.25.
+   block        #6 Hashimoto +1 block: 20+3.5-1+1+1.5 = 25 vs 12.25 -> attack margin -12.75: STUFFED.
+   cover        #7 Sato cannot cover: 14+3.75 = 17.75 vs DC 29.25 -> -11.5. Point Minato Tech.
+   => point Minato Tech (stuff_block), 18-21  [2 net crossings, 5 contacts]
+
+[18-21] rally 40 - Minato Tech serving
+   serve        #5 Sakamoto jump-floats at #7 Sato: 9+2.75+2.25 = 14.
+   receive      #7 Sato receives: 12+3.75+1 = 16.75 vs 14 -> serve margin -2.75: good pass (+).
+   set          #1 Inoue sets C to #6 Ishikawa (6 routes, 4 threats live): 13+3.25+0.5 = 16.75 vs DC 14.5 -> +2.25: ok set.
+   block_read   #6 Hashimoto reads: 16+2.75+2+1 = 21.75 vs disguise 10+3.25+5+1.5+1.25+3.5+0.5 = 25 (#1 Inoue) -> -3.25: double block (#6 Hashimoto, #2 Takahashi), closing late [tandem].
+   attack       #6 Ishikawa swings (C, 2 up): 20+3+0.25+0.75 = 24.
+   block        #6 Hashimoto +1 block: 20+3.5-1+1-4+1-2.5 = 18 vs 24 -> attack margin +6: clean past the block.
+   dig          #1 Yamaguchi digs: 10+2.25+0.25+2+0.25 = 14.75 vs heat 26.25 -> attack margin +11.5: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 19-21  [2 net crossings, 4 contacts]
+
+[19-21] rally 41 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #5 Tanaka to serve.
+   serve        #5 Tanaka floats at #6 Hashimoto: 19+3.25 = 22.25.
+   receive      #6 Hashimoto receives: 20+1.75 = 21.75 vs 22.25 -> serve margin +0.5: good pass (+).
+   set          #1 Yamaguchi sets pipe to #5 Sakamoto (3 routes, 3 threats live): 17+3+0.25 = 20.25 vs DC 10 -> +10.25: ok set.
+   block_read   #6 Ishikawa reads: 9+2.63+1.25+0.25+6.5 = 19.63 vs disguise 16+3.25+2.5+1.25+0.5+1.5+0.25 = 25.25 (#1 Yamaguchi) -> -5.62: double block (#6 Ishikawa, #1 Inoue), closing late [tandem].
+   attack       #5 Sakamoto swings (pipe, 2 up): 15+3.75-0.75 = 18.
+   block        #6 Ishikawa +1 block: 10+3.5-1+1-1.5-2.5 = 9.5 vs 18 -> attack margin +8.5: clean past the block.
+   dig          #7 Sato digs: 20+3.75+0.25+0.75+2 = 26.75 vs heat 20.75 -> attack margin -6: dug, medium (!).
+   set          #1 Inoue sets D to #4 Fujita (3 routes, 2 threats live): 17+3.25+0.5 = 20.75 vs DC 12.5 -> +8.25: ok set.
+   block_read   #6 Hashimoto reads: 14+2.75+2 = 18.75 vs disguise 19+3.25-1+0.75+0.5 = 22.5 (#1 Inoue) -> -3.75: double block (#2 Takahashi, #6 Hashimoto).
+   attack       #4 Fujita cuts the angle (D, 2 up): 20+2.75+0.25+1.5 = 24.5.
+   block        #6 Hashimoto +1 block: 7+3.5-1+1 = 10.5 vs 24.5 -> attack margin +14: clean past the block.
+   dig          #4 Yoshida digs: 5+2.5+2 = 9.5 vs heat 21.25 -> attack margin +11.75: KILL for #4 Fujita.
+   => point Hoshizora High (kill), 20-21  [3 net crossings, 7 contacts]
+
+[20-21] rally 42 - Hoshizora High serving
+   serve        #5 Tanaka floats at #5 Sakamoto: 18+3.25 = 21.25.
+   receive      #5 Sakamoto receives: 11+2.75 = 13.75 vs 21.25 -> serve margin +7.5: poor pass (-), far off the net.
+   set          #7 Endo emergency-sets high-outside to #2 Takahashi (1 routes, 1 threats live): 15+2.75+1.5 = 19.25 vs DC 11 -> +8.25: ok set.
+   block_read   #6 Ishikawa reads: 20+2.63+1.25-1.5 = 22.38 vs disguise 12+2.88-4 = 10.88 (#7 Endo) -> +11.5: triple block (#1 Inoue, #6 Ishikawa, #2 Mori).
+   attack       #2 Takahashi cuts the angle (high-outside, 3 up): 15+3.5+0.75+1.25+1.75 = 22.25.
+   block        #6 Ishikawa +2 block: 9+3.5-1+4 = 15.5 vs 22.25 -> attack margin +6.75: clean past the block.
+   dig          #7 Sato digs: 11+3.75+0.25+0.75+3.25 = 19 vs heat 21.25 -> attack margin +2.25: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 20-22  [2 net crossings, 4 contacts]
+
+[20-22] rally 43 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #6 Hashimoto to serve.
+   libero_swap  Minato Tech: #3 Yamada returns for libero #7 Endo.
+   serve        #6 Hashimoto floats: 4+2.25 = 6.25 - serve error.
+   => point Hoshizora High (serve_error), 21-22  [0 net crossings, 1 contacts]
+
+[21-22] rally 44 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #6 Ishikawa to serve.
+   libero_swap  Hoshizora High: #3 Hayashi returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #6 Ishikawa jump-floats at #4 Yoshida: 20+2.5+2.25 = 24.75.
+   receive      #4 Yoshida receives: 19+2.25 = 21.25 vs 24.75 -> serve margin +3.5: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (2 routes, 2 threats live): 11+3+0.25 = 14.25 vs DC 11 -> +3.25: ok set.
+   block_read   #3 Hayashi reads: 20+2.88-1.5 = 21.38 vs disguise 14+3.25-1+0.5+0.25 = 17 (#1 Yamaguchi) -> +4.38: double block (#1 Inoue, #3 Hayashi), well formed.
+   attack       #2 Takahashi cuts the angle (high-outside, 2 up): 13+3.5+1.25+1.75 = 19.5.
+   block        #3 Hayashi +1 block: 9+3.5-1+1+1.5 = 14 vs 19.5 -> attack margin +5.5: clean past the block.
+   dig          #4 Fujita digs: 18+2.5+2 = 22.5 vs heat 18.5 -> attack margin -4: dug, poor (-).
+   set          #1 Inoue sets high-outside to #2 Mori (1 routes, 1 threats live): 15+3.25+0.5 = 18.75 vs DC 11 -> +7.75: ok set.
+   block_read   #3 Yamada reads: 17+3.13+0.5-1.5 = 19.13 vs disguise 19+3.25-4+0.5 = 18.75 (#1 Inoue) -> +0.38: double block (#1 Yamaguchi, #3 Yamada), well formed.
+   attack       #2 Mori cuts the angle (high-outside, 2 up): 19+3.25+1+2.25+0.5 = 26.
+   block        #3 Yamada +1 block: 20+3.5-1+1+1.5 = 25 vs 26 -> attack margin +1: deflected off the block.
+   dig          #5 Sakamoto digs: 20+3+2 = 25 vs heat 21.25 -> attack margin -3.75: dug, poor (-).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (1 routes, 1 threats live): 19+3+0.25 = 22.25 vs DC 11 -> +11.25: perfect set.
+   block_read   #3 Hayashi reads: 13+2.88-1.5 = 14.38 vs disguise 14+3.25-4+0.5+1+0.25 = 15 (#1 Yamaguchi) -> -0.62: double block (#1 Inoue, #3 Hayashi), well formed.
+   attack       #2 Takahashi swings (high-outside, 2 up): 16+3.5+2+0.75+1.25 = 23.5.
+   block        #3 Hayashi +1 block: 17+3.5-1+1+1.5 = 22 vs 23.5 -> attack margin +1.5: deflected off the block.
+   dig          #4 Fujita digs: 18+2.5+2 = 22.5 vs heat 20.25 -> attack margin -2.25: dug, poor (-), far off the net.
+   set          #1 Inoue sets high-outside to #2 Mori (1 routes, 1 threats live): 14+3.25+0.5 = 17.75 vs DC 12 -> +5.75: ok set.
+   block_read   #3 Yamada reads: 14+3.13+0.5-1.5 = 16.13 vs disguise 19+3.25-4+0.5 = 18.75 (#1 Inoue) -> -2.62: double block (#1 Yamaguchi, #3 Yamada), well formed.
+   attack       #2 Mori swings for the hands (high-outside, 2 up): 9+3.25+1+0.25+0.5 = 14.
+   block        #3 Yamada +1 block: 17+3.5-1+1+1.5 = 22 vs 14 -> attack margin -8: STUFFED.
+   cover        #3 Hayashi cannot cover: 12+1.75+0.75 = 14.5 vs DC 24.5 -> -10. Point Minato Tech.
+   => point Minato Tech (stuff_block), 21-23  [5 net crossings, 16 contacts]
+
+[21-23] rally 45 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #1 Yamaguchi to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   serve        #1 Yamaguchi jump-floats: 6+2.5+2+0.25 = 10.75 - serve error.
+   => point Hoshizora High (serve_error), 22-23  [0 net crossings, 1 contacts]
+
+[22-23] rally 46 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #1 Inoue to serve.
+   serve        #1 Inoue jump-floats at #7 Endo: 16+3+2.25+0.5 = 21.75.
+   receive      #7 Endo receives: 18+3.25+1 = 22.25 vs 21.75 -> serve margin -0.5: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (4 routes, 4 threats live): 16+3+0.25 = 19.25 vs DC 8.5 -> +10.75: perfect set.
+   block_read   #3 Hayashi reads: 3+2.88-1.5 = 4.38 vs disguise 10+3.25+5+1.25+0.5+1+0.25 = 21.25 (#1 Yamaguchi) -> -16.87: single block (#4 Fujita), well formed [tandem].
+   attack       #2 Takahashi cuts the angle (high-outside, 1 up): 17+3.5+2+0.75+1.75 = 25.
+   block        #4 Fujita blocks: 15+2.75-1-0.5+1.5 = 17.75 vs 25 -> attack margin +7.25: clean past the block.
+   dig          #7 Sato digs: 13+3.75+0.25+0.75-0.25 = 17.5 vs heat 24 -> attack margin +6.5: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 22-24  [2 net crossings, 4 contacts]
+
+[22-24] rally 47 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #2 Mori: 18+3 = 21.
+   receive      #2 Mori receives: 18+2.75+0.5 = 21.25 vs 21 -> serve margin -0.25: good pass (+).
+   set          #1 Inoue sets C to #3 Hayashi (5 routes, 3 threats live): 12+3.25+0.5 = 15.75 vs DC 14.5 -> +1.25: ok set.
+   block_read   #3 Yamada reads: 11+3.13+0.5+1.25 = 15.88 vs disguise 16+3.25+2.5+1.5+3.5+0.5 = 27.25 (#1 Inoue) -> -11.37: single block (#3 Yamada), well formed.
+   attack       #3 Hayashi swings (C, 1 up): 14+3+0.25+1.5 = 18.75.
+   block        #3 Yamada blocks: 15+3.5-1-0.5-4+1.25+1.5 = 15.75 vs 18.75 -> attack margin +3: deflected off the block.
+   dig          #2 Takahashi digs: 13+3-0.25 = 15.75 vs heat 19.5 -> attack margin +3.75: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 23-24  [2 net crossings, 5 contacts]
+
+[23-24] rally 48 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats at #5 Sakamoto: 11+3+2.25+0.5 = 16.75.
+   receive      #5 Sakamoto receives: 10+2.75 = 12.75 vs 16.75 -> serve margin +4: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (3 routes, 3 threats live): 20+3+0.25 = 23.25 vs DC 11 -> +12.25: perfect set.
+   block_read   #3 Hayashi reads: 7+2.88-1.5 = 8.38 vs disguise 16+3.25+2.5+0.5+1+0.25 = 23.5 (#1 Yamaguchi) -> -15.12: single block (#4 Fujita), well formed.
+   attack       #5 Sakamoto swings (high-outside, 1 up): 10+3.75+2-0.5+0.5 = 15.75.
+   block        #4 Fujita blocks: 5+2.75-1-0.5+1.5 = 7.75 vs 15.75 -> attack margin +8: clean past the block.
+   dig          #1 Inoue digs: 17+3+0.25-0.25+0.5 = 20.5 vs heat 16 -> attack margin -4.5: dug, poor (-).
+   set          #7 Sato emergency-sets high-right to #4 Fujita (2 routes, 1 threats live): 18+2.25 = 20.25 vs DC 12 -> +8.25: ok set.
+   block_read   #3 Yamada reads: 14+3.13+0.5-1.5 = 16.13 vs disguise 16+2.75-4 = 14.75 (#7 Sato) -> +1.38: double block (#5 Sakamoto, #3 Yamada), well formed.
+   attack       #4 Fujita tips (high-right, 2 up): 12+2.75 = 14.75.
+   dig          #7 Endo digs: 20+3.5+0.25+0.75 = 24.5 vs heat 4 -> attack margin -20.5: dug, perfect (#).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (5 routes, 4 threats live): 7+3+0.25 = 10.25 vs DC 7 -> +3.25: ok set.
+   block_read   #3 Hayashi reads: 8+2.88-1.5 = 9.38 vs disguise 14+3.25+5+0.75+2.5+0.5+0.25 = 26.25 (#1 Yamaguchi) -> -16.87: single block (#4 Fujita), well formed [tandem].
+   attack       #5 Sakamoto cuts the angle (high-outside, 1 up): 15+3.75+0.5+1.75 = 21.
+   block        #4 Fujita blocks: 17+2.75-1-0.5+1.5 = 19.75 vs 21 -> attack margin +1.25: deflected off the block.
+   dig          #2 Mori digs: 18+3+0.25+0.75-0.25+0.5 = 22.25 vs heat 16 -> attack margin -6.25: dug, medium (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (5 routes, 3 threats live): 19+3.25+0.5 = 22.75 vs DC 9.5 -> +13.25: perfect set.
+   block_read   #3 Yamada reads: 20+3.13+0.5-1.5 = 22.13 vs disguise 19+3.25+2.5+1.5+1+0.5 = 27.75 (#1 Inoue) -> -5.62: double block (#4 Yoshida, #3 Yamada), closing late.
+   attack       #5 Tanaka swings (high-outside, 2 up): 19+3+2+0.25 = 24.25.
+   block        #3 Yamada +1 block: 19+3.5-1+1-2.5 = 20 vs 24.25 -> attack margin +4.25: deflected off the block.
+   dig          #2 Takahashi digs: 15+3+2 = 20 vs heat 20.75 -> attack margin +0.75: KILL for #5 Tanaka.
+   => point Hoshizora High (kill), 24-24  [5 net crossings, 15 contacts]
+
+[24-24] rally 49 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #3 Yamada: 17+3+2.25+0.5 = 22.75.
+   receive      #3 Yamada receives: 14+2 = 16 vs 22.75 -> serve margin +6.75: poor pass (-).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (2 routes, 1 threats live): 16+3+0.25 = 19.25 vs DC 11 -> +8.25: ok set.
+   block_read   #3 Hayashi reads: 14+2.88-1.5 = 15.38 vs disguise 20+3.25-4+0.5+0.25 = 20 (#1 Yamaguchi) -> -4.62: double block (#4 Fujita, #3 Hayashi).
+   attack       #5 Sakamoto tips (high-outside, 2 up): 19+3.75 = 22.75.
+   dig          #5 Tanaka digs: 20+2.5+0.25 = 22.75 vs heat 14.25 -> attack margin -8.5: dug, medium (!).
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 2 threats live): 18+3.25+0.5 = 21.75 vs DC 12 -> +9.75: ok set.
+   block_read   #3 Yamada reads: 12+3.13+0.5-1.5 = 14.13 vs disguise 19+3.25-1+0.5 = 21.75 (#1 Inoue) -> -7.62: double block (#5 Sakamoto, #3 Yamada), closing late.
+   attack       #4 Fujita cuts the angle (high-right, 2 up): 10+2.75+0.5+1.5 = 14.75.
+   block        #3 Yamada +1 block: 6+3.5-1+1-2.5 = 7 vs 14.75 -> attack margin +7.75: clean past the block.
+   dig          #7 Endo digs: 16+3.5+0.25+0.75+2 = 22.5 vs heat 11.5 -> attack margin -11: dug, medium (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 3 threats live): 19+3+0.25 = 22.25 vs DC 11 -> +11.25: perfect set.
+   block_read   #3 Hayashi reads: 12+2.88-1.5 = 13.38 vs disguise 20+3.25+2.5+0.75+2.5+0.5+1+0.25 = 30.75 (#1 Yamaguchi) -> -17.37: single block (#4 Fujita), well formed [tandem].
+   attack       #5 Sakamoto swings (high-outside, 1 up): 18+3.75+2+0.5 = 24.25.
+   block        #4 Fujita blocks: 18+2.75-1-0.5+1.5 = 20.75 vs 24.25 -> attack margin +3.5: deflected off the block.
+   dig          #2 Mori digs: 7+3+0.25+0.75-0.25+0.5 = 11.25 vs heat 20.75 -> attack margin +9.5: KILL for #5 Sakamoto.
+   => point Minato Tech (kill), 24-25  [4 net crossings, 11 contacts]
+
+[24-25] rally 50 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   substitution Minato Tech substitution (pinch server): #12 Abe in for #3 Yamada.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #12 Abe jump-floats at #4 Fujita: 17+2.5+2.25 = 21.75.
+   receive      #4 Fujita receives: 18+2.5 = 20.5 vs 21.75 -> serve margin +1.25: good pass (+).
+   set          #1 Inoue sets C to #3 Hayashi (5 routes, 3 threats live): 19+3.25+0.5 = 22.75 vs DC 14.5 -> +8.25: ok set.
+   block_read   #6 Hashimoto reads: 20+2.75+2+1 = 25.75 vs disguise 18+3.25+2.5+1.5+3.5+0.5 = 29.25 (#1 Inoue) -> -3.5: double block (#6 Hashimoto, #5 Sakamoto), closing late.
+   attack       #3 Hayashi swings (C, 2 up): 13+3+0.25+1.5 = 17.75.
+   block        #6 Hashimoto +1 block: 17+3.5-1+1-4+1-2.5 = 15 vs 17.75 -> attack margin +2.75: deflected off the block.
+   dig          #12 Abe digs: 14+2.5-0.25+2 = 18.25 vs heat 18.5 -> attack margin +0.25: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 25-25  [2 net crossings, 5 contacts]
+
+[25-25] rally 51 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   substitution Minato Tech substitution (pinch server returns): #3 Yamada in for #12 Abe.
+   substitution Hoshizora High substitution (pinch server): #10 Aoki in for #3 Hayashi.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #10 Aoki jump-floats at #6 Hashimoto: 16+2.75+2 = 20.75.
+   receive      #6 Hashimoto receives: 20+1.75 = 21.75 vs 20.75 -> serve margin -1: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 3 threats live): 18+3+0.25 = 21.25 vs DC 8.5 -> +12.75: perfect set.
+   block_read   #6 Ishikawa reads: 18+2.63+1.25-1.5+6.5 = 26.88 vs disguise 20+3.25+2.5+0.75+1.25+0.5+1+0.25 = 29.5 (#1 Yamaguchi) -> -2.62: double block (#4 Fujita, #6 Ishikawa), well formed [tandem].
+   attack       #5 Sakamoto swings for the hands (high-outside, 2 up): 8+3.75+2+0.5+0.25 = 14.5.
+   block        #6 Ishikawa +1 block: 13+3.5-1+1+1.5 = 18 vs 14.5 -> attack margin -3.5: soft touch, slowed down for the defence.
+   dig          #2 Mori digs: 17+3+0.25+2+0.5 = 22.75 vs heat 6.25 -> attack margin -16.5: dug, perfect (#).
+   set          #1 Inoue sets high-outside to #5 Tanaka (6 routes, 4 threats live): 11+3.25+0.5 = 14.75 vs DC 7 -> +7.75: ok set.
+   block_read   #6 Hashimoto reads: 13+2.75+2-1.5 = 16.25 vs disguise 15+3.25+5+1.5+2.5+0.5 = 27.75 (#1 Inoue) -> -11.5: single block (#4 Yoshida), well formed [tandem].
+   attack       #5 Tanaka swings (high-outside, 1 up): 12+3+0.25 = 15.25.
+   block        #4 Yoshida blocks: 13+2.5-1-0.5+1.5 = 15.5 vs 15.25 -> attack margin -0.25: deflected off the block.
+   dig          #6 Hashimoto digs: 9+2+0.25-0.25 = 11 vs heat 11.75 -> attack margin +0.75: KILL for #5 Tanaka.
+   => point Hoshizora High (kill), 26-25  [3 net crossings, 9 contacts]
+
+[26-25] rally 52 - Hoshizora High serving
+   serve        #10 Aoki jump-floats at #6 Hashimoto: 13+2.75+2 = 17.75.
+   receive      #6 Hashimoto receives: 20+1.75 = 21.75 vs 17.75 -> serve margin -4: perfect pass (#).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (4 routes, 3 threats live): 14+3+0.25 = 17.25 vs DC 8 -> +9.25: ok set.
+   block_read   #6 Ishikawa reads: 20+2.63+1.25-1.5-3 = 19.38 vs disguise 12+3.25+2.5+0.75+2.5+0.5+0.25 = 21.75 (#1 Yamaguchi) -> -2.37: double block (#5 Tanaka, #6 Ishikawa), well formed [tandem].
+   attack       #4 Yoshida swings (high-right, 2 up): 12+3.75+0.5 = 16.25.
+   block        #6 Ishikawa +1 block: 12+3.5-1+1+1.5 = 17 vs 16.25 -> attack margin -0.75: deflected off the block.
+   dig          #10 Aoki digs: 13+1.75+2 = 16.75 vs heat 15.25 -> attack margin -1.5: dug, poor (-), far off the net.
+   set          #5 Tanaka emergency-sets high-right to #4 Fujita (1 routes, 1 threats live): 18+2.5 = 20.5 vs DC 12 -> +8.5: ok set.
+   block_read   #6 Hashimoto reads: 10+2.75+2-1.5 = 13.25 vs disguise 7+2.25-4 = 5.25 (#5 Tanaka) -> +8: triple block (#5 Sakamoto, #6 Hashimoto, #4 Yoshida), closing late.
+   attack       #4 Fujita swings (high-right, 3 up): 17+2.75+0.5 = 20.25.
+   block        #6 Hashimoto +2 block: 4+3.5-1+4-2.5 = 8 vs 20.25 -> attack margin +12.25: clean past the block.
+   dig          #2 Takahashi digs: 20+3+3.25 = 26.25 vs heat 18.5 -> attack margin -7.75: dug, medium (!).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (4 routes, 3 threats live): 8+3+0.25 = 11.25 vs DC 10.5 -> +0.75: ok set.
+   block_read   #6 Ishikawa reads: 14+2.63+1.25-1.5-3 = 13.38 vs disguise 20+3.25+2.5+0.75+1.25+0.5+0.25 = 28.5 (#1 Yamaguchi) -> -15.12: single block (#5 Tanaka), well formed [tandem].
+   attack       #4 Yoshida swings (high-right, 1 up): 16+3.75+0.5 = 20.25.
+   block        #5 Tanaka blocks: 6+2.75-1-0.5+1.5 = 8.75 vs 20.25 -> attack margin +11.5: clean past the block.
+   dig          #4 Fujita digs: 18+2.5-0.25-0.25 = 20 vs heat 18.5 -> attack margin -1.5: dug, poor (-), far off the net.
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 1 threats live): 4+3.25+0.5 = 7.75 vs DC 12 -> -4.25: poor set.
+   block_read   #6 Hashimoto reads: 10+2.75+2-1.5 = 13.25 vs disguise 7+3.25-4-3.5+0.5 = 3.25 (#1 Inoue) -> +10: triple block (#4 Yoshida, #6 Hashimoto, #5 Sakamoto), closing late.
+   attack       #5 Tanaka swings (high-outside, 3 up): 16+3-4+0.25 = 15.25.
+   block        #6 Hashimoto +2 block: 13+3.5-1+4-2.5 = 17 vs 15.25 -> attack margin -1.75: deflected off the block.
+   dig          #7 Endo digs: 13+3.5+0.25+0.75+3.25 = 20.75 vs heat 11.75 -> attack margin -9: dug, medium (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 3 threats live): 17+3+0.25+0.25 = 20.5 vs DC 11 -> +9.5: ok set.
+   block_read   #6 Ishikawa reads: 11+2.63+1.25-1.5-3+0.25 = 10.63 vs disguise 7+3.25+2.5+0.75+2.5+0.5+0.25+0.25 = 17 (#1 Yamaguchi) -> -6.37: double block (#4 Fujita, #6 Ishikawa), closing late [tandem].
+   attack       #5 Sakamoto swings (high-outside, 2 up): 18+3.75+0.5-0.25+0.25 = 22.25.
+   block        #6 Ishikawa +1 block: 15+3.5-1+1-2.5+0.25 = 16.25 vs 22.25 -> attack margin +6: clean past the block.
+   dig          #2 Mori digs: 9+3+0.25+0.75+2+0.5+0.25 = 15.75 vs heat 20.25 -> attack margin +4.5: KILL for #5 Sakamoto.
+   => point Minato Tech (kill), 26-26  [6 net crossings, 18 contacts]
+
+[26-26] rally 53 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   substitution Hoshizora High substitution (pinch server returns): #3 Hayashi in for #10 Aoki.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   serve        #4 Yoshida jump-floats at #7 Sato: 18+3+2.25 = 23.25.
+   receive      #7 Sato receives: 10+3.75+1 = 14.75 vs 23.25 -> serve margin +8.5: poor pass (-), far off the net.
+   set          #5 Tanaka emergency-sets high-right to #4 Fujita (1 routes, 1 threats live): 20+2.5 = 22.5 vs DC 12 -> +10.5: perfect set.
+   block_read   #6 Hashimoto reads: 11+2.75+2-1.5 = 14.25 vs disguise 13+2.25-4+1 = 12.25 (#5 Tanaka) -> +2: double block (#5 Sakamoto, #6 Hashimoto), well formed.
+   attack       #4 Fujita cuts the angle (high-right, 2 up): 15+2.75+2+0.5+1.5-0.25 = 21.5.
+   block        #6 Hashimoto +1 block: 18+3.5-1+1+1.5 = 23 vs 21.5 -> attack margin -1.5: deflected off the block.
+   dig          #7 Endo digs: 13+3.5+0.25+0.75+2 = 19.5 vs heat 19 -> attack margin -0.5: KILL for #4 Fujita.
+   => point Hoshizora High (kill), 27-26  [2 net crossings, 5 contacts]
+
+[27-26] rally 54 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   serve        #4 Fujita jump-floats at #6 Hashimoto: 17+2.75+2-0.25 = 21.5.
+   receive      #6 Hashimoto receives: 17+1.75 = 18.75 vs 21.5 -> serve margin +2.75: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 3 threats live): 18+3+0.25 = 21.25 vs DC 11 -> +10.25: ok set.
+   block_read   #6 Ishikawa reads: 16+2.63+1.25-1.5-3 = 15.38 vs disguise 4+3.25+2.5+0.75+2.5+0.5+0.25 = 13.75 (#1 Yamaguchi) -> +1.63: double block (#1 Inoue, #6 Ishikawa), well formed [tandem].
+   attack       #5 Sakamoto swings for the hands (high-outside, 2 up): 11+3.75+1+0.25-0.25 = 15.75.
+   block        #6 Ishikawa +1 block: 17+3.5-1+1+1.5 = 22 vs 15.75 -> attack margin -6.25: STUFFED.
+   cover        #7 Endo covers the block: 20+3.5+0.75 = 24.25 vs DC 22.75 -> +1.5: ball stays alive (!).
+   set          #1 Yamaguchi sets D to #4 Yoshida (4 routes, 3 threats live): 19+3+0.25 = 22.25 vs DC 12.5 -> +9.75: ok set.
+   block_read   #6 Ishikawa reads: 15+2.63+1.25+6.5 = 25.38 vs disguise 11+3.25+2.5+0.75+2.5+0.5+0.25 = 20.75 (#1 Yamaguchi) -> +4.63: double block (#5 Tanaka, #6 Ishikawa), well formed [tandem].
+   attack       #4 Yoshida swings (D, 2 up): 19+3.75-0.75+0.5 = 22.5.
+   block        #6 Ishikawa +1 block: 5+3.5-1+1+1.5 = 10 vs 22.5 -> attack margin +12.5: clean past the block.
+   dig          #2 Mori digs: 18+3+0.25+0.75+2+0.5 = 24.5 vs heat 20.75 -> attack margin -3.75: dug, poor (-).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 20+3.25+0.5 = 23.75 vs DC 12 -> +11.75: perfect set.
+   block_read   #6 Hashimoto reads: 12+2.75+2-1.5 = 15.25 vs disguise 18+3.25-1+1+0.5 = 21.75 (#1 Inoue) -> -6.5: double block (#1 Yamaguchi, #6 Hashimoto), closing late.
+   attack       #5 Tanaka cuts the angle (high-outside, 2 up): 11+3+2+1+1.5 = 18.5.
+   block        #6 Hashimoto +1 block: 17+3.5-1+1-2.5 = 18 vs 18.5 -> attack margin +0.5: deflected off the block.
+   dig          #4 Yoshida digs: 17+2.5+2 = 21.5 vs heat 13.5 -> attack margin -8: dug, medium (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 3 threats live): 7+3+0.25+0.25 = 10.5 vs DC 9.5 -> +1: ok set.
+   block_read   #6 Ishikawa reads: 20+2.63+1.25-1.5-3+0.25 = 19.63 vs disguise 9+3.25+2.5+0.75+1.25+0.5+0.25+0.25 = 17.75 (#1 Yamaguchi) -> +1.88: double block (#1 Inoue, #6 Ishikawa), well formed [tandem].
+   attack       #5 Sakamoto swings for the hands (high-outside, 2 up): 16+3.75+1+0.25-0.25+0.25 = 21.
+   block        #6 Ishikawa +1 block: 12+3.5-1+1+1.5+0.25 = 17.25 vs 21 -> attack margin +3.75: tooled off the hands and out - point Minato Tech.
+   => point Minato Tech (kill), 27-27  [6 net crossings, 16 contacts]
+
+[27-27] rally 55 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #5 Sakamoto to serve.
+   serve        #5 Sakamoto jump-floats at #2 Mori: 19+2.75+2.25-0.25 = 23.75.
+   receive      #2 Mori receives: 13+2.75+0.5 = 16.25 vs 23.75 -> serve margin +7.5: poor pass (-), far off the net.
+   set          #7 Sato emergency-sets high-outside to #5 Tanaka (1 routes, 1 threats live): 15+2.25 = 17.25 vs DC 11 -> +6.25: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2-1.5 = 22.25 vs disguise 7+2.75-4 = 5.75 (#7 Sato) -> +16.5: triple block (#1 Yamaguchi, #6 Hashimoto, #2 Takahashi), well formed.
+   attack       #5 Tanaka cuts the angle (high-outside, 3 up): 17+3+1+1.5 = 22.5.
+   block        #6 Hashimoto +2 block: 18+3.5-1+4+1.5 = 26 vs 22.5 -> attack margin -3.5: soft touch, slowed down for the defence.
+   dig          #5 Sakamoto digs: 19+3+3.25-0.25 = 25 vs heat 15.25 -> attack margin -9.75: dug, medium (!).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (2 routes, 2 threats live): 10+3+0.25 = 13.25 vs DC 11 -> +2.25: ok set.
+   block_read   #6 Ishikawa reads: 13+2.63+1.25-1.5 = 15.38 vs disguise 19+3.25-1+0.5+0.25 = 22 (#1 Yamaguchi) -> -6.62: double block (#1 Inoue, #6 Ishikawa), closing late.
+   attack       #2 Takahashi swings for the hands (high-outside, 2 up): 18+3.5+1.25-0.75 = 22.
+   block        #6 Ishikawa +1 block: 3+3.5-1+1-2.5 = 4 vs 22 -> attack margin +18: clean past the block.
+   dig          #7 Sato digs: 12+3.75+0.25+2 = 18 vs heat 17.75 -> attack margin -0.25: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 27-28  [3 net crossings, 8 contacts]
+
+[27-28] rally 56 - Minato Tech serving
+   serve        #5 Sakamoto jump-floats at #7 Sato: 19+2.75+2.25-0.25 = 23.75.
+   receive      #7 Sato receives: 10+3.75+1 = 14.75 vs 23.75 -> serve margin +9: poor pass (-), far off the net.
+   freeball     Hoshizora High: no attacker available; free ball to Minato Tech.
+   set          #1 Yamaguchi sets pipe to #5 Sakamoto (4 routes, 4 threats live): 11+3+0.25 = 14.25 vs DC 8.5 -> +5.75: ok set.
+   block_read   #6 Ishikawa reads: 17+2.63+1.25+0.25+6.5 = 27.63 vs disguise 11+3.25+5+2.5+0.5+1.5+0.25 = 24 (#1 Yamaguchi) -> +3.63: double block (#6 Ishikawa, #1 Inoue), well formed [tandem].
+   attack       #5 Sakamoto swings (pipe, 2 up): 17+3.75-0.75-0.25 = 19.75.
+   block        #6 Ishikawa +1 block: 18+3.5-1+1-1.5+1.5 = 21.5 vs 19.75 -> attack margin -1.75: deflected off the block.
+   dig          #4 Fujita digs: 19+2.5+2-0.25 = 23.25 vs heat 21 -> attack margin -2.25: dug, poor (-), far off the net.
+   set          #7 Sato emergency-sets high-outside to #5 Tanaka (1 routes, 1 threats live): 12+2.25 = 14.25 vs DC 11 -> +3.25: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2-1.5 = 22.25 vs disguise 19+2.75-4 = 17.75 (#7 Sato) -> +4.5: double block (#1 Yamaguchi, #6 Hashimoto), well formed.
+   attack       #5 Tanaka swings (high-outside, 2 up): 12+3+1 = 16.
+   block        #6 Hashimoto +1 block: 5+3.5-1+1+1.5 = 10 vs 16 -> attack margin +6: clean past the block.
+   dig          #7 Endo digs: 10+3.5+0.25+0.75+2 = 16.5 vs heat 14 -> attack margin -2.5: dug, poor (-), far off the net.
+   set          #5 Sakamoto emergency-sets high-outside to #2 Takahashi (1 routes, 1 threats live): 6+2.25-0.25 = 8 vs DC 11 -> -3: poor set.
+   freeball     Minato Tech: the set drifts off - only a free ball over; free ball to Hoshizora High.
+   set          #1 Inoue has 6 routes live (4 threats) and goes for the dump on two.
+   block_read   #6 Hashimoto reads: 18+2.75+2+1+0.25 = 24 vs disguise 16+3.25+5+1.5+2.5+3.5+0.5+0.25 = 32.5 (#1 Inoue) -> -8.5: single block (#6 Hashimoto), well formed [tandem].
+   attack       #1 Inoue dumps (dump, 1 up): 4+3.25+0.5+0.5+0.25 = 8.5 - hit out.
+   => point Minato Tech (attack_error), 27-29  [6 net crossings, 16 contacts]
+
+SET 1 to Minato Tech: 27-29
+
+================ SET 2 (to 25) ================
+
+[0-0] rally 1 - Minato Tech serving
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #1 Yamaguchi jump-floats at #5 Tanaka: 12+2.5+2 = 16.5.
+   receive      #5 Tanaka receives: 19+3 = 22 vs 16.5 -> serve margin -5.5: perfect pass (#).
+   set          #1 Inoue sets high-right to #4 Fujita (6 routes, 3 threats live): 17+3.25 = 20.25 vs DC 8 -> +12.25: perfect set.
+   block_read   #3 Yamada reads: 9+3.13+0.5-1.5 = 11.13 vs disguise 16+3.25+2.5+2+2.5+1 = 27.25 (#1 Inoue) -> -16.12: single block (#2 Takahashi), well formed [tandem].
+   attack       #4 Fujita swings (high-right, 1 up): 2+2.75+2+0.25 = 7 - hit into the net.
+   => point Minato Tech (attack_error), 0-1  [2 net crossings, 4 contacts]
+
+[0-1] rally 2 - Minato Tech serving
+   serve        #1 Yamaguchi jump-floats: 2+2.5+2 = 6.5 - serve error.
+   => point Hoshizora High (serve_error), 1-1  [0 net crossings, 1 contacts]
+
+[1-1] rally 3 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats at #5 Sakamoto: 14+3+2.25 = 19.25.
+   receive      #5 Sakamoto receives: 17+2.75 = 19.75 vs 19.25 -> serve margin -0.5: good pass (+).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (3 routes, 3 threats live): 11+3 = 14 vs DC 9.5 -> +4.5: ok set.
+   block_read   #3 Hayashi reads: 18+2.88-1.5 = 19.38 vs disguise 18+3.25+2.5+0.5 = 24.25 (#1 Yamaguchi) -> -4.87: double block (#5 Tanaka, #3 Hayashi).
+   attack       #4 Yoshida tips (high-right, 2 up): 13+3.75 = 16.75.
+   dig          #4 Fujita digs: 19+2.5 = 21.5 vs heat 8.25 -> attack margin -13.25: dug, good (+).
+   set          #1 Inoue sets A to #3 Hayashi (5 routes, 3 threats live): 10+3.25 = 13.25 vs DC 13.5 -> -0.25: poor set.
+   block_read   #3 Yamada reads: 12+3.13+0.5+1.25 = 16.88 vs disguise 17+3.25+2.5+1.5+3.5-3.5 = 24.25 (#1 Inoue) -> -7.37: single block (#3 Yamada), well formed.
+   attack       #3 Hayashi tips (A, 1 up): 19+3-4+0.25 = 18.25.
+   dig          #4 Yoshida digs: 20+2.5 = 22.5 vs heat 7.5 -> attack margin -15: dug, perfect (#).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (4 routes, 4 threats live): 15+3 = 18 vs DC 8 -> +10: ok set.
+   block_read   #3 Hayashi reads: 13+2.88-1.5 = 14.38 vs disguise 5+3.25+5+2.5+0.5 = 16.25 (#1 Yamaguchi) -> -1.87: double block (#5 Tanaka, #3 Hayashi), well formed [tandem].
+   attack       #4 Yoshida swings (high-right, 2 up): 3+3.75-0.5+0.5 = 6.75 - hit out.
+   => point Hoshizora High (attack_error), 2-1  [4 net crossings, 10 contacts]
+
+[2-1] rally 4 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #5 Sakamoto: 9+3+2.25 = 14.25.
+   receive      #5 Sakamoto receives: 4+2.75 = 6.75 vs 14.25 -> serve margin +7.5: poor pass (-), far off the net.
+   set          #7 Endo emergency-sets high-outside to #2 Takahashi (2 routes, 1 threats live): 18+2.75+1.5 = 22.25 vs DC 11 -> +11.25: perfect set.
+   block_read   #3 Hayashi reads: 13+2.88-1.5 = 14.38 vs disguise 9+2.88-4+1 = 8.88 (#7 Endo) -> +5.5: triple block (#4 Fujita, #3 Hayashi, #5 Tanaka), closing late.
+   attack       #2 Takahashi swings (high-outside, 3 up): 5+3.5+2+0.75+0.75 = 12 - hit out.
+   => point Hoshizora High (attack_error), 3-1  [2 net crossings, 4 contacts]
+
+[3-1] rally 5 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #5 Sakamoto: 16+3+2.25 = 21.25.
+   receive      #5 Sakamoto receives: 14+2.75 = 16.75 vs 21.25 -> serve margin +4.5: medium pass (!).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (2 routes, 2 threats live): 11+3 = 14 vs DC 12 -> +2: ok set.
+   block_read   #3 Hayashi reads: 17+2.88-1.5 = 18.38 vs disguise 13+3.25-1+0.5 = 15.75 (#1 Yamaguchi) -> +2.63: double block (#5 Tanaka, #3 Hayashi), well formed.
+   attack       #4 Yoshida tips (high-right, 2 up): 13+3.75 = 16.75.
+   dig          #2 Mori digs: 13+3+0.25 = 16.25 vs heat 8.25 -> attack margin -8: dug, medium (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 2+3.25 = 5.25 vs DC 11: ball-handling error (kept die 2).
+   => point Minato Tech (ball_handling), 3-2  [2 net crossings, 6 contacts]
+
+[3-2] rally 6 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #4 Fujita: 8+3 = 11.
+   receive      #4 Fujita receives: 12+2.5 = 14.5 vs 11 -> serve margin -3.5: perfect pass (#).
+   set          #1 Inoue sets A to #3 Hayashi (5 routes, 3 threats live): 4+3.25 = 7.25 vs DC 9.5 -> -2.25: poor set.
+   block_read   #3 Yamada reads: 20+3.13+0.5+1.25 = 24.88 vs disguise 19+3.25+2.5+1.5+3.5-3.5 = 26.25 (#1 Inoue) -> -1.37: double block (#3 Yamada, #5 Sakamoto).
+   attack       #3 Hayashi swings for the hands (A, 2 up): 17+3-4+0.25+1.5-0.75 = 17.
+   block        #3 Yamada +1 block: 15+3.5-1+1-4+1.25 = 15.75 vs 17 -> attack margin +1.25: tooled off the hands and out - point Hoshizora High.
+   => point Hoshizora High (kill), 4-2  [2 net crossings, 5 contacts]
+
+[4-2] rally 7 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   serve        #3 Hayashi jump-floats at #2 Takahashi: 20+2.25+2 = 24.25.
+   receive      #2 Takahashi receives: 20+3.5 = 23.5 vs 24.25 -> serve margin +0.75: good pass (+).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (4 routes, 3 threats live): 7+3 = 10 vs DC 9.5 -> +0.5: ok set.
+   block_read   #6 Ishikawa reads: 10+2.63+1.25-1.5+6.5 = 18.88 vs disguise 16+3.25+2.5+0.75+1.25+0.5 = 24.25 (#1 Yamaguchi) -> -5.37: double block (#5 Tanaka, #6 Ishikawa), closing late [tandem].
+   attack       #4 Yoshida swings for the hands (high-right, 2 up): 17+3.75+0.5-0.75 = 20.5.
+   block        #6 Ishikawa +1 block: 15+3.5-1+1-2.5 = 16 vs 20.5 -> attack margin +4.5: tooled off the hands and out - point Minato Tech.
+   => point Minato Tech (kill), 4-3  [2 net crossings, 5 contacts]
+
+[4-3] rally 8 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #3 Yamada floats: 3+2 = 5 - serve error.
+   => point Hoshizora High (serve_error), 5-3  [0 net crossings, 1 contacts]
+
+[5-3] rally 9 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #4 Fujita jump-floats at #7 Endo: 11+2.75+2 = 15.75.
+   receive      #7 Endo receives: 18+3.25+1 = 22.25 vs 15.75 -> serve margin -6.5: perfect pass (#).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (5 routes, 4 threats live): 17+3 = 20 vs DC 8.5 -> +11.5: perfect set.
+   block_read   #6 Ishikawa reads: 9+2.63+1.25+0.25+6.5 = 19.63 vs disguise 6+3.25+5+0.75+2.5+0.5+1.5+1 = 20.5 (#1 Yamaguchi) -> -0.87: double block (#6 Ishikawa, #1 Inoue), well formed [tandem].
+   attack       #2 Takahashi swings for the hands (pipe, 2 up): 15+3.5+2-0.75+0.25-0.75 = 19.25.
+   block        #6 Ishikawa +1 block: 18+3.5-1+1-1.5+1.5 = 21.5 vs 19.25 -> attack margin -2.25: tooled off the hands and out - point Minato Tech.
+   => point Minato Tech (kill), 5-4  [2 net crossings, 5 contacts]
+
+[5-4] rally 10 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   serve        #4 Yoshida jump-floats at #2 Mori: 15+3+2.25 = 20.25.
+   receive      #2 Mori receives: 7+2.75 = 9.75 vs 20.25 -> serve margin +10.5: overpass (/) - free ball for Minato Tech.
+   set          #1 Yamaguchi sets D to #4 Yoshida (5 routes, 4 threats live): 17+3 = 20 vs DC 8.5 -> +11.5: perfect set.
+   block_read   #6 Ishikawa reads: 11+2.63+1.25+0.25-3 = 12.13 vs disguise 16+3.25+5+0.75+2.5+0.5+1.5+1 = 30.5 (#1 Yamaguchi) -> -18.37: single block (#5 Tanaka), closing late [tandem].
+   attack       #4 Yoshida swings (D, 1 up): 20+3.75+2-0.75+0.5+0.5 = 26.
+   block        #5 Tanaka blocks: 14+2.75-1-0.5-1.5-2.5 = 11.25 vs 26 -> attack margin +14.75: clean past the block.
+   dig          #4 Fujita digs: 15+2.5-0.25 = 17.25 vs heat 29 -> attack margin +11.75: KILL for #4 Yoshida.
+   => point Minato Tech (kill), 5-5  [3 net crossings, 5 contacts]
+
+[5-5] rally 11 - Minato Tech serving
+   serve        #4 Yoshida jump-floats at #7 Sato: 14+3+2.25 = 19.25.
+   receive      #7 Sato receives: 19+3.75+1 = 23.75 vs 19.25 -> serve margin -4.5: perfect pass (#).
+   set          #1 Inoue sets B to #6 Ishikawa (6 routes, 4 threats live): 17+3.25 = 20.25 vs DC 10.5 -> +9.75: ok set.
+   block_read   #6 Hashimoto reads: 14+2.75+2+1 = 19.75 vs disguise 14+3.25+5+1.5+2.5+3.5 = 29.75 (#1 Inoue) -> -10: single block (#6 Hashimoto), well formed [tandem].
+   attack       #6 Ishikawa cuts the angle (B, 1 up): 17+3+0.25+0.75+1.5 = 22.5.
+   block        #6 Hashimoto blocks: 12+3.5-1-0.5-4+1+1.5 = 12.5 vs 22.5 -> attack margin +10: clean past the block.
+   dig          #2 Takahashi digs: 19+3-0.25 = 21.75 vs heat 23.25 -> attack margin +1.5: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 6-5  [2 net crossings, 4 contacts]
+
+[6-5] rally 12 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #5 Tanaka to serve.
+   serve        #5 Tanaka floats at #2 Takahashi: 20+3.25 = 23.25.
+   receive      #2 Takahashi receives: 19+3.5 = 22.5 vs 23.25 -> serve margin +0.75: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 3 threats live): 20+3 = 23 vs DC 8.5 -> +14.5: perfect set.
+   block_read   #6 Ishikawa reads: 17+2.63+1.25-1.5+6.5 = 25.88 vs disguise 19+3.25+2.5+0.75+1.25+0.5+1 = 28.25 (#1 Yamaguchi) -> -2.37: double block (#1 Inoue, #6 Ishikawa), well formed [tandem].
+   attack       #5 Sakamoto swings (high-outside, 2 up): 18+3.75+2+1 = 24.75.
+   block        #6 Ishikawa +1 block: 14+3.5-1+1+1.5 = 19 vs 24.75 -> attack margin +5.75: clean past the block.
+   dig          #4 Fujita digs: 18+2.5+2 = 22.5 vs heat 25 -> attack margin +2.5: KILL for #5 Sakamoto.
+   => point Minato Tech (kill), 6-6  [2 net crossings, 4 contacts]
+
+[6-6] rally 13 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #5 Sakamoto to serve.
+   serve        #5 Sakamoto jump-floats at #7 Sato: 17+2.75+2.25 = 22.
+   receive      #7 Sato receives: 7+3.75+1 = 11.75 vs 22 -> serve margin +10.25: overpass (/) - free ball for Minato Tech.
+   set          #1 Yamaguchi sets A to #6 Hashimoto (4 routes, 4 threats live): 9+3 = 12 vs DC 9.5 -> +2.5: ok set.
+   block_read   #6 Ishikawa reads: 16+2.63+1.25+0.5+6.5 = 26.88 vs disguise 17+3.25+5+2.5+0.5+3.5 = 31.75 (#1 Yamaguchi) -> -4.87: double block (#6 Ishikawa, #1 Inoue), closing late [tandem].
+   attack       #6 Hashimoto swings (A, 2 up): 20+3+1 = 24.
+   block        #6 Ishikawa +1 block: 7+3.5-1+1-4+0.5-2.5 = 4.5 vs 24 -> attack margin +19.5: clean past the block.
+   dig          #7 Sato digs: 16+3.75+0.25+0.75+2 = 22.75 vs heat 26.25 -> attack margin +3.5: KILL for #6 Hashimoto.
+   => point Minato Tech (kill), 6-7  [3 net crossings, 5 contacts]
+
+[6-7] rally 14 - Minato Tech serving
+   serve        #5 Sakamoto jump-floats at #2 Mori: 17+2.75+2.25 = 22.
+   receive      #2 Mori receives: 20+2.75 = 22.75 vs 22 -> serve margin -0.75: good pass (+).
+   set          #1 Inoue sets A to #6 Ishikawa (6 routes, 4 threats live): 20+3.25 = 23.25 vs DC 10.5 -> +12.75: perfect set.
+   block_read   #6 Hashimoto reads: 5+2.75+2+1 = 10.75 vs disguise 15+3.25+5+1.5+2.5+3.5+1 = 31.75 (#1 Inoue) -> -21: nobody up [tandem].
+   attack       #6 Ishikawa swings (A, 0 up): 19+3+2+0.25 = 24.25.
+   dig          #1 Yamaguchi digs: 13+2.25+0.25 = 15.5 vs heat 29.5 -> attack margin +14: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 7-7  [2 net crossings, 4 contacts]
+
+[7-7] rally 15 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #6 Ishikawa to serve.
+   libero_swap  Hoshizora High: #3 Hayashi returns for libero #7 Sato.
+   serve        #6 Ishikawa jump-floats at #5 Sakamoto: 17+2.5+2.25 = 21.75.
+   receive      #5 Sakamoto receives: 18+2.75 = 20.75 vs 21.75 -> serve margin +1: good pass (+).
+   set          #1 Yamaguchi sets D to #4 Yoshida (3 routes, 3 threats live): 11+3 = 14 vs DC 9.5 -> +4.5: ok set.
+   block_read   #3 Hayashi reads: 12+2.88+0.75 = 15.63 vs disguise 7+3.25+2.5+2.5+0.5+1.5 = 17.25 (#1 Yamaguchi) -> -1.62: double block (#2 Mori, #3 Hayashi) [tandem].
+   attack       #4 Yoshida swings (D, 2 up): 20+3.75-0.75+0.25+0.5 = 23.75.
+   block        #3 Hayashi +1 block: 7+3.5-1+1-1.5 = 9 vs 23.75 -> attack margin +14.75: clean past the block.
+   dig          #5 Tanaka digs: 20+2.5+0.25+0.75+2 = 25.5 vs heat 26.75 -> attack margin +1.25: KILL for #4 Yoshida.
+   => point Minato Tech (kill), 7-8  [2 net crossings, 4 contacts]
+
+[7-8] rally 16 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #6 Hashimoto to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   libero_swap  Minato Tech: #3 Yamada returns for libero #7 Endo.
+   serve        #6 Hashimoto floats at #2 Mori: 13+2.25 = 15.25.
+   receive      #2 Mori receives: 17+2.75 = 19.75 vs 15.25 -> serve margin -4.5: perfect pass (#).
+   set          #1 Inoue sets A to #3 Hayashi (6 routes, 4 threats live): 10+3.25 = 13.25 vs DC 9.5 -> +3.75: ok set.
+   block_read   #3 Yamada reads: 20+3.13+0.5+1.25 = 24.88 vs disguise 9+3.25+5+1.5+2.5+3.5 = 24.75 (#1 Inoue) -> +0.13: double block (#3 Yamada, #2 Takahashi), well formed [tandem].
+   attack       #3 Hayashi swings (A, 2 up): 18+3+0.25+1.5 = 22.75.
+   block        #3 Yamada +1 block: 12+3.5-1+1-4+1.25+1.5 = 14.25 vs 22.75 -> attack margin +8.5: clean past the block.
+   dig          #5 Sakamoto digs: 15+3+2 = 20 vs heat 25 -> attack margin +5: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 8-8  [2 net crossings, 4 contacts]
+
+[8-8] rally 17 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #1 Inoue to serve.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #1 Inoue jump-floats at #5 Sakamoto: 13+3+2.25 = 18.25.
+   receive      #5 Sakamoto receives: 6+2.75 = 8.75 vs 18.25 -> serve margin +9.5: overpass (/) - free ball for Hoshizora High.
+   set          #1 Inoue sets C to #3 Hayashi (6 routes, 3 threats live): 18+3.25 = 21.25 vs DC 10.5 -> +10.75: perfect set.
+   block_read   #3 Yamada reads: 17+3.13+0.5+1.25 = 21.88 vs disguise 13+3.25+2.5+2+2.5+3.5+1 = 27.75 (#1 Inoue) -> -5.87: double block (#3 Yamada, #2 Takahashi), closing late [tandem].
+   attack       #3 Hayashi swings (C, 2 up): 9+3+2+0.25+1.5 = 15.75.
+   block        #3 Yamada +1 block: 13+3.5-1+1-4+1.25-2.5 = 11.25 vs 15.75 -> attack margin +4.5: deflected off the block.
+   dig          #4 Yoshida digs: 10+2.5+2 = 14.5 vs heat 16.5 -> attack margin +2: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 9-8  [3 net crossings, 6 contacts]
+
+[9-8] rally 18 - Hoshizora High serving
+   serve        #1 Inoue jump-floats at #5 Sakamoto: 9+3+2.25 = 14.25.
+   receive      #5 Sakamoto receives: 19+2.75 = 21.75 vs 14.25 -> serve margin -7.5: perfect pass (#).
+   set          #1 Yamaguchi sets D to #4 Yoshida (3 routes, 3 threats live): 15+3 = 18 vs DC 8.5 -> +9.5: ok set.
+   block_read   #3 Hayashi reads: 14+2.88+0.75 = 17.63 vs disguise 17+3.25+2.5+2.5+0.5+1.5 = 27.25 (#1 Yamaguchi) -> -9.62: single block (#2 Mori), well formed [tandem].
+   attack       #4 Yoshida cuts the angle (D, 1 up): 20+3.75-0.75+0.25+1.5 = 24.75.
+   block        #2 Mori blocks: 16+2.75-1-0.5-1.5+1.5 = 17.25 vs 24.75 -> attack margin +7.5: clean past the block.
+   dig          #7 Sato digs: 18+3.75+0.25+0.75-0.25 = 22.5 vs heat 26.25 -> attack margin +3.75: KILL for #4 Yoshida.
+   => point Minato Tech (kill), 9-9  [2 net crossings, 4 contacts]
+
+[9-9] rally 19 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #1 Yamaguchi to serve.
+   serve        #1 Yamaguchi jump-floats at #2 Mori: 13+2.5+2 = 17.5.
+   receive      #2 Mori receives: 20+2.75 = 22.75 vs 17.5 -> serve margin -5.25: perfect pass (#).
+   set          #1 Inoue sets C to #3 Hayashi (5 routes, 3 threats live): 14+3.25 = 17.25 vs DC 10.5 -> +6.75: ok set.
+   block_read   #3 Yamada reads: 12+3.13+0.5+1.25 = 16.88 vs disguise 14+3.25+2.5+1.5+3.5 = 24.75 (#1 Inoue) -> -7.87: single block (#3 Yamada), well formed.
+   attack       #3 Hayashi tips (C, 1 up): 6+3+0.25 = 9.25.
+   dig          #4 Yoshida digs: 15+2.5 = 17.5 vs heat 0.75 -> attack margin -16.75: dug, perfect (#).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (4 routes, 4 threats live): 19+3 = 22 vs DC 8 -> +14: perfect set.
+   block_read   #3 Hayashi reads: 10+2.88-1.5 = 11.38 vs disguise 16+3.25+5+2.5+0.5+1 = 28.25 (#1 Yamaguchi) -> -16.87: single block (#2 Mori), well formed [tandem].
+   attack       #4 Yoshida swings for the hands (high-right, 1 up): 20+3.75+2-0.5+0.25-0.75 = 24.75.
+   block        #2 Mori blocks: 10+2.75-1-0.5+1.5 = 12.75 vs 24.75 -> attack margin +12: clean past the block.
+   dig          #5 Tanaka digs: 9+2.5+0.25-0.25 = 11.5 vs heat 20.5 -> attack margin +9: KILL for #4 Yoshida.
+   => point Minato Tech (kill), 9-10  [3 net crossings, 7 contacts]
+
+[9-10] rally 20 - Minato Tech serving
+   serve        #1 Yamaguchi jump-floats at #3 Hayashi: 15+2.5+2 = 19.5.
+   receive      #3 Hayashi receives: 8+2 = 10 vs 19.5 -> serve margin +9.5: overpass (/) - free ball for Minato Tech.
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (4 routes, 4 threats live): 13+3 = 16 vs DC 7 -> +9: ok set.
+   block_read   #3 Hayashi reads: 4+2.88-1.5 = 5.38 vs disguise 18+3.25+5+2.5+0.5 = 29.25 (#1 Yamaguchi) -> -23.87: single block (#4 Fujita), well formed [tandem].
+   attack       #2 Takahashi tips (high-outside, 1 up): 20+3.5 = 23.5.
+   dig          #7 Sato digs: 13+3.75+0.25 = 17 vs heat 15 -> attack margin -2: dug, poor (-), far off the net.
+   set          #5 Tanaka emergency-sets high-outside to #2 Mori (2 routes, 1 threats live): 16+2.5 = 18.5 vs DC 11 -> +7.5: ok set.
+   block_read   #3 Yamada reads: 17+3.13+0.5-1.5 = 19.13 vs disguise 18+2.25-4 = 16.25 (#5 Tanaka) -> +2.88: double block (#4 Yoshida, #3 Yamada), well formed.
+   attack       #2 Mori cuts the angle (high-outside, 2 up): 12+3.25+0.5+2.25 = 18.
+   block        #3 Yamada +1 block: 20+3.5-1+1+1.5 = 25 vs 18 -> attack margin -7: STUFFED.
+   cover        #3 Hayashi cannot cover: 12+1.75+0.75 = 14.5 vs DC 23.5 -> -9. Point Minato Tech.
+   => point Minato Tech (stuff_block), 9-11  [4 net crossings, 9 contacts]
+
+[9-11] rally 21 - Minato Tech serving
+   serve        #1 Yamaguchi jump-floats at #5 Tanaka: 19+2.5+2 = 23.5.
+   receive      #5 Tanaka receives: 20+3 = 23 vs 23.5 -> serve margin +0.5: good pass (+).
+   set          #1 Inoue sets B to #3 Hayashi (6 routes, 3 threats live): 16+3.25 = 19.25 vs DC 14.5 -> +4.75: ok set.
+   block_read   #3 Yamada reads: 14+3.13+0.5+1.25 = 18.88 vs disguise 19+3.25+2.5+2+1.25+3.5 = 31.5 (#1 Inoue) -> -12.62: single block (#3 Yamada) [tandem].
+   attack       #3 Hayashi swings (B, 1 up): 18+3+0.25+1.5 = 22.75.
+   block        #3 Yamada blocks: 16+3.5-1-0.5-4+1.25 = 15.25 vs 22.75 -> attack margin +7.5: clean past the block.
+   dig          #4 Yoshida digs: 19+2.5-0.25 = 21.25 vs heat 25 -> attack margin +3.75: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 10-11  [2 net crossings, 4 contacts]
+
+[10-11] rally 22 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats at #2 Takahashi: 14+3+2.25 = 19.25.
+   receive      #2 Takahashi receives: 16+3.5 = 19.5 vs 19.25 -> serve margin -0.25: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (4 routes, 4 threats live): 8+3 = 11 vs DC 8.5 -> +2.5: ok set.
+   block_read   #3 Hayashi reads: 17+2.88-1.5 = 18.38 vs disguise 19+3.25+5+1.25+0.5 = 29 (#1 Yamaguchi) -> -10.62: single block (#4 Fujita), well formed [tandem].
+   attack       #2 Takahashi cuts the angle (high-outside, 1 up): 13+3.5-0.5+0.75+1.75 = 18.5.
+   block        #4 Fujita blocks: 20+2.75-1-0.5+1.5 = 22.75 vs 18.5 -> attack margin -4.25: soft touch, slowed down for the defence.
+   dig          #3 Hayashi digs: 16+1.75-0.25 = 17.5 vs heat 11.5 -> attack margin -6: dug, medium (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 20+3.25 = 23.25 vs DC 11 -> +12.25: perfect set.
+   block_read   #3 Yamada reads: 18+3.13+0.5-1.5 = 20.13 vs disguise 18+3.25-1+1 = 21.25 (#1 Inoue) -> -1.12: double block (#4 Yoshida, #3 Yamada), well formed.
+   attack       #5 Tanaka cuts the angle (high-outside, 2 up): 20+3+2+0.25+1.5 = 26.75.
+   block        #3 Yamada +1 block: 10+3.5-1+1+1.5 = 15 vs 26.75 -> attack margin +11.75: clean past the block.
+   dig          #7 Endo digs: 18+3.5+0.25+0.75+2 = 24.5 vs heat 23.25 -> attack margin -1.25: dug straight back over - free ball for Hoshizora High.
+   set          #1 Inoue sets B to #3 Hayashi (5 routes, 3 threats live): 11+3.25 = 14.25 vs DC 10.5 -> +3.75: ok set.
+   block_read   #3 Yamada reads: 19+3.13+0.5+1.25 = 23.88 vs disguise 1+3.25+2.5+1.5+3.5 = 11.75 (#1 Inoue) -> +12.13: double block (#3 Yamada, #2 Takahashi), well formed.
+   attack       #3 Hayashi cuts the angle (B, 2 up): 19+3+0.25+1.5+1.5 = 25.25.
+   block        #3 Yamada +1 block: 16+3.5-1+1-4+1.25+1.5 = 18.25 vs 25.25 -> attack margin +7: clean past the block.
+   dig          #7 Endo digs: 18+3.5+0.25+0.75+2 = 24.5 vs heat 26 -> attack margin +1.5: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 11-11  [5 net crossings, 12 contacts]
+
+[11-11] rally 23 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #5 Sakamoto: 20+3+2.25 = 25.25.
+   receive      #5 Sakamoto receives: 20+2.75 = 22.75 vs 25.25 -> serve margin +2.5: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (2 routes, 2 threats live): 18+3 = 21 vs DC 11 -> +10: ok set.
+   block_read   #3 Hayashi reads: 16+2.88-1.5 = 17.38 vs disguise 18+3.25-1+0.5 = 20.75 (#1 Yamaguchi) -> -3.37: double block (#4 Fujita, #3 Hayashi), well formed.
+   attack       #2 Takahashi cuts the angle (high-outside, 2 up): 10+3.5+0.75+1.75 = 16.
+   block        #3 Hayashi +1 block: 20+3.5-1+1+1.5 = 25 vs 16 -> attack margin -9: STUFFED.
+   cover        #7 Endo cannot cover: 18+3.5+0.75 = 22.25 vs DC 25.5 -> -3.25. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 12-11  [2 net crossings, 5 contacts]
+
+[12-11] rally 24 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #5 Sakamoto: 15+3+2.25 = 20.25.
+   receive      #5 Sakamoto receives: 20+2.75 = 22.75 vs 20.25 -> serve margin -2.5: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (3 routes, 3 threats live): 19+3 = 22 vs DC 8.5 -> +13.5: perfect set.
+   block_read   #3 Hayashi reads: 6+2.88-1.5 = 7.38 vs disguise 7+3.25+2.5+0.5+1 = 14.25 (#1 Yamaguchi) -> -6.87: double block (#4 Fujita, #3 Hayashi), closing late.
+   attack       #2 Takahashi cuts the angle (high-outside, 2 up): 18+3.5+2+0.75+1.75 = 26.
+   block        #3 Hayashi +1 block: 16+3.5-1+1-2.5 = 17 vs 26 -> attack margin +9: clean past the block.
+   dig          #7 Sato digs: 20+3.75+0.25+0.75+2 = 26.75 vs heat 25 -> attack margin -1.75: dug, poor (-), far off the net.
+   set          #5 Tanaka emergency-sets high-right to #4 Fujita (1 routes, 1 threats live): 13+2.5 = 15.5 vs DC 12 -> +3.5: ok set.
+   block_read   #3 Yamada reads: 19+3.13+0.5-1.5 = 21.13 vs disguise 19+2.25-4 = 17.25 (#5 Tanaka) -> +3.88: double block (#2 Takahashi, #3 Yamada), well formed.
+   attack       #4 Fujita swings (high-right, 2 up): 10+2.75+0.25 = 13.
+   block        #3 Yamada +1 block: 14+3.5-1+1+1.5 = 19 vs 13 -> attack margin -6: STUFFED.
+   cover        #3 Hayashi cannot cover: 17+1.75+0.75 = 19.5 vs DC 22.5 -> -3. Point Minato Tech.
+   => point Minato Tech (stuff_block), 12-12  [3 net crossings, 8 contacts]
+
+[12-12] rally 25 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #7 Sato: 17+3 = 20.
+   receive      #7 Sato receives: 3+3.75+1 = 7.75 vs 20 -> serve margin +12.25: shanked out of play, ace.
+   => point Minato Tech (reception_error), 12-13  [1 net crossings, 2 contacts]
+
+[12-13] rally 26 - Minato Tech serving
+   serve        #2 Takahashi floats at #2 Mori: 10+3 = 13.
+   receive      #2 Mori receives: 17+2.75 = 19.75 vs 13 -> serve margin -6.75: perfect pass (#).
+   set          #1 Inoue sets A to #3 Hayashi (5 routes, 3 threats live): 19+3.25 = 22.25 vs DC 9.5 -> +12.75: perfect set.
+   block_read   #3 Yamada reads: 20+3.13+0.5+1.25 = 24.88 vs disguise 4+3.25+2.5+1.5+3.5+1 = 15.75 (#1 Inoue) -> +9.13: double block (#3 Yamada, #5 Sakamoto), well formed.
+   attack       #3 Hayashi cuts the angle (A, 2 up): 18+3+2+0.25+1.5+1.5 = 26.25.
+   block        #3 Yamada +1 block: 15+3.5-1+1-4+1.25+1.5 = 17.25 vs 26.25 -> attack margin +9: clean past the block.
+   dig          #7 Endo digs: 19+3.5+0.25+0.75+2 = 25.5 vs heat 27 -> attack margin +1.5: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 13-13  [2 net crossings, 4 contacts]
+
+[13-13] rally 27 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   serve        #3 Hayashi jump-floats: 5+2.25+2 = 9.25 - serve error.
+   => point Minato Tech (serve_error), 13-14  [0 net crossings, 1 contacts]
+
+[13-14] rally 28 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #3 Yamada floats at #2 Mori: 19+2 = 21.
+   receive      #2 Mori receives: 20+2.75 = 22.75 vs 21 -> serve margin -1.75: good pass (+).
+   set          #1 Inoue sets B to #6 Ishikawa (5 routes, 3 threats live): 14+3.25 = 17.25 vs DC 14.5 -> +2.75: ok set.
+   block_read   #6 Hashimoto reads: 9+2.75+2+1 = 14.75 vs disguise 18+3.25+2.5+1.5+3.5 = 28.75 (#1 Inoue) -> -14: single block (#6 Hashimoto), closing late.
+   attack       #6 Ishikawa swings (B, 1 up): 17+3+0.25+0.75 = 21.
+   block        #6 Hashimoto blocks: 8+3.5-1-0.5-4+1-2.5 = 4.5 vs 21 -> attack margin +16.5: clean past the block.
+   dig          #2 Takahashi digs: 12+3-0.25 = 14.75 vs heat 23.25 -> attack margin +8.5: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 14-14  [2 net crossings, 4 contacts]
+
+[14-14] rally 29 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #4 Fujita jump-floats: 4+2.75+2 = 8.75 - serve error.
+   => point Minato Tech (serve_error), 14-15  [0 net crossings, 1 contacts]
+
+[14-15] rally 30 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   serve        #4 Yoshida jump-floats at #4 Fujita: 19+3+2.25 = 24.25.
+   receive      #4 Fujita receives: 18+2.5 = 20.5 vs 24.25 -> serve margin +3.75: medium pass (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (1 routes, 1 threats live): 18+3.25 = 21.25 vs DC 11 -> +10.25: ok set.
+   block_read   #6 Hashimoto reads: 8+2.75+2-1.5 = 11.25 vs disguise 19+3.25-4 = 18.25 (#1 Inoue) -> -7: double block (#1 Yamaguchi, #6 Hashimoto), closing late.
+   attack       #5 Tanaka tips (high-outside, 2 up): 16+3 = 19.
+   dig          #7 Endo digs: 6+3.5+0.25+0.75 = 10.5 vs heat 10.5 -> attack margin +0: KILL for #5 Tanaka.
+   => point Hoshizora High (kill), 15-15  [2 net crossings, 4 contacts]
+
+[15-15] rally 31 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #5 Tanaka to serve.
+   serve        #5 Tanaka floats at #2 Takahashi: 17+3.25 = 20.25.
+   receive      #2 Takahashi receives: 13+3.5 = 16.5 vs 20.25 -> serve margin +3.75: medium pass (!).
+   set          #1 Yamaguchi sets D to #4 Yoshida (3 routes, 2 threats live): 12+3 = 15 vs DC 12.5 -> +2.5: ok set.
+   block_read   #6 Ishikawa reads: 20+2.63+1.25 = 23.88 vs disguise 6+3.25-1+0.75+0.5 = 9.5 (#1 Yamaguchi) -> +14.38: triple block (#2 Mori, #6 Ishikawa, #1 Inoue), well formed.
+   attack       #4 Yoshida swings (D, 3 up): 10+3.75-0.75+0.25 = 13.25.
+   block        #6 Ishikawa +2 block: 15+3.5-1+4+1.5 = 23 vs 13.25 -> attack margin -9.75: STUFFED.
+   cover        #7 Endo cannot cover: 17+3.5+0.75 = 21.25 vs DC 26.25 -> -5. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 16-15  [2 net crossings, 5 contacts]
+
+[16-15] rally 32 - Hoshizora High serving
+   serve        #5 Tanaka floats at #5 Sakamoto: 16+3.25 = 19.25.
+   receive      #5 Sakamoto receives: 8+2.75 = 10.75 vs 19.25 -> serve margin +8.5: poor pass (-), far off the net.
+   set          #7 Endo emergency-sets high-outside to #5 Sakamoto (1 routes, 1 threats live): 18+2.75+1.5 = 22.25 vs DC 11 -> +11.25: perfect set.
+   block_read   #6 Ishikawa reads: 14+2.63+1.25-1.5 = 16.38 vs disguise 8+2.88-4+1 = 7.88 (#7 Endo) -> +8.5: triple block (#1 Inoue, #6 Ishikawa, #2 Mori), closing late.
+   attack       #5 Sakamoto cuts the angle (high-outside, 3 up): 12+3.75+2-0.5+1+1.75 = 20.
+   block        #6 Ishikawa +2 block: 20+3.5-1+4-2.5 = 24 vs 20 -> attack margin -4: soft touch, slowed down for the defence.
+   dig          #4 Fujita digs: 12+2.5+3.25 = 17.75 vs heat 12.75 -> attack margin -5: dug, poor (-).
+   set          #1 Inoue sets go to #2 Mori (2 routes, 1 threats live): 20+3.25 = 23.25 vs DC 13.5 -> +9.75: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2+0.5-1.5 = 22.75 vs disguise 6+3.25-4+0.75+1.5 = 7.5 (#1 Inoue) -> +15.25: triple block (#1 Yamaguchi, #6 Hashimoto, #5 Sakamoto), well formed.
+   attack       #2 Mori cuts the angle (go, 3 up): 20+3.25+1+2.25 = 26.5.
+   block        #6 Hashimoto +2 block: 14+3.5-1+4-1.5+1.5 = 20.5 vs 26.5 -> attack margin +6: clean past the block.
+   dig          #2 Takahashi digs: 20+3+3.25 = 26.25 vs heat 25.75 -> attack margin -0.5: KILL for #2 Mori.
+   => point Hoshizora High (kill), 17-15  [3 net crossings, 8 contacts]
+
+[17-15] rally 33 - Hoshizora High serving
+   serve        #5 Tanaka floats at #5 Sakamoto: 5+3.25 = 8.25.
+   receive      #5 Sakamoto receives: 14+2.75 = 16.75 vs 8.25 -> serve margin -8.5: perfect pass (#).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (4 routes, 4 threats live): 11+3 = 14 vs DC 8.5 -> +5.5: ok set.
+   block_read   #6 Ishikawa reads: 17+2.63+1.25+0.25-3 = 18.13 vs disguise 10+3.25+5+2.5+0.5+1.5 = 22.75 (#1 Yamaguchi) -> -4.62: double block (#6 Ishikawa, #1 Inoue), closing late [tandem].
+   attack       #2 Takahashi cuts the angle (pipe, 2 up): 13+3.5-0.75+0.25+1.75 = 17.75.
+   block        #6 Ishikawa +1 block: 8+3.5-1+1-1.5-2.5 = 7.5 vs 17.75 -> attack margin +10.25: clean past the block.
+   dig          #4 Fujita digs: 11+2.5+2 = 15.5 vs heat 19.25 -> attack margin +3.75: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 17-16  [2 net crossings, 4 contacts]
+
+[17-16] rally 34 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #5 Sakamoto to serve.
+   serve        #5 Sakamoto jump-floats at #7 Sato: 13+2.75+2.25 = 18.
+   receive      #7 Sato receives: 16+3.75+1 = 20.75 vs 18 -> serve margin -2.75: good pass (+).
+   set          #1 Inoue sets D to #4 Fujita (7 routes, 4 threats live): 18+3.25 = 21.25 vs DC 9.5 -> +11.75: perfect set.
+   block_read   #6 Hashimoto reads: 11+2.75+2+0.5 = 16.25 vs disguise 17+3.25+5+2+2.5+1.5+1 = 32.25 (#1 Inoue) -> -16: single block (#2 Takahashi), closing late [tandem].
+   attack       #4 Fujita cuts the angle (D, 1 up): 19+2.75+2+0.25+1.5 = 25.5.
+   block        #2 Takahashi blocks: 15+2.5-1-0.5-1.5-2.5 = 12 vs 25.5 -> attack margin +13.5: clean past the block.
+   dig          #7 Endo digs: 15+3.5+0.25+0.75-0.25 = 19.25 vs heat 27 -> attack margin +7.75: KILL for #4 Fujita.
+   => point Hoshizora High (kill), 18-16  [2 net crossings, 4 contacts]
+
+[18-16] rally 35 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #6 Ishikawa to serve.
+   libero_swap  Hoshizora High: #3 Hayashi returns for libero #7 Sato.
+   serve        #6 Ishikawa jump-floats at #5 Sakamoto: 20+2.5+2.25 = 24.75.
+   receive      #5 Sakamoto receives: 19+2.75 = 21.75 vs 24.75 -> serve margin +3: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (2 routes, 2 threats live): 13+3 = 16 vs DC 11 -> +5: ok set.
+   block_read   #3 Hayashi reads: 12+2.88-1.5 = 13.38 vs disguise 19+3.25-1+0.5 = 21.75 (#1 Yamaguchi) -> -8.37: double block (#1 Inoue, #3 Hayashi), closing late.
+   attack       #2 Takahashi swings (high-outside, 2 up): 20+3.5+1.25 = 24.75.
+   block        #3 Hayashi +1 block: 11+3.5-1+1-2.5 = 12 vs 24.75 -> attack margin +12.75: clean past the block.
+   dig          #5 Tanaka digs: 14+2.5+0.25+0.75+2 = 19.5 vs heat 25.25 -> attack margin +5.75: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 18-17  [2 net crossings, 4 contacts]
+
+[18-17] rally 36 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #6 Hashimoto to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   libero_swap  Minato Tech: #3 Yamada returns for libero #7 Endo.
+   serve        #6 Hashimoto floats at #2 Mori: 8+2.25 = 10.25.
+   receive      #2 Mori receives: 18+2.75 = 20.75 vs 10.25 -> serve margin -10.5: perfect pass (#).
+   set          #1 Inoue sets B to #3 Hayashi (6 routes, 4 threats live): 18+3.25 = 21.25 vs DC 10.5 -> +10.75: perfect set.
+   block_read   #3 Yamada reads: 10+3.13+0.5+1.25 = 14.88 vs disguise 14+3.25+5+1.5+2.5+3.5+1 = 30.75 (#1 Inoue) -> -15.87: single block (#3 Yamada), closing late [tandem].
+   attack       #3 Hayashi cuts the angle (B, 1 up): 9+3+2+0.25+1.5+1.5 = 17.25.
+   block        #3 Yamada blocks: 20+3.5-1-0.5-4+1.25-2.5 = 16.75 vs 17.25 -> attack margin +0.5: deflected off the block.
+   dig          #5 Sakamoto digs: 10+3-0.25 = 12.75 vs heat 16.5 -> attack margin +3.75: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 19-17  [2 net crossings, 5 contacts]
+
+[19-17] rally 37 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #1 Inoue to serve.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #1 Inoue jump-floats at #5 Sakamoto: 16+3+2.25 = 21.25.
+   receive      #5 Sakamoto receives: 14+2.75 = 16.75 vs 21.25 -> serve margin +4.5: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (2 routes, 2 threats live): 18+3 = 21 vs DC 11 -> +10: ok set.
+   block_read   #3 Hayashi reads: 7+2.88-1.5 = 8.38 vs disguise 7+3.25-1+0.5 = 9.75 (#1 Yamaguchi) -> -1.37: double block (#4 Fujita, #3 Hayashi), well formed.
+   attack       #2 Takahashi swings (high-outside, 2 up): 17+3.5+0.75 = 21.25.
+   block        #3 Hayashi +1 block: 16+3.5-1+1+1.5 = 21 vs 21.25 -> attack margin +0.25: deflected off the block.
+   dig          #7 Sato digs: 7+3.75+0.25+0.75+2 = 13.75 vs heat 20.25 -> attack margin +6.5: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 19-18  [2 net crossings, 5 contacts]
+
+[19-18] rally 38 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #1 Yamaguchi to serve.
+   serve        #1 Yamaguchi jump-floats at #2 Mori: 8+2.5+2 = 12.5.
+   receive      #2 Mori receives: 15+2.75 = 17.75 vs 12.5 -> serve margin -5.25: perfect pass (#).
+   set          #1 Inoue sets high-right to #4 Fujita (5 routes, 3 threats live): 11+3.25 = 14.25 vs DC 8 -> +6.25: ok set.
+   block_read   #3 Yamada reads: 17+3.13+0.5-1.5 = 19.13 vs disguise 6+3.25+2.5+1.5 = 13.25 (#1 Inoue) -> +5.88: triple block (#2 Takahashi, #3 Yamada, #4 Yoshida), closing late.
+   attack       #4 Fujita tips (high-right, 3 up): 3+2.75 = 5.75 - hit out.
+   => point Minato Tech (attack_error), 19-19  [2 net crossings, 4 contacts]
+
+[19-19] rally 39 - Minato Tech serving
+   serve        #1 Yamaguchi jump-floats: 5+2.5+2 = 9.5 - serve error.
+   => point Hoshizora High (serve_error), 20-19  [0 net crossings, 1 contacts]
+
+[20-19] rally 40 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats: 6+3+2.25+0.5 = 11.75 - serve error.
+   => point Minato Tech (serve_error), 20-20  [0 net crossings, 1 contacts]
+
+[20-20] rally 41 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #2 Mori: 16+3 = 19.
+   receive      #2 Mori receives: 19+2.75+0.5 = 22.25 vs 19 -> serve margin -3.25: perfect pass (#).
+   set          #1 Inoue sets C to #3 Hayashi (5 routes, 3 threats live): 19+3.25+0.5 = 22.75 vs DC 10.5 -> +12.25: perfect set.
+   block_read   #3 Yamada reads: 19+3.13+0.5+1.25 = 23.88 vs disguise 13+3.25+2.5+1.5+3.5+1+0.5 = 25.25 (#1 Inoue) -> -1.37: double block (#3 Yamada, #5 Sakamoto).
+   attack       #3 Hayashi swings (C, 2 up): 15+3+2+0.25+1.5 = 21.75.
+   block        #3 Yamada +1 block: 14+3.5-1+1-4+1.25 = 14.75 vs 21.75 -> attack margin +7: clean past the block.
+   dig          #2 Takahashi digs: 12+3+2 = 17 vs heat 24 -> attack margin +7: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 21-20  [2 net crossings, 4 contacts]
+
+[21-20] rally 42 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   substitution Hoshizora High substitution (pinch server): #10 Aoki in for #3 Hayashi.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   serve        #10 Aoki jump-floats at #5 Sakamoto: 18+2.75+2 = 22.75.
+   receive      #5 Sakamoto receives: 19+2.75 = 21.75 vs 22.75 -> serve margin +1: good pass (+).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (4 routes, 4 threats live): 16+3+0.25 = 19.25 vs DC 10 -> +9.25: ok set.
+   block_read   #6 Ishikawa reads: 9+2.63+1.25+0.25+6.5 = 19.63 vs disguise 4+3.25+5+1.25+0.5+1.5+0.25 = 15.75 (#1 Yamaguchi) -> +3.88: double block (#6 Ishikawa, #5 Tanaka), well formed [tandem].
+   attack       #2 Takahashi cuts the angle (pipe, 2 up): 16+3.5-0.75+0.25+1.75 = 20.75.
+   block        #6 Ishikawa +1 block: 19+3.5-1+1-1.5+1.5 = 22.5 vs 20.75 -> attack margin -1.75: deflected off the block.
+   dig          #1 Inoue digs: 7+3+0.25+2+0.5 = 12.75 vs heat 20.75 -> attack margin +8: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 21-21  [2 net crossings, 5 contacts]
+
+[21-21] rally 43 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   substitution Hoshizora High substitution (pinch server returns): #3 Hayashi in for #10 Aoki.
+   substitution Minato Tech substitution (pinch server): #12 Abe in for #3 Yamada.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #12 Abe jump-floats at #7 Sato: 9+2.5+2.25 = 13.75.
+   receive      #7 Sato receives: 16+3.75+1 = 20.75 vs 13.75 -> serve margin -7: perfect pass (#).
+   set          #1 Inoue sets high-outside to #5 Tanaka (5 routes, 3 threats live): 20+3.25+0.5 = 23.75 vs DC 7 -> +16.75: perfect set.
+   block_read   #6 Hashimoto reads: 20+2.75+2-1.5 = 23.25 vs disguise 19+3.25+2.5+1.5+1+0.5 = 27.75 (#1 Inoue) -> -4.5: double block (#4 Yoshida, #6 Hashimoto).
+   attack       #5 Tanaka swings (high-outside, 2 up): 7+3+2+0.25 = 12.25.
+   block        #6 Hashimoto +1 block: 15+3.5-1+1 = 18.5 vs 12.25 -> attack margin -6.25: STUFFED.
+   cover        #7 Sato cannot cover: 17+3.75 = 20.75 vs DC 22.75 -> -2. Point Minato Tech.
+   => point Minato Tech (stuff_block), 21-22  [2 net crossings, 5 contacts]
+
+[21-22] rally 44 - Minato Tech serving
+   serve        #12 Abe jump-floats at #7 Sato: 14+2.5+2.25 = 18.75.
+   receive      #7 Sato receives: 13+3.75+1 = 17.75 vs 18.75 -> serve margin +1: good pass (+).
+   set          #1 Inoue sets B to #6 Ishikawa (5 routes, 3 threats live): 17+3.25+0.5 = 20.75 vs DC 14.5 -> +6.25: ok set.
+   block_read   #6 Hashimoto reads: 5+2.75+2+1 = 10.75 vs disguise 5+3.25+2.5+1.5+3.5+0.5 = 16.25 (#1 Inoue) -> -5.5: double block (#6 Hashimoto, #5 Sakamoto), closing late.
+   attack       #6 Ishikawa cuts the angle (B, 2 up): 19+3+0.25+0.75+1.5 = 24.5.
+   block        #6 Hashimoto +1 block: 12+3.5-1+1-4+1-2.5 = 10 vs 24.5 -> attack margin +14.5: clean past the block.
+   dig          #2 Takahashi digs: 13+3+2-0.25 = 17.75 vs heat 25.25 -> attack margin +7.5: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 22-22  [2 net crossings, 4 contacts]
+
+[22-22] rally 45 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   substitution Minato Tech substitution (pinch server returns): #3 Yamada in for #12 Abe.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #4 Fujita jump-floats at #5 Sakamoto: 14+2.75+2-0.25 = 18.5.
+   receive      #5 Sakamoto receives: 13+2.75-0.25 = 15.5 vs 18.5 -> serve margin +3: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (3 routes, 3 threats live): 5+3+0.25 = 8.25 vs DC 11 -> -2.75: poor set.
+   block_read   #6 Ishikawa reads: 13+2.63+1.25-1.5 = 15.38 vs disguise 12+3.25+2.5+0.5-3.5+0.25 = 15 (#1 Yamaguchi) -> +0.38: double block (#1 Inoue, #6 Ishikawa), well formed.
+   attack       #5 Sakamoto tips (high-outside, 2 up): 18+3.75-4-0.5-0.25 = 17.
+   dig          #7 Sato digs: 16+3.75+0.25 = 20 vs heat 8.5 -> attack margin -11.5: dug, medium (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 9+3.25+0.5 = 12.75 vs DC 11 -> +1.75: ok set.
+   block_read   #6 Hashimoto reads: 17+2.75+2-1.5 = 20.25 vs disguise 16+3.25-1+0.5 = 18.75 (#1 Inoue) -> +1.5: double block (#4 Yoshida, #6 Hashimoto), well formed.
+   attack       #5 Tanaka cuts the angle (high-outside, 2 up): 15+3+0.25+1.5 = 19.75.
+   block        #6 Hashimoto +1 block: 17+3.5-1+1+1.5 = 22 vs 19.75 -> attack margin -2.25: deflected off the block.
+   dig          #5 Sakamoto digs: 19+3+2-0.25 = 23.75 vs heat 14.75 -> attack margin -9: dug, medium (!).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (3 routes, 3 threats live): 12+3+0.25 = 15.25 vs DC 11 -> +4.25: ok set.
+   block_read   #6 Ishikawa reads: 18+2.63+1.25-1.5-3 = 17.38 vs disguise 14+3.25+2.5+0.5+0.25 = 20.5 (#1 Yamaguchi) -> -3.12: double block (#1 Inoue, #6 Ishikawa), well formed.
+   attack       #5 Sakamoto swings for the hands (high-outside, 2 up): 17+3.75-0.5+1+0.25-0.25 = 21.25.
+   block        #6 Ishikawa +1 block: 4+3.5-1+1+1.5 = 9 vs 21.25 -> attack margin +12.25: clean past the block.
+   dig          #2 Mori digs: 13+3+0.25+2+0.5 = 18.75 vs heat 16.75 -> attack margin -2: dug, poor (-), far off the net.
+   set          #7 Sato emergency-sets high-outside to #5 Tanaka (1 routes, 1 threats live): 12+2.25 = 14.25 vs DC 11 -> +3.25: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2-1.5 = 22.25 vs disguise 3+2.75-4 = 1.75 (#7 Sato) -> +20.5: triple block (#4 Yoshida, #6 Hashimoto, #5 Sakamoto), well formed.
+   attack       #5 Tanaka swings for the hands (high-outside, 3 up): 7+3+0.25-0.75 = 9.5.
+   block        #6 Hashimoto +2 block: 18+3.5-1+4+1.5 = 26 vs 9.5 -> attack margin -16.5: STUFFED.
+   cover        #7 Sato cannot cover: 7+3.75 = 10.75 vs DC 33 -> -22.25. Point Minato Tech.
+   => point Minato Tech (stuff_block), 22-23  [5 net crossings, 15 contacts]
+
+[22-23] rally 46 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   serve        #4 Yoshida jump-floats at #7 Sato: 18+3+2.25-0.25 = 23.
+   receive      #7 Sato receives: 14+3.75+1 = 18.75 vs 23 -> serve margin +4.25: medium pass (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 20+3.25+0.5 = 23.75 vs DC 11 -> +12.75: perfect set.
+   block_read   #6 Hashimoto reads: 9+2.75+2-1.5 = 12.25 vs disguise 19+3.25-1+1+0.5 = 22.75 (#1 Inoue) -> -10.5: single block (#1 Yamaguchi), well formed.
+   attack       #5 Tanaka cuts the angle (high-outside, 1 up): 19+3+2+1+1.5 = 26.5.
+   block        #1 Yamaguchi blocks: 17+2-1-0.5+1.5+0.25 = 19.25 vs 26.5 -> attack margin +7.25: clean past the block.
+   dig          #6 Hashimoto digs: 15+2+0.25-0.25 = 17 vs heat 25.25 -> attack margin +8.25: KILL for #5 Tanaka.
+   => point Hoshizora High (kill), 23-23  [2 net crossings, 4 contacts]
+
+[23-23] rally 47 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #5 Tanaka to serve.
+   serve        #5 Tanaka floats at #5 Sakamoto: 20+3.25 = 23.25.
+   receive      #5 Sakamoto receives: 15+2.75-0.25 = 17.5 vs 23.25 -> serve margin +5.75: poor pass (-).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (1 routes, 1 threats live): 15+3+0.25 = 18.25 vs DC 11 -> +7.25: ok set.
+   block_read   #6 Ishikawa reads: 19+2.63+1.25-1.5 = 21.38 vs disguise 14+3.25-4+0.5+0.25 = 14 (#1 Yamaguchi) -> +7.38: triple block (#1 Inoue, #6 Ishikawa, #2 Mori), closing late.
+   attack       #5 Sakamoto tips (high-outside, 3 up): 18+3.75-0.5-0.25 = 21.
+   dig          #7 Sato digs: 11+3.75+0.25 = 15 vs heat 12.5 -> attack margin -2.5: dug, poor (-), far off the net.
+   set          #5 Tanaka emergency-sets high-outside to #2 Mori (1 routes, 1 threats live): 20+2.5 = 22.5 vs DC 11 -> +11.5: perfect set.
+   block_read   #6 Hashimoto reads: 12+2.75+2-1.5 = 15.25 vs disguise 10+2.25-4+1 = 9.25 (#5 Tanaka) -> +6: triple block (#1 Yamaguchi, #6 Hashimoto, #5 Sakamoto), closing late.
+   attack       #2 Mori cuts the angle (high-outside, 3 up): 11+3.25+2+1+2.25+0.5 = 20.
+   block        #6 Hashimoto +2 block: 7+3.5-1+4-2.5 = 11 vs 20 -> attack margin +9: clean past the block.
+   dig          #7 Endo digs: 11+3.5+0.25+0.75+3.25 = 18.75 vs heat 16.75 -> attack margin -2: dug, poor (-), far off the net.
+   freeball     Minato Tech: no attacker available; free ball to Hoshizora High.
+   set          #1 Inoue sets B to #6 Ishikawa (7 routes, 4 threats live): 20+3.25+0.5 = 23.75 vs DC 10.5 -> +13.25: perfect set.
+   block_read   #6 Hashimoto reads: 9+2.75+2+1 = 14.75 vs disguise 14+3.25+5+2+2.5+3.5+1+0.5 = 31.75 (#1 Inoue) -> -17: single block (#6 Hashimoto), closing late [tandem].
+   attack       #6 Ishikawa swings (B, 1 up): 16+3+2+0.25+0.75 = 22.
+   block        #6 Hashimoto blocks: 13+3.5-1-0.5-4+1-2.5 = 9.5 vs 22 -> attack margin +12.5: clean past the block.
+   dig          #4 Yoshida digs: 20+2.5-0.25-0.25 = 22 vs heat 24.25 -> attack margin +2.25: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 24-23  [5 net crossings, 12 contacts]
+
+[24-23] rally 48 - Hoshizora High serving
+   serve        #5 Tanaka floats at #5 Sakamoto: 16+3.25 = 19.25.
+   receive      #5 Sakamoto receives: 11+2.75-0.25 = 13.5 vs 19.25 -> serve margin +5.75: poor pass (-).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (1 routes, 1 threats live): 15+3+0.25 = 18.25 vs DC 11 -> +7.25: ok set.
+   block_read   #6 Ishikawa reads: 14+2.63+1.25-1.5 = 16.38 vs disguise 16+3.25-4+0.5+0.25 = 16 (#1 Yamaguchi) -> +0.38: double block (#1 Inoue, #6 Ishikawa), well formed.
+   attack       #5 Sakamoto cuts the angle (high-outside, 2 up): 18+3.75-0.5+1+1.75-0.25 = 23.75.
+   block        #6 Ishikawa +1 block: 16+3.5-1+1+1.5 = 21 vs 23.75 -> attack margin +2.75: deflected off the block.
+   dig          #4 Fujita digs: 20+2.5+2-0.25 = 24.25 vs heat 21 -> attack margin -3.25: dug, poor (-), far off the net.
+   set          #7 Sato emergency-sets high-outside to #2 Mori (1 routes, 1 threats live): 9+2.25 = 11.25 vs DC 11 -> +0.25: ok set.
+   block_read   #6 Hashimoto reads: 17+2.75+2-1.5 = 20.25 vs disguise 11+2.75-4 = 9.75 (#7 Sato) -> +10.5: triple block (#1 Yamaguchi, #6 Hashimoto, #5 Sakamoto).
+   attack       #2 Mori swings for the hands (high-outside, 3 up): 14+3.25+1+0.25+0.5 = 19.
+   block        #6 Hashimoto +2 block: 19+3.5-1+4 = 25.5 vs 19 -> attack margin -6.5: STUFFED.
+   cover        #7 Sato cannot cover: 12+3.75 = 15.75 vs DC 23 -> -7.25. Point Minato Tech.
+   => point Minato Tech (stuff_block), 24-24  [3 net crossings, 9 contacts]
+
+[24-24] rally 49 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #5 Sakamoto to serve.
+   substitution Minato Tech substitution (fatigue): #9 Ito in for #5 Sakamoto.
+   serve        #9 Ito floats at #2 Mori: 18+3 = 21.
+   receive      #2 Mori receives: 11+2.75+0.5 = 14.25 vs 21 -> serve margin +6.75: poor pass (-).
+   set          #1 Inoue sets high-outside to #2 Mori (1 routes, 1 threats live): 19+3.25+0.5 = 22.75 vs DC 11 -> +11.75: perfect set.
+   block_read   #6 Hashimoto reads: 8+2.75+2-1.5 = 11.25 vs disguise 9+3.25-4+1+0.5 = 9.75 (#1 Inoue) -> +1.5: double block (#1 Yamaguchi, #6 Hashimoto), well formed.
+   attack       #2 Mori swings for the hands (high-outside, 2 up): 16+3.25+2-0.5+1+0.25+0.5 = 22.5.
+   block        #6 Hashimoto +1 block: 8+3.5-1+1+1.5 = 13 vs 22.5 -> attack margin +9.5: clean past the block.
+   dig          #4 Yoshida digs: 16+2.5+2-0.25 = 20.25 vs heat 20.5 -> attack margin +0.25: KILL for #2 Mori.
+   => point Hoshizora High (kill), 25-24  [2 net crossings, 4 contacts]
+
+[25-24] rally 50 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #6 Ishikawa to serve.
+   libero_swap  Hoshizora High: #3 Hayashi returns for libero #7 Sato.
+   serve        #6 Ishikawa jump-floats at #9 Ito: 17+2.5+2.25 = 21.75.
+   receive      #9 Ito receives: 12+2.5 = 14.5 vs 21.75 -> serve margin +7.25: poor pass (-).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (2 routes, 2 threats live): 6+3+0.25 = 9.25 vs DC 12 -> -2.75: poor set.
+   block_read   #3 Hayashi reads: 7+2.88-1.5 = 8.38 vs disguise 10+3.25-1+0.5-3.5+0.25 = 9.5 (#1 Yamaguchi) -> -1.12: double block (#1 Inoue, #3 Hayashi), well formed.
+   attack       #2 Takahashi swings (high-outside, 2 up): 12+3.5-4+0.75+1.25-0.25 = 13.25.
+   block        #3 Hayashi +1 block: 18+3.5-1+1+1.5 = 23 vs 13.25 -> attack margin -9.75: STUFFED.
+   cover        #7 Endo cannot cover: 12+3.5+0.75 = 16.25 vs DC 26.25 -> -10. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 26-24  [2 net crossings, 5 contacts]
+
+SET 2 to Hoshizora High: 26-24
+
+================ SET 3 (to 25) ================
+
+[0-0] rally 1 - Hoshizora High serving
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #1 Inoue jump-floats: 4+3+2.25 = 9.25 - serve error.
+   => point Minato Tech (serve_error), 0-1  [0 net crossings, 1 contacts]
+
+[0-1] rally 2 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #2 Mori: 20+3 = 23.
+   receive      #2 Mori receives: 8+2.75 = 10.75 vs 23 -> serve margin +12.25: shanked out of play, ace.
+   => point Minato Tech (reception_error), 0-2  [1 net crossings, 2 contacts]
+
+[0-2] rally 3 - Minato Tech serving
+   serve        #2 Takahashi floats at #2 Mori: 18+3 = 21.
+   receive      #2 Mori receives: 16+2.75 = 18.75 vs 21 -> serve margin +2.25: medium pass (!).
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 2 threats live): 19+3.25 = 22.25 vs DC 12 -> +10.25: ok set.
+   block_read   #3 Yamada reads: 16+3.13+0.5-1.5 = 18.13 vs disguise 14+3.25-1 = 16.25 (#1 Inoue) -> +1.88: double block (#5 Sakamoto, #3 Yamada), well formed.
+   attack       #4 Fujita swings (high-right, 2 up): 17+2.75+0.5 = 20.25.
+   block        #3 Yamada +1 block: 15+3.5-1+1+1.5 = 20 vs 20.25 -> attack margin +0.25: deflected off the block.
+   dig          #1 Yamaguchi digs: 9+2.25+0.25+2 = 13.5 vs heat 19.25 -> attack margin +5.75: KILL for #4 Fujita.
+   => point Hoshizora High (kill), 1-2  [2 net crossings, 5 contacts]
+
+[1-2] rally 4 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats at #4 Yoshida: 18+3+2.25 = 23.25.
+   receive      #4 Yoshida receives: 13+2.25 = 15.25 vs 23.25 -> serve margin +8: poor pass (-), far off the net.
+   set          #7 Endo emergency-sets high-right to #4 Yoshida (2 routes, 1 threats live): 7+2.75+1.5 = 11.25 vs DC 12 -> -0.75: poor set.
+   freeball     Minato Tech: the set drifts off - only a free ball over; free ball to Hoshizora High.
+   set          #1 Inoue sets A to #3 Hayashi (5 routes, 3 threats live): 7+3.25 = 10.25 vs DC 9.5 -> +0.75: ok set.
+   block_read   #3 Yamada reads: 15+3.13+0.5+1.25 = 19.88 vs disguise 18+3.25+2.5+1.5+3.5 = 28.75 (#1 Inoue) -> -8.87: single block (#3 Yamada), well formed.
+   attack       #3 Hayashi swings (A, 1 up): 12+3+0.25+1.5 = 16.75.
+   block        #3 Yamada blocks: 15+3.5-1-0.5-4+1.25+1.5 = 15.75 vs 16.75 -> attack margin +1: deflected off the block.
+   dig          #2 Takahashi digs: 7+3-0.25 = 9.75 vs heat 17.5 -> attack margin +7.75: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 2-2  [3 net crossings, 8 contacts]
+
+[2-2] rally 5 - Hoshizora High serving
+   serve        #2 Mori jump-floats: 5+3+2.25 = 10.25 - serve error.
+   => point Minato Tech (serve_error), 2-3  [0 net crossings, 1 contacts]
+
+[2-3] rally 6 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #3 Yamada floats at #2 Mori: 17+2 = 19.
+   receive      #2 Mori receives: 11+2.75 = 13.75 vs 19 -> serve margin +5.25: medium pass (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 15+3.25 = 18.25 vs DC 11 -> +7.25: ok set.
+   block_read   #6 Hashimoto reads: 8+2.75+2-1.5 = 11.25 vs disguise 17+3.25-1 = 19.25 (#1 Inoue) -> -8: double block (#4 Yoshida, #6 Hashimoto), closing late.
+   attack       #5 Tanaka swings (high-outside, 2 up): 20+3+0.25 = 23.25.
+   block        #6 Hashimoto +1 block: 8+3.5-1+1-2.5 = 9 vs 23.25 -> attack margin +14.25: clean past the block.
+   dig          #1 Yamaguchi digs: 12+2.25+0.25+2 = 16.5 vs heat 23.5 -> attack margin +7: KILL for #5 Tanaka.
+   => point Hoshizora High (kill), 3-3  [2 net crossings, 4 contacts]
+
+[3-3] rally 7 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #3 Hayashi jump-floats at #5 Sakamoto: 16+2.25+2 = 20.25.
+   receive      #5 Sakamoto receives: 18+2.75 = 20.75 vs 20.25 -> serve margin -0.5: good pass (+).
+   set          #1 Yamaguchi sets A to #6 Hashimoto (4 routes, 4 threats live): 5+3 = 8 vs DC 13.5 -> -5.5: poor set.
+   block_read   #6 Ishikawa reads: 17+2.63+1.25+0.5-3 = 18.38 vs disguise 20+3.25+5+1.25+0.5+3.5-3.5 = 30 (#1 Yamaguchi) -> -11.62: single block (#6 Ishikawa), well formed [tandem].
+   attack       #6 Hashimoto swings (A, 1 up): 16+3-4+1 = 16.
+   block        #6 Ishikawa blocks: 9+3.5-1-0.5-4+0.5+1.5 = 9 vs 16 -> attack margin +7: clean past the block.
+   dig          #4 Fujita digs: 13+2.5-0.25 = 15.25 vs heat 18.25 -> attack margin +3: KILL for #6 Hashimoto.
+   => point Minato Tech (kill), 3-4  [2 net crossings, 4 contacts]
+
+[3-4] rally 8 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   serve        #4 Yoshida jump-floats: 2+3+2.25 = 7.25 - serve error.
+   => point Hoshizora High (serve_error), 4-4  [0 net crossings, 1 contacts]
+
+[4-4] rally 9 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   serve        #4 Fujita jump-floats: 5+2.75+2 = 9.75 - serve error.
+   => point Minato Tech (serve_error), 4-5  [0 net crossings, 1 contacts]
+
+[4-5] rally 10 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #5 Sakamoto to serve.
+   serve        #5 Sakamoto jump-floats at #2 Mori: 20+2.75+2.25 = 25.
+   receive      #2 Mori receives: 7+2.75 = 9.75 vs 25 -> serve margin +15.25: clean ace.
+   => point Minato Tech (ace), 4-6  [1 net crossings, 2 contacts]
+
+[4-6] rally 11 - Minato Tech serving
+   serve        #5 Sakamoto jump-floats at #4 Fujita: 17+2.75+2.25 = 22.
+   receive      #4 Fujita receives: 16+2.5 = 18.5 vs 22 -> serve margin +3.5: medium pass (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (1 routes, 1 threats live): 13+3.25 = 16.25 vs DC 11 -> +5.25: ok set.
+   block_read   #6 Hashimoto reads: 13+2.75+2-1.5 = 16.25 vs disguise 13+3.25-4 = 12.25 (#1 Inoue) -> +4: double block (#1 Yamaguchi, #6 Hashimoto), well formed.
+   attack       #5 Tanaka swings (high-outside, 2 up): 15+3+1 = 19.
+   block        #6 Hashimoto +1 block: 20+3.5-1+1+1.5 = 25 vs 19 -> attack margin -6: STUFFED.
+   cover        #7 Sato cannot cover: 16+3.75 = 19.75 vs DC 22.5 -> -2.75. Point Minato Tech.
+   => point Minato Tech (stuff_block), 4-7  [2 net crossings, 5 contacts]
+
+[4-7] rally 12 - Minato Tech serving
+   serve        #5 Sakamoto jump-floats at #5 Tanaka: 7+2.75+2.25 = 12.
+   receive      #5 Tanaka receives: 17+3 = 20 vs 12 -> serve margin -8: perfect pass (#).
+   set          #1 Inoue sets A to #6 Ishikawa (6 routes, 4 threats live): 20+3.25 = 23.25 vs DC 9.5 -> +13.75: perfect set.
+   block_read   #6 Hashimoto reads: 18+2.75+2+1 = 23.75 vs disguise 12+3.25+5+1.5+2.5+3.5+1 = 28.75 (#1 Inoue) -> -5: double block (#6 Hashimoto, #2 Takahashi), closing late [tandem].
+   attack       #6 Ishikawa swings for the hands (A, 2 up): 16+3+2+0.25+0.75-0.75 = 21.25.
+   block        #6 Hashimoto +1 block: 20+3.5-1+1-4+1-2.5 = 18 vs 21.25 -> attack margin +3.25: tooled off the hands and out - point Hoshizora High.
+   => point Hoshizora High (kill), 5-7  [2 net crossings, 5 contacts]
+
+[5-7] rally 13 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #5 Tanaka to serve.
+   serve        #5 Tanaka floats at #5 Sakamoto: 10+3.25 = 13.25.
+   receive      #5 Sakamoto receives: 19+2.75 = 21.75 vs 13.25 -> serve margin -8.5: perfect pass (#).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (3 routes, 3 threats live): 19+3 = 22 vs DC 7 -> +15: perfect set.
+   block_read   #6 Ishikawa reads: 9+2.63+1.25-1.5+6.5 = 17.88 vs disguise 18+3.25+2.5+2.5+0.5+1 = 27.75 (#1 Yamaguchi) -> -9.87: double block (#1 Inoue, #6 Ishikawa), closing late [tandem].
+   attack       #2 Takahashi swings for the hands (high-outside, 2 up): 12+3.5+2+1.25-0.75 = 18.
+   block        #6 Ishikawa +1 block: 4+3.5-1+1-2.5 = 5 vs 18 -> attack margin +13: clean past the block.
+   dig          #4 Fujita digs: 18+2.5+2 = 22.5 vs heat 16 -> attack margin -6.5: dug, medium (!).
+   set          #1 Inoue sets high-outside to #2 Mori (2 routes, 1 threats live): 12+3.25 = 15.25 vs DC 11 -> +4.25: ok set.
+   block_read   #6 Hashimoto reads: 13+2.75+2-1.5 = 16.25 vs disguise 19+3.25-4+0.75 = 19 (#1 Inoue) -> -2.75: double block (#1 Yamaguchi, #6 Hashimoto), well formed.
+   attack       #2 Mori swings (high-outside, 2 up): 16+3.25+1 = 20.25.
+   block        #6 Hashimoto +1 block: 18+3.5-1+1+1.5 = 23 vs 20.25 -> attack margin -2.75: deflected off the block.
+   dig          #4 Yoshida digs: 20+2.5+2 = 24.5 vs heat 17 -> attack margin -7.5: dug, medium (!).
+   set          #1 Yamaguchi sets A to #6 Hashimoto (3 routes, 3 threats live): 20+3 = 23 vs DC 14.5 -> +8.5: ok set.
+   block_read   #6 Ishikawa reads: 7+2.63+1.25+0.5+6.5 = 17.88 vs disguise 14+3.25+2.5+1.25+0.5+3.5 = 25 (#1 Yamaguchi) -> -7.12: single block (#6 Ishikawa), well formed [tandem].
+   attack       #6 Hashimoto swings (A, 1 up): 11+3+1 = 15.
+   block        #6 Ishikawa blocks: 16+3.5-1-0.5-4+0.5+1.5 = 16 vs 15 -> attack margin -1: deflected off the block.
+   dig          #4 Fujita digs: 11+2.5-0.25 = 13.25 vs heat 13.5 -> attack margin +0.25: KILL for #6 Hashimoto.
+   => point Minato Tech (kill), 5-8  [4 net crossings, 12 contacts]
+
+[5-8] rally 14 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #6 Hashimoto to serve.
+   libero_swap  Minato Tech: #3 Yamada returns for libero #7 Endo.
+   serve        #6 Hashimoto floats at #4 Fujita: 19+2.25 = 21.25.
+   receive      #4 Fujita receives: 16+2.5 = 18.5 vs 21.25 -> serve margin +2.75: medium pass (!).
+   set          #1 Inoue sets high-outside to #2 Mori (2 routes, 1 threats live): 5+3.25 = 8.25 vs DC 11 -> -2.75: poor set.
+   block_read   #3 Yamada reads: 14+3.13+0.5-1.5 = 16.13 vs disguise 12+3.25-4+0.75-3.5 = 8.5 (#1 Inoue) -> +7.63: triple block (#1 Yamaguchi, #3 Yamada, #2 Takahashi), closing late.
+   attack       #2 Mori cuts the angle (high-outside, 3 up): 20+3.25-4+1+2.25 = 22.5.
+   block        #3 Yamada +2 block: 9+3.5-1+4-2.5 = 13 vs 22.5 -> attack margin +9.5: clean past the block.
+   dig          #5 Sakamoto digs: 15+3+3.25 = 21.25 vs heat 21.5 -> attack margin +0.25: KILL for #2 Mori.
+   => point Hoshizora High (kill), 6-8  [2 net crossings, 4 contacts]
+
+[6-8] rally 15 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #6 Ishikawa to serve.
+   libero_swap  Hoshizora High: #3 Hayashi returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #6 Ishikawa jump-floats at #5 Sakamoto: 20+2.5+2.25 = 24.75.
+   receive      #5 Sakamoto receives: 13+2.75 = 15.75 vs 24.75 -> serve margin +9: poor pass (-), far off the net.
+   set          #7 Endo emergency-sets high-outside to #2 Takahashi (1 routes, 1 threats live): 10+2.75+1.5 = 14.25 vs DC 11 -> +3.25: ok set.
+   block_read   #3 Hayashi reads: 10+2.88-1.5 = 11.38 vs disguise 20+2.88-4 = 18.88 (#7 Endo) -> -7.5: double block (#1 Inoue, #3 Hayashi), closing late.
+   attack       #2 Takahashi swings for the hands (high-outside, 2 up): 19+3.5+0.75+1.25-0.75 = 23.75.
+   block        #3 Hayashi +1 block: 20+3.5-1+1-2.5 = 21 vs 23.75 -> attack margin +2.75: tooled off the hands and out - point Minato Tech.
+   => point Minato Tech (kill), 6-9  [2 net crossings, 5 contacts]
+
+[6-9] rally 16 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #1 Yamaguchi to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   serve        #1 Yamaguchi jump-floats at #2 Mori: 16+2.5+2 = 20.5.
+   receive      #2 Mori receives: 14+2.75 = 16.75 vs 20.5 -> serve margin +3.75: medium pass (!).
+   set          #1 Inoue sets high-outside to #2 Mori (2 routes, 2 threats live): 20+3.25 = 23.25 vs DC 11 -> +12.25: perfect set.
+   block_read   #3 Yamada reads: 19+3.13+0.5-1.5 = 21.13 vs disguise 18+3.25-1+1 = 21.25 (#1 Inoue) -> -0.12: double block (#4 Yoshida, #3 Yamada), well formed.
+   attack       #2 Mori swings (high-outside, 2 up): 17+3.25+2-0.5+0.5 = 22.25.
+   block        #3 Yamada +1 block: 12+3.5-1+1+1.5 = 17 vs 22.25 -> attack margin +5.25: clean past the block.
+   dig          #5 Sakamoto digs: 19+3+2 = 24 vs heat 22.75 -> attack margin -1.25: dug straight back over - free ball for Hoshizora High.
+   set          #1 Inoue sets C to #3 Hayashi (7 routes, 4 threats live): 13+3.25 = 16.25 vs DC 10.5 -> +5.75: ok set.
+   block_read   #3 Yamada reads: 17+3.13+0.5+1.25 = 21.88 vs disguise 16+3.25+5+2+2.5+3.5 = 32.25 (#1 Inoue) -> -10.37: single block (#3 Yamada), well formed [tandem].
+   attack       #3 Hayashi cuts the angle (C, 1 up): 19+3+0.25+1.5+1.5 = 25.25.
+   block        #3 Yamada blocks: 20+3.5-1-0.5-4+1.25+1.5 = 20.75 vs 25.25 -> attack margin +4.5: deflected off the block.
+   dig          #7 Endo digs: 18+3.5+0.25+0.75-0.25 = 22.25 vs heat 24.5 -> attack margin +2.25: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 7-9  [4 net crossings, 9 contacts]
+
+[7-9] rally 17 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #1 Inoue to serve.
+   serve        #1 Inoue jump-floats at #5 Sakamoto: 14+3+2.25 = 19.25.
+   receive      #5 Sakamoto receives: 14+2.75 = 16.75 vs 19.25 -> serve margin +2.5: medium pass (!).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (2 routes, 2 threats live): 20+3 = 23 vs DC 12 -> +11: perfect set.
+   block_read   #3 Hayashi reads: 15+2.88-1.5 = 16.38 vs disguise 4+3.25-1+0.5+1 = 7.75 (#1 Yamaguchi) -> +8.63: triple block (#2 Mori, #3 Hayashi, #4 Fujita), closing late.
+   attack       #4 Yoshida tips (high-right, 3 up): 20+3.75+2 = 25.75.
+   dig          #7 Sato digs: 6+3.75+0.25 = 10 vs heat 17.25 -> attack margin +7.25: KILL for #4 Yoshida.
+   => point Minato Tech (kill), 7-10  [2 net crossings, 4 contacts]
+
+[7-10] rally 18 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats: 1+3 = 4 - serve error.
+   => point Hoshizora High (serve_error), 8-10  [0 net crossings, 1 contacts]
+
+[8-10] rally 19 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats at #5 Sakamoto: 14+3+2.25 = 19.25.
+   receive      #5 Sakamoto receives: 19+2.75 = 21.75 vs 19.25 -> serve margin -2.5: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 4 threats live): 11+3 = 14 vs DC 8.5 -> +5.5: ok set.
+   block_read   #3 Hayashi reads: 9+2.88-1.5 = 10.38 vs disguise 18+3.25+5+1.25+0.5 = 28 (#1 Yamaguchi) -> -17.62: single block (#4 Fujita), well formed [tandem].
+   attack       #5 Sakamoto cuts the angle (high-outside, 1 up): 4+3.75-0.5+0.5+1.75 = 9.5 - hit into the net.
+   => point Hoshizora High (attack_error), 9-10  [2 net crossings, 4 contacts]
+
+[9-10] rally 20 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #3 Yamada: 16+3+2.25 = 21.25.
+   receive      #3 Yamada receives: 12+2 = 14 vs 21.25 -> serve margin +7.25: poor pass (-).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (2 routes, 1 threats live): 17+3 = 20 vs DC 11 -> +9: ok set.
+   block_read   #3 Hayashi reads: 17+2.88-1.5 = 18.38 vs disguise 16+3.25-4+0.5 = 15.75 (#1 Yamaguchi) -> +2.63: double block (#4 Fujita, #3 Hayashi), well formed.
+   attack       #5 Sakamoto swings (high-outside, 2 up): 4+3.75+0.5 = 8.25 - hit into the net.
+   => point Hoshizora High (attack_error), 10-10  [2 net crossings, 4 contacts]
+
+[10-10] rally 21 - Hoshizora High serving
+   serve        #2 Mori jump-floats at #5 Sakamoto: 7+3+2.25 = 12.25.
+   receive      #5 Sakamoto receives: 17+2.75 = 19.75 vs 12.25 -> serve margin -7.5: perfect pass (#).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (4 routes, 4 threats live): 20+3 = 23 vs DC 8.5 -> +14.5: perfect set.
+   block_read   #3 Hayashi reads: 17+2.88+0.75 = 20.63 vs disguise 15+3.25+5+2.5+0.5+1.5+1 = 28.75 (#1 Yamaguchi) -> -8.12: single block (#3 Hayashi), well formed [tandem].
+   attack       #2 Takahashi swings (pipe, 1 up): 8+3.5+2-0.75 = 12.75.
+   block        #3 Hayashi blocks: 14+3.5-1-0.5-1.5+1.5 = 16 vs 12.75 -> attack margin -3.25: soft touch, slowed down for the defence.
+   dig          #7 Sato digs: 15+3.75+0.25+0.75-0.25 = 19.5 vs heat 9.75 -> attack margin -9.75: dug, medium (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 2+3.25 = 5.25 vs DC 11: ball-handling error (kept die 2).
+   => point Minato Tech (ball_handling), 10-11  [2 net crossings, 7 contacts]
+
+[10-11] rally 22 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #3 Yamada floats at #2 Mori: 9+2 = 11.
+   receive      #2 Mori receives: 10+2.75 = 12.75 vs 11 -> serve margin -1.75: good pass (+).
+   set          #1 Inoue sets C to #3 Hayashi (5 routes, 3 threats live): 10+3.25 = 13.25 vs DC 14.5 -> -1.25: poor set.
+   block_read   #6 Hashimoto reads: 9+2.75+2+1 = 14.75 vs disguise 18+3.25+2.5+1.5+3.5-3.5 = 25.25 (#1 Inoue) -> -10.5: single block (#6 Hashimoto), well formed.
+   attack       #3 Hayashi swings (C, 1 up): 15+3-4+0.25+1.5 = 15.75.
+   block        #6 Hashimoto blocks: 13+3.5-1-0.5-4+1+1.5 = 13.5 vs 15.75 -> attack margin +2.25: deflected off the block.
+   dig          #2 Takahashi digs: 18+3-0.25 = 20.75 vs heat 16.5 -> attack margin -4.25: dug, poor (-).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (2 routes, 1 threats live): 11+3 = 14 vs DC 12 -> +2: ok set.
+   block_read   #3 Hayashi reads: 15+2.88-1.5 = 16.38 vs disguise 17+3.25-4+0.5 = 16.75 (#1 Yamaguchi) -> -0.37: double block (#5 Tanaka, #3 Hayashi), well formed.
+   attack       #4 Yoshida cuts the angle (high-right, 2 up): 16+3.75+0.5+1.5 = 21.75.
+   block        #3 Hayashi +1 block: 10+3.5-1+1+1.5 = 15 vs 21.75 -> attack margin +6.75: clean past the block.
+   dig          #4 Fujita digs: 18+2.5+2 = 22.5 vs heat 18.5 -> attack margin -4: dug, poor (-).
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 1 threats live): 9+3.25 = 12.25 vs DC 12 -> +0.25: ok set.
+   block_read   #6 Hashimoto reads: 15+2.75+2-1.5 = 18.25 vs disguise 8+3.25-4 = 7.25 (#1 Inoue) -> +11: triple block (#5 Sakamoto, #6 Hashimoto, #4 Yoshida).
+   attack       #4 Fujita cuts the angle (high-right, 3 up): 13+2.75-0.5+0.5+1.5 = 17.25.
+   block        #6 Hashimoto +2 block: 16+3.5-1+4 = 22.5 vs 17.25 -> attack margin -5.25: soft touch, slowed down for the defence.
+   dig          #2 Takahashi digs: 14+3+3.25 = 20.25 vs heat 8 -> attack margin -12.25: dug, medium (!).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (3 routes, 2 threats live): 7+3 = 10 vs DC 12 -> -2: poor set.
+   block_read   #3 Hayashi reads: 16+2.88-1.5 = 17.38 vs disguise 16+3.25-1+0.75+0.5-3.5 = 16 (#1 Yamaguchi) -> +1.38: double block (#5 Tanaka, #3 Hayashi), well formed.
+   attack       #4 Yoshida swings (high-right, 2 up): 4+3.75-4+0.5 = 4.25.
+   block        #3 Hayashi +1 block: 14+3.5-1+1+1.5 = 19 vs 4.25 -> attack margin -14.75: STUFFED.
+   cover        #5 Sakamoto cannot cover: 17+3 = 20 vs DC 31.25 -> -11.25. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 11-11  [5 net crossings, 16 contacts]
+
+[11-11] rally 23 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #3 Hayashi jump-floats at #5 Sakamoto: 14+2.25+2 = 18.25.
+   receive      #5 Sakamoto receives: 4+2.75 = 6.75 vs 18.25 -> serve margin +11.5: shanked out of play, ace.
+   => point Hoshizora High (reception_error), 12-11  [1 net crossings, 2 contacts]
+
+[12-11] rally 24 - Hoshizora High serving
+   serve        #3 Hayashi jump-floats at #7 Endo: 10+2.25+2 = 14.25.
+   receive      #7 Endo receives: 6+3.25+1 = 10.25 vs 14.25 -> serve margin +4: medium pass (!).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (4 routes, 3 threats live): 17+3 = 20 vs DC 12 -> +8: ok set.
+   block_read   #6 Ishikawa reads: 17+2.63+1.25-1.5+6.5 = 25.88 vs disguise 13+3.25+2.5+0.75+2.5+0.5 = 22.5 (#1 Yamaguchi) -> +3.38: double block (#5 Tanaka, #6 Ishikawa), well formed [tandem].
+   attack       #4 Yoshida swings (high-right, 2 up): 19+3.75+0.5 = 23.25.
+   block        #6 Ishikawa +1 block: 3+3.5-1+1+1.5 = 8 vs 23.25 -> attack margin +15.25: clean past the block.
+   dig          #2 Mori digs: 16+3+0.25+0.75+2 = 22 vs heat 23.75 -> attack margin +1.75: KILL for #4 Yoshida.
+   => point Minato Tech (kill), 12-12  [2 net crossings, 4 contacts]
+
+[12-12] rally 25 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   serve        #4 Yoshida jump-floats at #2 Mori: 15+3+2.25 = 20.25.
+   receive      #2 Mori receives: 9+2.75 = 11.75 vs 20.25 -> serve margin +8.5: poor pass (-), far off the net.
+   set          #7 Sato emergency-sets high-right to #4 Fujita (2 routes, 1 threats live): 10+2.25 = 12.25 vs DC 12 -> +0.25: ok set.
+   block_read   #6 Hashimoto reads: 20+2.75+2-1.5 = 23.25 vs disguise 1+2.75-4 = -0.25 (#7 Sato) -> +23.5: triple block (#5 Sakamoto, #6 Hashimoto, #1 Yamaguchi), well formed.
+   attack       #4 Fujita swings for the hands (high-right, 3 up): 20+2.75+0.5-0.75 = 22.5.
+   block        #6 Hashimoto +2 block: 5+3.5-1+4+1.5 = 13 vs 22.5 -> attack margin +9.5: clean past the block.
+   dig          #7 Endo digs: 6+3.5+0.25+0.75+3.25 = 13.75 vs heat 20.5 -> attack margin +6.75: KILL for #4 Fujita.
+   => point Hoshizora High (kill), 13-12  [2 net crossings, 4 contacts]
+
+[13-12] rally 26 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   serve        #4 Fujita jump-floats at #5 Sakamoto: 18+2.75+2 = 22.75.
+   receive      #5 Sakamoto receives: 20+2.75 = 22.75 vs 22.75 -> serve margin +0: good pass (+).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (4 routes, 4 threats live): 17+3 = 20 vs DC 10 -> +10: ok set.
+   block_read   #6 Ishikawa reads: 14+2.63+1.25+0.25-3 = 15.13 vs disguise 11+3.25+5+1.25+0.5+1.5 = 22.5 (#1 Yamaguchi) -> -7.37: double block (#6 Ishikawa, #1 Inoue), closing late [tandem].
+   attack       #2 Takahashi cuts the angle (pipe, 2 up): 16+3.5-0.75+0.25+1.75 = 20.75.
+   block        #6 Ishikawa +1 block: 17+3.5-1+1-1.5-2.5 = 16.5 vs 20.75 -> attack margin +4.25: deflected off the block.
+   dig          #4 Fujita digs: 16+2.5+2 = 20.5 vs heat 20.75 -> attack margin +0.25: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 13-13  [2 net crossings, 5 contacts]
+
+[13-13] rally 27 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #5 Sakamoto to serve.
+   serve        #5 Sakamoto jump-floats at #4 Fujita: 20+2.75+2.25 = 25.
+   receive      #4 Fujita receives: 19+2.5 = 21.5 vs 25 -> serve margin +3.5: medium pass (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (5 routes, 3 threats live): 13+3.25 = 16.25 vs DC 9.5 -> +6.75: ok set.
+   block_read   #6 Hashimoto reads: 18+2.75+2-1.5 = 21.25 vs disguise 10+3.25+2.5+1.5+1.25 = 18.5 (#1 Inoue) -> +2.75: double block (#1 Yamaguchi, #6 Hashimoto), well formed [tandem].
+   attack       #5 Tanaka swings (high-outside, 2 up): 17+3+1 = 21.
+   block        #6 Hashimoto +1 block: 4+3.5-1+1+1.5 = 9 vs 21 -> attack margin +12: clean past the block.
+   dig          #7 Endo digs: 12+3.5+0.25+0.75+2 = 18.5 vs heat 21.25 -> attack margin +2.75: KILL for #5 Tanaka.
+   => point Hoshizora High (kill), 14-13  [2 net crossings, 4 contacts]
+
+[14-13] rally 28 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #5 Tanaka to serve.
+   serve        #5 Tanaka floats at #5 Sakamoto: 18+3.25 = 21.25.
+   receive      #5 Sakamoto receives: 20+2.75 = 22.75 vs 21.25 -> serve margin -1.5: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (3 routes, 3 threats live): 19+3 = 22 vs DC 8.5 -> +13.5: perfect set.
+   block_read   #6 Ishikawa reads: 7+2.63+1.25-1.5-3 = 6.38 vs disguise 19+3.25+2.5+1.25+0.5+1 = 27.5 (#1 Yamaguchi) -> -21.12: single block (#1 Inoue), well formed [tandem].
+   attack       #2 Takahashi swings (high-outside, 1 up): 19+3.5+2+1.25 = 25.75.
+   block        #1 Inoue blocks: 20+3-1-0.5+1.5 = 23 vs 25.75 -> attack margin +2.75: deflected off the block.
+   dig          #7 Sato digs: 6+3.75+0.25+0.75-0.25 = 10.5 vs heat 24.75 -> attack margin +14.25: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 14-14  [2 net crossings, 5 contacts]
+
+[14-14] rally 29 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #6 Hashimoto to serve.
+   libero_swap  Minato Tech: #3 Yamada returns for libero #7 Endo.
+   serve        #6 Hashimoto floats at #2 Mori: 15+2.25 = 17.25.
+   receive      #2 Mori receives: 10+2.75 = 12.75 vs 17.25 -> serve margin +4.5: medium pass (!).
+   set          #1 Inoue sets high-outside to #2 Mori (2 routes, 2 threats live): 8+3.25 = 11.25 vs DC 11 -> +0.25: ok set.
+   block_read   #3 Yamada reads: 10+3.13+0.5-1.5 = 12.13 vs disguise 17+3.25-1 = 19.25 (#1 Inoue) -> -7.12: double block (#1 Yamaguchi, #3 Yamada), closing late.
+   attack       #2 Mori swings for the hands (high-outside, 2 up): 12+3.25-0.5+1+0.25 = 16.
+   block        #3 Yamada +1 block: 17+3.5-1+1-2.5 = 18 vs 16 -> attack margin -2: tooled off the hands and out - point Hoshizora High.
+   => point Hoshizora High (kill), 15-14  [2 net crossings, 5 contacts]
+
+[15-14] rally 30 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #6 Ishikawa to serve.
+   libero_swap  Hoshizora High: #3 Hayashi returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #6 Ishikawa jump-floats at #5 Sakamoto: 15+2.5+2.25 = 19.75.
+   receive      #5 Sakamoto receives: 9+2.75 = 11.75 vs 19.75 -> serve margin +8: poor pass (-), far off the net.
+   set          #7 Endo emergency-sets high-outside to #2 Takahashi (1 routes, 1 threats live): 19+2.75+1.5 = 23.25 vs DC 11 -> +12.25: perfect set.
+   block_read   #3 Hayashi reads: 16+2.88-1.5 = 17.38 vs disguise 7+2.88-4+1 = 6.88 (#7 Endo) -> +10.5: triple block (#1 Inoue, #3 Hayashi, #2 Mori).
+   attack       #2 Takahashi swings (high-outside, 3 up): 3+3.5+2+0.75+1.25 = 10.5 - hit out.
+   => point Hoshizora High (attack_error), 16-14  [2 net crossings, 4 contacts]
+
+[16-14] rally 31 - Hoshizora High serving
+   serve        #6 Ishikawa jump-floats at #5 Sakamoto: 8+2.5+2.25 = 12.75.
+   receive      #5 Sakamoto receives: 15+2.75 = 17.75 vs 12.75 -> serve margin -5: perfect pass (#).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (3 routes, 3 threats live): 18+3 = 21 vs DC 7 -> +14: perfect set.
+   block_read   #3 Hayashi reads: 11+2.88-1.5 = 12.38 vs disguise 14+3.25+2.5+2.5+0.5+1 = 23.75 (#1 Yamaguchi) -> -11.37: single block (#1 Inoue), well formed [tandem].
+   attack       #2 Takahashi swings (high-outside, 1 up): 16+3.5+2+1.25 = 22.75.
+   block        #1 Inoue blocks: 18+3-1-0.5+1.5 = 21 vs 22.75 -> attack margin +1.75: deflected off the block.
+   dig          #2 Mori digs: 13+3+0.25+0.75-0.25 = 16.75 vs heat 21.75 -> attack margin +5: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 16-15  [2 net crossings, 5 contacts]
+
+[16-15] rally 32 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #1 Yamaguchi to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   serve        #1 Yamaguchi jump-floats at #4 Fujita: 12+2.5+2 = 16.5.
+   receive      #4 Fujita receives: 20+2.5 = 22.5 vs 16.5 -> serve margin -6: perfect pass (#).
+   set          #1 Inoue sets A to #3 Hayashi (6 routes, 3 threats live): 5+3.25 = 8.25 vs DC 9.5 -> -1.25: poor set.
+   block_read   #3 Yamada reads: 13+3.13+0.5+1.25 = 17.88 vs disguise 18+3.25+2.5+2+2.5+3.5-3.5 = 28.25 (#1 Inoue) -> -10.37: single block (#3 Yamada), well formed [tandem].
+   attack       #3 Hayashi swings (A, 1 up): 18+3-4+0.25+1.5 = 18.75.
+   block        #3 Yamada blocks: 10+3.5-1-0.5-4+1.25+1.5 = 10.75 vs 18.75 -> attack margin +8: clean past the block.
+   dig          #7 Endo digs: 18+3.5+0.25+0.75-0.25 = 22.25 vs heat 21 -> attack margin -1.25: dug straight back over - free ball for Hoshizora High.
+   set          #1 Inoue sets C to #3 Hayashi (7 routes, 4 threats live): 20+3.25 = 23.25 vs DC 10.5 -> +12.75: perfect set.
+   block_read   #3 Yamada reads: 13+3.13+0.5+1.25 = 17.88 vs disguise 4+3.25+5+2+2.5+3.5+1 = 21.25 (#1 Inoue) -> -3.37: double block (#3 Yamada, #2 Takahashi), closing late [tandem].
+   attack       #3 Hayashi swings (C, 2 up): 20+3+2+0.25+1.5 = 26.75.
+   block        #3 Yamada +1 block: 17+3.5-1+1-4+1.25-2.5 = 15.25 vs 26.75 -> attack margin +11.5: clean past the block.
+   dig          #1 Yamaguchi digs: 16+2.25+0.25+2 = 20.5 vs heat 29 -> attack margin +8.5: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 17-15  [4 net crossings, 8 contacts]
+
+[17-15] rally 33 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #1 Inoue to serve.
+   serve        #1 Inoue jump-floats at #7 Endo: 14+3+2.25 = 19.25.
+   receive      #7 Endo receives: 17+3.25+1 = 21.25 vs 19.25 -> serve margin -2: good pass (+).
+   set          #1 Yamaguchi sets pipe to #5 Sakamoto (4 routes, 4 threats live): 16+3 = 19 vs DC 10 -> +9: ok set.
+   block_read   #3 Hayashi reads: 9+2.88+0.75 = 12.63 vs disguise 8+3.25+5+1.25+0.5+1.5 = 19.5 (#1 Yamaguchi) -> -6.87: double block (#3 Hayashi, #2 Mori), closing late [tandem].
+   attack       #5 Sakamoto swings (pipe, 2 up): 4+3.75-0.75-0.25 = 6.75 - hit out.
+   => point Hoshizora High (attack_error), 18-15  [2 net crossings, 4 contacts]
+
+[18-15] rally 34 - Hoshizora High serving
+   serve        #1 Inoue jump-floats at #5 Sakamoto: 8+3+2.25 = 13.25.
+   receive      #5 Sakamoto receives: 18+2.75-0.25 = 20.5 vs 13.25 -> serve margin -7.25: perfect pass (#).
+   set          #1 Yamaguchi sets high-right to #4 Yoshida (3 routes, 3 threats live): 15+3 = 18 vs DC 8 -> +10: ok set.
+   block_read   #3 Hayashi reads: 11+2.88-1.5 = 12.38 vs disguise 19+3.25+2.5+0.5 = 25.25 (#1 Yamaguchi) -> -12.87: single block (#2 Mori), well formed.
+   attack       #4 Yoshida swings for the hands (high-right, 1 up): 9+3.75+0.25-0.75 = 12.25.
+   block        #2 Mori blocks: 18+2.75-1-0.5+1.5 = 20.75 vs 12.25 -> attack margin -8.5: STUFFED.
+   cover        #7 Endo cannot cover: 7+3.5+0.75 = 11.25 vs DC 25 -> -13.75. Point Hoshizora High.
+   => point Hoshizora High (stuff_block), 19-15  [2 net crossings, 5 contacts]
+
+[19-15] rally 35 - Hoshizora High serving
+   serve        #1 Inoue jump-floats at #5 Sakamoto: 19+3+2.25 = 24.25.
+   receive      #5 Sakamoto receives: 12+2.75-0.25 = 14.5 vs 24.25 -> serve margin +9.75: overpass (/) - free ball for Hoshizora High.
+   set          #1 Inoue sets B to #3 Hayashi (6 routes, 3 threats live): 8+3.25 = 11.25 vs DC 10.5 -> +0.75: ok set.
+   block_read   #3 Yamada reads: 11+3.13+0.5+1.25 = 15.88 vs disguise 6+3.25+2.5+2+2.5+3.5 = 19.75 (#1 Inoue) -> -3.87: double block (#3 Yamada, #2 Takahashi), closing late [tandem].
+   attack       #3 Hayashi swings for the hands (B, 2 up): 15+3+0.25+1.5-0.75 = 19.
+   block        #3 Yamada +1 block: 13+3.5-1+1-4+1.25-2.5 = 11.25 vs 19 -> attack margin +7.75: clean past the block.
+   dig          #4 Yoshida digs: 20+2.5+2 = 24.5 vs heat 18.75 -> attack margin -5.75: dug, medium (!).
+   set          #1 Yamaguchi sets pipe to #5 Sakamoto (3 routes, 3 threats live): 16+3 = 19 vs DC 12.5 -> +6.5: ok set.
+   block_read   #3 Hayashi reads: 16+2.88+0.75 = 19.63 vs disguise 7+3.25+2.5+0.5+1.5 = 14.75 (#1 Yamaguchi) -> +4.88: double block (#3 Hayashi, #2 Mori), well formed.
+   attack       #5 Sakamoto swings (pipe, 2 up): 19+3.75-0.75-0.25-0.25 = 21.5.
+   block        #3 Hayashi +1 block: 7+3.5-1+1-1.5+1.5 = 10.5 vs 21.5 -> attack margin +11: clean past the block.
+   dig          #5 Tanaka digs: 17+2.5+0.25+0.75+2 = 22.5 vs heat 22 -> attack margin -0.5: KILL for #5 Sakamoto.
+   => point Minato Tech (kill), 19-16  [4 net crossings, 8 contacts]
+
+[19-16] rally 36 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #2 Mori: 17+3 = 20.
+   receive      #2 Mori receives: 6+2.75 = 8.75 vs 20 -> serve margin +11.25: shanked out of play, ace.
+   => point Minato Tech (reception_error), 19-17  [1 net crossings, 2 contacts]
+
+[19-17] rally 37 - Minato Tech serving
+   serve        #2 Takahashi floats at #2 Mori: 7+3 = 10.
+   receive      #2 Mori receives: 19+2.75 = 21.75 vs 10 -> serve margin -11.75: perfect pass (#).
+   set          #1 Inoue sets A to #3 Hayashi (5 routes, 3 threats live): 6+3.25 = 9.25 vs DC 9.5 -> -0.25: poor set.
+   block_read   #3 Yamada reads: 19+3.13+0.5+1.25 = 23.88 vs disguise 13+3.25+2.5+1.5+3.5-3.5 = 20.25 (#1 Inoue) -> +3.63: double block (#3 Yamada, #5 Sakamoto), well formed.
+   attack       #3 Hayashi swings (A, 2 up): 19+3-4+0.25+1.5 = 19.75.
+   block        #3 Yamada +1 block: 12+3.5-1+1-4+1.25+1.5 = 14.25 vs 19.75 -> attack margin +5.5: clean past the block.
+   dig          #2 Takahashi digs: 16+3+2 = 21 vs heat 22 -> attack margin +1: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 20-17  [2 net crossings, 4 contacts]
+
+[20-17] rally 38 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats at #7 Endo: 13+3+2.25+0.5 = 18.75.
+   receive      #7 Endo receives: 17+3.25+1 = 21.25 vs 18.75 -> serve margin -2.5: good pass (+).
+   set          #1 Yamaguchi sets A to #3 Yamada (5 routes, 4 threats live): 17+3+0.25 = 20.25 vs DC 13.5 -> +6.75: ok set.
+   block_read   #3 Hayashi reads: 16+2.88+1.5 = 20.38 vs disguise 7+3.25+5+0.75+1.25+0.5+3.5+0.25 = 21.5 (#1 Yamaguchi) -> -1.12: double block (#3 Hayashi, #5 Tanaka) [tandem].
+   attack       #3 Yamada swings (A, 2 up): 12+2.75+0.25 = 15.
+   block        #3 Hayashi +1 block: 15+3.5-1+1-4+1.5 = 16 vs 15 -> attack margin -1: deflected off the block.
+   dig          #7 Sato digs: 14+3.75+0.25+0.75+2 = 20.75 vs heat 15.5 -> attack margin -5.25: dug, poor (-).
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 1 threats live): 19+3.25+0.5 = 22.75 vs DC 12 -> +10.75: perfect set.
+   block_read   #3 Yamada reads: 12+3.13+0.5-1.5 = 14.13 vs disguise 15+3.25-4+1+0.5 = 15.75 (#1 Inoue) -> -1.62: double block (#5 Sakamoto, #3 Yamada), well formed.
+   attack       #4 Fujita tips (high-right, 2 up): 9+2.75+2 = 13.75.
+   dig          #7 Endo digs: 15+3.5+0.25+0.75 = 19.5 vs heat 3 -> attack margin -16.5: dug, perfect (#).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (5 routes, 4 threats live): 20+3+0.25 = 23.25 vs DC 8.5 -> +14.75: perfect set.
+   block_read   #3 Hayashi reads: 20+2.88+0.75 = 23.63 vs disguise 15+3.25+5+0.75+2.5+0.5+1.5+1+0.25 = 29.75 (#1 Yamaguchi) -> -6.12: double block (#3 Hayashi, #5 Tanaka), closing late [tandem].
+   attack       #2 Takahashi swings for the hands (pipe, 2 up): 10+3.5+2-0.75-0.75 = 14.
+   block        #3 Hayashi +1 block: 14+3.5-1+1-1.5-2.5 = 13.5 vs 14 -> attack margin +0.5: tooled off the hands and out - point Minato Tech.
+   => point Minato Tech (kill), 20-18  [4 net crossings, 12 contacts]
+
+[20-18] rally 39 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   substitution Minato Tech substitution (pinch server): #12 Abe in for #3 Yamada.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #12 Abe jump-floats at #2 Mori: 19+2.5+2.25 = 23.75.
+   receive      #2 Mori receives: 17+2.75+0.5 = 20.25 vs 23.75 -> serve margin +3.5: medium pass (!).
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 2 threats live): 19+3.25+0.5 = 22.75 vs DC 12 -> +10.75: perfect set.
+   block_read   #6 Hashimoto reads: 10+2.75+2-1.5 = 13.25 vs disguise 15+3.25-1+1+0.5 = 18.75 (#1 Inoue) -> -5.5: double block (#5 Sakamoto, #6 Hashimoto), closing late.
+   attack       #4 Fujita swings (high-right, 2 up): 11+2.75+2+0.5 = 16.25.
+   block        #6 Hashimoto +1 block: 15+3.5-1+1-2.5 = 16 vs 16.25 -> attack margin +0.25: deflected off the block.
+   dig          #1 Yamaguchi digs: 15+2.25+0.25+2+0.25 = 19.75 vs heat 15.25 -> attack margin -4.5: dug, poor (-).
+   set          #5 Sakamoto emergency-sets high-right to #4 Yoshida (1 routes, 1 threats live): 15+2.25-0.25 = 17 vs DC 12 -> +5: ok set.
+   block_read   #3 Hayashi reads: 16+2.88-1.5 = 17.38 vs disguise 13+2.38-4-0.25 = 11.13 (#5 Sakamoto) -> +6.25: triple block (#5 Tanaka, #3 Hayashi, #4 Fujita), closing late.
+   attack       #4 Yoshida swings (high-right, 3 up): 19+3.75+0.5+0.5 = 23.75.
+   block        #3 Hayashi +2 block: 4+3.5-1+4-2.5 = 8 vs 23.75 -> attack margin +15.75: clean past the block.
+   dig          #7 Sato digs: 17+3.75+0.25+0.75+3.25 = 25 vs heat 22 -> attack margin -3: dug, poor (-), far off the net.
+   set          #5 Tanaka emergency-sets high-right to #4 Fujita (1 routes, 1 threats live): 19+2.5 = 21.5 vs DC 12 -> +9.5: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2-1.5 = 22.25 vs disguise 17+2.25-4 = 15.25 (#5 Tanaka) -> +7: triple block (#5 Sakamoto, #6 Hashimoto, #4 Yoshida), closing late.
+   attack       #4 Fujita swings for the hands (high-right, 3 up): 17+2.75+0.5-0.75 = 19.5.
+   block        #6 Hashimoto +2 block: 13+3.5-1+4-2.5 = 17 vs 19.5 -> attack margin +2.5: tooled off the hands and out - point Hoshizora High.
+   => point Hoshizora High (kill), 21-18  [4 net crossings, 12 contacts]
+
+[21-18] rally 40 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   substitution Minato Tech substitution (pinch server returns): #3 Yamada in for #12 Abe.
+   substitution Hoshizora High substitution (pinch server): #10 Aoki in for #3 Hayashi.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #10 Aoki jump-floats at #4 Yoshida: 13+2.75+2 = 17.75.
+   receive      #4 Yoshida receives: 9+2.25 = 11.25 vs 17.75 -> serve margin +6.5: poor pass (-).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (2 routes, 1 threats live): 8+3+0.25 = 11.25 vs DC 11 -> +0.25: ok set.
+   block_read   #6 Ishikawa reads: 16+2.63+1.25-1.5 = 18.38 vs disguise 17+3.25-4+0.5+0.25 = 17 (#1 Yamaguchi) -> +1.38: double block (#4 Fujita, #6 Ishikawa), well formed.
+   attack       #5 Sakamoto swings (high-outside, 2 up): 15+3.75+0.5-0.25 = 19.
+   block        #6 Ishikawa +1 block: 6+3.5-1+1+1.5 = 11 vs 19 -> attack margin +8: clean past the block.
+   dig          #2 Mori digs: 10+3+0.25+0.75+2+0.5 = 16.5 vs heat 19.25 -> attack margin +2.75: KILL for #5 Sakamoto.
+   => point Minato Tech (kill), 21-19  [2 net crossings, 4 contacts]
+
+[21-19] rally 41 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   substitution Hoshizora High substitution (pinch server returns): #3 Hayashi in for #10 Aoki.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   serve        #4 Yoshida jump-floats at #2 Mori: 14+3+2.25-0.25 = 19.
+   receive      #2 Mori receives: 15+2.75+0.5 = 18.25 vs 19 -> serve margin +0.75: good pass (+).
+   set          #1 Inoue sets C to #6 Ishikawa (5 routes, 3 threats live): 15+3.25+0.5 = 18.75 vs DC 14.5 -> +4.25: ok set.
+   block_read   #6 Hashimoto reads: 15+2.75+2+1 = 20.75 vs disguise 8+3.25+2.5+1.5+3.5+0.5 = 19.25 (#1 Inoue) -> +1.5: double block (#6 Hashimoto, #5 Sakamoto), well formed.
+   attack       #6 Ishikawa swings (C, 2 up): 2+3+0.25+0.75 = 6 - hit into the net.
+   => point Minato Tech (attack_error), 21-20  [2 net crossings, 4 contacts]
+
+[21-20] rally 42 - Minato Tech serving
+   serve        #4 Yoshida jump-floats at #4 Fujita: 20+3+2.25-0.25 = 25.
+   receive      #4 Fujita receives: 17+2.5-0.25 = 19.25 vs 25 -> serve margin +5.75: poor pass (-).
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 1 threats live): 18+3.25+0.5 = 21.75 vs DC 12 -> +9.75: ok set.
+   block_read   #6 Hashimoto reads: 14+2.75+2-1.5 = 17.25 vs disguise 17+3.25-4+0.5 = 16.75 (#1 Inoue) -> +0.5: double block (#5 Sakamoto, #6 Hashimoto), well formed.
+   attack       #4 Fujita swings (high-right, 2 up): 12+2.75-0.5+0.5-0.25 = 14.5.
+   block        #6 Hashimoto +1 block: 18+3.5-1+1+1.5 = 23 vs 14.5 -> attack margin -8.5: STUFFED.
+   cover        #7 Sato cannot cover: 20+3.75 = 23.75 vs DC 25 -> -1.25. Point Minato Tech.
+   => point Minato Tech (stuff_block), 21-21  [2 net crossings, 5 contacts]
+
+[21-21] rally 43 - Minato Tech serving
+   serve        #4 Yoshida jump-floats at #2 Mori: 10+3+2.25-0.25 = 15.
+   receive      #2 Mori receives: 18+2.75+0.5 = 21.25 vs 15 -> serve margin -6.25: perfect pass (#).
+   set          #1 Inoue sets high-right to #4 Fujita (5 routes, 3 threats live): 18+3.25+0.5 = 21.75 vs DC 8 -> +13.75: perfect set.
+   block_read   #6 Hashimoto reads: 20+2.75+2-1.5 = 23.25 vs disguise 15+3.25+2.5+1.5+1+0.5 = 23.75 (#1 Inoue) -> -0.5: double block (#5 Sakamoto, #6 Hashimoto), well formed.
+   attack       #4 Fujita cuts the angle (high-right, 2 up): 4+2.75+2+0.5+1.5-0.25 = 10.5 - hit into the net.
+   => point Minato Tech (attack_error), 21-22  [2 net crossings, 4 contacts]
+
+[21-22] rally 44 - Minato Tech serving
+   timeout      Hoshizora High call a timeout after a 3-point serving run (score 21-22).
+   serve        #4 Yoshida jump-floats: 4+3+2.25-1.5-0.25 = 7.5 - serve error.
+   => point Hoshizora High (serve_error), 22-22  [0 net crossings, 1 contacts]
+
+[22-22] rally 45 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   serve        #4 Fujita jump-floats at #5 Sakamoto: 17+2.75+2-0.25 = 21.5.
+   receive      #5 Sakamoto receives: 19+2.75-0.25 = 21.5 vs 21.5 -> serve margin +0: good pass (+).
+   set          #1 Yamaguchi sets high-outside to #5 Sakamoto (4 routes, 4 threats live): 16+3+0.25 = 19.25 vs DC 8.5 -> +10.75: perfect set.
+   block_read   #6 Ishikawa reads: 15+2.63+1.25-1.5+6.5 = 23.88 vs disguise 7+3.25+5+1.25+0.5+1+0.25 = 18.25 (#1 Yamaguchi) -> +5.63: triple block (#1 Inoue, #6 Ishikawa, #5 Tanaka), closing late [tandem].
+   attack       #5 Sakamoto swings (high-outside, 3 up): 10+3.75+2-0.5+1-0.25 = 16.
+   block        #6 Ishikawa +2 block: 8+3.5-1+4-2.5 = 12 vs 16 -> attack margin +4: deflected off the block.
+   dig          #7 Sato digs: 15+3.75+0.25+0.75+3.25 = 23 vs heat 14.75 -> attack margin -8.25: dug, medium (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 13+3.25+0.5 = 16.75 vs DC 11 -> +5.75: ok set.
+   block_read   #6 Hashimoto reads: 11+2.75+2-1.5 = 14.25 vs disguise 5+3.25-1+0.5 = 7.75 (#1 Inoue) -> +6.5: triple block (#1 Yamaguchi, #6 Hashimoto, #5 Sakamoto), closing late.
+   attack       #5 Tanaka swings for the hands (high-outside, 3 up): 15+3+1-0.75 = 18.25.
+   block        #6 Hashimoto +2 block: 5+3.5-1+4-2.5 = 9 vs 18.25 -> attack margin +9.25: clean past the block.
+   dig          #7 Endo digs: 20+3.5+0.25+0.75+3.25 = 27.75 vs heat 13.75 -> attack margin -14: dug, good (+).
+   set          #1 Yamaguchi sets A to #6 Hashimoto (5 routes, 4 threats live): 10+3+0.25 = 13.25 vs DC 13.5 -> -0.25: poor set.
+   block_read   #6 Ishikawa reads: 5+2.63+1.25+0.5+6.5 = 15.88 vs disguise 16+3.25+5+0.75+1.25+0.5+3.5-3.5+0.25 = 27 (#1 Yamaguchi) -> -11.12: single block (#6 Ishikawa), well formed [tandem].
+   attack       #6 Hashimoto swings (A, 1 up): 13+3-4+1 = 13.
+   block        #6 Ishikawa blocks: 18+3.5-1-0.5-4+0.5+1.5 = 18 vs 13 -> attack margin -5: soft touch, slowed down for the defence.
+   dig          #7 Sato digs: 18+3.75+0.25+0.75-0.25 = 22.5 vs heat 7 -> attack margin -15.5: dug, perfect (#).
+   set          #1 Inoue sets B to #6 Ishikawa (6 routes, 4 threats live): 11+3.25+0.5 = 14.75 vs DC 10.5 -> +4.25: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2+1 = 24.75 vs disguise 8+3.25+5+1.5+2.5+3.5+0.5 = 24.25 (#1 Inoue) -> +0.5: double block (#6 Hashimoto, #5 Sakamoto), well formed [tandem].
+   attack       #6 Ishikawa swings (B, 2 up): 17+3+0.25+0.75 = 21.
+   block        #6 Hashimoto +1 block: 17+3.5-1+1-4+1+1.5 = 19 vs 21 -> attack margin +2: deflected off the block.
+   dig          #2 Takahashi digs: 14+3+2 = 19 vs heat 19.5 -> attack margin +0.5: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 23-22  [5 net crossings, 16 contacts]
+
+[23-22] rally 46 - Hoshizora High serving
+   substitution Minato Tech substitution (fatigue): #9 Ito in for #5 Sakamoto.
+   serve        #4 Fujita jump-floats at #2 Takahashi: 11+2.75+2-0.25 = 15.5.
+   receive      #2 Takahashi receives: 8+3.5 = 11.5 vs 15.5 -> serve margin +4: medium pass (!).
+   set          #1 Yamaguchi sets D to #4 Yoshida (3 routes, 3 threats live): 7+3+0.25 = 10.25 vs DC 11 -> -0.75: poor set.
+   block_read   #6 Ishikawa reads: 13+2.63+1.25+0.25-3 = 14.13 vs disguise 17+3.25+2.5+1.25+0.5+1.5-3.5+0.25 = 22.75 (#1 Yamaguchi) -> -8.62: single block (#5 Tanaka), well formed [tandem].
+   attack       #4 Yoshida swings (D, 1 up): 16+3.75-4-0.75+0.5-0.25 = 15.25.
+   block        #5 Tanaka blocks: 14+2.75-1-0.5-1.5+1.5 = 15.25 vs 15.25 -> attack margin +0: deflected off the block.
+   dig          #7 Sato digs: 18+3.75+0.25+0.75-0.25 = 22.5 vs heat 16.75 -> attack margin -5.75: dug, medium (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 11+3.25+0.5 = 14.75 vs DC 11 -> +3.75: ok set.
+   block_read   #6 Hashimoto reads: 9+2.75+2-1.5 = 12.25 vs disguise 9+3.25-1+0.5 = 11.75 (#1 Inoue) -> +0.5: double block (#1 Yamaguchi, #6 Hashimoto), well formed.
+   attack       #5 Tanaka swings (high-outside, 2 up): 10+3+1 = 14.
+   block        #6 Hashimoto +1 block: 14+3.5-1+1+1.5 = 19 vs 14 -> attack margin -5: soft touch, slowed down for the defence.
+   dig          #4 Yoshida digs: 13+2.5+2-0.25 = 17.25 vs heat 6 -> attack margin -11.25: dug, medium (!).
+   set          #1 Yamaguchi sets pipe to #2 Takahashi (2 routes, 2 threats live): 14+3+0.25 = 17.25 vs DC 12.5 -> +4.75: ok set.
+   block_read   #6 Ishikawa reads: 15+2.63+1.25+0.25 = 19.13 vs disguise 17+3.25-1+0.5+1.5+0.25 = 21.5 (#1 Yamaguchi) -> -2.37: double block (#6 Ishikawa, #1 Inoue).
+   attack       #2 Takahashi swings (pipe, 2 up): 17+3.5-0.75+0.25-0.25 = 19.75.
+   block        #6 Ishikawa +1 block: 5+3.5-1+1-1.5 = 7 vs 19.75 -> attack margin +12.75: clean past the block.
+   dig          #7 Sato digs: 7+3.75+0.25+0.75+2 = 13.75 vs heat 20.5 -> attack margin +6.75: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 23-23  [4 net crossings, 12 contacts]
+
+[23-23] rally 47 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #9 Ito to serve.
+   serve        #9 Ito floats at #2 Mori: 17+3 = 20.
+   receive      #2 Mori receives: 14+2.75+0.5 = 17.25 vs 20 -> serve margin +2.75: medium pass (!).
+   set          #1 Inoue sets B to #6 Ishikawa (6 routes, 4 threats live): 15+3.25+0.5 = 18.75 vs DC 15.5 -> +3.25: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2+1 = 24.75 vs disguise 16+3.25+5+1.5+1.25+3.5+0.5 = 31 (#1 Inoue) -> -6.25: double block (#6 Hashimoto, #2 Takahashi), closing late [tandem].
+   attack       #6 Ishikawa tips (B, 2 up): 19+3+0.25 = 22.25.
+   dig          #4 Yoshida digs: 17+2.5-0.25 = 19.25 vs heat 13.75 -> attack margin -5.5: dug, poor (-).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (1 routes, 1 threats live): 6+3+0.25 = 9.25 vs DC 11 -> -1.75: poor set.
+   block_read   #6 Ishikawa reads: 14+2.63+1.25-1.5 = 16.38 vs disguise 15+3.25-4+0.5-3.5+0.25 = 11.5 (#1 Yamaguchi) -> +4.88: double block (#1 Inoue, #6 Ishikawa), well formed.
+   attack       #2 Takahashi tips (high-outside, 2 up): 11+3.5-4+0.75-0.25 = 11.
+   dig          #7 Sato digs: 16+3.75+0.25 = 20 vs heat 0.25 -> attack margin -19.75: dug, perfect (#).
+   set          #1 Inoue sets A to #6 Ishikawa (6 routes, 4 threats live): 15+3.25+0.5 = 18.75 vs DC 9.5 -> +9.25: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2+1 = 24.75 vs disguise 14+3.25+5+1.5+2.5+3.5+0.5 = 30.25 (#1 Inoue) -> -5.5: double block (#6 Hashimoto, #2 Takahashi), closing late [tandem].
+   attack       #6 Ishikawa swings (A, 2 up): 19+3+0.25+0.75 = 23.
+   block        #6 Hashimoto +1 block: 17+3.5-1+1-4+1-2.5 = 15 vs 23 -> attack margin +8: clean past the block.
+   dig          #9 Ito digs: 16+2.25+2 = 20.25 vs heat 23 -> attack margin +2.75: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 24-23  [4 net crossings, 10 contacts]
+
+[24-23] rally 48 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #5 Tanaka to serve.
+   serve        #5 Tanaka floats at #7 Endo: 18+3.25 = 21.25.
+   receive      #7 Endo receives: 17+3.25+1 = 21.25 vs 21.25 -> serve margin +0: good pass (+).
+   set          #1 Yamaguchi sets pipe to #9 Ito (4 routes, 4 threats live): 4+3+0.25 = 7.25 vs DC 10 -> -2.75: poor set.
+   block_read   #6 Ishikawa reads: 17+2.63+1.25+0.25+6.5 = 27.63 vs disguise 9+3.25+5+1.25+0.5+1.5-3.5+0.25 = 17.25 (#1 Yamaguchi) -> +10.38: triple block (#6 Ishikawa, #1 Inoue, #2 Mori), closing late [tandem].
+   attack       #9 Ito tips (pipe, 3 up): 12+3.25-4-0.75 = 10.5.
+   dig          #7 Sato digs: 14+3.75+0.25 = 18 vs heat 2 -> attack margin -16: dug, perfect (#).
+   set          #1 Inoue sets go to #2 Mori (7 routes, 4 threats live): 10+3.25+0.5 = 13.75 vs DC 8.5 -> +5.25: ok set.
+   block_read   #6 Hashimoto reads: 15+2.75+2+0.5-1.5 = 18.75 vs disguise 19+3.25+5+2+2.5+1.5+0.5 = 33.75 (#1 Inoue) -> -15: single block (#1 Yamaguchi) [tandem].
+   attack       #2 Mori cuts the angle (go, 1 up): 3+3.25+1+2.25+0.5 = 10 - hit into the net.
+   => point Minato Tech (attack_error), 24-24  [3 net crossings, 7 contacts]
+
+[24-24] rally 49 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #6 Hashimoto to serve.
+   libero_swap  Minato Tech: #3 Yamada returns for libero #7 Endo.
+   serve        #6 Hashimoto floats at #7 Sato: 9+2.25 = 11.25.
+   receive      #7 Sato receives: 17+3.75+1 = 21.75 vs 11.25 -> serve margin -10.5: perfect pass (#).
+   set          #1 Inoue sets C to #6 Ishikawa (7 routes, 4 threats live): 20+3.25+0.5 = 23.75 vs DC 10.5 -> +13.25: perfect set.
+   block_read   #3 Yamada reads: 20+3.13+0.5+1.25 = 24.88 vs disguise 18+3.25+5+2+2.5+3.5+1+0.5 = 35.75 (#1 Inoue) -> -10.87: single block (#3 Yamada), well formed [tandem].
+   attack       #6 Ishikawa swings for the hands (C, 1 up): 16+3+2+0.25+0.5-0.75 = 21.
+   block        #3 Yamada blocks: 13+3.5-1-0.5-4+1.25+1.5 = 13.75 vs 21 -> attack margin +7.25: clean past the block.
+   dig          #9 Ito digs: 8+2.25-0.25 = 10 vs heat 20.75 -> attack margin +10.75: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 25-24  [2 net crossings, 4 contacts]
+
+[25-24] rally 50 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #6 Ishikawa to serve.
+   libero_swap  Hoshizora High: #3 Hayashi returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #6 Hashimoto.
+   serve        #6 Ishikawa jump-floats at #4 Yoshida: 8+2.5+2.25 = 12.75.
+   receive      #4 Yoshida receives: 16+2.25-0.25 = 18 vs 12.75 -> serve margin -5.25: perfect pass (#).
+   set          #1 Yamaguchi sets A to #3 Yamada (3 routes, 3 threats live): 18+3+0.25 = 21.25 vs DC 9.5 -> +11.75: perfect set.
+   block_read   #3 Hayashi reads: 17+2.88+1.5 = 21.38 vs disguise 19+3.25+2.5+2.5+0.5+3.5+1+0.25 = 32.5 (#1 Yamaguchi) -> -11.12: single block (#3 Hayashi), well formed [tandem].
+   attack       #3 Yamada swings (A, 1 up): 9+2.75+2+0.25 = 14.
+   block        #3 Hayashi blocks: 14+3.5-1-0.5-4+1.5+1.5 = 15 vs 14 -> attack margin -1: deflected off the block.
+   dig          #5 Tanaka digs: 5+2.5+0.25+0.75-0.25 = 8.25 vs heat 14.5 -> attack margin +6.25: KILL for #3 Yamada.
+   => point Minato Tech (kill), 25-25  [2 net crossings, 5 contacts]
+
+[25-25] rally 51 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #1 Yamaguchi to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #6 Ishikawa.
+   serve        #1 Yamaguchi jump-floats at #2 Mori: 18+2.5+2+0.25 = 22.75.
+   receive      #2 Mori receives: 18+2.75+0.5 = 21.25 vs 22.75 -> serve margin +1.5: good pass (+).
+   set          #1 Inoue sets B to #3 Hayashi (6 routes, 4 threats live): 8+3.25+0.5 = 11.75 vs DC 14.5 -> -2.75: poor set.
+   block_read   #3 Yamada reads: 6+3.13+0.5+1.25 = 10.88 vs disguise 18+3.25+5+1.5+1.25+3.5-3.5+0.5 = 29.5 (#1 Inoue) -> -18.62: nobody up [tandem].
+   attack       #3 Hayashi swings (B, 0 up): 17+3-4+0.25 = 16.25.
+   dig          #3 Yamada digs: 17+2+0.25 = 19.25 vs heat 21.5 -> attack margin +2.25: KILL for #3 Hayashi.
+   => point Hoshizora High (kill), 26-25  [2 net crossings, 4 contacts]
+
+[26-25] rally 52 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #1 Inoue to serve.
+   serve        #1 Inoue jump-floats at #9 Ito: 16+3+2.25+0.5 = 21.75.
+   receive      #9 Ito receives: 16+2.5 = 18.5 vs 21.75 -> serve margin +3.25: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #2 Takahashi (2 routes, 2 threats live): 13+3+0.25 = 16.25 vs DC 11 -> +5.25: ok set.
+   block_read   #3 Hayashi reads: 6+2.88-1.5 = 7.38 vs disguise 15+3.25-1+0.5+0.25 = 18 (#1 Yamaguchi) -> -10.62: single block (#4 Fujita), well formed.
+   attack       #2 Takahashi cuts the angle (high-outside, 1 up): 19+3.5+0.75+1.75-0.25 = 24.75.
+   block        #4 Fujita blocks: 6+2.75-1-0.5+1.5-0.25 = 8.5 vs 24.75 -> attack margin +16.25: clean past the block.
+   dig          #1 Inoue digs: 9+3+0.25-0.25+0.5 = 12.5 vs heat 23.75 -> attack margin +11.25: KILL for #2 Takahashi.
+   => point Minato Tech (kill), 26-26  [2 net crossings, 4 contacts]
+
+[26-26] rally 53 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #2 Takahashi to serve.
+   serve        #2 Takahashi floats at #5 Tanaka: 19+3-0.25 = 21.75.
+   receive      #5 Tanaka receives: 18+3 = 21 vs 21.75 -> serve margin +0.75: good pass (+).
+   set          #1 Inoue sets go to #2 Mori (6 routes, 3 threats live): 15+3.25+0.5 = 18.75 vs DC 10 -> +8.75: ok set.
+   block_read   #3 Yamada reads: 11+3.13+0.5+0.5-1.5 = 13.63 vs disguise 18+3.25+2.5+2+1.25+1.5+0.5 = 29 (#1 Inoue) -> -15.37: single block (#4 Yoshida), closing late [tandem].
+   attack       #2 Mori swings for the hands (go, 1 up): 7+3.25+0.5+0.25+0.5 = 11.5 - hit out.
+   => point Minato Tech (attack_error), 26-27  [2 net crossings, 4 contacts]
+
+[26-27] rally 54 - Minato Tech serving
+   serve        #2 Takahashi floats at #4 Fujita: 7+3-0.25 = 9.75.
+   receive      #4 Fujita receives: 13+2.5-0.25 = 15.25 vs 9.75 -> serve margin -5.5: perfect pass (#).
+   set          #1 Inoue sets go to #2 Mori (6 routes, 3 threats live): 17+3.25+0.5 = 20.75 vs DC 8.5 -> +12.25: perfect set.
+   block_read   #3 Yamada reads: 11+3.13+0.5+0.5-1.5 = 13.63 vs disguise 11+3.25+2.5+2+2.5+1.5+1+0.5 = 24.25 (#1 Inoue) -> -10.62: single block (#4 Yoshida), well formed [tandem].
+   attack       #2 Mori swings (go, 1 up): 18+3.25+2+0.5+0.5 = 24.25.
+   block        #4 Yoshida blocks: 14+2.5-1-0.5-1.5+1.5-0.25 = 14.75 vs 24.25 -> attack margin +9.5: clean past the block.
+   dig          #1 Yamaguchi digs: 12+2.25+0.25-0.25+0.25 = 14.5 vs heat 27.25 -> attack margin +12.75: KILL for #2 Mori.
+   => point Hoshizora High (kill), 27-27  [2 net crossings, 4 contacts]
+
+[27-27] rally 55 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #2 Mori to serve.
+   serve        #2 Mori jump-floats: 6+3+2.25+0.5 = 11.75 - serve error.
+   => point Minato Tech (serve_error), 27-28  [0 net crossings, 1 contacts]
+
+[27-28] rally 56 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #3 Yamada to serve.
+   substitution Minato Tech substitution (pinch server): #8 Hasegawa in for #3 Yamada.
+   libero_swap  Minato Tech: #6 Hashimoto returns for libero #7 Endo.
+   serve        #8 Hasegawa jump-floats at #3 Hayashi: 19+2.25+2 = 23.25.
+   receive      #3 Hayashi receives: 19+2 = 21 vs 23.25 -> serve margin +2.25: medium pass (!).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 6+3.25+0.5 = 9.75 vs DC 11 -> -1.25: poor set.
+   block_read   #6 Hashimoto reads: 16+2.75+2-1.5 = 19.25 vs disguise 14+3.25-1-3.5+0.5 = 13.25 (#1 Inoue) -> +6: triple block (#4 Yoshida, #6 Hashimoto, #9 Ito), closing late.
+   attack       #5 Tanaka tips (high-outside, 3 up): 19+3-4 = 18.
+   dig          #8 Hasegawa digs: 16+1.75 = 17.75 vs heat 9.5 -> attack margin -8.25: dug, medium (!).
+   set          #1 Yamaguchi emergency-sets high-right to #4 Yoshida (2 routes, 1 threats live): 17+3+0.25 = 20.25 vs DC 12 -> +8.25: ok set.
+   block_read   #3 Hayashi reads: 16+2.88-1.5 = 17.38 vs disguise 5+3.25-4+0.25 = 4.5 (#1 Yamaguchi) -> +12.88: triple block (#5 Tanaka, #3 Hayashi, #4 Fujita), well formed.
+   attack       #4 Yoshida tips (high-right, 3 up): 20+3.75-0.25 = 23.5.
+   dig          #2 Mori digs: 12+3+0.25+0.5 = 15.75 vs heat 12.75 -> attack margin -3: dug, poor (-), far off the net.
+   set          #1 Inoue sets high-right to #4 Fujita (2 routes, 1 threats live): 19+3.25+0.5 = 22.75 vs DC 13 -> +9.75: ok set.
+   block_read   #6 Hashimoto reads: 17+2.75+2-1.5 = 20.25 vs disguise 10+3.25-4+0.5 = 9.75 (#1 Inoue) -> +10.5: triple block (#9 Ito, #6 Hashimoto, #4 Yoshida).
+   attack       #4 Fujita swings for the hands (high-right, 3 up): 17+2.75+0.5-0.75-0.25 = 19.25.
+   block        #6 Hashimoto +2 block: 10+3.5-1+4 = 16.5 vs 19.25 -> attack margin +2.75: tooled off the hands and out - point Hoshizora High.
+   => point Hoshizora High (kill), 28-28  [4 net crossings, 11 contacts]
+
+[28-28] rally 57 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #3 Hayashi to serve.
+   substitution Minato Tech substitution (pinch server returns): #3 Yamada in for #8 Hasegawa.
+   libero_swap  Hoshizora High: #6 Ishikawa returns for libero #7 Sato.
+   libero_swap  Minato Tech: libero #7 Endo in for #3 Yamada.
+   serve        #3 Hayashi jump-floats at #9 Ito: 20+2.25+2 = 24.25.
+   receive      #9 Ito receives: 8+2.5 = 10.5 vs 24.25 -> serve margin +13.75: clean ace.
+   => point Hoshizora High (ace), 29-28  [1 net crossings, 2 contacts]
+
+[29-28] rally 58 - Hoshizora High serving
+   serve        #3 Hayashi jump-floats at #2 Takahashi: 18+2.25+2 = 22.25.
+   receive      #2 Takahashi receives: 14+3.5-0.25 = 17.25 vs 22.25 -> serve margin +5: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #9 Ito (2 routes, 2 threats live): 19+3+0.25 = 22.25 vs DC 11 -> +11.25: perfect set.
+   block_read   #6 Ishikawa reads: 12+2.63+1.25-1.5 = 14.38 vs disguise 15+3.25-1+0.5+1+0.25 = 19 (#1 Yamaguchi) -> -4.62: double block (#4 Fujita, #6 Ishikawa).
+   attack       #9 Ito cuts the angle (high-outside, 2 up): 18+3.25+2+0.25+1.5 = 25.
+   block        #6 Ishikawa +1 block: 10+3.5-1+1 = 13.5 vs 25 -> attack margin +11.5: clean past the block.
+   dig          #2 Mori digs: 7+3+0.25+0.75+2+0.5 = 13.5 vs heat 23.5 -> attack margin +10: KILL for #9 Ito.
+   => point Minato Tech (kill), 29-29  [2 net crossings, 4 contacts]
+
+[29-29] rally 59 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #4 Yoshida to serve.
+   libero_swap  Hoshizora High: libero #7 Sato in for #3 Hayashi.
+   serve        #4 Yoshida jump-floats at #5 Tanaka: 13+3+2.25-0.5 = 17.75.
+   receive      #5 Tanaka receives: 19+3 = 22 vs 17.75 -> serve margin -4.25: perfect pass (#).
+   set          #1 Inoue sets C to #6 Ishikawa (5 routes, 3 threats live): 16+3.25+0.5 = 19.75 vs DC 10.5 -> +9.25: ok set.
+   block_read   #6 Hashimoto reads: 16+2.75+2+1 = 21.75 vs disguise 16+3.25+2.5+1.5+3.5+0.5 = 27.25 (#1 Inoue) -> -5.5: double block (#6 Hashimoto, #9 Ito), closing late.
+   attack       #6 Ishikawa swings (C, 2 up): 20+3+0.25+0.75 = 24.
+   block        #6 Hashimoto +1 block: 12+3.5-1+1-4+1-2.5 = 10 vs 24 -> attack margin +14: clean past the block.
+   dig          #7 Endo digs: 14+3.5+0.25+0.75+2 = 20.5 vs heat 26.25 -> attack margin +5.75: KILL for #6 Ishikawa.
+   => point Hoshizora High (kill), 30-29  [2 net crossings, 4 contacts]
+
+[30-29] rally 60 - Hoshizora High serving
+   rotation     Hoshizora High side out and rotate; #4 Fujita to serve.
+   serve        #4 Fujita jump-floats at #9 Ito: 19+2.75+2-0.25 = 23.5.
+   receive      #9 Ito receives: 19+2.5 = 21.5 vs 23.5 -> serve margin +2: medium pass (!).
+   set          #1 Yamaguchi sets high-outside to #9 Ito (3 routes, 3 threats live): 6+3+0.25 = 9.25 vs DC 11 -> -1.75: poor set.
+   block_read   #6 Ishikawa reads: 13+2.63+1.25-1.5 = 15.38 vs disguise 20+3.25+2.5+0.5-3.5+0.25 = 23 (#1 Yamaguchi) -> -7.62: double block (#1 Inoue, #6 Ishikawa), closing late.
+   attack       #9 Ito swings (high-outside, 2 up): 16+3.25-4-0.5+0.75 = 15.5.
+   block        #6 Ishikawa +1 block: 11+3.5-1+1-2.5 = 12 vs 15.5 -> attack margin +3.5: deflected off the block.
+   dig          #4 Fujita digs: 2+2.5+2-0.5 = 6 vs heat 14 -> attack margin +8: KILL for #9 Ito.
+   => point Minato Tech (kill), 30-30  [2 net crossings, 5 contacts]
+
+[30-30] rally 61 - Minato Tech serving
+   rotation     Minato Tech side out and rotate; #9 Ito to serve.
+   serve        #9 Ito floats at #7 Sato: 20+3 = 23.
+   receive      #7 Sato receives: 11+3.75+1 = 15.75 vs 23 -> serve margin +7.25: poor pass (-).
+   set          #1 Inoue sets high-outside to #5 Tanaka (2 routes, 2 threats live): 10+3.25-0.25+0.5 = 13.5 vs DC 12 -> +1.5: ok set.
+   block_read   #6 Hashimoto reads: 19+2.75+2-1.5 = 22.25 vs disguise 16+3.25-1-0.25+0.5 = 18.5 (#1 Inoue) -> +3.75: double block (#1 Yamaguchi, #6 Hashimoto), well formed.
+   attack       #5 Tanaka swings for the hands (high-outside, 2 up): 10+3+1-0.75 = 13.25.
+   block        #6 Hashimoto +1 block: 19+3.5-1+1+1.5 = 24 vs 13.25 -> attack margin -10.75: STUFFED.
+   cover        #7 Sato cannot cover: 19+3.75 = 22.75 vs DC 27.25 -> -4.5. Point Minato Tech.
+   => point Minato Tech (stuff_block), 30-31  [2 net crossings, 5 contacts]
+
+[30-31] rally 62 - Minato Tech serving
+   serve        #9 Ito floats at #2 Mori: 14+3 = 17.
+   receive      #2 Mori receives: 11+2.75+0.5 = 14.25 vs 17 -> serve margin +2.75: medium pass (!).
+   set          #1 Inoue sets B to #6 Ishikawa (6 routes, 4 threats live): 19+3.25-0.25+0.5 = 22.5 vs DC 15.5 -> +7: ok set.
+   block_read   #6 Hashimoto reads: 14+2.75+2+1 = 19.75 vs disguise 6+3.25+5+1.5+1.25+3.5-0.25+0.5 = 20.75 (#1 Inoue) -> -1: double block (#6 Hashimoto, #2 Takahashi) [tandem].
+   attack       #6 Ishikawa tips (B, 2 up): 4+3+0.25 = 7.25.
+   dig          #9 Ito digs: 12+2.25 = 14.25 vs heat -1.25 -> attack margin -15.5: dug, perfect (#).
+   set          #1 Yamaguchi sets A to #6 Hashimoto (3 routes, 3 threats live): 16+3-0.25+0.25 = 19 vs DC 9.5 -> +9.5: ok set.
+   block_read   #6 Ishikawa reads: 17+2.63+1.25+0.5+6.5 = 27.88 vs disguise 18+3.25+2.5+2.5+0.5+3.5-0.25+0.25 = 30.25 (#1 Yamaguchi) -> -2.37: double block (#6 Ishikawa, #1 Inoue), closing late [tandem].
+   attack       #6 Hashimoto swings (A, 2 up): 13+3+1 = 17.
+   block        #6 Ishikawa +1 block: 13+3.5-1+1-4+0.5-2.5 = 10.5 vs 17 -> attack margin +6.5: clean past the block.
+   dig          #2 Mori digs: 14+3+0.25+0.75+2+0.5 = 20.5 vs heat 17 -> attack margin -3.5: dug, poor (-), far off the net.
+   set          #7 Sato emergency-sets high-outside to #5 Tanaka (1 routes, 1 threats live): 20+2.25 = 22.25 vs DC 11 -> +11.25: perfect set.
+   block_read   #6 Hashimoto reads: 10+2.75+2-1.5 = 13.25 vs disguise 10+2.75-4+1 = 9.75 (#7 Sato) -> +3.5: double block (#1 Yamaguchi, #6 Hashimoto), well formed.
+   attack       #5 Tanaka swings (high-outside, 2 up): 3+3+2+1 = 9 - hit out.
+   => point Minato Tech (attack_error), 30-32  [4 net crossings, 10 contacts]
+
+SET 3 to Minato Tech: 30-32
+
+================ BOX SCORE ================
+
+Hoshizora High: 83 pts | sideout 63.1% | first-ball sideout 47.83% | kill 44.35% eff 0.23 | aces 5 serve errors 9 | stuffs 10 digs 43 | avg threats 2.3
+  kill% by pass {"#":66.67,"+":56.25,"!":44.44,"-":20.51,"direct":null}  by blockers {"0":100,"1":56,"2":44.44,"3":28}
+  #  name         pos  pts | srv ace err | rec  #  +  !  -  /  = | att  k  e  b   eff | ast | blk tch | dig
+   1 Inoue        S     2 |  14   1   1 |   0  0  0  0  0  0  0 |   3  1  1  0  0.000 |  45 |   0   2 |   3
+   2 Mori         WS    9 |  21   1   4 |  40  9  8 10  9  1  3 |  23  7  2  4  0.040 |   0 |   1   0 |   9
+   3 Hayashi      MB   23 |  10   2   2 |   3  0  1  1  0  1  0 |  20 15  0  0  0.750 |   0 |   6  12 |   2
+   4 Fujita       OP    8 |  12   0   2 |   9  3  1  4  1  0  0 |  24  8  4  3  0.040 |   0 |   0   5 |  10
+   5 Tanaka       WS   10 |  13   0   0 |   8  4  2  0  2  0  0 |  30  9  3  6  0.000 |   2 |   1   1 |   2
+   6 Ishikawa     MB   14 |  10   1   0 |   0  0  0  0  0  0  0 |  15 11  1  0  0.670 |   0 |   2  16 |   0
+   7 Sato         Li    0 |   0   0   0 |  14  3  3  2  3  1  2 |   0  0  0  0      - |   3 |   0   0 |  16
+  10 Aoki         OP    0 |   4   0   0 |   0  0  0  0  0  0  0 |   0  0  0  0      - |   0 |   0   0 |   1
+
+Minato Tech: 85 pts | sideout 64.29% | first-ball sideout 41.43% | kill 42.86% eff 0.28 | aces 5 serve errors 10 | stuffs 13 digs 36 | avg threats 2.65
+  kill% by pass {"#":52,"+":42.86,"!":47.22,"-":26.09,"direct":null}  by blockers {"0":null,"1":51.72,"2":43.33,"3":25}
+  #  name         pos  pts | srv ace err | rec  #  +  !  -  /  = | att  k  e  b   eff | ast | blk tch | dig
+   1 Yamaguchi    S     0 |  15   0   3 |   0  0  0  0  0  0  0 |   0  0  0  0      - |  41 |   0   1 |   2
+   2 Takahashi    WS   25 |  17   4   1 |  11  2  3  4  0  0  2 |  37 21  2  3  0.430 |   0 |   0   0 |   5
+   3 Yamada       MB    6 |   6   0   2 |   4  1  0  1  2  0  0 |   2  1  0  0  0.500 |   0 |   5  16 |   0
+   4 Yoshida      OP    9 |  14   0   2 |   4  1  0  1  2  0  0 |  28  9  1  6  0.070 |   0 |   0   2 |   9
+   5 Sakamoto     WS   10 |  16   1   1 |  38  7 10  9  9  2  1 |  30  9  3  1  0.170 |   0 |   0   0 |   4
+   6 Hashimoto    MB   11 |   7   0   1 |   4  1  2  1  0  0  0 |   5  3  0  0  0.600 |   0 |   8  20 |   0
+   7 Endo         Li    0 |   0   0   0 |  10  1  5  2  0  1  1 |   0  0  0  0      - |   4 |   0   0 |  14
+   8 Hasegawa     S     0 |   1   0   0 |   0  0  0  0  0  0  0 |   0  0  0  0      - |   0 |   0   0 |   1
+   9 Ito          WS    2 |   4   0   0 |   4  0  0  2  1  0  1 |   3  2  0  0  0.670 |   0 |   0   0 |   1
+  12 Abe          WS    0 |   4   0   0 |   0  0  0  0  0  0  0 |   0  0  0  0      - |   0 |   0   0 |   0
+
+Rallies 168, avg contacts 5.74, avg net crossings 2.29, longest rally 6 crossings.

@@ -1,0 +1,78 @@
+
+== E3 option bonus / archetypes ==
+generated teams, deception ON                  winA 50.8% | A: thr 2.37 kill 43.9 SO 59.2 blk 1.865 {"0":2.2,"1":21.5,"2":63.9,"3":12.4} | B: thr 2.366 kill 43.7 SO 59 blk 1.867 {"0":2.2,"1":21.3,"2":64.1,"3":12.4}
+generated teams, deception OFF                 winA 49.9% | A: thr 2.369 kill 42.5 SO 58.2 blk 1.963 {"0":0.6,"1":13.3,"2":75.3,"3":10.8} | B: thr 2.373 kill 42.6 SO 58.3 blk 1.962 {"0":0.6,"1":13.2,"2":75.6,"3":10.6}
+full-combo (A) vs two-pin (B), deception ON    winA 79.5% | A: thr 2.632 kill 48 SO 62.8 blk 1.661 {"0":5.9,"1":31.8,"2":52.9,"3":9.5} | B: thr 1.86 kill 39.9 SO 55.3 blk 2.035 {"0":0.6,"1":11.2,"2":72,"3":16.1}
+full-combo (A) vs two-pin (B), deception OFF   winA 66% | A: thr 2.639 kill 44.6 SO 60.2 blk 1.956 {"0":0.6,"1":14.1,"2":74.4,"3":10.9} | B: thr 1.859 kill 40.5 SO 56.4 blk 1.974 {"0":0.5,"1":12.2,"2":76.7,"3":10.6}
+full-combo (A) vs full-combo (B)               winA 50% | A: thr 2.666 kill 48.2 SO 61 blk 1.652 {"0":5.9,"1":32.2,"2":52.7,"3":9.2} | B: thr 2.663 kill 48.2 SO 61.1 blk 1.656 {"0":5.8,"1":32.1,"2":52.8,"3":9.3}
+two-pin (A) vs two-pin (B)                     winA 50.5% | A: thr 1.853 kill 39.7 SO 57.3 blk 2.04 {"0":0.6,"1":11.2,"2":71.8,"3":16.4} | B: thr 1.845 kill 39.7 SO 57 blk 2.041 {"0":0.6,"1":11.1,"2":71.9,"3":16.4}
+
+== E4 ability value (max tier on one starter vs not owned) ==
+(control: identical teams)         win  48.6%  (-1.4)   point share 49.91%
+jump-serve 5 on OP                 win  53.1%  (+3.1)   point share 50.33%
+jump-serve 5 on WS                 win  54.4%  (+4.4)   point share 50.41%
+jump-float-serve 5 on S            win  52.1%  (+2.1)   point share 50.23%
+read-block 5 on MB                 win  52.8%  (+2.8)   point share 50.27%
+guess-blocking 1 on MB             win  50.2%  (+0.2)   point share 49.94%
+double-jump 3 on MB                win  50.1%  (+0.1)   point share 50.03%
+swing-block 1 on MB                win  52.6%  (+2.6)   point share 50.32%
+route-running-mb 4 on MB           win  54.4%  (+4.4)   point share 50.41%
+route-running-ws 4 on WS           win    54%  (+4)   point share 50.46%
+backrow-attack 2 on WS             win  52.8%  (+2.8)   point share 50.23%
+backrow-attack 2 on OP             win  52.6%  (+2.6)   point share 50.31%
+setting-form 3 on S                win  53.7%  (+3.7)   point share 50.34%
+athletic-setting 5 on S            win  59.7%  (+9.7)   point share 50.98%
+emergency-setting 4 on Li          win  51.9%  (+1.9)   point share 50.18%
+playcalling 3 on S                 win  54.3%  (+4.3)   point share 50.41%
+setter-dumps 5 on S                win  50.5%  (+0.5)   point share 50.11%
+tooling-the-block 5 on WS          win    58%  (+8)   point share 50.76%
+hitting-angles 4 on WS             win  56.3%  (+6.3)   point share 50.58%
+block-breaker 5 on OP              win  57.5%  (+7.5)   point share 50.76%
+out-of-system-hitting 4 on WS      win  54.7%  (+4.7)   point share 50.44%
+hustle 4 on Li                     win  57.1%  (+7.1)   point share 50.68%
+block-follow 4 on Li               win  51.4%  (+1.4)   point share 50.2%
+form-reading 1 on Li               win  51.9%  (+1.9)   point share 50.25%
+overhand-pass 1 on Li              win  50.7%  (+0.7)   point share 50.07%
+mental-fortitude 5 on WS           win  51.3%  (+1.3)   point share 50.04%
+captain-reliability 5 on S         win  59.2%  (+9.2)   point share 50.48%
+left-handed 1 on OP                win  54.1%  (+4.1)   point share 50.35%
+yardstick: +0.5 Spike on WS        win  54.1%  (+4.1)   point share 50.34%
+yardstick: +0.5 Set on S           win  53.6%  (+3.6)   point share 50.29%
+yardstick: +0.5 Pass on Li         win  49.9%  (-0.1)   point share 49.97%
+yardstick: +0.5 Block on MB        win  52.7%  (+2.7)   point share 50.23%
+yardstick: +0.25 all stats, 1 WS   win  53.9%  (+3.9)   point share 50.34%
+
+== Serve profile (every server on team A forced to one serve type/tier; B is the unmodified clone) ==
+float       tier 0 ace 4.9 err 1.4 BP 41.4 match win 52.2
+jump-float  tier 1 ace 7.6 err 11.7 BP 40.5 match win 47.8
+jump-float  tier 2 ace 8.2 err 11.7 BP 41.3 match win 51.2
+jump-float  tier 3 ace 9.3 err 11.7 BP 42.3 match win 56.3
+jump-float  tier 4 ace 9.9 err 5.9 BP 44.7 match win 65.1
+jump-float  tier 5 ace 11.2 err 5.9 BP 46 match win 70
+jump        tier 1 ace 12 err 24.2 BP 40 match win 42.7
+jump        tier 2 ace 12.5 err 24.3 BP 40.5 match win 44.9
+jump        tier 3 ace 13.4 err 15.6 BP 44.5 match win 65.1
+jump        tier 4 ace 14.1 err 15.5 BP 45.1 match win 67.5
+jump        tier 5 ace 15 err 15.7 BP 45.6 match win 69.1
+
+== E6 sanity ==
+{
+ "deterministic": true,
+ "differentSeedDiffers": true,
+ "logFalseGivesSameResultAndBox": true,
+ "legalityMatches": 1000,
+ "bestOf5Matches": 200,
+ "rallies": 126761,
+ "events": 1124271,
+ "checksReconstructed": 1682377,
+ "violations": {},
+ "maxNetCrossings": 15,
+ "ralliesHittingTheCap": 0,
+ "maxSubsInASet": 5,
+ "maxTimeoutsInASet": 2,
+ "msPerBo3WithLog": 2.57,
+ "msPerBo3BoxOnly": 2,
+ "avgBo3LogKB": 610
+}
+
+wrote out/experiments.json in 406.2s

@@ -1,0 +1,300 @@
+{
+ "n": 2000,
+ "target": {
+  "serve": 12.5,
+  "attack": 10.9
+ },
+ "modes": {
+  "die": {
+   "realism": "38/45",
+   "misses": [
+    "kill % 45.1",
+    "hitting efficiency 0.266",
+    "kill % vs 1 52.2",
+    "stuff % vs 3 11",
+    "quick share of sets when live % 18.2",
+    "contacts per rally 5.462",
+    "rallies with 4+ attacks % 3.8"
+   ],
+   "serveErrorPct": 12.5,
+   "acePct": 7.9,
+   "attackErrorPct": 10.9,
+   "killPct": 45.1,
+   "eff": 0.266,
+   "sideoutPct": 59.9,
+   "serveByType": {
+    "float": {
+     "share": 23.3,
+     "acePct": 4.2,
+     "errorPct": 2.3,
+     "breakPointPct": 39.5
+    },
+    "jump-float": {
+     "share": 54.2,
+     "acePct": 7.3,
+     "errorPct": 12.2,
+     "breakPointPct": 39.9
+    },
+    "jump": {
+     "share": 22.5,
+     "acePct": 13.2,
+     "errorPct": 23.6,
+     "breakPointPct": 41
+    }
+   },
+   "errByBlockers": {
+    "0": 9.2,
+    "1": 10.6,
+    "2": 11.1,
+    "3": 10.7
+   },
+   "errByTempo": {
+    "1": 10.9,
+    "2": 11.2,
+    "3": 10.8
+   },
+   "errByPos": {
+    "WS": 10.7,
+    "OP": 11.4,
+    "MB": 11.4,
+    "S": 2.2
+   },
+   "quickErr": 11.4,
+   "pinErr": 10.9,
+   "sens": {
+    "all stats +0.25": {
+     "winPctA": 72.1,
+     "serveErrA": 12.4,
+     "aceA": 8.6,
+     "attErrA": 10.6,
+     "killA": 47.7
+    },
+    "Serve +1": {
+     "winPctA": 60.4,
+     "serveErrA": 12.5,
+     "aceA": 10.4,
+     "attErrA": 10.8,
+     "killA": 45.4
+    },
+    "Serve -1": {
+     "winPctA": 41.2,
+     "serveErrA": 12.5,
+     "aceA": 6,
+     "attErrA": 10.9,
+     "killA": 45.1
+    },
+    "Spike +1": {
+     "winPctA": 69,
+     "serveErrA": 12.5,
+     "aceA": 7.9,
+     "attErrA": 10.9,
+     "killA": 50.8
+    },
+    "Spike -1": {
+     "winPctA": 29,
+     "serveErrA": 12.5,
+     "aceA": 8.1,
+     "attErrA": 11,
+     "killA": 39.5
+    }
+   }
+  },
+  "skill": {
+   "offset": {
+    "serve": 3.2,
+    "attack": 3.7
+   },
+   "realism": "38/45",
+   "misses": [
+    "kill % 45.1",
+    "hitting efficiency 0.267",
+    "kill % vs 1 52.3",
+    "stuff % vs 3 11",
+    "quick share of sets when live % 18.2",
+    "contacts per rally 5.498",
+    "rallies with 4+ attacks % 3.8"
+   ],
+   "serveErrorPct": 11.9,
+   "acePct": 8,
+   "attackErrorPct": 10.6,
+   "killPct": 45.1,
+   "eff": 0.267,
+   "sideoutPct": 59.7,
+   "serveByType": {
+    "float": {
+     "share": 23.3,
+     "acePct": 4.3,
+     "errorPct": 2.2,
+     "breakPointPct": 39.7
+    },
+    "jump-float": {
+     "share": 54.1,
+     "acePct": 7.4,
+     "errorPct": 11.8,
+     "breakPointPct": 40
+    },
+    "jump": {
+     "share": 22.6,
+     "acePct": 13.4,
+     "errorPct": 22.2,
+     "breakPointPct": 41.6
+    }
+   },
+   "errByBlockers": {
+    "0": 8.9,
+    "1": 10.4,
+    "2": 10.8,
+    "3": 10.6
+   },
+   "errByTempo": {
+    "1": 11.2,
+    "2": 10.8,
+    "3": 10.5
+   },
+   "errByPos": {
+    "WS": 10.5,
+    "OP": 10.7,
+    "MB": 11.7,
+    "S": 1.8
+   },
+   "quickErr": 11.7,
+   "pinErr": 10.6,
+   "sens": {
+    "all stats +0.25": {
+     "winPctA": 73.9,
+     "serveErrA": 10.9,
+     "aceA": 8.6,
+     "attErrA": 9.6,
+     "killA": 47.7
+    },
+    "Serve +1": {
+     "winPctA": 65.1,
+     "serveErrA": 9,
+     "aceA": 10.4,
+     "attErrA": 10.4,
+     "killA": 45.6
+    },
+    "Serve -1": {
+     "winPctA": 36.2,
+     "serveErrA": 15.5,
+     "aceA": 5.8,
+     "attErrA": 10.5,
+     "killA": 45.3
+    },
+    "Spike +1": {
+     "winPctA": 74.8,
+     "serveErrA": 12.1,
+     "aceA": 7.9,
+     "attErrA": 7.6,
+     "killA": 51.2
+    },
+    "Spike -1": {
+     "winPctA": 22.5,
+     "serveErrA": 11.9,
+     "aceA": 8,
+     "attErrA": 14.1,
+     "killA": 39.2
+    }
+   }
+  },
+  "score": {
+   "offset": {
+    "serve": 5.3,
+    "attack": 4.5
+   },
+   "realism": "37/45",
+   "misses": [
+    "perfect # % 14",
+    "kill % 44.9",
+    "hitting efficiency 0.264",
+    "kill % vs 1 52.1",
+    "stuff % vs 3 10.3",
+    "quick share of sets when live % 18.1",
+    "contacts per rally 5.464",
+    "rallies with 4+ attacks % 3.8"
+   ],
+   "serveErrorPct": 12.7,
+   "acePct": 8.1,
+   "attackErrorPct": 10.8,
+   "killPct": 44.9,
+   "eff": 0.264,
+   "sideoutPct": 59.8,
+   "serveByType": {
+    "float": {
+     "share": 22.8,
+     "acePct": 4.4,
+     "errorPct": 6.9,
+     "breakPointPct": 38.3
+    },
+    "jump-float": {
+     "share": 53.7,
+     "acePct": 7.5,
+     "errorPct": 13.6,
+     "breakPointPct": 39.5
+    },
+    "jump": {
+     "share": 23.4,
+     "acePct": 13.1,
+     "errorPct": 16.2,
+     "breakPointPct": 43.6
+    }
+   },
+   "errByBlockers": {
+    "0": 8.8,
+    "1": 9.6,
+    "2": 11.1,
+    "3": 12.5
+   },
+   "errByTempo": {
+    "1": 12,
+    "2": 11.4,
+    "3": 10.4
+   },
+   "errByPos": {
+    "WS": 10.7,
+    "OP": 10.5,
+    "MB": 12.6,
+    "S": 1.6
+   },
+   "quickErr": 12.6,
+   "pinErr": 10.5,
+   "sens": {
+    "all stats +0.25": {
+     "winPctA": 73.6,
+     "serveErrA": 11.7,
+     "aceA": 8.7,
+     "attErrA": 9.6,
+     "killA": 47.6
+    },
+    "Serve +1": {
+     "winPctA": 64.5,
+     "serveErrA": 9.6,
+     "aceA": 10.5,
+     "attErrA": 10.8,
+     "killA": 45.1
+    },
+    "Serve -1": {
+     "winPctA": 36.3,
+     "serveErrA": 16.5,
+     "aceA": 5.8,
+     "attErrA": 10.8,
+     "killA": 45.2
+    },
+    "Spike +1": {
+     "winPctA": 75.8,
+     "serveErrA": 12.7,
+     "aceA": 8,
+     "attErrA": 8,
+     "killA": 51
+    },
+    "Spike -1": {
+     "winPctA": 23.9,
+     "serveErrA": 12.7,
+     "aceA": 8,
+     "attErrA": 14,
+     "killA": 39.1
+    }
+   }
+  }
+ }
+}

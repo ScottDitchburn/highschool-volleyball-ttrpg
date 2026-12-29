@@ -1,0 +1,173 @@
+{
+ "current": {
+  "blockScheme": {
+   "opp quick-heavy": {
+    "read": 52.3,
+    "commit": 48.3,
+    "stack": 50.2,
+    "best": "read",
+    "spread": 4
+   },
+   "opp pin-heavy": {
+    "read": 54.6,
+    "commit": 48.2,
+    "stack": 54.1,
+    "best": "read",
+    "spread": 6.4
+   },
+   "opp one big ace": {
+    "read": 45.1,
+    "commit": 40,
+    "stack": 46,
+    "best": "stack",
+    "spread": 6
+   },
+   "opp full combination": {
+    "read": 35.2,
+    "commit": 31.3,
+    "stack": 31.3,
+    "best": "read",
+    "spread": 3.9
+   }
+  },
+  "tempo": {
+   "even": {
+    "fast": 44.7,
+    "balanced": 46.8,
+    "high": 54.5,
+    "best": "high",
+    "spread": 9.8
+   },
+   "own passing strong": {
+    "fast": 52.5,
+    "balanced": 56,
+    "high": 58.6,
+    "best": "high",
+    "spread": 6.1
+   },
+   "own passing weak": {
+    "fast": 39.4,
+    "balanced": 43,
+    "high": 47.8,
+    "best": "high",
+    "spread": 8.4
+   },
+   "own setter strong": {
+    "fast": 51,
+    "balanced": 55,
+    "high": 57.4,
+    "best": "high",
+    "spread": 6.4
+   },
+   "own setter weak": {
+    "fast": 39.8,
+    "balanced": 43.3,
+    "high": 47.4,
+    "best": "high",
+    "spread": 7.6
+   },
+   "opp block strong": {
+    "fast": 37.6,
+    "balanced": 40.1,
+    "high": 45.3,
+    "best": "high",
+    "spread": 7.7
+   },
+   "opp middles sharp (IQ/Speed)": {
+    "fast": 43.3,
+    "balanced": 47.7,
+    "high": 52.6,
+    "best": "high",
+    "spread": 9.3
+   },
+   "own one big ace": {
+    "fast": 50.1,
+    "balanced": 53.3,
+    "high": 56.3,
+    "best": "high",
+    "spread": 6.2
+   }
+  },
+  "serveTarget": {
+   "even passers": {
+    "weakest": 51.1,
+    "ace": 53.6,
+    "zone": 51.7,
+    "best": "ace",
+    "spread": 2.5
+   },
+   "opp has one weak passer": {
+    "weakest": 53.2,
+    "ace": 55.3,
+    "zone": 52.8,
+    "best": "ace",
+    "spread": 2.5
+   },
+   "opp one big ace": {
+    "weakest": 46.7,
+    "ace": 48.2,
+    "zone": 47.6,
+    "best": "ace",
+    "spread": 1.5
+   },
+   "own servers strong": {
+    "weakest": 56.9,
+    "ace": 62.5,
+    "zone": 57.6,
+    "best": "ace",
+    "spread": 5.6
+   }
+  },
+  "serveRisk": {
+   "even": {
+    "safe": 50.2,
+    "normal": 50,
+    "aggressive": 51.1,
+    "best": "aggressive",
+    "spread": 1.1
+   },
+   "opp passes well": {
+    "safe": 45.2,
+    "normal": 44.2,
+    "aggressive": 44.8,
+    "best": "safe",
+    "spread": 1
+   },
+   "opp passes badly": {
+    "safe": 54.2,
+    "normal": 55.7,
+    "aggressive": 57.4,
+    "best": "aggressive",
+    "spread": 3.2
+   },
+   "own servers strong": {
+    "safe": 54.9,
+    "normal": 59.7,
+    "aggressive": 59.3,
+    "best": "normal",
+    "spread": 4.8
+   },
+   "own servers weak": {
+    "safe": 42.2,
+    "normal": 41.5,
+    "aggressive": 45.2,
+    "best": "aggressive",
+    "spread": 3.7
+   },
+   "opp attack strong": {
+    "safe": 34.7,
+    "normal": 38.2,
+    "aggressive": 42.2,
+    "best": "aggressive",
+    "spread": 7.5
+   },
+   "own block and defence strong": {
+    "safe": 61.4,
+    "normal": 61.7,
+    "aggressive": 61.4,
+    "best": "normal",
+    "spread": 0.3
+   }
+  }
+ }
+}

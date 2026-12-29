@@ -1,0 +1,760 @@
+{
+ "teamA": {
+  "id": "HSZ",
+  "name": "Hoshizora High",
+  "players": [
+   {
+    "id": "HSZ-1",
+    "name": "Inoue",
+    "number": 1,
+    "position": "S",
+    "year": 3,
+    "heightCm": 173,
+    "spikeReachCm": 285,
+    "blockReachCm": 276,
+    "stats": {
+     "Spike": 2.25,
+     "Serve": 3,
+     "Pass": 2.75,
+     "Dig": 3,
+     "Set": 3.25,
+     "Block": 3,
+     "Speed": 3.25,
+     "Power": 2.25,
+     "IQ": 3.25,
+     "Stamina": 3
+    },
+    "abilities": {
+     "athletic-setting": 1,
+     "playcalling": 2,
+     "setter-dumps": 1,
+     "jump-float-serve": 2,
+     "mental-fortitude": 2
+    }
+   },
+   {
+    "id": "HSZ-2",
+    "name": "Mori",
+    "number": 2,
+    "position": "WS",
+    "year": 2,
+    "heightCm": 179,
+    "spikeReachCm": 303,
+    "blockReachCm": 292,
+    "stats": {
+     "Spike": 3.25,
+     "Serve": 3,
+     "Pass": 2.75,
+     "Dig": 3,
+     "Set": 2.25,
+     "Block": 2.75,
+     "Speed": 3,
+     "Power": 3.25,
+     "IQ": 2.5,
+     "Stamina": 3.25
+    },
+    "abilities": {
+     "route-running-ws": 1,
+     "jump-float-serve": 2,
+     "tooling-the-block": 2,
+     "hitting-angles": 2,
+     "mental-fortitude": 2,
+     "form-reading": 1,
+     "captain-reliability": 1
+    }
+   },
+   {
+    "id": "HSZ-3",
+    "name": "Hayashi",
+    "number": 3,
+    "position": "MB",
+    "year": 2,
+    "heightCm": 190,
+    "spikeReachCm": 315,
+    "blockReachCm": 305,
+    "stats": {
+     "Spike": 3,
+     "Serve": 2.25,
+     "Pass": 2,
+     "Dig": 1.75,
+     "Set": 1.5,
+     "Block": 3.5,
+     "Speed": 2.75,
+     "Power": 2.75,
+     "IQ": 3,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "route-running-mb": 2,
+     "jump-float-serve": 1,
+     "block-follow": 1
+    }
+   },
+   {
+    "id": "HSZ-4",
+    "name": "Fujita",
+    "number": 4,
+    "position": "OP",
+    "year": 2,
+    "heightCm": 182,
+    "spikeReachCm": 299,
+    "blockReachCm": 289,
+    "stats": {
+     "Spike": 2.75,
+     "Serve": 2.75,
+     "Pass": 2.5,
+     "Dig": 2.5,
+     "Set": 2.25,
+     "Block": 2.75,
+     "Speed": 2.25,
+     "Power": 3.5,
+     "IQ": 2.5,
+     "Stamina": 2.25
+    },
+    "abilities": {
+     "backrow-attack": 2,
+     "jump-float-serve": 1
+    }
+   },
+   {
+    "id": "HSZ-5",
+    "name": "Tanaka",
+    "number": 5,
+    "position": "WS",
+    "year": 2,
+    "heightCm": 179,
+    "spikeReachCm": 298,
+    "blockReachCm": 288,
+    "stats": {
+     "Spike": 3,
+     "Serve": 3.25,
+     "Pass": 3,
+     "Dig": 2.5,
+     "Set": 2.5,
+     "Block": 2.75,
+     "Speed": 3,
+     "Power": 3,
+     "IQ": 2,
+     "Stamina": 3.25
+    },
+    "abilities": {
+     "form-reading": 1
+    }
+   },
+   {
+    "id": "HSZ-6",
+    "name": "Ishikawa",
+    "number": 6,
+    "position": "MB",
+    "year": 3,
+    "heightCm": 182,
+    "spikeReachCm": 306,
+    "blockReachCm": 295,
+    "stats": {
+     "Spike": 3,
+     "Serve": 2.5,
+     "Pass": 2,
+     "Dig": 2,
+     "Set": 2,
+     "Block": 3.5,
+     "Speed": 2.5,
+     "Power": 2.75,
+     "IQ": 2.75,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "read-block": 2,
+     "route-running-mb": 2,
+     "guess-blocking": 1,
+     "jump-float-serve": 2
+    }
+   },
+   {
+    "id": "HSZ-7",
+    "name": "Sato",
+    "number": 7,
+    "position": "Li",
+    "year": 3,
+    "heightCm": 169,
+    "spikeReachCm": 282,
+    "blockReachCm": 272,
+    "stats": {
+     "Spike": 2,
+     "Serve": 2,
+     "Pass": 3.75,
+     "Dig": 3.75,
+     "Set": 2.25,
+     "Block": 1,
+     "Speed": 3,
+     "Power": 2,
+     "IQ": 3.25,
+     "Stamina": 3
+    },
+    "abilities": {
+     "form-reading": 1,
+     "overhand-pass": 1
+    }
+   },
+   {
+    "id": "HSZ-8",
+    "name": "Hashimoto",
+    "number": 8,
+    "position": "S",
+    "year": 1,
+    "heightCm": 175,
+    "spikeReachCm": 289,
+    "blockReachCm": 279,
+    "stats": {
+     "Spike": 1.5,
+     "Serve": 2.25,
+     "Pass": 2.25,
+     "Dig": 2.25,
+     "Set": 3.25,
+     "Block": 2,
+     "Speed": 2.5,
+     "Power": 1.5,
+     "IQ": 2.5,
+     "Stamina": 2
+    },
+    "abilities": {
+     "setting-form": 2
+    }
+   },
+   {
+    "id": "HSZ-9",
+    "name": "Shimizu",
+    "number": 9,
+    "position": "WS",
+    "year": 2,
+    "heightCm": 183,
+    "spikeReachCm": 305,
+    "blockReachCm": 295,
+    "stats": {
+     "Spike": 3,
+     "Serve": 2.75,
+     "Pass": 2,
+     "Dig": 2.5,
+     "Set": 1.25,
+     "Block": 2.5,
+     "Speed": 2.75,
+     "Power": 2.5,
+     "IQ": 2.25,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "hitting-angles": 2,
+     "out-of-system-hitting": 2
+    }
+   },
+   {
+    "id": "HSZ-10",
+    "name": "Aoki",
+    "number": 10,
+    "position": "OP",
+    "year": 2,
+    "heightCm": 182,
+    "spikeReachCm": 299,
+    "blockReachCm": 289,
+    "stats": {
+     "Spike": 3,
+     "Serve": 2.75,
+     "Pass": 2,
+     "Dig": 1.75,
+     "Set": 1.75,
+     "Block": 2.25,
+     "Speed": 2.5,
+     "Power": 3,
+     "IQ": 1.75,
+     "Stamina": 2.25
+    },
+    "abilities": {
+     "backrow-attack": 1,
+     "block-breaker": 2,
+     "jump-float-serve": 1
+    }
+   },
+   {
+    "id": "HSZ-11",
+    "name": "Endo",
+    "number": 11,
+    "position": "MB",
+    "year": 1,
+    "heightCm": 186,
+    "spikeReachCm": 299,
+    "blockReachCm": 290,
+    "stats": {
+     "Spike": 2.5,
+     "Serve": 2.75,
+     "Pass": 1.5,
+     "Dig": 1.5,
+     "Set": 1.25,
+     "Block": 2.75,
+     "Speed": 2,
+     "Power": 2,
+     "IQ": 2.25,
+     "Stamina": 1.75
+    },
+    "abilities": {
+     "read-block": 3,
+     "block-follow": 1
+    }
+   },
+   {
+    "id": "HSZ-12",
+    "name": "Miura",
+    "number": 12,
+    "position": "WS",
+    "year": 1,
+    "heightCm": 180,
+    "spikeReachCm": 295,
+    "blockReachCm": 286,
+    "stats": {
+     "Spike": 3,
+     "Serve": 2.75,
+     "Pass": 2.75,
+     "Dig": 2.5,
+     "Set": 1.75,
+     "Block": 1.75,
+     "Speed": 2.75,
+     "Power": 2.25,
+     "IQ": 1.75,
+     "Stamina": 2.5
+    },
+    "abilities": {
+     "route-running-ws": 1,
+     "out-of-system-hitting": 2,
+     "mental-fortitude": 1,
+     "form-reading": 1
+    }
+   },
+   {
+    "id": "HSZ-13",
+    "name": "Kondo",
+    "number": 13,
+    "position": "Li",
+    "year": 1,
+    "heightCm": 166,
+    "spikeReachCm": 277,
+    "blockReachCm": 268,
+    "stats": {
+     "Spike": 1,
+     "Serve": 2,
+     "Pass": 3.25,
+     "Dig": 2.75,
+     "Set": 2.25,
+     "Block": 1,
+     "Speed": 2.5,
+     "Power": 1.5,
+     "IQ": 2.25,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "hustle": 1,
+     "form-reading": 1,
+     "block-follow": 2,
+     "mental-fortitude": 2
+    }
+   }
+  ],
+  "lineup": {
+   "rotation": [
+    "HSZ-1",
+    "HSZ-2",
+    "HSZ-3",
+    "HSZ-4",
+    "HSZ-5",
+    "HSZ-6"
+   ],
+   "libero": "HSZ-7",
+   "bench": [
+    "HSZ-8",
+    "HSZ-9",
+    "HSZ-10",
+    "HSZ-11",
+    "HSZ-12",
+    "HSZ-13"
+   ]
+  },
+  "tactics": {
+   "serveRisk": "normal",
+   "blockScheme": "read",
+   "serveTarget": "weakest",
+   "tempo": "balanced"
+  }
+ },
+ "teamB": {
+  "id": "MNT",
+  "name": "Minato Tech",
+  "players": [
+   {
+    "id": "MNT-1",
+    "name": "Yamaguchi",
+    "number": 1,
+    "position": "S",
+    "year": 3,
+    "heightCm": 170,
+    "spikeReachCm": 285,
+    "blockReachCm": 275,
+    "stats": {
+     "Spike": 1.75,
+     "Serve": 2.5,
+     "Pass": 3,
+     "Dig": 2.25,
+     "Set": 3,
+     "Block": 2,
+     "Speed": 3.25,
+     "Power": 2,
+     "IQ": 3.5,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "setting-form": 1,
+     "athletic-setting": 1,
+     "playcalling": 2,
+     "jump-float-serve": 1,
+     "mental-fortitude": 1
+    }
+   },
+   {
+    "id": "MNT-2",
+    "name": "Takahashi",
+    "number": 2,
+    "position": "WS",
+    "year": 3,
+    "heightCm": 181,
+    "spikeReachCm": 305,
+    "blockReachCm": 295,
+    "stats": {
+     "Spike": 3.5,
+     "Serve": 3,
+     "Pass": 3.5,
+     "Dig": 3,
+     "Set": 1.75,
+     "Block": 2.5,
+     "Speed": 2.75,
+     "Power": 3.25,
+     "IQ": 2.75,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "backrow-attack": 1,
+     "hitting-angles": 1,
+     "out-of-system-hitting": 2
+    }
+   },
+   {
+    "id": "MNT-3",
+    "name": "Yamada",
+    "number": 3,
+    "position": "MB",
+    "year": 3,
+    "heightCm": 187,
+    "spikeReachCm": 303,
+    "blockReachCm": 294,
+    "stats": {
+     "Spike": 2.75,
+     "Serve": 2,
+     "Pass": 2,
+     "Dig": 2,
+     "Set": 2.25,
+     "Block": 3.5,
+     "Speed": 3.25,
+     "Power": 2.25,
+     "IQ": 3,
+     "Stamina": 2.5
+    },
+    "abilities": {
+     "read-block": 1
+    }
+   },
+   {
+    "id": "MNT-4",
+    "name": "Yoshida",
+    "number": 4,
+    "position": "OP",
+    "year": 2,
+    "heightCm": 183,
+    "spikeReachCm": 301,
+    "blockReachCm": 291,
+    "stats": {
+     "Spike": 3.75,
+     "Serve": 3,
+     "Pass": 2.25,
+     "Dig": 2.5,
+     "Set": 2,
+     "Block": 2.5,
+     "Speed": 2.5,
+     "Power": 3.5,
+     "IQ": 2.75,
+     "Stamina": 2.5
+    },
+    "abilities": {
+     "backrow-attack": 1,
+     "block-breaker": 1,
+     "jump-float-serve": 2
+    }
+   },
+   {
+    "id": "MNT-5",
+    "name": "Sakamoto",
+    "number": 5,
+    "position": "WS",
+    "year": 3,
+    "heightCm": 177,
+    "spikeReachCm": 299,
+    "blockReachCm": 289,
+    "stats": {
+     "Spike": 3.75,
+     "Serve": 2.75,
+     "Pass": 2.75,
+     "Dig": 3,
+     "Set": 2.25,
+     "Block": 2.75,
+     "Speed": 2.75,
+     "Power": 2.75,
+     "IQ": 2.5,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "route-running-ws": 1,
+     "backrow-attack": 1,
+     "jump-float-serve": 2,
+     "tooling-the-block": 1,
+     "hitting-angles": 1,
+     "captain-reliability": 1
+    }
+   },
+   {
+    "id": "MNT-6",
+    "name": "Hashimoto",
+    "number": 6,
+    "position": "MB",
+    "year": 2,
+    "heightCm": 186,
+    "spikeReachCm": 303,
+    "blockReachCm": 294,
+    "stats": {
+     "Spike": 3,
+     "Serve": 2.25,
+     "Pass": 1.75,
+     "Dig": 2,
+     "Set": 1.25,
+     "Block": 3.5,
+     "Speed": 3,
+     "Power": 2.75,
+     "IQ": 2.5,
+     "Stamina": 2.5
+    },
+    "abilities": {
+     "read-block": 3
+    }
+   },
+   {
+    "id": "MNT-7",
+    "name": "Endo",
+    "number": 7,
+    "position": "Li",
+    "year": 3,
+    "heightCm": 168,
+    "spikeReachCm": 284,
+    "blockReachCm": 275,
+    "stats": {
+     "Spike": 1.5,
+     "Serve": 2,
+     "Pass": 3.25,
+     "Dig": 3.5,
+     "Set": 2.75,
+     "Block": 1.25,
+     "Speed": 3,
+     "Power": 1.75,
+     "IQ": 3,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "hustle": 3,
+     "overhand-pass": 1,
+     "emergency-setting": 2
+    }
+   },
+   {
+    "id": "MNT-8",
+    "name": "Hasegawa",
+    "number": 8,
+    "position": "S",
+    "year": 2,
+    "heightCm": 180,
+    "spikeReachCm": 293,
+    "blockReachCm": 284,
+    "stats": {
+     "Spike": 1.5,
+     "Serve": 2.25,
+     "Pass": 2,
+     "Dig": 1.75,
+     "Set": 2.75,
+     "Block": 1.75,
+     "Speed": 2.5,
+     "Power": 2.25,
+     "IQ": 2.75,
+     "Stamina": 2
+    },
+    "abilities": {
+     "setting-form": 1,
+     "jump-float-serve": 1
+    }
+   },
+   {
+    "id": "MNT-9",
+    "name": "Ito",
+    "number": 9,
+    "position": "WS",
+    "year": 2,
+    "heightCm": 183,
+    "spikeReachCm": 297,
+    "blockReachCm": 288,
+    "stats": {
+     "Spike": 3.25,
+     "Serve": 3,
+     "Pass": 2.5,
+     "Dig": 2.25,
+     "Set": 1.5,
+     "Block": 2,
+     "Speed": 2.5,
+     "Power": 2.5,
+     "IQ": 2,
+     "Stamina": 2.75
+    },
+    "abilities": {
+     "backrow-attack": 1
+    }
+   },
+   {
+    "id": "MNT-10",
+    "name": "Ishii",
+    "number": 10,
+    "position": "OP",
+    "year": 1,
+    "heightCm": 187,
+    "spikeReachCm": 305,
+    "blockReachCm": 296,
+    "stats": {
+     "Spike": 2.75,
+     "Serve": 2.5,
+     "Pass": 2.25,
+     "Dig": 2.25,
+     "Set": 1.25,
+     "Block": 2.5,
+     "Speed": 2.25,
+     "Power": 2.75,
+     "IQ": 2.75,
+     "Stamina": 2.25
+    },
+    "abilities": {
+     "left-handed": 1
+    }
+   },
+   {
+    "id": "MNT-11",
+    "name": "Nishimura",
+    "number": 11,
+    "position": "MB",
+    "year": 1,
+    "heightCm": 185,
+    "spikeReachCm": 307,
+    "blockReachCm": 297,
+    "stats": {
+     "Spike": 2.75,
+     "Serve": 2.25,
+     "Pass": 1.25,
+     "Dig": 1.5,
+     "Set": 1.5,
+     "Block": 3,
+     "Speed": 2.75,
+     "Power": 2.5,
+     "IQ": 2.25,
+     "Stamina": 2.25
+    },
+    "abilities": {
+     "read-block": 1
+    }
+   },
+   {
+    "id": "MNT-12",
+    "name": "Abe",
+    "number": 12,
+    "position": "WS",
+    "year": 1,
+    "heightCm": 186,
+    "spikeReachCm": 302,
+    "blockReachCm": 293,
+    "stats": {
+     "Spike": 3,
+     "Serve": 2.5,
+     "Pass": 2.5,
+     "Dig": 2.5,
+     "Set": 1.5,
+     "Block": 2.5,
+     "Speed": 1.75,
+     "Power": 3,
+     "IQ": 2.5,
+     "Stamina": 2.5
+    },
+    "abilities": {
+     "jump-float-serve": 2,
+     "tooling-the-block": 1,
+     "overhand-pass": 1
+    }
+   },
+   {
+    "id": "MNT-13",
+    "name": "Kobayashi",
+    "number": 13,
+    "position": "Li",
+    "year": 2,
+    "heightCm": 173,
+    "spikeReachCm": 285,
+    "blockReachCm": 276,
+    "stats": {
+     "Spike": 1.25,
+     "Serve": 1.5,
+     "Pass": 3.5,
+     "Dig": 3.5,
+     "Set": 2.5,
+     "Block": 1.25,
+     "Speed": 3,
+     "Power": 1.5,
+     "IQ": 2.75,
+     "Stamina": 2.25
+    },
+    "abilities": {
+     "hustle": 2,
+     "form-reading": 1
+    }
+   }
+  ],
+  "lineup": {
+   "rotation": [
+    "MNT-1",
+    "MNT-2",
+    "MNT-3",
+    "MNT-4",
+    "MNT-5",
+    "MNT-6"
+   ],
+   "libero": "MNT-7",
+   "bench": [
+    "MNT-8",
+    "MNT-9",
+    "MNT-10",
+    "MNT-11",
+    "MNT-12",
+    "MNT-13"
+   ]
+  },
+  "tactics": {
+   "serveRisk": "normal",
+   "blockScheme": "read",
+   "serveTarget": "weakest",
+   "tempo": "balanced"
+  }
+ }
+}

@@ -1,0 +1,18 @@
+
+== serveTarget [targetA] ==
+  even passers                   weakest 51.1%  ace 41.8%  zone 51.7%   best: zone (spread 9.9)
+  opp has one weak passer        weakest 53.2%  ace 46.8%  zone 52.8%   best: weakest (spread 6.4)
+  opp one big ace                weakest 46.7%  ace   38%  zone 47.6%   best: zone (spread 9.6)
+  own servers strong             weakest 56.9%  ace 51.8%  zone 57.6%   best: zone (spread 5.8)
+
+== serveTarget [targetB] ==
+  even passers                   weakest   50%  ace 42.8%  zone 53.9%   best: zone (spread 11.1)
+  opp has one weak passer        weakest 53.2%  ace 44.2%  zone 56.2%   best: zone (spread 12)
+  opp one big ace                weakest 47.4%  ace 38.5%  zone 48.6%   best: zone (spread 10.1)
+  own servers strong             weakest 55.9%  ace 51.4%  zone 58.6%   best: zone (spread 7.2)
+
+== serveTarget [targetC] ==
+  even passers                   weakest 49.8%  ace 44.9%  zone 52.6%   best: zone (spread 7.7)
+  opp has one weak passer        weakest 54.7%  ace 46.4%  zone 57.1%   best: zone (spread 10.7)
+  opp one big ace                weakest 47.4%  ace   39%  zone 51.4%   best: zone (spread 12.4)
+  own servers strong             weakest 57.6%  ace 54.1%  zone 59.9%   best: zone (spread 5.8)

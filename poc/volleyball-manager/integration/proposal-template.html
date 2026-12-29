@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volleyball Manager (Experimental): proposal and proof of concept</title>
+<style>
+:root{--bg:#121212;--surface:#1c1c1c;--surface2:#272727;--border:#3a3a3a;--text:#f4f3ee;--muted:#a8a69f;--primary:#E8741E;--primary-soft:rgba(232,116,30,.14);--good:#5fb37a;--bad:#e06a5a;--blue:#6aa7e0;--court:#b7652a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--primary)}
+header.top{position:sticky;top:0;z-index:20;background:rgba(18,18,18,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--border)}
+header.top .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;gap:14px;align-items:center;overflow-x:auto;white-space:nowrap}
+header.top b{color:var(--primary);letter-spacing:.04em;text-transform:uppercase;font-size:13px}
+header.top a{color:var(--muted);text-decoration:none;font-size:13px}
+header.top a:hover{color:var(--text)}
+main{max-width:1180px;margin:0 auto;padding:0 16px 80px}
+section{padding:44px 0 8px;border-bottom:1px solid var(--border)}
+h1{font-size:34px;line-height:1.15;margin:0 0 10px;letter-spacing:-.01em}
+h2{font-size:24px;margin:0 0 6px}
+h3{font-size:16px;margin:22px 0 6px}
+h2 small{display:block;font-size:12px;color:var(--primary);text-transform:uppercase;letter-spacing:.12em;font-weight:600;margin-bottom:4px}
+p{margin:8px 0;max-width:78ch}
+.lede{font-size:17px;color:#dcdad2}
+.muted{color:var(--muted)}
+.grid{display:grid;gap:12px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(160px,1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px}
+.card h4{margin:0 0 4px;font-size:14px}
+.stat{font-size:26px;font-weight:700;color:var(--primary);line-height:1.1}
+.stat + div{font-size:12.5px;color:var(--muted)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:6px 8px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.scroll{overflow-x:auto}
+.pill{display:inline-block;padding:1px 8px;border-radius:99px;font-size:11.5px;border:1px solid var(--border);color:var(--muted);margin:1px 2px 1px 0;white-space:nowrap}
+.pill.o{border-color:var(--primary);color:var(--primary)}
+.pill.g{border-color:var(--good);color:var(--good)}
+.pill.r{border-color:var(--bad);color:var(--bad)}
+button,select,input{font:inherit;color:var(--text);background:var(--surface2);border:1px solid var(--border);border-radius:7px;padding:6px 10px}
+button{cursor:pointer}
+button:hover{border-color:var(--primary)}
+button.on{background:var(--primary);border-color:var(--primary);color:#16110c;font-weight:600}
+button.pri{background:var(--primary);border-color:var(--primary);color:#16110c;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.callout{border-left:3px solid var(--primary);background:var(--primary-soft);padding:10px 14px;border-radius:0 8px 8px 0;margin:12px 0;max-width:86ch}
+.callout.q{border-color:var(--blue);background:rgba(106,167,224,.1)}
+/* first-time experience */
+.steps{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.screen{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.screen .bar{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;background:#0c0c0c;border-bottom:1px solid var(--border);font-size:12.5px;color:var(--muted)}
+.screen .body{padding:18px}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.menu{width:270px;margin-left:auto;background:var(--surface2);border:1px solid var(--border);border-radius:10px;padding:6px}
+.menu div{padding:7px 10px;border-radius:6px;font-size:13.5px}
+.menu div.hl{background:var(--primary-soft);color:var(--primary);font-weight:600}
+.stu{cursor:pointer}
+.stu:hover,.stu.sel{border-color:var(--primary)}
+.stu .nm{font-weight:600}
+.bars{display:grid;grid-template-columns:64px 1fr 38px;gap:3px 8px;font-size:12.5px;align-items:center}
+.bars i{display:block;height:8px;background:var(--surface2);border-radius:4px;overflow:hidden}
+.bars i b{display:block;height:100%;background:var(--primary)}
+.week{display:grid;grid-template-columns:repeat(7,minmax(118px,1fr));gap:8px;overflow-x:auto}
+.day{background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:8px;min-height:120px;font-size:12.5px}
+.day.m{border-color:var(--primary)}
+.day b{display:block;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+/* court */
+.court{display:grid;grid-template-columns:1fr 1fr 6px 1fr 1fr;gap:6px;background:var(--court);padding:10px;border-radius:8px;border:2px solid #f1e6d6}
+.court .net{background:#f1e6d6;border-radius:3px;grid-column:3;grid-row:1 / span 3}
+.pl{background:rgba(0,0,0,.42);border-radius:6px;padding:5px 6px;font-size:12px;line-height:1.25;min-height:44px;color:#fff}
+.pl b{font-size:14px}
+.pl.srv{outline:2px solid #fff}
+.pl.act{background:#16110c;outline:2px solid var(--primary)}
+.pl small{opacity:.8}
+/* match */
+.flow{width:100%;height:90px;background:var(--surface2);border-radius:8px;cursor:pointer;display:block}
+.histbox{max-height:860px;overflow:auto;border:1px solid var(--border);border-radius:10px;padding:0 10px;margin-top:10px;background:var(--bg)}
+ul.tight{margin:6px 0 0;padding-left:20px}
+ul.tight li{margin:2px 0}
+tr.miss td{color:var(--bad)}
+tr.pick td{background:var(--primary-soft)}
+td.good{color:var(--good);font-weight:600}
+td.bad{color:var(--bad)}
+/*__HISTORY_CSS__*/
+.mh .hrow:hover{border-color:var(--mh-line)}
+.chain{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;counter-reset:c}
+.chain .card{counter-increment:c;position:relative;padding-top:30px}
+.chain .card:before{content:counter(c);position:absolute;top:8px;left:12px;width:18px;height:18px;border-radius:50%;background:var(--primary);color:#16110c;font-size:11px;font-weight:700;display:grid;place-items:center}
+.ph{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:5px;background:var(--primary-soft);color:var(--primary)}
+details{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:600}
+code{background:var(--surface2);padding:1px 5px;border-radius:4px;font-size:12.5px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+<b>Volleyball Manager</b>
+<a href="#summary">Summary</a><a href="#ftue">First-time experience</a><a href="#rules">How a rally works</a><a href="#match">Full match</a><a href="#tests">Test runs</a><a href="#backlog">Backlog</a><a href="#arch">Architecture</a><a href="#decisions">Decisions</a>
+</div></header>
+<main>
+
+<section id="summary">
+<h2><small>Proposal and proof of concept</small></h2>
+<h1>Volleyball Manager (Experimental)</h1>
+<p class="lede">A standalone mode beside the character builder: you coach a high school team of fifteen seeded Gauntlet v3 students, play league matches on Tuesday, Thursday and Saturday, and every match is simulated touch by touch with dice. This page shows what a new coach would see, how the dice system works, one complete match from the working prototype, what the test runs found, and the backlog to build it.</p>
+<div class="grid g4" id="heroStats"></div>
+<div class="callout"><b>What is real here.</b> The student pool, the builds, the rival schools and the match below are actual output of two prototypes sitting in <code>poc/volleyball-manager/</code> on a local branch. The screens in the first-time experience are mock-ups drawn around that real data; no app code has been changed and nothing has been committed or pushed.</div>
+<div class="callout"><b>Decided so far.</b>
+<ul class="tight">
+<li><b>Base check:</b> roll 2d20, keep the higher, add the full stat and any modifiers.</li>
+<li><b>Serve faults and hitting errors scale with skill:</b> they are called on d20 + stat, not on the die alone.</li>
+<li><b>Height against tempo:</b> on quick sets nobody gets a full jump, so standing height counts for more. This is what makes tall middles worth running.</li>
+<li><b>Game plans are two rock-paper-scissors triangles:</b> offence plan against block plan, serve plan against receive formation. Shield is a two-passer receive.</li>
+<li><b>Match history:</b> one row per touch showing only the outcome; expand a row to see the dice, totals and where the margin landed.</li>
+<li><b>Everything in d20 points:</b> every outcome band, modifier and ability value is now stored in real d20 points and has been re-tuned on the current rules.</li>
+</ul></div>
+<div class="callout q"><b>Still needs your call</b> (details in <a href="#decisions">Decisions</a>): whether the ability mechanics the prototype invented match your intent, and how the league calendar works in real time.</div>
+</section>
+
+<section id="ftue">
+<h2><small>Walkthrough</small>First-time experience</h2>
+<p>Seven screens from sign-in to the first league result. Click through; the student and school data is the prototype's real output for the pool seed <code>user-pool-2026</code>.</p>
+<div class="steps" id="steps"></div>
+<div class="screen"><div class="bar"><span id="scrTitle"></span><span id="scrCrumb"></span></div><div class="body" id="scr"></div></div>
+<div class="row" style="margin-top:10px"><button id="prev">Back</button><button id="next" class="pri">Next</button></div>
+</section>
+
+<section id="rules">
+<h2><small>The dice system</small>How a rally works</h2>
+<p>Every contact is a <b>check</b>: roll 2d20, keep the higher die, add the stat in full and any modifiers. Two checks are compared and the <b>margin</b> picks an outcome band. The quality of each contact gates and modifies the next one, so a tough serve does not just win or lose: it shrinks the setter's menu, which lets the blockers arrive, which makes the kill harder.</p>
+<div class="chain">
+<div class="card"><h4>Serve</h4><div class="muted">Serve check. If d20 + Serve lands at or under the serve's fault line it is a fault; riskier serve types have a higher line and hit harder.</div></div>
+<div class="card"><h4>Receive</h4><div class="muted">Pass check against the serve. The margin grades the pass on six tiers.</div></div>
+<div class="card"><h4>Set</h4><div class="muted">The pass tier and each hitter's abilities decide which routes are live. The setter picks one and rolls against a difficulty.</div></div>
+<div class="card"><h4>Block read</h4><div class="muted">Setter disguise against the middle blocker's read. More live threats means a bigger disguise bonus and fewer blockers.</div></div>
+<div class="card"><h4>Attack vs block</h4><div class="muted">Spike check against the block. Stuff, soft touch, touch, or clean past it. A low d20 + Spike is a hitting error.</div></div>
+<div class="card"><h4>Dig</h4><div class="muted">The attack's pace against the digger. A dug ball is graded like a pass and the rally continues.</div></div>
+</div>
+<div class="row" style="margin-top:12px"><button class="pri" id="showcase">Open a real rally that shows the whole chain</button></div>
+
+<h3>Pass quality gates the offence</h3>
+<div class="scroll"><table id="passTable"></table></div>
+<p class="note" id="passNote"></p>
+
+<h3>More routes, fewer blockers</h3>
+<p>Each hitter who is a credible option on this pass counts as a <b>threat</b>; abilities such as Route Running, Backrow Attack and Setter Dumps add routes and threats. The setter's disguise check gets a bonus by threat count, and the result decides how many blockers get there.</p>
+<div class="grid g2">
+<div class="scroll"><table id="disguise"></table></div>
+<div class="scroll"><table id="playbook"></table></div>
+</div>
+<p class="note" id="playbookNote"></p>
+
+<h3>Serve type is a risk dial, and skill moves the line</h3>
+<p id="serveIntro"></p>
+<div class="scroll"><table id="serveTable"></table></div>
+<p class="note" id="serveNote"></p>
+
+<h3>Height against tempo</h3>
+<p>Under the v.3 rules a tall player loses Vertical, so height adds almost nothing to reach. The engine therefore asks how much of the jump each player actually gets, which depends on how fast the set is:</p>
+<div class="scroll"><table id="heightTable"></table></div>
+<p class="note" id="heightNote"></p>
+
+<h3>Game plans: two rock-paper-scissors triangles</h3>
+<p>A coach picks four plans. Each one beats one opposing plan, loses to another and is neutral against the third, so there is no best setting, only a best answer to what the other school runs.</p>
+<div class="grid g2" id="plans"></div>
+<p class="note" id="plansNote"></p>
+
+<details><summary>What each ability does in the prototype (needs your sign-off)</summary>
+<div class="scroll"><table id="abil"></table></div>
+<p class="note">Values are in d20 points, and every modifier is a multiple of 0.25: where an ability grows by tier, the table gives the value at each tier rather than a per-tier step. The rules document gives these abilities names and costs but no match mechanics, so every effect here is the prototype's invention. Abilities with no effect yet: Fan, Nationally Recognized, New Technique, Coaching Potential, Bully.</p>
+</details>
+</section>
+
+<section id="match">
+<h2><small>Prototype output</small>A full match, touch by touch</h2>
+<p id="matchIntro"></p>
+<div class="card">
+<div class="row" style="justify-content:space-between"><div class="row" id="setTabs"></div><button id="expandAll">Expand all</button></div>
+<svg class="flow" id="flow" preserveAspectRatio="none" style="margin-top:10px"></svg>
+<div class="note">Score difference through the set (above the line your school leads). Click the chart to jump to that rally.</div>
+</div>
+<p class="note">Rows read team, action, player, detail, result. Results are worded for the player on the row: <span style="color:var(--good)">green is good for them</span>, <span style="color:var(--bad)">red is bad</span>, bold ends the point. Select a row to see how it was resolved: the row's player on the left, what they were up against on the right, and a slider between them showing where the margin landed.</p>
+<div id="history" class="histbox"></div>
+<h3>Box score</h3>
+<div class="row" id="boxTabs"></div>
+<div class="scroll" style="margin-top:8px"><table id="box"></table></div>
+<div class="grid g4" id="boxTeam" style="margin-top:12px"></div>
+<p class="note" id="matchNote"></p>
+</section>
+
+<section id="tests">
+<h2><small>Evidence</small>What the test runs found</h2>
+<p class="note">Sections 1, 5, 6, 7, 8 and 9 were re-run on the tuned engine. Sections 2, 3 and 4 are the trials that led to a decision; they were measured at the time of that decision, on the first tuning, and are kept as the record of why each choice was made.</p>
+
+<h3>1. Does it produce believable volleyball?</h3>
+<p id="calIntro"></p>
+<div class="scroll"><table id="calMiss"></table></div>
+<details><summary>All realism targets</summary><div class="scroll"><table id="calib"></table></div></details>
+
+<h3>2. Die size and stat weight</h3>
+<p>Die size and stat weight are the same dial: the smaller the die, the more a stat point is worth against it. Each row below adds the full stat to a keep-highest roll of two dice of that size.</p>
+<div class="scroll"><table id="diceTable"></table></div>
+<p class="note" id="diceNote"></p>
+
+<h3>3. Should errors depend on skill?</h3>
+<p>The first version called a serve fault or hitting error on the kept die alone, so a great server faulted as often as a poor one. Two replacements were tested, each tuned to keep the league-wide error rates where they were.</p>
+<div class="scroll"><table id="errTable"></table></div>
+<p class="note" id="errNote"></p>
+
+<h3>4. Does height matter for middles?</h3>
+<p>Each row gives one position group two physical rolls. One team puts the higher roll on Height, its mirror puts it on Vertical; the win rate is what being tall is worth in that position.</p>
+<div class="scroll"><table id="heightTrial"></table></div>
+<p class="note" id="heightTrialNote"></p>
+
+<h3>5. Do game plans give real choices?</h3>
+<p id="rpsIntro"></p>
+<div class="grid" id="rpsGrids" style="grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))"></div>
+<p class="note" id="rpsNote"></p>
+<h4>Computer-run schools vary their plans</h4>
+<p id="variationIntro"></p>
+<div class="scroll"><table id="variation"></table></div>
+<p class="note" id="variationNote"></p>
+
+<h3>6. What is each ability worth?</h3>
+<p id="e4Intro"></p>
+<div class="scroll"><table id="e4"></table></div>
+<p id="e4Note"></p>
+
+<h3>7. Does the auto-builder build well?</h3>
+<div class="scroll"><table id="quality"></table></div>
+<p id="qualityNote"></p>
+
+<h3>8. Does the league spread out sensibly?</h3>
+<div class="scroll"><table id="league"></table></div>
+<p class="note" id="leagueNote"></p>
+
+<h3>9. Engine health</h3>
+<div class="grid g4" id="health"></div>
+
+<h3>Known weaknesses</h3>
+<ul>
+<li id="weakTune"></li>
+<li>Computer-run schools vary their plans only at the start of a set and only react to the set they just lost; they do not scout before a match or change plans at a timeout.</li>
+<li>Shield has no bonus of its own against target serving; it only removes the weak passer. On squads whose passers are all similar it is not an answer to anything.</li>
+<li>The setter's choice ignores the block match-up, and shot choice is a weighted pick, so the on-court decisions are thinner than the dice underneath them.</li>
+<li>Setter handling errors are still called on the kept die alone.</li>
+<li>A block is occasionally described as both late and well set.</li>
+<li>Substitution quality (pinch server, fatigue swaps) is legal but not checked for good sense; best-of-5 statistics were not checked.</li>
+<li>The auto-builder scores players one at a time, so it cannot see team synergy, and its preference for tall middles is an estimate rather than fitted to match results.</li>
+<li>Match history rows for substitutions, covers, setter dumps and handling errors are rare and have had less checking than the common rows.</li>
+</ul>
+</section>
+
+<section id="backlog">
+<h2><small>Plan</small>Backlog</h2>
+<p>Ordered so that each phase ends in something you can play. Sizes are relative (S, M, L), not estimates of days.</p>
+<div id="phases"></div>
+</section>
+
+<section id="arch">
+<h2><small>How it fits the existing app</small>Architecture</h2>
+<div class="grid g2">
+<div class="card"><h4>One engine, two places it runs</h4><p class="muted" id="archEngine"></p></div>
+<div class="card"><h4>Central league runner</h4><p class="muted">A scheduled job (Supabase pg_cron) calls the Edge Function at each kick-off. It snapshots both schools' saved line-up and game plans, draws the match seed, simulates, and writes the result with the service role. The service key lives only in the function's environment, so the existing rule that no service key ships to the client still holds.</p></div>
+<div class="card"><h4>Storage</h4><p class="muted">New tables beside <code>characters</code>: schools (user-owned or computer-run), students (each one a normal Character JSON plus position and number), line-ups, seasons, fixtures, and matches (seed, engine version, line-up snapshots, score, box score). Full touch logs can be regenerated from the seed on demand; league matches also keep a compressed copy as the public record.</p></div>
+<div class="card"><h4>Access rules</h4><p class="muted">Owners edit only their own school, students and line-ups. Match rows are public to read. League match rows are written only by the runner. Practice match rows are inserted by the owner and marked unverified until the server re-run agrees.</p></div>
+<div class="card"><h4>Reuse from the current app</h4><p class="muted">Seeded rolls, the abilities data, the prereq and AP engines, the wizard (for hand-building or tweaking a student in seeded mode), the coach line-up grid, Discord sign-in and profiles. The mode lives under its own route and folder and is invisible without sign-in, like the cloud features today.</p></div>
+<div class="card"><h4>Risks</h4><p class="muted">Engine changes alter old replays, so every match stores its engine version and old versions stay runnable. Free-tier limits on scheduled functions cap league size per run. Balance will move as real players find dominant builds, so ability effects and band thresholds stay in data files with a regression suite of the realism targets.</p></div>
+</div>
+</section>
+
+<section id="decisions" style="border-bottom:0">
+<h2><small>Over to you</small>Decisions</h2>
+<h3>Made</h3>
+<div id="decMade"></div>
+<h3>Still open</h3>
+<div id="dec"></div>
+</section>
+</main>
+
+<script>
+const D = "__DATA__";
+/*__HISTORY_JS__*/
+const $ = (s, r = document) => r.querySelector(s);
+const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V'];
+const POS = { S: 'Setter', WS: 'Wing spiker', OP: 'Opposite', MB: 'Middle blocker', Li: 'Libero' };
+const SINGLE = new Set(['guess-blocking', 'swing-block', 'form-reading', 'overhand-pass', 'left-handed', 'standing-block']);
+const abilName = (id, t) => id.split('-').map(w => w[0].toUpperCase() + w.slice(1)).join(' ').replace(' Ws', ' (WS)').replace(' Mb', ' (MB)') + (SINGLE.has(id) ? '' : ' ' + (ROMAN[t] || t));
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const pc = v => (v == null ? '-' : v + '%');
+const sg = v => (v > 0 ? '+' : '') + v;
+const table = (id, head, rows) => { $(id).innerHTML = '<tr>' + head.map(h => `<th${h.startsWith('#') ? ' class="n"' : ''}>${h.replace(/^#/, '')}</th>`).join('') + '</tr>' + rows.map(r => '<tr' + (r.cls ? ` class="${r.cls}"` : '') + '>' + (r.cells || r).map((c, i) => `<td${head[i] && head[i].startsWith('#') ? ' class="n"' : ''}>${c}</td>`).join('') + '</tr>').join(''); };
+const M = D.match, H = D.history, R = D.rules, players = {};
+M.teams.forEach((t, ti) => t.players.forEach(p => players[p.id] = { ...p, team: ti }));
+const state = { school: 'Karasawa High', coach: 'Coach', step: 0, stu: 0, pos: null, set: 0, box: 0, allOpen: false };
+const teamName = ti => ti === 0 ? state.school : M.teams[ti].name;
+const schoolName = n => n === 'Your School' ? state.school : n;
+const PLAN = {
+  offencePlan: { label: 'Offence plan', quick: 'Quick: run the middle', wide: 'Wide: feed the pins', combo: 'Combo: crossing plays' },
+  blockPlan: { label: 'Block plan', commit: 'Commit: jump with the middle', spread: 'Spread: wait on the pins', bunch: 'Bunch: stay tight inside' },
+  servePlan: { label: 'Serve plan', power: 'Power: hit it deep and hard', short: 'Short: drop it in front', target: 'Target: pick on one passer' },
+  receivePlan: { label: 'Receive formation', deep: 'Deep: sit back', forward: 'Forward: step up', shield: 'Shield: two passers, hide the weakest' },
+};
+const planWord = (k, v) => PLAN[k][v].split(':')[0];
+
+// ---------- hero ----------
+(() => {
+  const t = M.box.match;
+  const items = [[M.sets.map(s => s.score.join('-')).join(', '), 'the example match: a best-of-3 your school wins'], [t.rallies, 'rallies in it, each resolved contact by contact'], [t.contacts, 'touches logged with their dice'], [`${D.cal.hit} / ${D.cal.total}`, `realism targets hit over ${D.cal.n.toLocaleString()} test matches on the current rules`]];
+  $('#heroStats').append(...items.map(([a, b]) => el('div', 'card', `<div class="stat">${a}</div><div>${b}</div>`)));
+})();
+
+// ---------- first-time experience ----------
+const STEPS = ['Find the mode', 'Found your school', 'Meet your intake', 'Build a student', 'Line-up and game plans', 'Your week', 'Match day and the league'];
+function statBars(stats) {
+  return '<div class="bars">' + Object.entries(stats).map(([k, v]) => `<span>${k}</span><i><b style="width:${Math.min(100, v / 4.75 * 100)}%"></b></i><span>${v.toFixed(2)}</span>`).join('') + '</div>';
+}
+function courtHtml(courts) {
+  const cell = (ti, pos, col, row) => { const id = courts[ti][pos - 1], p = players[id]; const at = `style="grid-column:${col};grid-row:${row}"`; if (!p) return `<div class="pl" ${at}></div>`;
+    return `<div class="pl" ${at}><b>#${p.number}</b> <small>${p.position} · pos ${pos}</small><br>${esc(p.name.split(' ')[0])}</div>`; };
+  const rows = [[[0, 5], [0, 4], [1, 2], [1, 1]], [[0, 6], [0, 3], [1, 3], [1, 6]], [[0, 1], [0, 2], [1, 4], [1, 5]]];
+  return '<div class="net"></div>' + rows.map((r, i) => r.map((c, j) => cell(c[0], c[1], j < 2 ? j + 1 : j + 2, i + 1)).join('')).join('');
+}
+const planLine = p => ['offencePlan', 'blockPlan', 'servePlan', 'receivePlan'].map(k => planWord(k, p[k])).join(', ');
+const SCREENS = [
+  () => `<p>A signed-in player opens the profile menu and finds one new entry. Signed-out visitors never see it, exactly like the cloud features today.</p>
+    <div class="menu"><div class="muted">Signed in with Discord</div><div>Save to cloud</div><div>My characters</div><div>Public characters</div><div>Bulk upload</div><div class="hl">Volleyball Manager (Experimental)</div><div>Sign out</div></div>
+    <p class="note">The mode is its own route with its own screens and storage. The character builder and coach view are untouched.</p>`,
+  () => `<p>The first visit asks for two names and nothing else.</p>
+    <div class="grid g2"><label>School name<br><input id="inSchool" value="${esc(state.school)}" style="width:100%"></label><label>Your name, coach<br><input id="inCoach" value="${esc(state.coach)}" style="width:100%"></label></div>
+    <p class="note">Type here and the rest of this page uses your school's name. One school per account is assumed (a decision for you).</p>`,
+  () => `<p><b>${esc(state.school)}</b> has fifteen new club members. Each is a seed: their dice are already rolled (two physical rolls, ten skill chips, school year, experience), but nothing is assigned yet. The ratings show how good each student could be at their best position, on a scale where 50 is an average build.</p>
+    <div class="row"><button class="on">Auto-build all, then tweak</button><button>Build each one myself</button></div>
+    <div class="grid g3" style="margin-top:12px">${D.pool.map((s, i) => `<div class="card stu" data-stu="${i}"><div class="nm">${esc(s.name)}</div><div class="muted" style="font-size:12.5px">Year ${s.rolls.year} · ${s.rolls.apTotal} AP · physical rolls ${s.rolls.physical.join(' and ')}${s.rolls.leftHanded ? ' · left-handed' : ''}</div>
+      <div style="margin:5px 0;font-size:12.5px">Chips ${[...s.rolls.chips].sort((a, b) => b - a).slice(0, 4).map(c => c.toFixed(2)).join(', ')} ...</div>
+      <span class="pill o">Suggested ${s.suggested} ${Math.round(s.rating[s.suggested])}</span><span class="pill">Best at ${s.bestAt} ${Math.round(s.rating[s.bestAt])}</span></div>`).join('')}</div>
+    <p class="note">Click a student to build them. Suggested positions come from solving the whole squad at once (2 setters, 5 wing spikers, 2 opposites, 4 middles, 2 liberos), so a student is sometimes suggested somewhere other than their single best position.</p>`,
+  () => { const s = D.pool[state.stu]; const pos = state.pos && s.builds[state.pos] ? state.pos : s.suggested; const b = s.builds[pos];
+    return `<div class="row"><label>Student <select id="selStu">${D.pool.map((x, i) => `<option value="${i}" ${i === state.stu ? 'selected' : ''}>${esc(x.name)}</option>`).join('')}</select></label>
+      <span class="muted">Pick a position and the computer builds the best legal character it can from this seed:</span></div>
+      <div class="row" style="margin:10px 0">${Object.keys(POS).map(p => `<button data-pos="${p}" class="${p === pos ? 'on' : ''}">${POS[p]} ${Math.round(s.rating[p])}</button>`).join('')}</div>
+      <div class="grid g2"><div class="card"><h4>${esc(s.name)}, ${POS[pos]}</h4>
+        <div class="muted" style="font-size:12.5px;margin-bottom:8px">Year ${s.rolls.year}${b.heightCm ? ' · ' + b.heightCm + ' cm' : ''} · spike reach ${Math.round(b.spikeReachCm)} cm · block reach ${Math.round(b.blockReachCm)} cm</div>${statBars(b.stats)}</div>
+      <div class="card"><h4>Abilities${b.ap ? ` (${b.ap[0]} of ${b.ap[1]} AP)` : ''}</h4><div>${Object.entries(b.abilities).map(([id, t]) => `<span class="pill o">${abilName(id, t)}</span>`).join('') || '<span class="muted">None</span>'}</div>
+        ${b.rationale ? `<h4 style="margin-top:12px">Why this build</h4><ul style="margin:4px 0;padding-left:18px;font-size:13px">${b.rationale.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : '<p class="note">The reasoning is shown for the suggested position in this sample.</p>'}</div></div>
+      <div class="row" style="margin-top:12px"><button>Tweak in the builder</button><button class="pri">Confirm ${esc(s.name.split(' ')[1] || s.name)}</button></div>
+      <p class="note">"Tweak" opens the existing wizard in seeded mode with this build loaded, so you can move chips and swap abilities under the normal rules before confirming. Middles are built tall on purpose: on a quick set nobody gets a full jump, so standing height does the work.</p>`; },
+  () => { const t = M.teams[0]; const court = [t.lineup.rotation, M.teams[1].lineup.rotation]; const mine = D.schools.find(s => s.isUser).plans, rival = D.schools.find(s => s.name === M.teams[1].name);
+    const sel = k => `<label>${PLAN[k].label}<br><select style="width:100%">${Object.keys(PLAN[k]).filter(v => v !== 'label').map(v => `<option ${mine[k] === v ? 'selected' : ''}>${PLAN[k][v]}</option>`).join('')}</select></label>`;
+    return `<p>Pick six starters in rotation order, a libero and a bench. The setter sits opposite the opposite hitter, and the libero replaces whichever middle blocker is in the back row.</p>
+      <div class="grid g2"><div><div class="court">${courtHtml(court)}</div><p class="note">Left: ${esc(state.school)}. Right: the next opponent's last known line-up, which is public.</p></div>
+      <div><div class="card"><h4>Libero and bench</h4><div>${[t.lineup.libero, ...t.lineup.bench].map((id, i) => `<span class="pill ${i ? '' : 'o'}">#${players[id].number} ${esc(players[id].name)} ${players[id].position}</span>`).join('')}</div></div>
+      <div class="card" style="margin-top:12px"><h4>Game plans</h4><div class="grid g2">${['offencePlan', 'blockPlan', 'servePlan', 'receivePlan'].map(sel).join('')}</div>
+        <p class="note">Each plan beats one opposing plan and loses to another (see <a href="#rules">How a rally works</a>). ${rival ? `${esc(rival.name)} are known for: ${planLine(rival.plans)}.` : ''} The line-up and plans saved at kick-off are what the central run uses.</p></div></div></div>`; },
+  () => { const opp = D.schools.filter(s => !s.isUser); const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']; const first = opp.find(s => s.name === M.teams[1].name) || opp[0]; const rest = opp.filter(s => s !== first); const fx = { Tue: first, Thu: rest[0], Sat: rest[1] };
+    return `<p>League matches are fixed: Tuesday, Thursday and Saturday, run centrally for everyone at the same time and posted to the public log. Practice matches are unlimited, run in your browser in a few milliseconds, and are logged on both schools' profiles.</p>
+      <div class="week">${days.map(d => `<div class="day ${fx[d] ? 'm' : ''}"><b>${d}</b>${fx[d] ? `<span class="pill o">League</span><div style="margin-top:4px"><b style="display:inline;color:var(--text);text-transform:none;letter-spacing:0;font-size:13px">vs ${esc(fx[d].name)}</b><br><span class="muted">${fx[d].archetype.replace('-', ' ')}, ${fx[d].strength}</span><br><span class="muted">Plays: ${planLine(fx[d].plans)}</span><br><span class="muted">Line-up locks at kick-off</span></div>` : '<span class="muted">No fixture</span>'}<div style="margin-top:8px"><button style="font-size:12px;padding:3px 8px">Practice match</button></div></div>`).join('')}</div>
+      <p class="note">Rival schools are computer-generated from seeds with the same builder, in five styles (iron wall, serve and receive, power offence, speed combination, balanced) and five strengths. Each style has a house game plan, which is what makes scouting the week's opponents worth doing. Stronger schools get a better recruiting pool, never illegal stats.</p>`; },
+  () => `<p>When the Tuesday match has run, you get the result and can replay every touch. Here is the one the prototype produced:</p>
+      <div class="card"><div class="row" style="justify-content:space-between"><div><b>${esc(state.school)}</b> ${M.result.setsWon[0]} : ${M.result.setsWon[1]} <b>${esc(M.teams[1].name)}</b><div class="muted">${M.sets.map(s => s.score.join('-')).join(', ')}</div></div><a href="#match"><button class="pri">Watch the match</button></a></div></div>
+      <h4 style="margin:16px 0 6px">League table</h4><div class="scroll"><table><tr><th>School</th><th>Style</th><th>Strength</th><th class="n">Win rate</th><th class="n">Points won</th></tr>
+      ${D.league.rows.map(r => `<tr><td>${r.name === 'Your School' ? '<b style="color:var(--primary)">' + esc(state.school) + '</b>' : esc(r.name)}</td><td>${r.archetype.replace('-', ' ')}</td><td>${r.strength}</td><td class="n">${r.winPct}%</td><td class="n">${r.pointShare}%</td></tr>`).join('')}</table></div>
+      <p class="note">Standings here are long-run win rates from ${D.league.n * 9} simulated matches per school, to show the spread the generator produces. A real season would show wins, losses and set difference.</p>`,
+];
+function renderStep() {
+  $('#steps').innerHTML = STEPS.map((s, i) => `<button data-step="${i}" class="${i === state.step ? 'on' : ''}">${i + 1}. ${s}</button>`).join('');
+  $('#scrTitle').textContent = `${state.school} · Volleyball Manager`;
+  $('#scrCrumb').textContent = `Step ${state.step + 1} of ${STEPS.length}: ${STEPS[state.step]}`;
+  $('#scr').innerHTML = SCREENS[state.step]();
+  $('#prev').disabled = state.step === 0; $('#next').disabled = state.step === STEPS.length - 1;
+}
+$('#steps').onclick = e => { const b = e.target.closest('[data-step]'); if (b) { state.step = +b.dataset.step; renderStep(); } };
+$('#prev').onclick = () => { state.step--; renderStep(); };
+$('#next').onclick = () => { state.step++; renderStep(); };
+$('#scr').addEventListener('input', e => {
+  if (e.target.id === 'inSchool') { state.school = e.target.value || 'Your School'; $('#scrTitle').textContent = `${state.school} · Volleyball Manager`; renderMatchChrome(); }
+  if (e.target.id === 'inCoach') state.coach = e.target.value;
+});
+$('#scr').addEventListener('change', e => { if (e.target.id === 'selStu') { state.stu = +e.target.value; state.pos = null; renderStep(); } });
+$('#scr').addEventListener('click', e => {
+  const s = e.target.closest('[data-stu]'); if (s) { state.stu = +s.dataset.stu; state.pos = null; state.step = 3; renderStep(); return; }
+  const p = e.target.closest('[data-pos]'); if (p) { state.pos = p.dataset.pos; renderStep(); }
+});
+
+// ---------- match ----------
+function renderMatchChrome() {
+  const rv = M.meta.rival;
+  $('#matchIntro').innerHTML = `<b>${esc(state.school)}</b> (your auto-built squad, shown as <b>${H.teams[0].code}</b>) against <b>${esc(M.teams[1].name)}</b> (<b>${H.teams[1].code}</b>), a computer-generated ${rv.archetype.replace('-', ' ')} school rated ${rv.strength}, best of 3 with every set to 25. Seed <code>${esc(M.meta.seed)}</code>: the same seed and line-ups always replay this exact match.`;
+  $('#setTabs').innerHTML = M.sets.map((s, i) => `<button data-set="${i}" class="${i === state.set ? 'on' : ''}">Set ${s.n}: ${s.score.join('-')}</button>`).join('');
+  $('#boxTabs').innerHTML = [0, 1].map(i => `<button data-box="${i}" class="${i === state.box ? 'on' : ''}">${esc(teamName(i))}</button>`).join('');
+  $('#matchNote').textContent = `This match was picked from ${M.meta.pickedFrom} seeds for being a close three-setter that your school wins (your school wins ${M.meta.userWinPct}% of them), so its team numbers differ from the long-run averages in the next section.`;
+  renderFlow(); renderBox();
+}
+function renderFlow(mark) {
+  const flow = M.sets[state.set].flow, W = 600, Hh = 90, n = flow.length; let max = 3;
+  for (const v of flow) max = Math.max(max, Math.abs(v));
+  const x = i => (i + .5) / n * W, y = v => Hh / 2 - v / max * (Hh / 2 - 8);
+  $('#flow').setAttribute('viewBox', `0 0 ${W} ${Hh}`);
+  $('#flow').innerHTML = `<line x1="0" x2="${W}" y1="${Hh / 2}" y2="${Hh / 2}" stroke="#555" stroke-dasharray="3 3"/><polyline fill="none" stroke="#E8741E" stroke-width="2" points="${flow.map((v, i) => x(i) + ',' + y(v)).join(' ')}"/>${mark != null ? `<line x1="${x(mark)}" x2="${x(mark)}" y1="0" y2="${Hh}" stroke="#fff" stroke-width="1.5"/>` : ''}`;
+}
+function renderHistory() {
+  MatchHistory.renderSet($('#history'), H, state.set, { allOpen: state.allOpen });
+  $('#expandAll').textContent = state.allOpen ? 'Collapse all' : 'Expand all';
+}
+function openRally(n) { renderFlow(n - 1); MatchHistory.open($('#history'), n); }
+$('#flow').onclick = e => { const b = e.currentTarget.getBoundingClientRect(); const n = M.sets[state.set].flow.length; openRally(Math.max(0, Math.min(n - 1, Math.floor((e.clientX - b.left) / b.width * n))) + 1); };
+$('#setTabs').onclick = e => { const b = e.target.closest('[data-set]'); if (b) { state.set = +b.dataset.set; renderMatchChrome(); renderHistory(); } };
+$('#expandAll').onclick = () => { state.allOpen = !state.allOpen; renderHistory(); };
+$('#boxTabs').onclick = e => { const b = e.target.closest('[data-box]'); if (b) { state.box = +b.dataset.box; renderMatchChrome(); } };
+function renderBox() {
+  const t = M.box.teams[state.box], pct = (a, b) => b ? Math.round(100 * a / b) + '%' : '-';
+  const rows = t.players.filter(p => p.serves + p.att + p.digs + p.sets + Object.values(p.rec).reduce((a, b) => a + b, 0) > 0).sort((a, b) => b.points - a.points);
+  $('#box').innerHTML = '<tr><th>Player</th><th>Pos</th><th class="n">Points</th><th class="n">Kills / errors / attempts</th><th class="n">Hitting</th><th class="n">Aces / serve errors / serves</th><th class="n">Receptions (# + ! - / =)</th><th class="n">Assists</th><th class="n">Stuffs</th><th class="n">Digs</th></tr>' +
+    rows.map(p => `<tr><td>#${p.number} ${esc(p.name)}</td><td>${p.position}</td><td class="n">${p.points}</td><td class="n">${p.kills} / ${p.attErrors + p.blocked} / ${p.att}</td><td class="n">${p.att ? p.hittingEff.toFixed(3).replace(/^0/, '') : '-'}</td><td class="n">${p.aces} / ${p.serveErrors} / ${p.serves}</td><td class="n">${['#', '+', '!', '-', '/', '='].map(k => p.rec[k]).join(' ')}</td><td class="n">${p.assists}</td><td class="n">${p.stuffs}</td><td class="n">${p.digs}</td></tr>`).join('');
+  const T = t.totals, d = t.derived;
+  const items = [[d.sideoutPct.toFixed(0) + '%', 'side-out'], [d.killPct.toFixed(0) + '%', 'kill rate, hitting ' + d.hittingEff.toFixed(3).replace(/^0/, '')], [T.aces + ' / ' + T.serveErrors, 'aces / serve errors'], [T.stuffs, 'stuff blocks'], [T.digs, 'digs'], [d.avgLiveOptions.toFixed(2), 'average live threats per set'], [[0, 1, 2, 3].map(k => pct(T.killByBlockers[k].kills, T.killByBlockers[k].att)).join(' / '), 'kill rate against 0 / 1 / 2 / 3 blockers'], [T.pointsOnServe + ' of ' + T.points, 'points scored on own serve']];
+  $('#boxTeam').innerHTML = items.map(([a, b]) => `<div class="card"><div class="stat" style="font-size:20px">${a}</div><div>${b}</div></div>`).join('');
+}
+$('#showcase').onclick = () => {
+  if (!D.showcase) return;
+  state.set = D.showcase.set; renderMatchChrome(); renderHistory();
+  $('#match').scrollIntoView();
+  openRally(D.showcase.rally);
+};
+
+// ---------- rules ----------
+(() => {
+  const s = D.cal.serve, so = D.cal.sideoutByPass;
+  table('#passTable', ['Tier', 'Meaning', 'What the setter can run', '#Share of serves', '#Side-out won'], [
+    ['<b>#</b> perfect', 'On target, setter does not move', 'Everything: quicks, fast pins, pipe and bic, dump, combination plays', pc(s.perfectPct), pc(so['#'])],
+    ['<b>+</b> good', 'Setter moves a couple of steps', 'Everything, but quick sets are harder and the combination bonus is halved', pc(s.goodPct), pc(so['+'])],
+    ['<b>!</b> medium', 'Off the net', 'Pins (high or fast), pipe, D ball. No quick, bic or dump', pc(s.mediumPct), pc(so['!'])],
+    ['<b>-</b> poor', 'Far off the net or low', 'One high ball to a pin; the worse half is set by an emergency setter', pc(s.poorPct), pc(so['-'])],
+    ['<b>/</b> overpass', 'Ball goes straight back', 'Free ball or an immediate attack for the serving side', pc(s.overpassPct), pc(so['/'])],
+    ['<b>=</b> error', 'Ace or shank', 'Point to the server', pc(s.acePct), '0%'],
+  ]);
+  $('#passNote').textContent = `Shares and side-out rates are measured from ${D.cal.n.toLocaleString()} prototype matches between evenly matched teams; the remaining ${s.errorPct}% of serves are service faults. Real volleyball data shows the same shape: perfect and good passes barely differ, and the cliff is between medium and poor.`;
+
+  const dc = R.deception;
+  table('#disguise', ['Disguise modifier (d20 points)', '#Value'], [
+    ['1 / 2 / 3 / 4 / 5+ live threats', dc.options.join(' / ')], [`Route variety (each extra route, capped)`, `${dc.varietyPerRoute}, max ${dc.varietyCap}`], ['Setting Form (per tier)', dc.settingForm],
+    ['Combination play (Playcalling I / II / III)', dc.combos], ['Tempo: minus / 1st / 2nd / high ball', dc.tempo.map(v => v === '+0' ? '0' : v).join(' / ')], ['Poor set / perfect set', `${dc.poorSet} / ${dc.perfectSet}`],
+  ]);
+  const a = D.playbook.on.A, b = D.playbook.on.B, off = D.playbook.off;
+  const bf = x => [0, 1, 2, 3].map(k => Math.round(x.blockersFacedSharePct[k])).join(' / ') + '%';
+  table('#playbook', ['Same stats, different playbook', '#Two-pin offence', '#Full combination'], [
+    ['Average live threats', b.avgThreats.toFixed(2), a.avgThreats.toFixed(2)], ['Blockers faced 0 / 1 / 2 / 3', bf(b), bf(a)], ['Kill rate', pc(b.killPct), pc(a.killPct)], ['Side-out', pc(b.sideoutPct), pc(a.sideoutPct)],
+    ['Head to head (best of 3)', pc(+(100 - D.playbook.on.matchWinPctA).toFixed(1)), pc(D.playbook.on.matchWinPctA)],
+  ]);
+  const gap = a.killPct - b.killPct, gapOff = off.A.killPct - off.B.killPct;
+  $('#playbookNote').textContent = `3,000 matches per cell. Of the ${gap.toFixed(1)}-point kill-rate gap, about ${Math.max(0, gap - gapOff).toFixed(1)} points come from the disguise bonus itself and about ${gapOff.toFixed(1)} from simply owning faster routes (measured by switching the disguise check off).`;
+
+  $('#serveIntro').innerHTML = `A serve is a fault when <b>d20 + Serve</b> lands at or under that serve type's fault line. A harder serve has a higher line, and every point of Serve moves the server one face further from it. Hitting errors work the same way on <b>d20 + Spike</b>: the line is ${R.attackLines.perfect} off a perfect set, ${R.attackLines.ok} off a good set and ${R.attackLines.poor} off a poor one; an untrained angle shot raises the line by ${R.attackLines.angleShift} and a tip lowers it by ${-R.attackLines.tipShift}.`;
+  const prof = (type, tier) => D.serveProfile.find(r => r.type === type && r.tier === tier) || {};
+  table('#serveTable', ['Serve', '#Fault when d20 + Serve is at most', '#Ace', '#Fault', '#Server\'s side wins the rally'], R.serveLines.map(([name, line, type, tier]) => { const p = prof(type, tier); return [name, line, pc(p.acePct), pc(p.errorPct), pc(p.breakPointPct)]; }));
+  $('#serveNote').textContent = 'Ace, fault and rally rates are for a typical server using that serve at the top tier of the row. A tier I serve is roughly break-even with a plain float (more aces, more faults); the higher tiers are what make it pay.';
+
+  const h = R.height, share = o => [0, 1, 2, 3].map(t => Math.round(o[t] * 100) + '%').join(' / ');
+  table('#heightTable', ['Rule', '#Minus / 1st / 2nd / high ball'], [
+    ['Share of their jump a blocker gets', share(h.blockJump)], ['Share of their jump the hitter gets', share(h.attackJump)],
+    [`A blocker who had to travel to the ball keeps`, Math.round(h.helpJump * 100) + '% of that'],
+    ['Reach difference between hitter and block', `${sg(h.reachPer10cm)} per 10 cm, doubled on quicks`],
+    [`Lead blocker's standing height over ${h.wallRefCm} cm, against quicks`, `${sg(h.wallPer10cm)} per 10 cm on the block, up to ${sg(h.wallMax)}`],
+    [`Middle's standing height over ${h.wallRefCm} cm`, `${sg(h.readPer10cm)} per 10 cm on the block read (half on 2nd tempo)`],
+  ]);
+  const mb = D.height.now.MB, mb0 = D.height.before.MB;
+  $('#heightNote').textContent = `Reach is standing reach plus the share of the jump the tempo allows, so on a quick a tall player with a modest jump out-reaches a short leaper. With these rules in the auto-builder, starting middles average ${mb.heightCm} cm (${mb.min} to ${mb.max}); before, they averaged ${mb0.heightCm} cm, the same as everyone else.`;
+
+  const P = R.plans;
+  const tri = (title, kMine, kTheirs, beats, how) => `<div class="card"><h4>${title}</h4><table>${beats.map(([x, y, z]) => `<tr><td><b>${cap(x)}</b></td><td>beats <b>${cap(y)}</b></td><td>loses to <b>${cap(z)}</b></td></tr>`).join('')}</table><p class="muted" style="font-size:13px">${how}</p></div>`;
+  $('#plans').innerHTML =
+    tri('Offence plan against block plan', 'offencePlan', 'blockPlan', [['quick', 'spread', 'commit'], ['wide', 'bunch', 'spread'], ['combo', 'commit', 'bunch']],
+      `<b>Pitch.</b> Quick runs the middle, Wide feeds the pins, Combo runs crossing plays. Commit jumps with the middle, Spread waits on the pins, Bunch stays tight to follow the crossing play.<br><b>Maths.</b> The offence plan makes the setter favour that kind of attack. When that kind of attack is run, the block read gets a bonus if the block plan is its counter and the same penalty if it is the plan it beats: ${P.block.quick} points on quicks, ${P.block.wide} on pin sets, ${P.block.combo} on combination plays. Against the third plan, nothing.`) +
+    tri('Serve plan against receive formation', 'servePlan', 'receivePlan', [['power', 'shield', 'deep'], ['short', 'deep', 'forward'], ['target', 'forward', 'shield']],
+      `<b>Pitch.</b> Power serves deep and hard, Short drops it in front of the passers, Target picks on the weakest passer. Deep sits back, Forward steps up, Shield takes the weakest passer out of the pattern.<br><b>Maths.</b> The receive check gets +${P.receive} when the formation is the right answer and -${P.receive} when it is the wrong one. Shield is a two-passer receive: the weakest passer cannot be served at, and the other two pass at -${P.shieldPenalty} for covering more floor.`);
+  $('#plansNote').textContent = 'A school with no plan set plays Wide, Commit, Target and Deep. The sizes differ on purpose: quicks are a small share of attacks, so the swing on them has to be larger for Commit to be a real choice.';
+
+  table('#abil', ['Ability (top tier)', 'Effect in a match'], R.abilities);
+})();
+
+// ---------- evidence ----------
+(() => {
+  const C = D.cal, miss = C.scorecard.filter(s => !s.ok);
+  $('#calIntro').textContent = `The engine was tuned against targets drawn from published match statistics (international men's, US college men's, an under-19 world championship and a Spanish second-tier study) scaled to good high school boys. On the current rules ${C.hit} of ${C.total} targets are hit over ${C.n.toLocaleString()} matches between evenly matched teams. Every band and modifier is stored in d20 points and was re-tuned after the height, game-plan and error-rule changes (before that pass the count had slipped to 38).`;
+  $('#weakTune').textContent = miss.length ? `${miss.length} realism target${miss.length > 1 ? 's are' : ' is'} still missed after the tuning pass (${miss.map(s => s.name).join('; ')}). Section 1 has the numbers.` : 'Ability values were converted to d20 points and rounded to tidy steps, which moved some of them by up to a fifth; they are due a pricing pass in any case.';
+  const row = s => ({ cells: [s.name, s.value, `${s.lo} to ${s.hi}`, s.ok ? 'hit' : (s.value < s.lo ? 'low' : 'high')], cls: s.ok ? '' : 'miss' });
+  table('#calMiss', ['Missed target', '#Prototype', '#Target', 'Result'], miss.map(row));
+  $('#calMiss').parentElement.hidden = !miss.length;
+  table('#calib', ['Measure (evenly matched teams)', '#Prototype', '#Target', 'Result'], C.scorecard.map(row));
+
+  table('#diceTable', ['Dice', '#A stat point, as a share of the die\'s spread', '#Team with +0.25 on every stat wins', '#+0.5', '#Realism targets hit', '#Best / worst school in the league'],
+    D.dice.rows.map(r => ({ cells: [r.label.replace('x1', '+ stat').replace('x0.5 (tuned)', '+ half stat (first tuning)'), r.statPointInSd.toFixed(2), pc(r.win25), pc(r.win50), `${r.targetsHit} / ${r.targets}`, `${r.top}% / ${r.bottom}%`], cls: r.sides === R.sides && r.label.includes('x1') ? 'pick' : '' })));
+  const sn = C.sens;
+  $('#diceNote').textContent = `${D.dice.n.toLocaleString()} matches per cell, measured when the die was chosen. 2d20 with the full stat plays almost exactly like the first tuning (2d12 with half the stat) while keeping the simple rule "die plus stat"; smaller dice let the better squad win nearly every time and pushed base rates off target. On the current rules a team with +0.25 on every stat wins ${sn['+0.25'].matchWinPct}%, +0.5 wins ${sn['+0.5'].matchWinPct}% and +1 wins ${sn['+1'].matchWinPct}%.`;
+
+  const E = D.errors.modes, names = { die: 'Kept die only (first version)', skill: 'd20 + stat (adopted)', score: 'd20 + stat + every modifier' };
+  table('#errTable', ['Rule', '#Serve fault %: Serve +1 / even / -1', '#Hitting error %: Spike +1 / even / -1', '#Win rate: Serve +1', '#Win rate: Spike +1', '#Fault % float / jump float / jump', '#Realism'],
+    ['die', 'skill', 'score'].map(k => { const e = E[k], s = e.sens; return { cells: [names[k], `${s['Serve +1'].serveErrA} / ${e.serveErrorPct} / ${s['Serve -1'].serveErrA}`, `${s['Spike +1'].attErrA} / ${e.attackErrorPct} / ${s['Spike -1'].attErrA}`, pc(s['Serve +1'].winPctA), pc(s['Spike +1'].winPctA), ['float', 'jump-float', 'jump'].map(t => e.serveByType[t].errorPct).join(' / '), e.realism], cls: k === 'skill' ? 'pick' : '' }; }));
+  $('#errNote').textContent = `${D.errors.n.toLocaleString()} matches per cell, measured when the rule was chosen; one team gets the stat change and plays its mirror. With d20 + stat a point of Serve or Spike is worth about three points of error rate, and overall rates stay put. Counting every modifier was rejected because the jump serve's own power bonus then cancels most of its fault risk, which flattens the serve types.`;
+
+  table('#heightTrial', ['Height rule', '#Tall middles win', '#Tall wings', '#Tall opposite', '#Tall setter', '#Realism targets hit'],
+    D.height.rows.map(r => ({ cells: [({ '0': 'Off (reach only)', Q: 'Quick package (adopted)', T: 'Closing-block bonus 0.75 only', U: 'Closing-block bonus 1.25 only', V: 'Quick package + closing bonus 0.75', W: 'Quick package + closing bonus 1.25', X: 'Quick package + closing bonus 1.25 on fast sets only' })[r.label[0]] || r.label, pc(r.tallMB), pc(r.tallWS), pc(r.tallOP), pc(r.tallS), `${r.targetsHit} / 45`], cls: r.label.startsWith('Q ') ? 'pick' : '' })));
+  $('#heightTrialNote').textContent = `${D.height.n.toLocaleString()} matches per cell, measured when the rule was chosen. With reach alone, a tall middle loses to a leaper. The adopted quick package makes it about even, which is enough for the builder to choose height because height costs nothing else a middle needs. The closing-block bonus makes tall middles clearly better but costs realism, so it was left off. Wings and opposites still want Vertical, which is the intended split.`;
+
+  const grid = (title, res, schools) => {
+    const mine = Object.keys(res), theirs = Object.keys(res[mine[0]]);
+    const cell = (m, t, v) => { const vals = theirs.map(x => res[m][x]); const c = v === Math.max(...vals) ? 'good' : v === Math.min(...vals) ? 'bad' : ''; return `<td class="n ${c}">${v}%</td>`; };
+    return `<div class="card"><h4>${title}</h4><table><tr><th></th>${theirs.map(t => `<th class="n">vs ${cap(t)}</th>`).join('')}</tr>${mine.map(m => `<tr><td><b>${cap(m)}</b></td>${theirs.map(t => cell(m, t, res[m][t])).join('')}</tr>`).join('')}</table></div>`;
+  };
+  const mir = D.rps.mirror, ctx = 'typical squads';
+  $('#rpsIntro').textContent = `Each cell is the win rate of the side choosing the row plan against an opponent choosing the column plan. Green is the best column for that row and red the worst; a working triangle has a different green and a different red in every row.`;
+  $('#rpsGrids').innerHTML = grid('Offence plan vs block plan: identical squads', mir.offenceVsBlock[ctx]) + grid('Serve plan vs receive formation: identical squads', mir.serveVsReceive[ctx])
+    + grid('Offence plan vs block plan: your school against the nine others', D.rps.schools.offencePlan) + grid('Serve plan vs receive formation: your school against the nine others', D.rps.schools.servePlan);
+  const spread = res => { const all = Object.values(res).map(r => { const v = Object.values(r); return Math.max(...v) - Math.min(...v); }); return `${Math.min(...all).toFixed(1)} to ${Math.max(...all).toFixed(1)}`; };
+  const liab = mir.serveVsReceive['B has a liability passer'], even = mir.serveVsReceive[ctx];
+  $('#rpsNote').textContent = `${D.rps.n.toLocaleString()} matches per cell for identical squads. Picking the right answer instead of the wrong one is worth ${spread(mir.offenceVsBlock[ctx])} win points on the offence triangle and ${spread(even)} on the serve triangle. Shield depends on the squad: against target serving it holds the server to ${even.target.shield}% when the passers are alike, and ${liab ? liab.target.shield + '% (against ' + liab.target.deep + '% for Deep) when one passer is a liability' : 'more when one passer is a liability'}. The independent dials this replaced had a best setting on every test.`;
+
+  const V = D.variation, pv = V.plans;
+  $('#variationIntro').textContent = `At the start of every set each computer-run school picks each of its four plans on its own: the house plan ${Math.round(pv.houseWeight * 100)}% of the time, each of the other two ${Math.round(pv.altWeight * 100)}%. After losing a set, each plan is instead, ${Math.round(pv.reactChance * 100)}% of the time, the counter to what the opponent ran in that set: the block plan that beats their offence, the formation that beats their serve, the offence that beats their block and the serve that beats their formation. Every change is shown in the match history at the start of the set. The table is your school on one fixed plan set all match, against the nine others on fixed house plans, mixing by set, and mixing plus reacting.`;
+  table('#variation', ['Your plan set', 'Offence, block, serve, receive', '#Screen vs house plans', '#House plans', '#Mix', '#Mix and react'], V.rows.map(r => [cap(r.label), planLine(r.plans), pc(r.screenWin), pc(r.fixed), pc(r.mix), pc(r.react)]));
+  $('#variationNote').textContent = `Best and median picked from all 81 plan sets screened at ${V.screenN} matches per school (${(V.screenN * V.schools).toLocaleString()} per set) against fixed house plans, then measured on fresh seeds at ${V.n} matches per school (${(V.n * V.schools).toLocaleString()} per cell, standard error about ${(50 / Math.sqrt(V.n * V.schools)).toFixed(1)} win points). Fixed house plans stay the default in the realism and ability measurements.`;
+
+  const rows = [...D.e4.rows].sort((a, b) => b.win - a.win), half = Math.ceil(rows.length / 2), POSN = { S: 'Setter', WS: 'Wing', OP: 'Opposite', MB: 'Middle', Li: 'Libero' };
+  const c = v => `<td class="n">${v > 0 ? '+' : ''}${v.toFixed(1)}</td>`;
+  $('#e4Intro').textContent = `Change in best-of-3 win rate when one suitable starter gains the ability at its top tier (4,000 matches per row, margin of error about 1.6 points; two identical teams measured ${sg(D.e4.control)} on the same test).`;
+  let h = '<tr><th>Ability at top tier</th><th>On</th><th class="n">Win-rate change</th><th>Ability at top tier</th><th>On</th><th class="n">Win-rate change</th></tr>';
+  for (let i = 0; i < half; i++) { const a = rows[i], b = rows[i + half]; h += `<tr><td>${abilName(a.id, a.tier)}</td><td>${POSN[a.pos]}</td>${c(a.win)}${b ? `<td>${abilName(b.id, b.tier)}</td><td>${POSN[b.pos]}</td>${c(b.win)}` : '<td></td><td></td><td></td>'}</tr>`; }
+  $('#e4').innerHTML = h;
+  const top = rows.slice(0, 3).map(r => abilName(r.id, r.tier)).join(', '), low = rows.slice(-3).map(r => abilName(r.id, r.tier)).join(', ');
+  $('#e4Note').textContent = `For scale: ${D.e4.yardsticks.map(y => `${y.label.replace(' on ', ' on the ').replace('WS', 'wing spiker').replace('MB', 'middle').replace('Li', 'libero').replace(/ S$/, ' setter').replace(', 1 wing spiker', ' for one wing spiker')} is worth ${sg(y.win)}`).join('; ')}. The values are uneven: ${top} are the strongest, while ${low} do the least. These numbers are the starting point for pricing AP costs.`;
+
+  const Q = D.quality;
+  table('#quality', ['Position', '#Optimiser fit', '#Greedy', '#Naive', '#Random legal', '#Average height', 'Most-bought abilities'], ['S', 'WS', 'OP', 'MB', 'Li'].map(k => { const q = Q.perPosition[k]; return [POS[k], q.optimiser.toFixed(1), q.greedy.toFixed(1), q.naive.toFixed(1), q.random.toFixed(1), Math.round(q.heightCm) + ' cm', q.top]; }));
+  $('#qualityNote').textContent = `${Q.seeds} seeds per position. ${Q.legality.optimiserIllegal} of ${Q.legality.optimiserBuilds.toLocaleString()} builds fail the app's own prereq and AP checks; ${Q.importCheck}. A build takes about ${Q.runtimeMs[0]} to ${Q.runtimeMs[1]} ms. Caveat: "fit" is scored against hand-written position value tables, not yet against match results, so "optimal" means optimal for those tables. Middle blocker scores are lower for every builder because fit now counts height, which most seeds cannot supply.`;
+
+  table('#league', ['School', 'Style', 'Strength', 'House plans', '#Starter rating', '#Win rate', '#Points won', '#vs fixed plans'], D.league.rows.map(r => { const s = D.schools.find(x => x.name === r.name), f = D.league.fixed.find(x => x.name === r.name); return [r.name === 'Your School' ? 'Your school' : esc(r.name), r.archetype.replace('-', ' '), r.strength, s ? planLine(s.plans) : '', r.rating, pc(r.winPct), pc(r.pointShare), f ? sg(+(r.winPct - f.winPct).toFixed(1)) : '-']; }));
+  $('#leagueNote').textContent = `${D.league.n} best-of-3 matches per pairing, ${D.league.n * 9} matches per school. Your school stays on its house plans; every computer-run school varies its plans by set and reacts to a lost set. The last column is the change in win rate from the same league with every school on fixed house plans (where the lower-rated school wins ${D.league.upsetPctFixed}% of matches). Here the lower-rated school wins ${D.league.upsetPct}% of matches.`;
+
+  const e = D.e6, bad = Object.values(e.violations || {}).reduce((s, v) => s + v.count, 0);
+  $('#health').innerHTML = [[e.msPerBo3WithLog.toFixed(1) + ' ms', 'to simulate and log a best-of-3'], [bad, `rule violations across ${e.legalityMatches.toLocaleString()} audited matches (rotation, libero, subs, timeouts, ${(e.checksReconstructed / 1e6).toFixed(2)} million rolls re-added from the log)`], [e.deterministic ? '100%' : 'No', 'deterministic: same seed and line-ups give the identical match'], [e.avgBo3LogKB + ' KB', 'average full log for a best-of-3, before any compaction']]
+    .map(([a, b]) => `<div class="card"><div class="stat">${a}</div><div>${b}</div></div>`).join('');
+  $('#archEngine').textContent = `The match engine is a pure, seeded module with no browser or server dependencies. Practice matches run it in the browser (in a web worker). League matches run the same code in a Supabase Edge Function. Because a match is fully determined by its seed, line-ups, plans and engine version, the server can re-run any uploaded practice match in about ${Math.ceil(e.msPerBo3WithLog)} ms to confirm it was not tampered with.`;
+})();
+
+// ---------- backlog and decisions ----------
+const PHASES = [
+  ['Phase 0', 'Rules sign-off', 'Mostly decisions. Unblocks everything else.', [
+    ['Review the ability effects table and mark each as keep, change or drop', 'M'], ['Re-price or re-scale abilities from the measured win-rate values', 'M'], ['Rule on Bully and the other flavour abilities in manager mode', 'S']]],
+  ['Phase 1', 'Engine into the codebase', 'Playable result: a hidden developer page that runs and replays a match.', [
+    ['Port the prototype engine to typed modules under its own folder, pure and seeded', 'L'], ['Turn the realism targets into an automated regression suite', 'M'], ['Compact the event log (indexed players, no duplicated rolls) and version it', 'M'], ['Run matches in a web worker; match history component (short rows, expandable detail with sliders) and box score', 'L'], ['Fix the known gaps: setter and shot decision quality, setter handling errors on skill', 'L']]],
+  ['Phase 2', 'Found a school', 'Playable result: a signed-in player creates a school and a full squad.', [
+    ['Profile-menu entry and route, gated on sign-in', 'S'], ['School and coach naming; cloud tables for schools and students with owner-only access', 'M'], ['Generate the 15-seed intake; student cards with per-position ratings', 'M'], ['Port the auto-builder; "auto-build all" and per-student position picker with the reasons shown', 'L'], ['Tweak or hand-build a student in the existing wizard in seeded mode, then confirm and lock', 'L'], ['Fit the builder\'s value tables (including how much height a middle should buy) to engine results', 'M']]],
+  ['Phase 3', 'Squad and practice matches', 'Playable result: set a line-up and play unlimited practice matches.', [
+    ['Line-up editor (rotation, libero, bench) with legality checks, reusing the coach line-up grid', 'M'], ['Game plan panel: the four plan pickers, with what each beats and loses to shown beside it', 'M'], ['Computer-run rival schools from seeds, by style and strength, with house plans that vary by set and react to a lost set', 'M'], ['Practice match against any school; result and replay saved to both schools\' match logs', 'M'], ['Server re-run to verify uploaded practice results', 'M'], ['Public school profile page: roster, record, match log, plans used', 'M']]],
+  ['Phase 4', 'The league', 'Playable result: fixed Tuesday, Thursday and Saturday matches run centrally.', [
+    ['Seasons, divisions and fixture generation mixing player and computer schools', 'L'], ['Central runner on a schedule: lock line-ups and plans, simulate, publish', 'L'], ['Public match log and standings; replay any league match', 'M'], ['Missed-deadline rules (last saved line-up plays; automatic fixes for illegal line-ups)', 'S'], ['Optional Discord post of each result', 'S']]],
+  ['Phase 5', 'Progression', 'Playable result: a squad that grows over a season.', [
+    ['Ability Points from league matches using the existing Weekly rule (win +2, loss +1)', 'M'], ['Spend AP on students between matches under the normal rules', 'M'], ['Stamina and fatigue across a three-match week, so rotation of the bench matters', 'M'], ['Season end: year advance, height growth, graduation of third-years, a new intake of seeds', 'L']]],
+  ['Later', 'Depth', 'After the core loop is proven.', [
+    ['Tournaments in the Interhigh format (best of 3, best of 5 from the semi-finals)', 'L'], ['Scouting reports on the next opponent\'s plans and tendencies', 'M'], ['Plans per rotation or per set, and mid-match changes at timeouts', 'M'], ['Two-setter and other systems beyond the 5-1', 'M'], ['Squad screens to pick chemistry partners, Antagonize targets and Momentum stats', 'M']]],
+];
+$('#phases').innerHTML = PHASES.map(([ph, name, goal, items]) => `<div class="card" style="margin:10px 0"><span class="ph">${ph}</span> <b style="font-size:16px;margin-left:6px">${name}</b><div class="muted" style="margin:4px 0 8px">${goal}</div><table>${items.map(([t, s]) => `<tr><td>${t}</td><td class="n" style="width:50px"><span class="pill">${s}</span></td></tr>`).join('')}</table></div>`).join('');
+const card = ([t, q, r]) => `<div class="card" style="margin:10px 0"><h4>${t}</h4><div>${q}</div><div class="muted" style="margin-top:4px">${r}</div></div>`;
+$('#decMade').innerHTML = [
+  ['Base check', 'Keep-highest 2d20 plus the full stat.', 'Chosen over smaller dice (stats too strong) and over 2d12 with half the stat (same results, harder rule to explain).'],
+  ['Errors', 'Serve faults and hitting errors are called on d20 + stat.', 'Chosen over the kept die alone (skill did not matter) and over the full score (flattened the serve types).'],
+  ['Height', 'Less jump on faster sets, reach counted double on quicks, and a height bonus on the quick block and the middle\'s read.', 'The stronger closing-block bonus was trialled and left off.'],
+  ['Game plans', 'Two rock-paper-scissors triangles replace the independent tactic dials. Shield is a two-passer receive with a penalty and no bonus of its own.', 'The dials each had a best setting; the triangles do not.'],
+  ['Computer-run plans', 'Each set, each plan is the house plan most of the time with an occasional switch; after a lost set a school often switches to the counter of what beat it.', 'Scouting a school\'s house plans helps but is not a guarantee, and a coach who never changes plan pays for it.'],
+  ['Shield', 'Shield stays penalty-only, with no bonus of its own against target serving.', 'It is a tool for squads with a passer to hide, not a free pick.'],
+  ['Match history', 'One row per touch with only the outcome; expand for the dice, totals, what it was contested against and a slider for the margin.', 'The same view is used on this page.'],
+  ['Scale and tuning', 'Every band, modifier and ability value is stored in real d20 points, rounded to tidy steps, and tuned against the realism targets.', 'Replaces the first tuning, which was stored on a 2d12 scale and converted at run time.'],
+  ['Calendar', 'League matches run on real Tuesdays, Thursdays and Saturdays, at 20:00 in UTC+8.', 'One fixed evening kick-off, the same on all three days.'],
+  ['League shape', 'One division of ten for the experiment, with computer-run schools filling empty places.', 'Promotion and several divisions can follow once one division works.'],
+  ['Coach control', 'League matches are hands-off: the saved line-up and plans play.', 'It is what makes a central run fair and simple. If a deadline is missed, the last saved line-up plays.'],
+  ['Practice matches', 'Practice matches earn no Ability Points.', 'They exist for testing line-ups and plans; AP comes from league matches only.'],
+  ['Bully', 'Bully is not legal in manager mode.', 'A coach would only use it to drain a bench player so that a starter gains.'],
+  ['Squad rules', 'One school per account, and all fifteen students are available for every match.', 'No match-day twelve to pick; the coach chooses starters, libero and bench from the full squad.'],
+  ['Result colours', 'In the match history, green and red are from the point of view of the player on the row.', 'It reads the same for any match, including ones your school is not in.'],
+  ['Aura order', 'Aura keeps the order the test tables gave: serve and read at tier I, a lone block at II, spikes at III, every block at IV.', 'Each tier then adds value in step with its cost.'],
+  ['Counter-attacks', 'An attack off a dig or a block cover has less pace and fewer hitting errors than a first-ball attack.', 'The approach is rushed, so the swing is more controlled and easier to dig. It is what makes long rallies happen about as often as they should.'],
+  ['Serve and receive abilities', 'Jump Float Serve III to V are stronger: more movement and a lower fault line at each tier. Overhand Pass stays at +1.', 'Tier III used to add almost nothing over tier II. Each tier now adds value in step, and the jump float still sits below the jump serve.'],
+  ['Setting abilities', 'Setting Form I gives +0.75 to the disguise, and Emergency Setting gives +1.25 at tier I and +3 at tier III. Athletic Setting, Playcalling and Setter Dumps stay as they are.', 'The three raised tiers added too little for their cost. The mechanics of all five were confirmed as intended.'],
+].map(card).join('');
+$('#dec').innerHTML = [
+  ['Ability mechanics', 'The rules give most abilities a name and a cost but no effect. Are the prototype\'s effects what you intended?', 'Recommend reviewing the table in "How a rally works" line by line; then abilities get re-scaled so a top tier is worth about the same as its AP cost in stat training.'],
+].map(card).join('');
+
+renderStep(); renderMatchChrome(); renderHistory();
+</script>
+</body>
+</html>

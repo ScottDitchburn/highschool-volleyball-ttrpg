@@ -1,0 +1,11 @@
+npm notice run haikyu-gauntlet-builder@0.1.0 npx
+npm notice run vite-node poc/volleyball-manager/builder/scripts/report.ts 300
+S {"opt":43.72,"greedy":39.75,"worseThanGreedy":19,"naive":31.21,"random":26.15,"wins":100,"ms":72.26}
+WS {"opt":44.42,"greedy":41.16,"worseThanGreedy":2,"naive":32.26,"random":28.77,"wins":100,"ms":71.88}
+OP {"opt":44.7,"greedy":42.85,"worseThanGreedy":18,"naive":33.17,"random":29.14,"wins":100,"ms":73.29}
+MB {"opt":33.74,"greedy":31.63,"worseThanGreedy":24,"naive":23.72,"random":17.64,"wins":100,"ms":58.25}
+Li {"opt":41.97,"greedy":34.96,"worseThanGreedy":0,"naive":30.45,"random":25.37,"wins":100,"ms":48.2}
+oracle (beam vs exhaustive) {"cases":60,"beamOptimal":60,"maxGap":0,"meanGap":0}
+perturbation test {"cases":80,"beaten":29,"maxGap":0.9,"meanGapWhenBeaten":0.06,"samplesPerCase":150}
+adoptCharacter accepted 200/200 generated characters; 0 were altered by the app's migrations
+wrote out/quality-report.json and out/quality-report.md

@@ -1,0 +1,972 @@
+{
+ "screenN": 150,
+ "n": 600,
+ "schools": 9,
+ "screen": [
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 62.3
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 61.56
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 60.3
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 60.07
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 60
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 59.93
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 59.33
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 59.26
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 59.11
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 59.04
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 58.67
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 58.3
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 58.3
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 58.22
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 58
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 57.85
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 57.7
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 57.56
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 57.11
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 57.11
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 56.37
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 56
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 55.41
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 55.33
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 55.33
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 55.19
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 55.11
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 54.89
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 54.89
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 54.81
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 54.74
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 54.67
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 54.59
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 54.59
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 54.52
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 54.44
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 54.44
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 54.22
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 53.78
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 53.63
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "win": 53.63
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 53.41
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 53.19
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 53.19
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 52.96
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 52.74
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 52.74
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 52.67
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 52.37
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "win": 52.3
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 52.22
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "shield"
+   },
+   "win": 52.22
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 52.15
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 52.07
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 51.93
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "win": 51.33
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 50.96
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 50.89
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 50.81
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 50.67
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 50.67
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "deep"
+   },
+   "win": 50.44
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 50.37
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 50.3
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 50.22
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 50.15
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 50.07
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "forward"
+   },
+   "win": 49.7
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 49.48
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 49.48
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "spread",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 48.74
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 48.59
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "power",
+    "receivePlan": "shield"
+   },
+   "win": 48.52
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 48.07
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 47.93
+  },
+  {
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 47.78
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "commit",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 47.63
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 47.26
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "deep"
+   },
+   "win": 46
+  },
+  {
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 45.85
+  },
+  {
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "short",
+    "receivePlan": "shield"
+   },
+   "win": 45.33
+  }
+ ],
+ "rows": [
+  {
+   "label": "best fixed plan set",
+   "plans": {
+    "offencePlan": "quick",
+    "blockPlan": "spread",
+    "servePlan": "power",
+    "receivePlan": "forward"
+   },
+   "screenWin": 62.3,
+   "fixed": 61,
+   "mix": 57.67,
+   "react": 53.59,
+   "perSchool": [
+    {
+     "name": "Tsukikage Academy",
+     "archetype": "iron-wall",
+     "fixed": 60.7,
+     "mix": 56.7,
+     "react": 54.2
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "archetype": "serve-receive",
+     "fixed": 55.2,
+     "mix": 51.3,
+     "react": 45
+    },
+    {
+     "name": "Asagiri North",
+     "archetype": "power-offence",
+     "fixed": 33.2,
+     "mix": 38.8,
+     "react": 32.8
+    },
+    {
+     "name": "Aozora High",
+     "archetype": "speed-combination",
+     "fixed": 62.5,
+     "mix": 52.2,
+     "react": 46
+    },
+    {
+     "name": "Seiran High",
+     "archetype": "balanced",
+     "fixed": 37.7,
+     "mix": 51.8,
+     "react": 48.5
+    },
+    {
+     "name": "Kumori High",
+     "archetype": "iron-wall",
+     "fixed": 85.7,
+     "mix": 79.5,
+     "react": 78.2
+    },
+    {
+     "name": "Morino Tech",
+     "archetype": "power-offence",
+     "fixed": 94.3,
+     "mix": 93.2,
+     "react": 91.2
+    },
+    {
+     "name": "Unabara High",
+     "archetype": "speed-combination",
+     "fixed": 78.5,
+     "mix": 66.7,
+     "react": 59.8
+    },
+    {
+     "name": "Kogarashi Commercial",
+     "archetype": "serve-receive",
+     "fixed": 41.3,
+     "mix": 28.8,
+     "react": 26.7
+    }
+   ]
+  },
+  {
+   "label": "middling plan set (median)",
+   "plans": {
+    "offencePlan": "combo",
+    "blockPlan": "bunch",
+    "servePlan": "target",
+    "receivePlan": "forward"
+   },
+   "screenWin": 53.63,
+   "fixed": 54.87,
+   "mix": 55.26,
+   "react": 51.74,
+   "perSchool": [
+    {
+     "name": "Tsukikage Academy",
+     "archetype": "iron-wall",
+     "fixed": 39.7,
+     "mix": 48,
+     "react": 46.2
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "archetype": "serve-receive",
+     "fixed": 43.5,
+     "mix": 40.5,
+     "react": 37.3
+    },
+    {
+     "name": "Asagiri North",
+     "archetype": "power-offence",
+     "fixed": 46.7,
+     "mix": 40.7,
+     "react": 37
+    },
+    {
+     "name": "Aozora High",
+     "archetype": "speed-combination",
+     "fixed": 62.3,
+     "mix": 53.8,
+     "react": 42.5
+    },
+    {
+     "name": "Seiran High",
+     "archetype": "balanced",
+     "fixed": 52,
+     "mix": 56,
+     "react": 54.5
+    },
+    {
+     "name": "Kumori High",
+     "archetype": "iron-wall",
+     "fixed": 65.5,
+     "mix": 75.8,
+     "react": 72.8
+    },
+    {
+     "name": "Morino Tech",
+     "archetype": "power-offence",
+     "fixed": 95.8,
+     "mix": 95.5,
+     "react": 94.5
+    },
+    {
+     "name": "Unabara High",
+     "archetype": "speed-combination",
+     "fixed": 64,
+     "mix": 60,
+     "react": 56
+    },
+    {
+     "name": "Kogarashi Commercial",
+     "archetype": "serve-receive",
+     "fixed": 24.3,
+     "mix": 27,
+     "react": 24.8
+    }
+   ]
+  },
+  {
+   "label": "the user school's house plans",
+   "plans": {
+    "offencePlan": "wide",
+    "blockPlan": "commit",
+    "servePlan": "target",
+    "receivePlan": "deep"
+   },
+   "screenWin": 55.33,
+   "fixed": 55.09,
+   "mix": 54.52,
+   "react": 50.94,
+   "perSchool": [
+    {
+     "name": "Tsukikage Academy",
+     "archetype": "iron-wall",
+     "fixed": 50.2,
+     "mix": 50.7,
+     "react": 49.2
+    },
+    {
+     "name": "Tokiwa Commercial",
+     "archetype": "serve-receive",
+     "fixed": 56.2,
+     "mix": 45.8,
+     "react": 41.2
+    },
+    {
+     "name": "Asagiri North",
+     "archetype": "power-offence",
+     "fixed": 33.5,
+     "mix": 36.3,
+     "react": 31.8
+    },
+    {
+     "name": "Aozora High",
+     "archetype": "speed-combination",
+     "fixed": 43.8,
+     "mix": 42,
+     "react": 40.3
+    },
+    {
+     "name": "Seiran High",
+     "archetype": "balanced",
+     "fixed": 59.5,
+     "mix": 62,
+     "react": 55.3
+    },
+    {
+     "name": "Kumori High",
+     "archetype": "iron-wall",
+     "fixed": 74,
+     "mix": 74.7,
+     "react": 72.5
+    },
+    {
+     "name": "Morino Tech",
+     "archetype": "power-offence",
+     "fixed": 94.5,
+     "mix": 93.2,
+     "react": 91
+    },
+    {
+     "name": "Unabara High",
+     "archetype": "speed-combination",
+     "fixed": 54.3,
+     "mix": 56.3,
+     "react": 50.2
+    },
+    {
+     "name": "Kogarashi Commercial",
+     "archetype": "serve-receive",
+     "fixed": 29.8,
+     "mix": 29.7,
+     "react": 27
+    }
+   ]
+  }
+ ]
+}
