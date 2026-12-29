@@ -16,7 +16,7 @@ export const ABILITIES = {
   'jump-float-serve': {
     maxTier: 5,
     summary: 'Jump float: moderate pressure and fault band. Tiers add movement and trim the fault band.',
-    serve: { powerByTier: [0, 2, 2.25, 2.5, 2.75, 3], faultLineByTier: [0, 10, 9.5, 9, 8.5, 8], powerStat: 0, valueWeight: 0.3 },
+    serve: { powerByTier: [0, 2, 2.25, 2.75, 3, 3.25], faultLineByTier: [0, 10, 9.5, 8.75, 8.25, 7.75], powerStat: 0, valueWeight: 0.3 },
   },
 
   // --- blocking ------------------------------------------------------------
