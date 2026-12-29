@@ -281,8 +281,7 @@
    "pos": "S",
    "tier": 1,
    "label": "setting-form 1 on S",
-   "winDelta": 0.64,
-   "pointShareDelta": 0.103
+   "winDelta": 1.59
   },
   {
    "order": 32,
@@ -353,8 +352,7 @@
    "pos": "Li",
    "tier": 1,
    "label": "emergency-setting 1 on Li",
-   "winDelta": 0.8,
-   "pointShareDelta": 0.069
+   "winDelta": 1.64
   },
   {
    "order": 40,
@@ -371,8 +369,7 @@
    "pos": "Li",
    "tier": 3,
    "label": "emergency-setting 3 on Li",
-   "winDelta": 2.24,
-   "pointShareDelta": 0.211
+   "winDelta": 3.26
   },
   {
    "order": 42,

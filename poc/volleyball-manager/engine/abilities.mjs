@@ -60,7 +60,7 @@ export const ABILITIES = {
   },
 
   // --- setting -------------------------------------------------------------
-  'setting-form': { maxTier: 3, summary: 'Deception bonus on the Disguise check.', deceptionByTier: [0, 0.5, 1, 1.5] },
+  'setting-form': { maxTier: 3, summary: 'Deception bonus on the Disguise check.', deceptionByTier: [0, 0.75, 1, 1.5] },
   'athletic-setting': {
     maxTier: 5,
     summary: 'Chance to treat the pass as one tier better for route availability (or to reach a far poor pass).',
@@ -69,7 +69,7 @@ export const ABILITIES = {
   'emergency-setting': {
     maxTier: 4,
     summary: 'Preferred emergency setter; bonus to the emergency set check. At IV the emergency set runs the medium-pass (!) options instead of one high ball.',
-    setByTier: [0, 0.75, 1.5, 2.25, 4], gradeByTier: [1, 1, 1, 1, 2],
+    setByTier: [0, 1.25, 1.5, 3, 4], gradeByTier: [1, 1, 1, 1, 2],
   },
   playcalling: {
     maxTier: 3,
